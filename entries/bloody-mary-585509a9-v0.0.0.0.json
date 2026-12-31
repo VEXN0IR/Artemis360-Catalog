@@ -1,0 +1,19 @@
+{
+  "id": "bloody-mary-585509a9-v0.0.0.0",
+  "title": "Bloody Mary",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Bloody Mary (Title ID: 585509A9, v0.0.0.0).",
+  "title_id": "585509A9",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Bloody%20Mary_585509A9_v0.0.0.0.zip",
+  "size_bytes": 51167430,
+  "sha1": "A9B4A0CBE83490D2DA923AF2017F29C06EB6AEB3",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "duel-the-art-of-combat-5855039c-v0.0.0.0",
+  "title": "Duel The Art of Combat",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Duel The Art of Combat (Title ID: 5855039C, v0.0.0.0).",
+  "title_id": "5855039C",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Duel%20The%20Art%20of%20Combat_5855039C_v0.0.0.0.zip",
+  "size_bytes": 42660038,
+  "sha1": "30F38EB0A08E68325F30C4128C694C9A970EDB70",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

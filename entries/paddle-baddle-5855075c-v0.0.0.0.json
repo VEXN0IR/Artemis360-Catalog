@@ -1,0 +1,19 @@
+{
+  "id": "paddle-baddle-5855075c-v0.0.0.0",
+  "title": "Paddle Baddle",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Paddle Baddle (Title ID: 5855075C, v0.0.0.0).",
+  "title_id": "5855075C",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Paddle%20Baddle_5855075C_v0.0.0.0.zip",
+  "size_bytes": 70459590,
+  "sha1": "F9F54B47C452E7D19DA8BE8E343D734A97A282DE",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

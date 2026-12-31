@@ -1,0 +1,19 @@
+{
+  "id": "zippy-push-kid-584e07d2-v0.0.0.0",
+  "title": "Zippy Push Kid",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Zippy Push Kid (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Zippy%20Push%20Kid_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 34463942,
+  "sha1": "6A0EA1DDBDB56AFE5EFB4079512C1A3EDFC9CD30",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

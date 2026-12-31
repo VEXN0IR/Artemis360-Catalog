@@ -1,0 +1,15 @@
+{
+  "id": "584807e1-facebook",
+  "title": "Facebook",
+  "name": "Facebook",
+  "title_id": "584807E1",
+  "game_title": "Facebook",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Facebook_584807E1.zip",
+  "size_bytes": 6705368,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

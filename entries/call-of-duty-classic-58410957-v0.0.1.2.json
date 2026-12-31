@@ -1,0 +1,19 @@
+{
+  "id": "call-of-duty-classic-58410957-v0.0.1.2",
+  "title": "Call of Duty® Classic",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.1.2",
+  "description": "Call of Duty® Classic (Title ID: 58410957, v0.0.1.2).",
+  "title_id": "58410957",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Call%20of%20Duty%C2%AE%20Classic_58410957_v0.0.1.2.zip",
+  "size_bytes": 1327714502,
+  "sha1": "8D0D7CE29835E78D8CC6B694F0C6F7B2E54B21E8",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

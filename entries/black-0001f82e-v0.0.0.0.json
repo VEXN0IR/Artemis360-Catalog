@@ -1,0 +1,19 @@
+{
+  "id": "black-0001f82e-v0.0.0.0",
+  "title": "BLACK™",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "BLACK™ (Title ID: 0001F82E, v0.0.0.0).",
+  "title_id": "0001F82E",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbox_original_games/BLACK%E2%84%A2_0001F82E_v0.0.0.0_32197947F49FD5B138804814E5E90020F5311754.zip",
+  "size_bytes": 3079590182,
+  "sha1": "D108EE23A2AC868FBF31E5E87FA9029CBA7080C6",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

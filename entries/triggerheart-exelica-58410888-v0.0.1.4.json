@@ -1,0 +1,19 @@
+{
+  "id": "triggerheart-exelica-58410888-v0.0.1.4",
+  "title": "Triggerheart Exelica",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Demos",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.1.4",
+  "description": "Triggerheart Exelica (Title ID: 58410888, v0.0.1.4).",
+  "title_id": "58410888",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_game_trials/Triggerheart%20Exelica_58410888_v0.0.1.4.zip",
+  "size_bytes": 99881158,
+  "sha1": "C55353CF6C9245F415B9023984925D8F8FFB0F00",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

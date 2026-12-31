@@ -1,0 +1,19 @@
+{
+  "id": "drum-xplosion-2-585507c7-v0.0.0.0",
+  "title": "Drum XPlosion 2",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Drum XPlosion 2 (Title ID: 585507C7, v0.0.0.0).",
+  "title_id": "585507C7",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Drum%20XPlosion%202_585507C7_v0.0.0.0.zip",
+  "size_bytes": 55222470,
+  "sha1": "E186E1F31C3A82936BF5D25E9CB1DF4FC6834203",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

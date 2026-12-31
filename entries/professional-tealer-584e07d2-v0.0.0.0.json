@@ -1,0 +1,19 @@
+{
+  "id": "professional-tealer-584e07d2-v0.0.0.0",
+  "title": "Professional $tealer",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Professional $tealer (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Professional%20%24tealer_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 30138566,
+  "sha1": "31FF355DE87EAC0F3500D75A16B4128FE4AAD437",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,15 @@
+{
+  "id": "45410911-ea-sports-active-2-personal-trainer",
+  "title": "EA Sports Active 2 Personal Trainer",
+  "name": "EA Sports Active 2 Personal Trainer",
+  "title_id": "45410911",
+  "game_title": "EA SPORTS Active 2",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/EA%20Sports%20Active%202%20Personal%20Trainer_45410911.zip",
+  "size_bytes": 129675520,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

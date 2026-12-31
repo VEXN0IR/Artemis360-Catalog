@@ -1,0 +1,19 @@
+{
+  "id": "zombie-slaughter-is-fun-584e07d2-v0.0.0.0",
+  "title": "Zombie Slaughter Is Fun",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Zombie Slaughter Is Fun (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Zombie%20Slaughter%20Is%20Fun_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 27410630,
+  "sha1": "1F2B80A3C9D9FF15279BCDB9F64122756B1B2D69",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

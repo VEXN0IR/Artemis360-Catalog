@@ -1,0 +1,19 @@
+{
+  "id": "ambient-water-585504d6-v0.0.0.0",
+  "title": "Ambient Water",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Ambient Water (Title ID: 585504D6, v0.0.0.0).",
+  "title_id": "585504D6",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Ambient%20Water_585504D6_v0.0.0.0.zip",
+  "size_bytes": 17367238,
+  "sha1": "921AF1E18694128888FB310D7F09B83AED094C3D",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

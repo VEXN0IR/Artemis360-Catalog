@@ -1,0 +1,19 @@
+{
+  "id": "defenders-of-ardania-58410b37-v0.0.0.6",
+  "title": "Defenders of Ardania",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.6",
+  "description": "Defenders of Ardania (Title ID: 58410B37, v0.0.0.6).",
+  "title_id": "58410B37",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Defenders%20of%20Ardania_58410B37_v0.0.0.6.zip",
+  "size_bytes": 1849643206,
+  "sha1": "74A01C21F68FB6D4C5A5EFA25695DB0FAF99E21E",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

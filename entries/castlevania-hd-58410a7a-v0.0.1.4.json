@@ -1,0 +1,19 @@
+{
+  "id": "castlevania-hd-58410a7a-v0.0.1.4",
+  "title": "Castlevania HD",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.1.4",
+  "description": "Castlevania HD (Title ID: 58410A7A, v0.0.1.4).",
+  "title_id": "58410A7A",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Castlevania%20HD_58410A7A_v0.0.1.4.zip",
+  "size_bytes": 377905350,
+  "sha1": "018C6FD0854064D0E83B7FF82FAD2A6F8505AA80",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

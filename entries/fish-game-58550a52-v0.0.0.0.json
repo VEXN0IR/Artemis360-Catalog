@@ -1,0 +1,19 @@
+{
+  "id": "fish-game-58550a52-v0.0.0.0",
+  "title": "Fish Game",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Fish Game (Title ID: 58550A52, v0.0.0.0).",
+  "title_id": "58550A52",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Fish%20Game_58550A52_v0.0.0.0.zip",
+  "size_bytes": 4198598,
+  "sha1": "73E1884241F82CA240D01867522AF1171C0E964A",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

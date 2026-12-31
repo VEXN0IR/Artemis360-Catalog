@@ -1,0 +1,19 @@
+{
+  "id": "dem.s-blue-partisan-58550e4c-v0.0.0.0",
+  "title": "DEM.S-Blue Partisan",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "DEM.S-Blue Partisan (Title ID: 58550E4C, v0.0.0.0).",
+  "title_id": "58550E4C",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/DEM.S-Blue%20Partisan-_58550E4C_v0.0.0.0.zip",
+  "size_bytes": 98934982,
+  "sha1": "143216867988BD9CC54F77C4B957BBC227BD182F",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

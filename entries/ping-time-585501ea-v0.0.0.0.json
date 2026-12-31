@@ -1,0 +1,19 @@
+{
+  "id": "ping-time-585501ea-v0.0.0.0",
+  "title": "Ping Time",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Ping Time (Title ID: 585501EA, v0.0.0.0).",
+  "title_id": "585501EA",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Ping%20Time_585501EA_v0.0.0.0.zip",
+  "size_bytes": 147654,
+  "sha1": "FBC2470DB1F26709D17AD2B0C41DDE6054F4EC87",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

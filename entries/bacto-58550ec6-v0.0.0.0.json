@@ -1,0 +1,19 @@
+{
+  "id": "bacto-58550ec6-v0.0.0.0",
+  "title": "Bacto",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Bacto (Title ID: 58550EC6, v0.0.0.0).",
+  "title_id": "58550EC6",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Bacto_58550EC6_v0.0.0.0.zip",
+  "size_bytes": 12873926,
+  "sha1": "4115CDA4AEAE9A779EDBB9C7AC2A2C150057E119",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

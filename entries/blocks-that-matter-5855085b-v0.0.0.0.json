@@ -1,0 +1,19 @@
+{
+  "id": "blocks-that-matter-5855085b-v0.0.0.0",
+  "title": "Blocks That Matter",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Blocks That Matter (Title ID: 5855085B, v0.0.0.0).",
+  "title_id": "5855085B",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Blocks%20That%20Matter_5855085B_v0.0.0.0.zip",
+  "size_bytes": 81703110,
+  "sha1": "5F60751FFE04AF5AFB51D147961D2E9C952D8443",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

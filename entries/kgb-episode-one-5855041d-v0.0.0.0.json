@@ -1,0 +1,19 @@
+{
+  "id": "kgb-episode-one-5855041d-v0.0.0.0",
+  "title": "KGB Episode One",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "KGB Episode One (Title ID: 5855041D, v0.0.0.0).",
+  "title_id": "5855041D",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/KGB%20Episode%20One_5855041D_v0.0.0.0.zip",
+  "size_bytes": 158310598,
+  "sha1": "3633640728B2036AB6AB38A6D19B966BDE9CE421",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

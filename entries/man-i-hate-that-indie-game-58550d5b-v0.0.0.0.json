@@ -1,0 +1,19 @@
+{
+  "id": "man-i-hate-that-indie-game-58550d5b-v0.0.0.0",
+  "title": "Man, I Hate That Indie Game!",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Man, I Hate That Indie Game! (Title ID: 58550D5B, v0.0.0.0).",
+  "title_id": "58550D5B",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Man%2C%20I%20Hate%20That%20Indie%20Game%21_58550D5B_v0.0.0.0.zip",
+  "size_bytes": 41582790,
+  "sha1": "7082A8C27E2EA54C131ADD15A313BAC621C830F9",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "fps-trainer-58550a8e-v0.0.0.0",
+  "title": "FPS Trainer",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "FPS Trainer (Title ID: 58550A8E, v0.0.0.0).",
+  "title_id": "58550A8E",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/FPS%20Trainer_58550A8E_v0.0.0.0.zip",
+  "size_bytes": 13742278,
+  "sha1": "990251D557F0BD4B6FD1C7EB671D9C8E1867C279",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

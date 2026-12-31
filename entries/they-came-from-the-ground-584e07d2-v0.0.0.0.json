@@ -1,0 +1,19 @@
+{
+  "id": "they-came-from-the-ground-584e07d2-v0.0.0.0",
+  "title": "They Came From the Ground",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "They Came From the Ground (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/They%20Came%20From%20the%20Ground_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 3690694,
+  "sha1": "73CD08D7B8376FE4A5E09FE8589611E12A4DA57A",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

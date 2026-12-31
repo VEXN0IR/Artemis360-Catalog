@@ -1,0 +1,19 @@
+{
+  "id": "jackpot-stadium-585501bb-v0.0.0.0",
+  "title": "Jackpot Stadium",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Jackpot Stadium (Title ID: 585501BB, v0.0.0.0).",
+  "title_id": "585501BB",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Jackpot%20Stadium_585501BB_v0.0.0.0.zip",
+  "size_bytes": 33267910,
+  "sha1": "5670974F5185207C90D84767459FE312E85F3C9B",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

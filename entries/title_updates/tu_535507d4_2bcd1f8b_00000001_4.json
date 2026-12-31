@@ -1,0 +1,25 @@
+{
+  "id": "tu_535507d4_2bcd1f8b_00000001_4",
+  "title": "RAIDEN FIGHTERS ACES · Title Update 4",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU4",
+  "title_id": "535507D4",
+  "media_id": "2BCD1F8B",
+  "base_version": "00000001",
+  "package_type": "raw_tu",
+  "tu_file": "TU_19LA1UK_0000004000000.0000000000101",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=21304",
+  "size_bytes": 1019904,
+  "added_date": "2011-06-08",
+  "description": "Official title update 4 for the disc with media ID 2BCD1F8B (base version 00000001), from XboxUnity.",
+  "_unity": {
+    "tuid": "21304",
+    "xboxunity_media": "2BCD1F8B",
+    "xboxunity_base": "00000001",
+    "xboxunity_hash": "61C88ADEE13F02AAABCFA51982FF005B60D68C38",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

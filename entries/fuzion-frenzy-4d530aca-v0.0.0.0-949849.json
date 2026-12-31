@@ -1,0 +1,19 @@
+{
+  "id": "fuzion-frenzy-4d530aca-v0.0.0.0-949849",
+  "title": "Fuzion Frenzy",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Fuzion Frenzy (Title ID: 4D530ACA, v0.0.0.0).",
+  "title_id": "4D530ACA",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbox_original_games/Fuzion%20Frenzy_4D530ACA_v0.0.0.0_AEED4D576193C62698B5AD4CF4AB7857CB9F158A.zip",
+  "size_bytes": 2142105798,
+  "sha1": "3DDB3A8D206ECBF52C39F80E6368B10F9CF4EBA7",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

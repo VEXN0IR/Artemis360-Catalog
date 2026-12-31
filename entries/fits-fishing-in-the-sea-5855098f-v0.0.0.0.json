@@ -1,0 +1,19 @@
+{
+  "id": "fits-fishing-in-the-sea-5855098f-v0.0.0.0",
+  "title": "FITS-Fishing in the sea",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "FITS-Fishing in the sea (Title ID: 5855098F, v0.0.0.0).",
+  "title_id": "5855098F",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/FITS-Fishing%20in%20the%20sea_5855098F_v0.0.0.0.zip",
+  "size_bytes": 28725446,
+  "sha1": "2843420B4A1DD10D336DD560E79315CB8CA61F77",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

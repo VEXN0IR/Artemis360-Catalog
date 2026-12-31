@@ -1,0 +1,19 @@
+{
+  "id": "zeno-clash-ue-584109dc-v0.0.1.4",
+  "title": "Zeno Clash UE",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.1.4",
+  "description": "Zeno Clash UE (Title ID: 584109DC, v0.0.1.4).",
+  "title_id": "584109DC",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Zeno%20Clash%20UE_584109DC_v0.0.1.4.zip",
+  "size_bytes": 1615564998,
+  "sha1": "9BC143FB16662BCE7953628EA497FFCD3971D42E",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "avatar-jump-58550564-v0.0.0.0",
+  "title": "Avatar Jump!",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Avatar Jump! (Title ID: 58550564, v0.0.0.0).",
+  "title_id": "58550564",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Avatar%20Jump%21_58550564_v0.0.0.0.zip",
+  "size_bytes": 18612422,
+  "sha1": "570E937A78AD3A2875555D1061E0244601D2B149",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

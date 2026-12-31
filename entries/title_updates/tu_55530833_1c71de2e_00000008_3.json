@@ -1,0 +1,25 @@
+{
+  "id": "tu_55530833_1c71de2e_00000008_3",
+  "title": "Ghost Recon: Future Soldier · Title Update 3",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU3",
+  "title_id": "55530833",
+  "media_id": "1C71DE2E",
+  "base_version": "00000008",
+  "package_type": "raw_tu",
+  "tu_file": "TU_1AL621J_0000010000000.00000000000O8",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=23482",
+  "size_bytes": 3395584,
+  "added_date": "2014-02-07",
+  "description": "Official title update 3 for the disc with media ID 1C71DE2E (base version 00000008), from XboxUnity.",
+  "_unity": {
+    "tuid": "23482",
+    "xboxunity_media": "1C71DE2E",
+    "xboxunity_base": "00000008",
+    "xboxunity_hash": "AAE874C9C32009109F9B86ECF52167F6906E4EB3",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

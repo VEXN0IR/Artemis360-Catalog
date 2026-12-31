@@ -1,0 +1,19 @@
+{
+  "id": "gauntlet-seven-sorrows-4d5707ec-v0.0.0.0-36672b",
+  "title": "Gauntlet® Seven Sorrows™",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Gauntlet® Seven Sorrows™ (Title ID: 4D5707EC, v0.0.0.0).",
+  "title_id": "4D5707EC",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbox_original_games/Gauntlet%C2%AE%20Seven%20Sorrows%E2%84%A2_4D5707EC_v0.0.0.0_6F8D758F6B9E6A44C2E1EC2AB1523A0319E41B77.zip",
+  "size_bytes": 1255145670,
+  "sha1": "A2AFD30311C77BA4381161E173D30A6BF52EB7B2",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

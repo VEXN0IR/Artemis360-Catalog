@@ -1,0 +1,19 @@
+{
+  "id": "584e07d2-v0.0.0.0-10d1a3",
+  "title": "コロンでジャンプ",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "コロンでジャンプ (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/%E3%82%B3%E3%83%AD%E3%83%B3%E3%81%A7%E3%82%B8%E3%83%A3%E3%83%B3%E3%83%97_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 24555718,
+  "sha1": "3D553D2A58AE1E57D53F5E933E9DA1A1B6DB22AC",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

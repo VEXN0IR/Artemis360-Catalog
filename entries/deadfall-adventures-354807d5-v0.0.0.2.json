@@ -1,0 +1,19 @@
+{
+  "id": "deadfall-adventures-354807d5-v0.0.0.2",
+  "title": "Deadfall Adventures",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.2",
+  "description": "Deadfall Adventures (Title ID: 354807D5, v0.0.0.2).",
+  "title_id": "354807D5",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_3/Deadfall%20Adventures_354807D5_v0.0.0.2.zip",
+  "size_bytes": 3214348582,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "F71E37682F8D93839B60BC6E3E1AFC32FE86DBB7",
+  "requires_auth": false
+}

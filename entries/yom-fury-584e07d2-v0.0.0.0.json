@@ -1,0 +1,19 @@
+{
+  "id": "yom-fury-584e07d2-v0.0.0.0",
+  "title": "yOm fury",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "yOm fury (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/yOm_fury_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 39592134,
+  "sha1": "E0EE133E07D144107C0E4BD6EF6C67BED7BA2567",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

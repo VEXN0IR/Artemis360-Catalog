@@ -1,0 +1,25 @@
+{
+  "id": "tu_434d0849_332db909_00000004_1",
+  "title": "F1 RACE STARS · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "434D0849",
+  "media_id": "332DB909",
+  "base_version": "00000004",
+  "package_type": "raw_tu",
+  "tu_file": "TU_11KQ229_000000G000000.0000000000084",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=22763",
+  "size_bytes": 4739072,
+  "added_date": "2013-01-09",
+  "description": "Official title update 1 for the disc with media ID 332DB909 (base version 00000004), from XboxUnity.",
+  "_unity": {
+    "tuid": "22763",
+    "xboxunity_media": "332DB909",
+    "xboxunity_base": "00000004",
+    "xboxunity_hash": "271A5B99519AD44205A54B8F069D485BD598CD28",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

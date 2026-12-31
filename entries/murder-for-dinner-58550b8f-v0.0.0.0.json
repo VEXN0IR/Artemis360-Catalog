@@ -1,0 +1,19 @@
+{
+  "id": "murder-for-dinner-58550b8f-v0.0.0.0",
+  "title": "Murder for Dinner",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Murder for Dinner (Title ID: 58550B8F, v0.0.0.0).",
+  "title_id": "58550B8F",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Murder%20for%20Dinner_58550B8F_v0.0.0.0.zip",
+  "size_bytes": 112324806,
+  "sha1": "5061EB84206F3B8FB5DDB2613614AB6C6FD2452D",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

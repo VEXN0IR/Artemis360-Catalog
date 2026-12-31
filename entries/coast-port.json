@@ -1,0 +1,25 @@
+{
+  "id": "coast-port",
+  "title": "Call of the Dead",
+  "section": "ports",
+  "category": "Shooter",
+  "featured_rank": 1,
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-27",
+  "version": "5.0",
+  "description": "Black Ops 1's Call of the Dead, ported to Black Ops 2 Zombies. Builds from your own game files.",
+  "title_id": "415608C3",
+  "works_with": [
+    "Peer Pressure",
+    "RGH/JTAG",
+    "BadUpdate"
+  ],
+  "needs_title_id": "415608C3",
+  "needs_tu": 18,
+  "package_type": "port",
+  "archive_url": "https://github.com/VEXN0IR/Artemis360-Catalog/releases/download/coast-port/coast-port.json",
+  "size_bytes": 48213,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

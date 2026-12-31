@@ -1,0 +1,19 @@
+{
+  "id": "conquest-of-the-planet-earth-5855080c-v0.0.0.0",
+  "title": "Conquest of the planet earth",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Conquest of the planet earth (Title ID: 5855080C, v0.0.0.0).",
+  "title_id": "5855080C",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Conquest%20of%20the%20planet%20earth_5855080C_v0.0.0.0.zip",
+  "size_bytes": 103211206,
+  "sha1": "8F545C26CF75CC91C412B15E164D196FA215F7E4",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

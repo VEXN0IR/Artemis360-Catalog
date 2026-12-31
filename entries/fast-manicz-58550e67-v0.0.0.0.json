@@ -1,0 +1,19 @@
+{
+  "id": "fast-manicz-58550e67-v0.0.0.0",
+  "title": "Fast Manicz",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Fast Manicz (Title ID: 58550E67, v0.0.0.0).",
+  "title_id": "58550E67",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Fast%20Manicz_58550E67_v0.0.0.0.zip",
+  "size_bytes": 17531078,
+  "sha1": "1D05671CB801A726A94CDE6C0020F84EC6641D24",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

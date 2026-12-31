@@ -1,0 +1,19 @@
+{
+  "id": "ballbuster-585508c9-v0.0.0.0",
+  "title": "Ballbuster",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Ballbuster (Title ID: 585508C9, v0.0.0.0).",
+  "title_id": "585508C9",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Ballbuster_585508C9_v0.0.0.0.zip",
+  "size_bytes": 29036742,
+  "sha1": "CE0A919D8FD9F26F6615A64798553A1F2C6EB0B8",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

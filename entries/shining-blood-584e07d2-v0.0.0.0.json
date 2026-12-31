@@ -1,0 +1,19 @@
+{
+  "id": "shining-blood-584e07d2-v0.0.0.0",
+  "title": "シャイニング ブラッド shining blood",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "シャイニング ブラッド shining blood (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/%E3%82%B7%E3%83%A3%E3%82%A4%E3%83%8B%E3%83%B3%E3%82%B0%20%E3%83%96%E3%83%A9%E3%83%83%E3%83%89%20shining%20blood_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 126124230,
+  "sha1": "5E6CCAEBC781E3106269A9C5F1AA61C0EE4ECF44",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

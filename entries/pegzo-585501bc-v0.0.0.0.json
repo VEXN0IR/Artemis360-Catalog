@@ -1,0 +1,19 @@
+{
+  "id": "pegzo-585501bc-v0.0.0.0",
+  "title": "Pegzo",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Pegzo (Title ID: 585501BC, v0.0.0.0).",
+  "title_id": "585501BC",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Pegzo_585501BC_v0.0.0.0.zip",
+  "size_bytes": 11174086,
+  "sha1": "C838204182BBAF5F0135FD08125226B66ED91EB3",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "crazy-ride-with-zombies-585505dc-v0.0.0.0",
+  "title": "Crazy Ride with Zombies",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Crazy Ride with Zombies (Title ID: 585505DC, v0.0.0.0).",
+  "title_id": "585505DC",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Crazy%20Ride%20with%20Zombies_585505DC_v0.0.0.0.zip",
+  "size_bytes": 53174470,
+  "sha1": "74EF6069C8866C3FE80F5464C47A2C411B58A77E",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

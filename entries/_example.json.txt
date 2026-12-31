@@ -1,0 +1,25 @@
+{
+  "id": "my-port",
+  "title": "My Port",
+  "section": "ports",
+  "category": "Shooter",
+  "featured_rank": 3,
+  "weekly_downloads": 1200,
+  "likes": 85,
+  "added_date": "2026-12-27",
+  "version": "1.0",
+  "description": "One or two sentences about it. The page shows the first three lines.",
+  "changelog": [
+    "First release",
+    "Each line is one bullet in the Patch notes box"
+  ],
+  "title_id": "415608C3",
+  "works_with": ["Peer Pressure", "RGH/JTAG", "BadUpdate"],
+  "needs_title_id": "415608C3",
+  "needs_tu": 18,
+  "package_type": "zip",
+  "archive_url": "https://github.com/VEXN0IR/Artemis360-Catalog/releases/download/my-port/my-port.zip",
+  "size_bytes": 123456789,
+  "sha256": "put the file's 64-hex-digit SHA-256 here (or run with --check-links --compute-sha256)",
+  "requires_auth": false
+}

@@ -1,0 +1,25 @@
+{
+  "id": "tu_544307d5_69f555cb_00000004_3",
+  "title": "NINJA GAIDEN 2 · Title Update 3",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU3",
+  "title_id": "544307D5",
+  "media_id": "69F555CB",
+  "base_version": "00000004",
+  "package_type": "raw_tu",
+  "tu_file": "TU_1A461UL_000000G000000.00000000000O4",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=24592",
+  "size_bytes": 2486272,
+  "added_date": "2026-11-16",
+  "description": "Official title update 3 for the disc with media ID 69F555CB (base version 00000004), from XboxUnity.",
+  "_unity": {
+    "tuid": "24592",
+    "xboxunity_media": "69F555CB",
+    "xboxunity_base": "00000004",
+    "xboxunity_hash": "E9BD4A75AC535F14239028AC2095D2FEA5A7FA85",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "4541083a-command-conquer-3-l-ira-di-kane",
+  "title": "Command & Conquer 3 L'Ira di Kane",
+  "name": "Command & Conquer 3 L'Ira di Kane",
+  "title_id": "4541083A",
+  "game_title": "C&C3: Kane's Wrath",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Command%20%26%20Conquer%203%20L%27Ira%20di%20Kane_4541083A.zip",
+  "size_bytes": 239476988,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

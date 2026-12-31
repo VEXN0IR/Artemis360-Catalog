@@ -1,0 +1,15 @@
+{
+  "id": "584109e9-hybrid",
+  "title": "Hybrid",
+  "name": "Hybrid",
+  "title_id": "584109E9",
+  "game_title": "Hybrid",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Hybrid_584109E9.zip",
+  "size_bytes": 172636,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

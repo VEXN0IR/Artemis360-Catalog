@@ -1,0 +1,19 @@
+{
+  "id": "bid-whist-58550d06-v0.0.0.0",
+  "title": "Bid Whist",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Bid Whist (Title ID: 58550D06, v0.0.0.0).",
+  "title_id": "58550D06",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Bid%20Whist_58550D06_v0.0.0.0.zip",
+  "size_bytes": 12009670,
+  "sha1": "1F5F0C2EA84379D0E3EAA7BD3E0A910993208766",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

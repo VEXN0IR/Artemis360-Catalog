@@ -1,0 +1,15 @@
+{
+  "id": "5451082c-warhammer-40-000-space-marine",
+  "title": "Warhammer 40,000 Space Marine",
+  "name": "Warhammer 40,000 Space Marine",
+  "title_id": "5451082C",
+  "game_title": "Warhammer 40,000: Space Marine",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Warhammer%2040%2C000%20Space%20Marine_5451082C.zip",
+  "size_bytes": 1376162818,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

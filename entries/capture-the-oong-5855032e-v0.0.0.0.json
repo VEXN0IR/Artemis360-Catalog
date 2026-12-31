@@ -1,0 +1,19 @@
+{
+  "id": "capture-the-oong-5855032e-v0.0.0.0",
+  "title": "Capture the Oong",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Capture the Oong (Title ID: 5855032E, v0.0.0.0).",
+  "title_id": "5855032E",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Capture%20the%20Oong_5855032E_v0.0.0.0.zip",
+  "size_bytes": 2470086,
+  "sha1": "7DFEE834A11988EE8777B019DF9F34D0CFBDE943",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

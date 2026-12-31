@@ -1,0 +1,19 @@
+{
+  "id": "pablo-s-fruit-58550d92-v0.0.0.0",
+  "title": "PABLO'S FRUIT",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "PABLO'S FRUIT (Title ID: 58550D92, v0.0.0.0).",
+  "title_id": "58550D92",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/PABLO%27S%20FRUIT_58550D92_v0.0.0.0.zip",
+  "size_bytes": 10457286,
+  "sha1": "4CF5861EE7F170D6D21DC5A46B8C850A14CDB6DD",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

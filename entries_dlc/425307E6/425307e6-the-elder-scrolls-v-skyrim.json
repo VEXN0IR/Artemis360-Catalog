@@ -1,0 +1,15 @@
+{
+  "id": "425307e6-the-elder-scrolls-v-skyrim",
+  "title": "The Elder Scrolls V Skyrim",
+  "name": "The Elder Scrolls V Skyrim",
+  "title_id": "425307E6",
+  "game_title": "Skyrim",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/The%20Elder%20Scrolls%20V%20Skyrim_425307E6.zip",
+  "size_bytes": 9690263482,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

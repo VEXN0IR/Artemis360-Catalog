@@ -1,0 +1,25 @@
+{
+  "id": "tu_4343081d_7fbd12e7_0000000a_3",
+  "title": "Resident Evil Operation Raccoon City · Title Update 3",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU3",
+  "title_id": "4343081D",
+  "media_id": "7FBD12E7",
+  "base_version": "0000000A",
+  "package_type": "raw_tu",
+  "tu_file": "tu0000000a_00000000",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=24758",
+  "size_bytes": 4235264,
+  "added_date": "2026-12-26",
+  "description": "Official title update 3 for the disc with media ID 7FBD12E7 (base version 0000000A), from XboxUnity.",
+  "_unity": {
+    "tuid": "24758",
+    "xboxunity_media": "7FBD12E7",
+    "xboxunity_base": "0000000A",
+    "xboxunity_hash": "108110E0C444DB396DD89DEC81F317DF90FA22CA",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

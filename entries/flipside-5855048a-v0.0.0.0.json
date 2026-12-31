@@ -1,0 +1,19 @@
+{
+  "id": "flipside-5855048a-v0.0.0.0",
+  "title": "FlipSide",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "FlipSide (Title ID: 5855048A, v0.0.0.0).",
+  "title_id": "5855048A",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/FlipSide_5855048A_v0.0.0.0.zip",
+  "size_bytes": 9175238,
+  "sha1": "5D0E88136AAB6ACAEC49E343D5BCF42DBA65016D",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

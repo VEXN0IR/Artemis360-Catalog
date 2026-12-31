@@ -1,0 +1,19 @@
+{
+  "id": "brand-58550a72-v0.0.0.0",
+  "title": "Brand",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Brand (Title ID: 58550A72, v0.0.0.0).",
+  "title_id": "58550A72",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Brand_58550A72_v0.0.0.0.zip",
+  "size_bytes": 96026822,
+  "sha1": "A81C1FE1C441601EB0C7B180A8025CF6AC68F1CC",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

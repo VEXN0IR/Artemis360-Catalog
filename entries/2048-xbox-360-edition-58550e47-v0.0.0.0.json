@@ -1,0 +1,19 @@
+{
+  "id": "2048-xbox-360-edition-58550e47-v0.0.0.0",
+  "title": "2048 Xbox 360 Edition",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "2048 Xbox 360 Edition (Title ID: 58550E47, v0.0.0.0).",
+  "title_id": "58550E47",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/2048%20Xbox%20360%20Edition_58550E47_v0.0.0.0.zip",
+  "size_bytes": 18727110,
+  "sha1": "C0AA0875960B499A1711C3C0CE675752C6251CDC",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

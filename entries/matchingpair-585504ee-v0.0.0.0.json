@@ -1,0 +1,19 @@
+{
+  "id": "matchingpair-585504ee-v0.0.0.0",
+  "title": "MatchingPair",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "MatchingPair (Title ID: 585504EE, v0.0.0.0).",
+  "title_id": "585504EE",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/MatchingPair_585504EE_v0.0.0.0.zip",
+  "size_bytes": 34754758,
+  "sha1": "AE24BF3DEB2638ACDF236171FB13C19B3D5BDBAF",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

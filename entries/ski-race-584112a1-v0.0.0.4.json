@@ -1,0 +1,19 @@
+{
+  "id": "ski-race-584112a1-v0.0.0.4",
+  "title": "Ski Race",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.4",
+  "description": "Ski Race (Title ID: 584112A1, v0.0.0.4).",
+  "title_id": "584112A1",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Ski%20Race_584112A1_v0.0.0.4.zip",
+  "size_bytes": 243404998,
+  "sha1": "351AFEFF97ADC39F3B8F07511384CC709FD2FCB5",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

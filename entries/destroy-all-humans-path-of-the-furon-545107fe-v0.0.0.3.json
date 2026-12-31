@@ -1,0 +1,19 @@
+{
+  "id": "destroy-all-humans-path-of-the-furon-545107fe-v0.0.0.3",
+  "title": "Destroy All Humans! Path of the Furon",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.3",
+  "description": "Destroy All Humans! Path of the Furon (Title ID: 545107FE, v0.0.0.3).",
+  "title_id": "545107FE",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_3/Destroy%20All%20Humans%21%20Path%20of%20the%20Furon_545107FE_v0.0.0.3.zip",
+  "size_bytes": 6070890790,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "FE4B338CD78280D493C7389F040C336615DD04B9",
+  "requires_auth": false
+}

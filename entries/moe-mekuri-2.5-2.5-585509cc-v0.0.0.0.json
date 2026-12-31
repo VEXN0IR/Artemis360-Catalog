@@ -1,0 +1,19 @@
+{
+  "id": "moe-mekuri-2.5-2.5-585509cc-v0.0.0.0",
+  "title": "Moe Mekuri 2.5 萌めくり2.5",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Moe Mekuri 2.5 萌めくり2.5 (Title ID: 585509CC, v0.0.0.0).",
+  "title_id": "585509CC",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Moe%20Mekuri%202.5%20%E8%90%8C%E3%82%81%E3%81%8F%E3%82%8A2.5_585509CC_v0.0.0.0.zip",
+  "size_bytes": 48046278,
+  "sha1": "CFDCE0BA096AB056DCD7ABFBE830281101B90C10",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

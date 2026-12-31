@@ -1,0 +1,19 @@
+{
+  "id": "the-outfit-545107d2-v0.0.0.5",
+  "title": "The Outfit",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.5",
+  "description": "The Outfit (Title ID: 545107D2, v0.0.0.5).",
+  "title_id": "545107D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_8/The%20Outfit_545107D2_v0.0.0.5.zip",
+  "size_bytes": 6137504038,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "7327E54C4D8F7367392DE37DB3DD5D196416543B",
+  "requires_auth": false
+}

@@ -1,0 +1,25 @@
+{
+  "id": "tu_45410964_41af51b7_00000004_2",
+  "title": "NHL12 · Title Update 2",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU2",
+  "title_id": "45410964",
+  "media_id": "41AF51B7",
+  "base_version": "00000004",
+  "package_type": "raw_tu",
+  "tu_file": "tu00000004_00000000",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=22036",
+  "size_bytes": 12890112,
+  "added_date": "2011-12-10",
+  "description": "Official title update 2 for the disc with media ID 41AF51B7 (base version 00000004), from XboxUnity.",
+  "_unity": {
+    "tuid": "22036",
+    "xboxunity_media": "41AF51B7",
+    "xboxunity_base": "00000004",
+    "xboxunity_hash": "392F19241D46CA3AB095D16ED8DEFC6707BED9F7",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

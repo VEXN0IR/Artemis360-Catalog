@@ -1,0 +1,19 @@
+{
+  "id": "ncaa-basketball-mme-58410998-v0.0.1.2",
+  "title": "NCAA® Basketball MME",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.1.2",
+  "description": "NCAA® Basketball MME (Title ID: 58410998, v0.0.1.2).",
+  "title_id": "58410998",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/NCAA%C2%AE%20Basketball%20MME_58410998_v0.0.1.2.zip",
+  "size_bytes": 1650569414,
+  "sha1": "546764162A0FE9AD88AFE3C5270FA6A3937AF8B8",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

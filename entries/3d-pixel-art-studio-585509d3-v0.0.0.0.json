@@ -1,0 +1,19 @@
+{
+  "id": "3d-pixel-art-studio-585509d3-v0.0.0.0",
+  "title": "3D Pixel Art Studio",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "3D Pixel Art Studio (Title ID: 585509D3, v0.0.0.0).",
+  "title_id": "585509D3",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/3D%20Pixel%20Art%20Studio_585509D3_v0.0.0.0.zip",
+  "size_bytes": 42918086,
+  "sha1": "3E2ED99BA4AA549E02AA4B4766C591CF6D5C1291",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

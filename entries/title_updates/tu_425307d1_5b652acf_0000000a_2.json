@@ -1,0 +1,25 @@
+{
+  "id": "tu_425307d1_5b652acf_0000000a_2",
+  "title": "Oblivion · Title Update 2",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU2",
+  "title_id": "425307D1",
+  "media_id": "5B652ACF",
+  "base_version": "0000000A",
+  "package_type": "raw_tu",
+  "tu_file": "TU_11561UH_0000018000000.00000000000GA",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=23193",
+  "size_bytes": 2826240,
+  "added_date": "2013-09-06",
+  "description": "Official title update 2 for the disc with media ID 5B652ACF (base version 0000000A), from XboxUnity.",
+  "_unity": {
+    "tuid": "23193",
+    "xboxunity_media": "5B652ACF",
+    "xboxunity_base": "0000000A",
+    "xboxunity_hash": "97056BF1ED0D47837B8D179BEB9D74E36EBC3784",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

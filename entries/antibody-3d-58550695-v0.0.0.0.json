@@ -1,0 +1,19 @@
+{
+  "id": "antibody-3d-58550695-v0.0.0.0",
+  "title": "Antibody 3D",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Antibody 3D (Title ID: 58550695, v0.0.0.0).",
+  "title_id": "58550695",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Antibody%203D_58550695_v0.0.0.0.zip",
+  "size_bytes": 22122694,
+  "sha1": "F1310DCDBFD6598C4346583BF43BAA5D7798AE27",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

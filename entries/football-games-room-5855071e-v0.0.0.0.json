@@ -1,0 +1,19 @@
+{
+  "id": "football-games-room-5855071e-v0.0.0.0",
+  "title": "Football Games Room",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Football Games Room (Title ID: 5855071E, v0.0.0.0).",
+  "title_id": "5855071E",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Football%20Games%20Room_5855071E_v0.0.0.0.zip",
+  "size_bytes": 54407366,
+  "sha1": "065EB26546A882DE311565983CDB38FC509D299A",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "lethal-judgment-origins-5855077c-v0.0.0.0",
+  "title": "Lethal Judgment Origins",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Lethal Judgment Origins (Title ID: 5855077C, v0.0.0.0).",
+  "title_id": "5855077C",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Lethal%20Judgment%20Origins_5855077C_v0.0.0.0.zip",
+  "size_bytes": 43151558,
+  "sha1": "63682D1250C65FDC0B6CAA48256BF6992BA9202C",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

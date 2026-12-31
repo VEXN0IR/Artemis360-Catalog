@@ -1,0 +1,19 @@
+{
+  "id": "reflex-turbo-3-584e07d2-v0.0.0.0",
+  "title": "Reflex Turbo 3",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Reflex Turbo 3 (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Reflex%20Turbo%203_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 143708358,
+  "sha1": "3BEBAE4063368EA23BACF8DA99D55056883B1884",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

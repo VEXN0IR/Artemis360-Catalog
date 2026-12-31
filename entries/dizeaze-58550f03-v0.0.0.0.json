@@ -1,0 +1,19 @@
+{
+  "id": "dizeaze-58550f03-v0.0.0.0",
+  "title": "Dizeaze",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Dizeaze (Title ID: 58550F03, v0.0.0.0).",
+  "title_id": "58550F03",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Dizeaze_58550F03_v0.0.0.0.zip",
+  "size_bytes": 47734982,
+  "sha1": "0E834B851C44BC28FA65289100326225AD10388C",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

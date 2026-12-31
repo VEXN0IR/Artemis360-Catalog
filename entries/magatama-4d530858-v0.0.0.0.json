@@ -1,0 +1,19 @@
+{
+  "id": "magatama-4d530858-v0.0.0.0",
+  "title": "MAGATAMA",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "MAGATAMA (Title ID: 4D530858, v0.0.0.0).",
+  "title_id": "4D530858",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbox_original_games/MAGATAMA_4D530858_v0.0.0.0.zip",
+  "size_bytes": 2521186598,
+  "sha1": "44EF34B76AFBED1D66289C45D73C8E3C8C7AF95F",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

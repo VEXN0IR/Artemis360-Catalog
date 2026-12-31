@@ -1,0 +1,19 @@
+{
+  "id": "little-kingdom-advanced-58550bcc-v0.0.0.0",
+  "title": "Little Kingdom Advanced",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Little Kingdom Advanced (Title ID: 58550BCC, v0.0.0.0).",
+  "title_id": "58550BCC",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Little%20Kingdom%20Advanced_58550BCC_v0.0.0.0.zip",
+  "size_bytes": 18624710,
+  "sha1": "A0B13FED966102CB4A22FBB36DC72149417F9756",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

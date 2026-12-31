@@ -1,0 +1,19 @@
+{
+  "id": "megaup-upload-if-you-can-58550a64-v0.0.0.0",
+  "title": "MegaUP Upload if you can!",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "MegaUP Upload if you can! (Title ID: 58550A64, v0.0.0.0).",
+  "title_id": "58550A64",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/MegaUP%20Upload%20if%20you%20can%21_58550A64_v0.0.0.0.zip",
+  "size_bytes": 29483206,
+  "sha1": "94264C73DCCC1CB0C0A46FFD10D192077DA307CD",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

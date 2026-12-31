@@ -1,0 +1,19 @@
+{
+  "id": "help-fight-breast-cancer-5855082e-v0.0.0.0",
+  "title": "Help Fight Breast Cancer",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Help Fight Breast Cancer (Title ID: 5855082E, v0.0.0.0).",
+  "title_id": "5855082E",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Help%20Fight%20Breast%20Cancer_5855082E_v0.0.0.0.zip",
+  "size_bytes": 42717382,
+  "sha1": "D3BD66CD29D519EB4471234C471100B18EB1C582",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

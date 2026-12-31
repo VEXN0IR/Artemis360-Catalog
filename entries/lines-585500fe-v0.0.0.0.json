@@ -1,0 +1,19 @@
+{
+  "id": "lines-585500fe-v0.0.0.0",
+  "title": "Lines",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Lines (Title ID: 585500FE, v0.0.0.0).",
+  "title_id": "585500FE",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Lines_585500FE_v0.0.0.0.zip",
+  "size_bytes": 3457222,
+  "sha1": "C2AE533E04AAAEC088DA17B5C15C872F43AA1319",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

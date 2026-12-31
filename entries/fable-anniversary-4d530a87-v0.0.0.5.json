@@ -1,0 +1,19 @@
+{
+  "id": "fable-anniversary-4d530a87-v0.0.0.5",
+  "title": "Fable Anniversary",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.5",
+  "description": "Fable Anniversary (Title ID: 4D530A87, v0.0.0.5).",
+  "title_id": "4D530A87",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_3/Fable%20Anniversary_4D530A87_v0.0.0.5.zip",
+  "size_bytes": 5031768358,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "0453A9F7FA676F1AFD154AA5AD7A1CF6B821D77E",
+  "requires_auth": false
+}

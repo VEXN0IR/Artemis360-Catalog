@@ -1,0 +1,19 @@
+{
+  "id": "a-pixel-escape-58550b43-v0.0.0.0",
+  "title": "A Pixel Escape",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "A Pixel Escape (Title ID: 58550B43, v0.0.0.0).",
+  "title_id": "58550B43",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/A%20Pixel%20Escape_58550B43_v0.0.0.0.zip",
+  "size_bytes": 124846278,
+  "sha1": "7E5BC6AE92CC01AC571A4EE37E966CF5F183C623",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

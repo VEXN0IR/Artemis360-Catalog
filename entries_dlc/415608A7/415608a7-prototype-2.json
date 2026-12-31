@@ -1,0 +1,15 @@
+{
+  "id": "415608a7-prototype-2",
+  "title": "Prototype 2",
+  "name": "Prototype 2",
+  "title_id": "415608A7",
+  "game_title": "PROTOTYPE 2",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Prototype%202_415608A7.zip",
+  "size_bytes": 11428512,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

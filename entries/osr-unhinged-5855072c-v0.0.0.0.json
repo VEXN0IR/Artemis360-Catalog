@@ -1,0 +1,19 @@
+{
+  "id": "osr-unhinged-5855072c-v0.0.0.0",
+  "title": "Osr unhinged",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Osr unhinged (Title ID: 5855072C, v0.0.0.0).",
+  "title_id": "5855072C",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Osr%20unhinged_5855072C_v0.0.0.0.zip",
+  "size_bytes": 44552390,
+  "sha1": "291AE790AF668C95E1F3935F0A89F40D3CE832A1",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

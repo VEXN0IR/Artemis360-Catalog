@@ -1,0 +1,19 @@
+{
+  "id": "abaddon-retribution-58550650-v0.0.0.0",
+  "title": "Abaddon Retribution",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Abaddon Retribution (Title ID: 58550650, v0.0.0.0).",
+  "title_id": "58550650",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Abaddon%20Retribution_58550650_v0.0.0.0.zip",
+  "size_bytes": 54223046,
+  "sha1": "F9D527952F05FE7D1FD25B4FBB799EE83CF82AE1",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

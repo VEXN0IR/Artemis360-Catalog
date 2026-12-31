@@ -1,0 +1,19 @@
+{
+  "id": "alien-pyramid-challenge-58550319-v0.0.0.0",
+  "title": "Alien Pyramid Challenge!",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Alien Pyramid Challenge! (Title ID: 58550319, v0.0.0.0).",
+  "title_id": "58550319",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Alien%20Pyramid%20Challenge%21_58550319_v0.0.0.0.zip",
+  "size_bytes": 6316230,
+  "sha1": "80A7E691D10937C9F2C10A5264EDC861204CB966",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

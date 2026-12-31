@@ -1,0 +1,19 @@
+{
+  "id": "b.u.t.t.o.n-58550743-v0.0.0.0",
+  "title": "B.U.T.T.O.N",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "B.U.T.T.O.N (Title ID: 58550743, v0.0.0.0).",
+  "title_id": "58550743",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/B.U.T.T.O.N_58550743_v0.0.0.0.zip",
+  "size_bytes": 30126278,
+  "sha1": "18BB6807C3C5A7E4D06733C9AE010441EA276C1A",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

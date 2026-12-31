@@ -1,0 +1,15 @@
+{
+  "id": "434307fd-monster-hunter-frontier-online",
+  "title": "Monster Hunter Frontier Online",
+  "name": "Monster Hunter Frontier Online",
+  "title_id": "434307FD",
+  "game_title": "Monster Hunter Frontier Online",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Monster%20Hunter%20Frontier%20Online_434307FD.zip",
+  "size_bytes": 5529008,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

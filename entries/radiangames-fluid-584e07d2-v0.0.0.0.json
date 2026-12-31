@@ -1,0 +1,19 @@
+{
+  "id": "radiangames-fluid-584e07d2-v0.0.0.0",
+  "title": "radiangames Fluid",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "radiangames Fluid (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/radiangames%20Fluid_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 17498310,
+  "sha1": "05C12F8496800E80C26F8A53710784F587EBCF7C",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

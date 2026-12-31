@@ -1,0 +1,19 @@
+{
+  "id": "2012-athletics-tournament-58550b97-v0.0.0.0",
+  "title": "2012 Athletics Tournament",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "2012 Athletics Tournament (Title ID: 58550B97, v0.0.0.0).",
+  "title_id": "58550B97",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/2012%20Athletics%20Tournament_58550B97_v0.0.0.0.zip",
+  "size_bytes": 14893254,
+  "sha1": "986F94517FC157A38F9A5781EE3409C3D7284BCE",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

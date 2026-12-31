@@ -1,0 +1,19 @@
+{
+  "id": "disney-universe-42560803-v0.0.0.7",
+  "title": "Disney Universe",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.7",
+  "description": "Disney Universe (Title ID: 42560803, v0.0.0.7).",
+  "title_id": "42560803",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_3/Disney%20Universe_42560803_v0.0.0.7.zip",
+  "size_bytes": 6021169446,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "35651D199801F958BD75ABD316BDF4CA8F782F11",
+  "requires_auth": false
+}

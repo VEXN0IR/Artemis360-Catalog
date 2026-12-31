@@ -1,0 +1,19 @@
+{
+  "id": "chick-chick-chicky-5855025b-v0.0.0.0",
+  "title": "Chick Chick Chicky",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Chick Chick Chicky (Title ID: 5855025B, v0.0.0.0).",
+  "title_id": "5855025B",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Chick%20Chick%20Chicky_5855025B_v0.0.0.0.zip",
+  "size_bytes": 26865862,
+  "sha1": "51CD0850E29A3A74E89675AB91CBF0164A492BD7",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

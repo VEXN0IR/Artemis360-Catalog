@@ -1,0 +1,15 @@
+{
+  "id": "584109b5-snoopy-flying-ace",
+  "title": "Snoopy Flying Ace",
+  "name": "Snoopy Flying Ace",
+  "title_id": "584109B5",
+  "game_title": "Snoopy Flying Ace",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Snoopy%20Flying%20Ace_584109B5.zip",
+  "size_bytes": 471462,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

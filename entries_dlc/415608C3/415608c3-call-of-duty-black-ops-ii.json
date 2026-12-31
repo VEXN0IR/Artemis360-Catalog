@@ -1,0 +1,15 @@
+{
+  "id": "415608c3-call-of-duty-black-ops-ii",
+  "title": "Call of Duty Black Ops II",
+  "name": "Call of Duty Black Ops II",
+  "title_id": "415608C3",
+  "game_title": "BO2 DLC 5 Maps",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Call%20of%20Duty%20Black%20Ops%20II_415608C3.zip",
+  "size_bytes": 8384300834,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

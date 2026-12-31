@@ -1,0 +1,25 @@
+{
+  "id": "tu_425607ed_4bb00df7_00000001_1",
+  "title": "Tron: Evolution · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "425607ED",
+  "media_id": "4BB00DF7",
+  "base_version": "00000001",
+  "package_type": "raw_tu",
+  "tu_file": "TU_115C1VD_0000004000000.0000000000081",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=21714",
+  "size_bytes": 2088960,
+  "added_date": "2011-06-08",
+  "description": "Official title update 1 for the disc with media ID 4BB00DF7 (base version 00000001), from XboxUnity.",
+  "_unity": {
+    "tuid": "21714",
+    "xboxunity_media": "4BB00DF7",
+    "xboxunity_base": "00000001",
+    "xboxunity_hash": "540C2FB76965C2CF2E47A096C173FA1E0789AAC6",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

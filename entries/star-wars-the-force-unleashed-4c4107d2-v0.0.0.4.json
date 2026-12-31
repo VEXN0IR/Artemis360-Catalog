@@ -1,0 +1,19 @@
+{
+  "id": "star-wars-the-force-unleashed-4c4107d2-v0.0.0.4",
+  "title": "Star Wars The Force Unleashed",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.4",
+  "description": "Star Wars The Force Unleashed (Title ID: 4C4107D2, v0.0.0.4).",
+  "title_id": "4C4107D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_7/Star%20Wars%20The%20Force%20Unleashed_4C4107D2_v0.0.0.4.zip",
+  "size_bytes": 6824923430,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "9C7D1C2BB58A6095BBD9F46F884FD3A8712F7D53",
+  "requires_auth": false
+}

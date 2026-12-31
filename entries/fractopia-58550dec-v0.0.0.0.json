@@ -1,0 +1,19 @@
+{
+  "id": "fractopia-58550dec-v0.0.0.0",
+  "title": "Fractopia",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Fractopia (Title ID: 58550DEC, v0.0.0.0).",
+  "title_id": "58550DEC",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Fractopia_58550DEC_v0.0.0.0.zip",
+  "size_bytes": 1597638,
+  "sha1": "D1BACB6148EFA2E6EAAC1C4877EFF97727A355ED",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

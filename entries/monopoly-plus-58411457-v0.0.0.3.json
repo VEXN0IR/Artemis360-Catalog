@@ -1,0 +1,19 @@
+{
+  "id": "monopoly-plus-58411457-v0.0.0.3",
+  "title": "MONOPOLY PLUS",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.3",
+  "description": "MONOPOLY PLUS (Title ID: 58411457, v0.0.0.3).",
+  "title_id": "58411457",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/MONOPOLY%20PLUS_58411457_v0.0.0.3.zip",
+  "size_bytes": 569049286,
+  "sha1": "F2293D25E1E864FB1C1D3C45C9EA0B2C732D1992",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

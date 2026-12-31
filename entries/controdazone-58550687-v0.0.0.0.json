@@ -1,0 +1,19 @@
+{
+  "id": "controdazone-58550687-v0.0.0.0",
+  "title": "Controdazone",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Controdazone (Title ID: 58550687, v0.0.0.0).",
+  "title_id": "58550687",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Controdazone_58550687_v0.0.0.0.zip",
+  "size_bytes": 7631046,
+  "sha1": "EC23B2EED7601FE1A08E03C1503578E60D326A4E",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

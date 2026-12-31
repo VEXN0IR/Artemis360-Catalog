@@ -1,0 +1,19 @@
+{
+  "id": "canno-blast-58550419-v0.0.0.0",
+  "title": "Canno-Blast",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Canno-Blast (Title ID: 58550419, v0.0.0.0).",
+  "title_id": "58550419",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Canno-Blast_58550419_v0.0.0.0.zip",
+  "size_bytes": 27672774,
+  "sha1": "EE2555BD8D579F3CBCA2A4440453DD879296E968",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

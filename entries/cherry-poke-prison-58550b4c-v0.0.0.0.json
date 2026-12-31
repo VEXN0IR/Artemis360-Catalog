@@ -1,0 +1,19 @@
+{
+  "id": "cherry-poke-prison-58550b4c-v0.0.0.0",
+  "title": "Cherry Poke Prison",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Cherry Poke Prison (Title ID: 58550B4C, v0.0.0.0).",
+  "title_id": "58550B4C",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Cherry%20Poke%20Prison_58550B4C_v0.0.0.0.zip",
+  "size_bytes": 70381766,
+  "sha1": "B7DFC41F5C56ABFEB8719CBD4BF24082586A921E",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

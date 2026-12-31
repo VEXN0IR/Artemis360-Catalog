@@ -1,0 +1,19 @@
+{
+  "id": "guns-loaded-58550352-v0.0.0.0",
+  "title": "Guns Loaded",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Guns Loaded (Title ID: 58550352, v0.0.0.0).",
+  "title_id": "58550352",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Guns%20Loaded_58550352_v0.0.0.0.zip",
+  "size_bytes": 35389638,
+  "sha1": "E89F3E6C46B6590259A6DA6253BEF4848179426F",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

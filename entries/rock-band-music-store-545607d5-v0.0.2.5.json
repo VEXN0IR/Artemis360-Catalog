@@ -1,0 +1,19 @@
+{
+  "id": "rock-band-music-store-545607d5-v0.0.2.5",
+  "title": "Rock Band Music Store",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.2.5",
+  "description": "Rock Band Music Store (Title ID: 545607D5, v0.0.2.5).",
+  "title_id": "545607D5",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_7/Rock%20Band%20Music%20Store_545607D5_v0.0.2.5.zip",
+  "size_bytes": 90476742,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "5264577EF121CCD468577BE055405E8F4FCF3C41",
+  "requires_auth": false
+}

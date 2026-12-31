@@ -1,0 +1,19 @@
+{
+  "id": "tornado-outbreak-4b4e0806-v0.0.0.3",
+  "title": "Tornado Outbreak",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.3",
+  "description": "Tornado Outbreak (Title ID: 4B4E0806, v0.0.0.3).",
+  "title_id": "4B4E0806",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_8/Tornado%20Outbreak_4B4E0806_v0.0.0.3.zip",
+  "size_bytes": 4361896230,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "EE625027933B316801C7185E879A2A7340E5D571",
+  "requires_auth": false
+}

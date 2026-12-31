@@ -1,0 +1,19 @@
+{
+  "id": "goldens-585502af-v0.0.0.0",
+  "title": "Goldens",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Goldens (Title ID: 585502AF, v0.0.0.0).",
+  "title_id": "585502AF",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Goldens_585502AF_v0.0.0.0.zip",
+  "size_bytes": 38850758,
+  "sha1": "93A7DE824A9041DC087B3B861DC19F7FD577DC52",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

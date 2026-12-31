@@ -1,0 +1,19 @@
+{
+  "id": "eyecandy-chromadose-5855023b-v0.0.0.0",
+  "title": "EyeCandy Chromadose",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "EyeCandy Chromadose (Title ID: 5855023B, v0.0.0.0).",
+  "title_id": "5855023B",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/EyeCandy%20Chromadose_5855023B_v0.0.0.0.zip",
+  "size_bytes": 4980934,
+  "sha1": "0F1C28D52F1EFE51DEB16F1DC8AC2C64DEDDC902",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

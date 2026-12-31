@@ -1,0 +1,19 @@
+{
+  "id": "spacecraft-584e07d2-v0.0.0.0",
+  "title": "Spacecraft",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Spacecraft (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Spacecraft_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 35225798,
+  "sha1": "BF10BF723D873C844854022CB1A6F3C8EDE2AB9D",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

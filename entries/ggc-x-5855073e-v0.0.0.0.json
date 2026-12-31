@@ -1,0 +1,19 @@
+{
+  "id": "ggc-x-5855073e-v0.0.0.0",
+  "title": "GGC X",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "GGC X (Title ID: 5855073E, v0.0.0.0).",
+  "title_id": "5855073E",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/GGC%20X_5855073E_v0.0.0.0.zip",
+  "size_bytes": 6127814,
+  "sha1": "57BDF59BC5DEC5B8799560149FA54159E13FF6C4",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

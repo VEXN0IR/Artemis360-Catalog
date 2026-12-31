@@ -1,0 +1,19 @@
+{
+  "id": "madden-nfl-12-45410937-v0.0.0.5",
+  "title": "Madden NFL 12",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.5",
+  "description": "Madden NFL 12 (Title ID: 45410937, v0.0.0.5).",
+  "title_id": "45410937",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_5/Madden%20NFL%2012_45410937_v0.0.0.5.zip",
+  "size_bytes": 5069218086,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "2586F3F2EED53E53EBA7C3C29D9A3761B51AF5C9",
+  "requires_auth": false
+}

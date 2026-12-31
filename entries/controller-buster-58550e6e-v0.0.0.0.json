@@ -1,0 +1,19 @@
+{
+  "id": "controller-buster-58550e6e-v0.0.0.0",
+  "title": "Controller Buster",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Controller Buster (Title ID: 58550E6E, v0.0.0.0).",
+  "title_id": "58550E6E",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Controller%20Buster_58550E6E_v0.0.0.0.zip",
+  "size_bytes": 41877702,
+  "sha1": "6399447B4C77268E74B68E0CDF6272CB056FEE3D",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "reaction-rally-584112b5-v0.0.0.1",
+  "title": "Reaction Rally",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.1",
+  "description": "Reaction Rally (Title ID: 584112B5, v0.0.0.1).",
+  "title_id": "584112B5",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Reaction%20Rally_584112B5_v0.0.0.1.zip",
+  "size_bytes": 200585414,
+  "sha1": "E7FAF2F229328D5A5B76F684C6BCA604F3DAD507",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

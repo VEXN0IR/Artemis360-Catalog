@@ -1,0 +1,19 @@
+{
+  "id": "fight-night-round-3-454107de-v0.0.0.6",
+  "title": "Fight Night Round 3",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.6",
+  "description": "Fight Night Round 3 (Title ID: 454107DE, v0.0.0.6).",
+  "title_id": "454107DE",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_4/Fight%20Night%20Round%203_454107DE_v0.0.0.6.zip",
+  "size_bytes": 3420553510,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "9FE72916E159ED20D1A81D9C831215B3BF7A4174",
+  "requires_auth": false
+}

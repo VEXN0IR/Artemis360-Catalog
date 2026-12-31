@@ -1,0 +1,19 @@
+{
+  "id": "dancing-stage-universe-4b4e07dc-v0.0.0.4",
+  "title": "Dancing Stage Universe",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.4",
+  "description": "Dancing Stage Universe (Title ID: 4B4E07DC, v0.0.0.4).",
+  "title_id": "4B4E07DC",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_2/Dancing%20Stage%20Universe_4B4E07DC_v0.0.0.4.zip",
+  "size_bytes": 3228913958,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "E3D708F17692AFB305231925F3CFEDF9F5A44F0F",
+  "requires_auth": false
+}

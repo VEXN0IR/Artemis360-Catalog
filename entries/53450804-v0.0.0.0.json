@@ -1,0 +1,19 @@
+{
+  "id": "53450804-v0.0.0.0",
+  "title": "ぷよぷよフィーバー",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "ぷよぷよフィーバー (Title ID: 53450804, v0.0.0.0).",
+  "title_id": "53450804",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbox_original_games/%E3%81%B7%E3%82%88%E3%81%B7%E3%82%88%E3%83%95%E3%82%A3%E3%83%BC%E3%83%90%E3%83%BC_53450804_v0.0.0.0.zip",
+  "size_bytes": 793989318,
+  "sha1": "959D47845410F354A8B34243139506F6D6442B2D",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

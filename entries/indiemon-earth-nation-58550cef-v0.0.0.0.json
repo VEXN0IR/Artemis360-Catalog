@@ -1,0 +1,19 @@
+{
+  "id": "indiemon-earth-nation-58550cef-v0.0.0.0",
+  "title": "Indiemon Earth Nation",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Indiemon Earth Nation (Title ID: 58550CEF, v0.0.0.0).",
+  "title_id": "58550CEF",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Indiemon%20Earth%20Nation_58550CEF_v0.0.0.0.zip",
+  "size_bytes": 74916038,
+  "sha1": "50777F6A23DA41022AF604ED01686E73132C031A",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

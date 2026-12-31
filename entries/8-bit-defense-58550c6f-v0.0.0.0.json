@@ -1,0 +1,19 @@
+{
+  "id": "8-bit-defense-58550c6f-v0.0.0.0",
+  "title": "8-Bit Defense",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "8-Bit Defense (Title ID: 58550C6F, v0.0.0.0).",
+  "title_id": "58550C6F",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/8-Bit%20Defense_58550C6F_v0.0.0.0.zip",
+  "size_bytes": 315590,
+  "sha1": "5858923FD87085998F4F530EE5E2CDC5A5405111",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

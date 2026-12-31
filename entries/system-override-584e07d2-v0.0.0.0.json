@@ -1,0 +1,19 @@
+{
+  "id": "system-override-584e07d2-v0.0.0.0",
+  "title": "System Override",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "System Override (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/System%20Override_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 9355462,
+  "sha1": "FE414E242C98AC15FF544D0F0C1E63F7E1629EC1",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

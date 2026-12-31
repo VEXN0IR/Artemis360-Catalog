@@ -1,0 +1,19 @@
+{
+  "id": "bible-navigator-x-hcsb-58550415-v0.0.0.0",
+  "title": "Bible Navigator X HCSB",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Bible Navigator X HCSB (Title ID: 58550415, v0.0.0.0).",
+  "title_id": "58550415",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Bible%20Navigator%20X%20HCSB_58550415_v0.0.0.0.zip",
+  "size_bytes": 13426886,
+  "sha1": "7F9E4AF09E0305CCDC55BCD7265BE7A90307B618",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "monopoly-4541086f-v0.0.0.2",
+  "title": "Monopoly",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.2",
+  "description": "Monopoly (Title ID: 4541086F, v0.0.0.2).",
+  "title_id": "4541086F",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_6/Monopoly_4541086F_v0.0.0.2.zip",
+  "size_bytes": 1961291974,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "87FB0CF25CCBA57A935B9CE7344D5A6A88B5EA40",
+  "requires_auth": false
+}

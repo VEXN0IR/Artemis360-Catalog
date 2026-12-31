@@ -1,0 +1,19 @@
+{
+  "id": "battle-high-san-bruno-585507b3-v0.0.0.0",
+  "title": "Battle High San Bruno",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Battle High San Bruno (Title ID: 585507B3, v0.0.0.0).",
+  "title_id": "585507B3",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Battle%20High%20San%20Bruno_585507B3_v0.0.0.0.zip",
+  "size_bytes": 52875462,
+  "sha1": "D6F0BC4EAEE0665026409F79307A9797EF4CCBD4",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

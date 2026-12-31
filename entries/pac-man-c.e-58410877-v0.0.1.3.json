@@ -1,0 +1,19 @@
+{
+  "id": "pac-man-c.e-58410877-v0.0.1.3",
+  "title": "Pac-Man C.E",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.1.3",
+  "description": "Pac-Man C.E (Title ID: 58410877, v0.0.1.3).",
+  "title_id": "58410877",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Pac-Man%20C.E_58410877_v0.0.1.3.zip",
+  "size_bytes": 51916998,
+  "sha1": "AED6B48EA11D9E6F4E77D931037F3132DFD9001F",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

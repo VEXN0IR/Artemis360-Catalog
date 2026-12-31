@@ -1,0 +1,19 @@
+{
+  "id": "the-mystery-of-whiterock-castle-584109d0-v0.0.1.4",
+  "title": "The Mystery of Whiterock Castle",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Demos",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.1.4",
+  "description": "The Mystery of Whiterock Castle (Title ID: 584109D0, v0.0.1.4).",
+  "title_id": "584109D0",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_game_trials/The%20Mystery%20of%20Whiterock%20Castle_584109D0_v0.0.1.4.zip",
+  "size_bytes": 77177030,
+  "sha1": "832756416725C744C982DCBF7A7CA03E9795F274",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

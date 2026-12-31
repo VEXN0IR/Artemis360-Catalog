@@ -1,0 +1,15 @@
+{
+  "id": "445007ea-onechanbara-bikini-samurai-squad",
+  "title": "Onechanbara Bikini Samurai Squad",
+  "name": "Onechanbara Bikini Samurai Squad",
+  "title_id": "445007EA",
+  "game_title": "Onechanbara",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Onechanbara%20Bikini%20Samurai%20Squad_445007EA.zip",
+  "size_bytes": 737786192,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

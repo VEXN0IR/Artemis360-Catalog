@@ -1,0 +1,19 @@
+{
+  "id": "homeslice-the-zombie-bunnies-585504cc-v0.0.0.0",
+  "title": "HomeSlice & the Zombie Bunnies",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "HomeSlice & the Zombie Bunnies (Title ID: 585504CC, v0.0.0.0).",
+  "title_id": "585504CC",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/HomeSlice%20%26%20the%20Zombie%20Bunnies_585504CC_v0.0.0.0.zip",
+  "size_bytes": 14688454,
+  "sha1": "B25AB4D69CEC4E032598C12C4BECF660D4FEC8C4",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

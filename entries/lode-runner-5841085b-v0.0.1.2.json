@@ -1,0 +1,19 @@
+{
+  "id": "lode-runner-5841085b-v0.0.1.2",
+  "title": "Lode Runner™",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.1.2",
+  "description": "Lode Runner™ (Title ID: 5841085B, v0.0.1.2).",
+  "title_id": "5841085B",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Lode%20Runner%E2%84%A2_5841085B_v0.0.1.2.zip",
+  "size_bytes": 76783814,
+  "sha1": "9DC374F5A4F5996FBE88CFC36FCA56FAF319B92D",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

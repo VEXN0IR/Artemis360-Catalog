@@ -1,0 +1,19 @@
+{
+  "id": "frogger-58410813-v0.0.0.0",
+  "title": "Frogger",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Frogger (Title ID: 58410813, v0.0.0.0).",
+  "title_id": "58410813",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Frogger_58410813_v0.0.0.0.zip",
+  "size_bytes": 24137926,
+  "sha1": "995B4E443626C5D9B41AA309D41B1FB65011C18E",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

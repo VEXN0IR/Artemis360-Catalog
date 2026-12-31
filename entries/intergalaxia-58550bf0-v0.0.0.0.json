@@ -1,0 +1,19 @@
+{
+  "id": "intergalaxia-58550bf0-v0.0.0.0",
+  "title": "InterGalaXia",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "InterGalaXia (Title ID: 58550BF0, v0.0.0.0).",
+  "title_id": "58550BF0",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/InterGalaXia_58550BF0_v0.0.0.0.zip",
+  "size_bytes": 19476678,
+  "sha1": "F8696BE2A7622BD054D7103E2B09822D6B09A614",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

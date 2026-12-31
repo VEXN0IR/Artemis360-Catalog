@@ -1,0 +1,19 @@
+{
+  "id": "crazy-hobo-5855089a-v0.0.0.0",
+  "title": "Crazy Hobo",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Crazy Hobo (Title ID: 5855089A, v0.0.0.0).",
+  "title_id": "5855089A",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Crazy%20Hobo_5855089A_v0.0.0.0.zip",
+  "size_bytes": 48148678,
+  "sha1": "1301E865CA485311E7C1C41A8E02B24078CE1187",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

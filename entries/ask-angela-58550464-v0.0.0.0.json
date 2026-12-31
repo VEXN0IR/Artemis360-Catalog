@@ -1,0 +1,19 @@
+{
+  "id": "ask-angela-58550464-v0.0.0.0",
+  "title": "Ask Angela!",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Ask Angela! (Title ID: 58550464, v0.0.0.0).",
+  "title_id": "58550464",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Ask%20Angela%21_58550464_v0.0.0.0.zip",
+  "size_bytes": 39297222,
+  "sha1": "3BF6F07334544C90B6FE1208BDB425FF70514C67",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

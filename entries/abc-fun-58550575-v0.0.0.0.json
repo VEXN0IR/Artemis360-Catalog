@@ -1,0 +1,19 @@
+{
+  "id": "abc-fun-58550575-v0.0.0.0",
+  "title": "ABC Fun",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "ABC Fun (Title ID: 58550575, v0.0.0.0).",
+  "title_id": "58550575",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/ABC%20Fun_58550575_v0.0.0.0.zip",
+  "size_bytes": 56758470,
+  "sha1": "1222E9739A2201EAFA7DDE83E4DEE1375C743F46",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

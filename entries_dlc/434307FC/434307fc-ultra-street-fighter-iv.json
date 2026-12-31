@@ -1,0 +1,15 @@
+{
+  "id": "434307fc-ultra-street-fighter-iv",
+  "title": "Ultra Street Fighter IV",
+  "name": "Ultra Street Fighter IV",
+  "title_id": "434307FC",
+  "game_title": "SUPER STREETFIGHTER IV ARCADE EDITION",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Ultra%20Street%20Fighter%20IV_434307FC.zip",
+  "size_bytes": 5416976708,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

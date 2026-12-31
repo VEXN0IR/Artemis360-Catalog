@@ -1,0 +1,25 @@
+{
+  "id": "tu_555308c2_68ec85bf_00000005_4",
+  "title": "Assassin's Creed IV Black Flag · Title Update 4",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU4",
+  "title_id": "555308C2",
+  "media_id": "68EC85BF",
+  "base_version": "00000005",
+  "package_type": "raw_tu",
+  "tu_file": "tu00000005_00000000",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=23487",
+  "size_bytes": 15691776,
+  "added_date": "2014-02-12",
+  "description": "Official title update 4 for the disc with media ID 68EC85BF (base version 00000005), from XboxUnity.",
+  "_unity": {
+    "tuid": "23487",
+    "xboxunity_media": "68EC85BF",
+    "xboxunity_base": "00000005",
+    "xboxunity_hash": "FDE6F3E5E9B696DFBE37ABDF468DDAC2FC4EC029",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "avatar-fantasy-rpg-58550882-v0.0.0.0",
+  "title": "Avatar Fantasy RPG",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Avatar Fantasy RPG (Title ID: 58550882, v0.0.0.0).",
+  "title_id": "58550882",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Avatar%20Fantasy%20RPG_58550882_v0.0.0.0.zip",
+  "size_bytes": 18460870,
+  "sha1": "5F6C6F2C387897B2A213BE94DAA4C3C78959B502",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "bobby-says-dance-with-me-5855023d-v0.0.0.0",
+  "title": "Bobby Says - Dance with me!",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Bobby Says - Dance with me! (Title ID: 5855023D, v0.0.0.0).",
+  "title_id": "5855023D",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Bobby%20Says%20-%20Dance%20with%20me%21_5855023D_v0.0.0.0.zip",
+  "size_bytes": 2576582,
+  "sha1": "7539FFE3950E5D0B3CCBA3444C91F09297622F45",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

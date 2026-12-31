@@ -1,0 +1,19 @@
+{
+  "id": "avatar-street-basketball-5855047b-v0.0.0.0",
+  "title": "Avatar Street Basketball",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Avatar Street Basketball (Title ID: 5855047B, v0.0.0.0).",
+  "title_id": "5855047B",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Avatar%20Street%20Basketball_5855047B_v0.0.0.0.zip",
+  "size_bytes": 38113478,
+  "sha1": "A7CB994225FB4E70A0C08DA3402C7D76090E3DCB",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

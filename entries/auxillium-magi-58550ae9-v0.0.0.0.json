@@ -1,0 +1,19 @@
+{
+  "id": "auxillium-magi-58550ae9-v0.0.0.0",
+  "title": "Auxillium Magi",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Auxillium Magi (Title ID: 58550AE9, v0.0.0.0).",
+  "title_id": "58550AE9",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Auxillium%20Magi_58550AE9_v0.0.0.0.zip",
+  "size_bytes": 11071686,
+  "sha1": "F8F4A3D4457E6F6997507137DCC9E85F9101D8FC",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

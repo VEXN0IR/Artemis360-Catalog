@@ -1,0 +1,19 @@
+{
+  "id": "shotest-shogi-5841087b-v0.0.1.9",
+  "title": "Shotest Shogi",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.1.9",
+  "description": "Shotest Shogi (Title ID: 5841087B, v0.0.1.9).",
+  "title_id": "5841087B",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Shotest%20Shogi_5841087B_v0.0.1.9.zip",
+  "size_bytes": 74657990,
+  "sha1": "1162AEB44D4C9554DDAD0A608AA626055062E98C",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

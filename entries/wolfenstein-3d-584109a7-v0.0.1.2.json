@@ -1,0 +1,19 @@
+{
+  "id": "wolfenstein-3d-584109a7-v0.0.1.2",
+  "title": "Wolfenstein 3D",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Demos",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.1.2",
+  "description": "Wolfenstein 3D (Title ID: 584109A7, v0.0.1.2).",
+  "title_id": "584109A7",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_game_trials/Wolfenstein%203D_584109A7_v0.0.1.2.zip",
+  "size_bytes": 206274758,
+  "sha1": "3725C5345F82D6D091A62DD93C4F13C0ACC8FBCF",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

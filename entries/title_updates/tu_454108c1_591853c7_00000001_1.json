@@ -1,0 +1,25 @@
+{
+  "id": "tu_454108c1_591853c7_00000001_1",
+  "title": "NBA LIVE 10 · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "454108C1",
+  "media_id": "591853C7",
+  "base_version": "00000001",
+  "package_type": "raw_tu",
+  "tu_file": "TU_12K2261_0000004000000.0000000000081",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=21251",
+  "size_bytes": 1384448,
+  "added_date": "2011-06-08",
+  "description": "Official title update 1 for the disc with media ID 591853C7 (base version 00000001), from XboxUnity.",
+  "_unity": {
+    "tuid": "21251",
+    "xboxunity_media": "591853C7",
+    "xboxunity_base": "00000001",
+    "xboxunity_hash": "ABB18247D51612E71B8EBFFAD753DDC9BC05BA01",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

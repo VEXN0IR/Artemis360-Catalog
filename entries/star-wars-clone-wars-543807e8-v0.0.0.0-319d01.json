@@ -1,0 +1,19 @@
+{
+  "id": "star-wars-clone-wars-543807e8-v0.0.0.0-319d01",
+  "title": "STAR WARS Clone Wars",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "STAR WARS Clone Wars (Title ID: 543807E8, v0.0.0.0).",
+  "title_id": "543807E8",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbox_original_games/STAR%20WARS%20Clone%20Wars_543807E8_v0.0.0.0_EFAD75BA8290C7AF7B6A25BBD70D5E299DED54E2.zip",
+  "size_bytes": 1527042246,
+  "sha1": "8052F8AE5EB1AB9F688D8E5BF929DFEB5F831BAE",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

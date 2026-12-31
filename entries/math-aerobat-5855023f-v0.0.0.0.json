@@ -1,0 +1,19 @@
+{
+  "id": "math-aerobat-5855023f-v0.0.0.0",
+  "title": "Math Aerobat",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Math Aerobat (Title ID: 5855023F, v0.0.0.0).",
+  "title_id": "5855023F",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Math%20Aerobat_5855023F_v0.0.0.0.zip",
+  "size_bytes": 3449030,
+  "sha1": "698FE1478CFB3F6BB5018214701832C959356C33",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

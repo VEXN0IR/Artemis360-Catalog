@@ -1,0 +1,19 @@
+{
+  "id": "daytona-usa-58410b1d-v0.0.0.1",
+  "title": "DAYTONA USA",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Demos",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.1",
+  "description": "DAYTONA USA (Title ID: 58410B1D, v0.0.0.1).",
+  "title_id": "58410B1D",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_game_trials/DAYTONA%20USA_58410B1D_v0.0.0.1.zip",
+  "size_bytes": 240058566,
+  "sha1": "02078809EC91B41A8C0866CC6E0408ABE146B6AF",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,15 @@
+{
+  "id": "4d5307f0-everyparty",
+  "title": "Everyparty",
+  "name": "Everyparty",
+  "title_id": "4D5307F0",
+  "game_title": "Everyparty",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Everyparty_4D5307F0.zip",
+  "size_bytes": 115156,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

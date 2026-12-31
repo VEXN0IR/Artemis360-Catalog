@@ -1,0 +1,15 @@
+{
+  "id": "454107dc-burnout-revenge",
+  "title": "Burnout Revenge",
+  "name": "Burnout Revenge",
+  "title_id": "454107DC",
+  "game_title": "Burnout Revenge",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Burnout%20Revenge_454107DC.zip",
+  "size_bytes": 402982,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

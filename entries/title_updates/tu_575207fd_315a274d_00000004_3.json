@@ -1,0 +1,25 @@
+{
+  "id": "tu_575207fd_315a274d_00000004_3",
+  "title": "Mortal Kombat · Title Update 3",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU3",
+  "title_id": "575207FD",
+  "media_id": "315A274D",
+  "base_version": "00000004",
+  "package_type": "raw_tu",
+  "tu_file": "TU_1BL41VT_000000G000000.00000000000O4",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=21867",
+  "size_bytes": 4145152,
+  "added_date": "2011-10-03",
+  "description": "Official title update 3 for the disc with media ID 315A274D (base version 00000004), from XboxUnity.",
+  "_unity": {
+    "tuid": "21867",
+    "xboxunity_media": "315A274D",
+    "xboxunity_base": "00000004",
+    "xboxunity_hash": "7A76FB4F699B73611E56CC711317574C284CD6E2",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "peggle-58410889-v0.0.1.2",
+  "title": "Peggle",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Demos",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.1.2",
+  "description": "Peggle (Title ID: 58410889, v0.0.1.2).",
+  "title_id": "58410889",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_game_trials/Peggle_58410889_v0.0.1.2.zip",
+  "size_bytes": 107303110,
+  "sha1": "9DBE5BF25CB77C7BD067E94FF6A333384F1533FB",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

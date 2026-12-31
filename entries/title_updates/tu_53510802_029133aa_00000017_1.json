@@ -1,0 +1,25 @@
+{
+  "id": "tu_53510802_029133aa_00000017_1",
+  "title": "Tomb Raider · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "53510802",
+  "media_id": "029133AA",
+  "base_version": "00000017",
+  "package_type": "raw_tu",
+  "tu_file": "tu00000017_00000000",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=22882",
+  "size_bytes": 22200320,
+  "added_date": "2013-03-05",
+  "description": "Official title update 1 for the disc with media ID 029133AA (base version 00000017), from XboxUnity.",
+  "_unity": {
+    "tuid": "22882",
+    "xboxunity_media": "029133AA",
+    "xboxunity_base": "00000017",
+    "xboxunity_hash": "4B3DB68ACE2CC382443AFC20DA1B0998C2C8366E",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

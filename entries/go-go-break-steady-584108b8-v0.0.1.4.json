@@ -1,0 +1,19 @@
+{
+  "id": "go-go-break-steady-584108b8-v0.0.1.4",
+  "title": "Go! Go! Break Steady",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.1.4",
+  "description": "Go! Go! Break Steady (Title ID: 584108B8, v0.0.1.4).",
+  "title_id": "584108B8",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Go%21%20Go%21%20Break%20Steady_584108B8_v0.0.1.4.zip",
+  "size_bytes": 109707462,
+  "sha1": "1E1576F6C19B848C8216CD5D9735F4437EA2C1CE",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

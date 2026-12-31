@@ -1,0 +1,19 @@
+{
+  "id": "piniq-58550a04-v0.0.0.0",
+  "title": "piniq",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "piniq (Title ID: 58550A04, v0.0.0.0).",
+  "title_id": "58550A04",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/piniq_58550A04_v0.0.0.0.zip",
+  "size_bytes": 96915654,
+  "sha1": "1CA32727F4C3ED17827E251CF038EA031B991456",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

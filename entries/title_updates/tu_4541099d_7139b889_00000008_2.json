@@ -1,0 +1,25 @@
+{
+  "id": "tu_4541099d_7139b889_00000008_2",
+  "title": "Dead Space 3 · Title Update 2",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU2",
+  "title_id": "4541099D",
+  "media_id": "7139B889",
+  "base_version": "00000008",
+  "package_type": "raw_tu",
+  "tu_file": "TU_12K22CT_0000010000000.00000000000G8",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=22872",
+  "size_bytes": 2973696,
+  "added_date": "2013-03-02",
+  "description": "Official title update 2 for the disc with media ID 7139B889 (base version 00000008), from XboxUnity.",
+  "_unity": {
+    "tuid": "22872",
+    "xboxunity_media": "7139B889",
+    "xboxunity_base": "00000008",
+    "xboxunity_hash": "D16E3E3387C7A8D7EC114D651E9CCC82F1E306C2",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

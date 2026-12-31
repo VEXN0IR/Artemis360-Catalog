@@ -1,0 +1,19 @@
+{
+  "id": "2d-house-of-terror-58550bb6-v0.0.0.0",
+  "title": "2D House of Terror",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "2D House of Terror (Title ID: 58550BB6, v0.0.0.0).",
+  "title_id": "58550BB6",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/2D%20House%20of%20Terror_58550BB6_v0.0.0.0.zip",
+  "size_bytes": 81100998,
+  "sha1": "A93EC2534884EAD0D071DFDCE92CD8F002A1AA85",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

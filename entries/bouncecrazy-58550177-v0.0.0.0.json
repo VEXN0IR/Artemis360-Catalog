@@ -1,0 +1,19 @@
+{
+  "id": "bouncecrazy-58550177-v0.0.0.0",
+  "title": "BounceCrazy",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "BounceCrazy (Title ID: 58550177, v0.0.0.0).",
+  "title_id": "58550177",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/BounceCrazy_58550177_v0.0.0.0.zip",
+  "size_bytes": 5406918,
+  "sha1": "6A92C4305D5D4A094BA26CBEF8B17379074A10D3",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

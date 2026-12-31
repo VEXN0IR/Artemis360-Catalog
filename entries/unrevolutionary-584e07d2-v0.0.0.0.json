@@ -1,0 +1,19 @@
+{
+  "id": "unrevolutionary-584e07d2-v0.0.0.0",
+  "title": "unRevolutionary",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "unRevolutionary (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/unRevolutionary_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 113606854,
+  "sha1": "A54A1E0249E333A68DF206598D14A5A20FE72E66",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

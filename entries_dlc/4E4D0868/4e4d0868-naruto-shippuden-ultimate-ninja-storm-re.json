@@ -1,0 +1,15 @@
+{
+  "id": "4e4d0868-naruto-shippuden-ultimate-ninja-storm-re",
+  "title": "Naruto Shippuden Ultimate Ninja Storm Revolution",
+  "name": "Naruto Shippuden Ultimate Ninja Storm Revolution",
+  "title_id": "4E4D0868",
+  "game_title": "NARUTO STORM R",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Naruto%20Shippuden%20Ultimate%20Ninja%20Storm%20Revolution_4E4D0868.zip",
+  "size_bytes": 53793238,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

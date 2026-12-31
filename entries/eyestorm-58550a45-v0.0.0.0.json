@@ -1,0 +1,19 @@
+{
+  "id": "eyestorm-58550a45-v0.0.0.0",
+  "title": "Eyestorm",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Eyestorm (Title ID: 58550A45, v0.0.0.0).",
+  "title_id": "58550A45",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Eyestorm_58550A45_v0.0.0.0.zip",
+  "size_bytes": 116998342,
+  "sha1": "A41F5F1EFFE83F803B5CE7F5B61C87E303C555BD",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

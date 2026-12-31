@@ -1,0 +1,19 @@
+{
+  "id": "red-dead-redemption-5454082b-v0.0.0.16",
+  "title": "Red Dead Redemption",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.16",
+  "description": "Red Dead Redemption (Title ID: 5454082B, v0.0.0.16).",
+  "title_id": "5454082B",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_6/Red%20Dead%20Redemption_5454082B_v0.0.0.16.zip",
+  "size_bytes": 7241048358,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "D6F70B5534D6336A723DAB3E274ECEC46699FA27",
+  "requires_auth": false
+}

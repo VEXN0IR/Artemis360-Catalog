@@ -1,0 +1,19 @@
+{
+  "id": "star-wars-battlefront-ii-42560837-v0.0.0.0-d14384",
+  "title": "Star Wars Battlefront II",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Star Wars Battlefront II (Title ID: 42560837, v0.0.0.0).",
+  "title_id": "42560837",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbox_original_games/Star%20Wars%20Battlefront%20II_42560837_v0.0.0.0_A6B6B8B6940694C7E93353CBB9A95847FDF6F809.zip",
+  "size_bytes": 3526045990,
+  "sha1": "CE840D5322CC0269536AAFD97BC5343D77D146D3",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

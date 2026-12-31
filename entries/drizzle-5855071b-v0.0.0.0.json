@@ -1,0 +1,19 @@
+{
+  "id": "drizzle-5855071b-v0.0.0.0",
+  "title": "Drizzle",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Drizzle (Title ID: 5855071B, v0.0.0.0).",
+  "title_id": "5855071B",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Drizzle_5855071B_v0.0.0.0.zip",
+  "size_bytes": 89424070,
+  "sha1": "6AE8433A6F7CC4A0405772CAB5FD48B9F7E5D7B2",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

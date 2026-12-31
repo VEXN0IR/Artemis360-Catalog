@@ -1,0 +1,15 @@
+{
+  "id": "4b4d07f2-dead-island-riptide",
+  "title": "Dead Island Riptide",
+  "name": "Dead Island Riptide",
+  "title_id": "4B4D07F2",
+  "game_title": "Dead Island Riptide",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Dead%20Island%20Riptide_4B4D07F2.zip",
+  "size_bytes": 123318,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

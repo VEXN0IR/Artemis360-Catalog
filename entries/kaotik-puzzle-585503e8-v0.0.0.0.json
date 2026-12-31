@@ -1,0 +1,19 @@
+{
+  "id": "kaotik-puzzle-585503e8-v0.0.0.0",
+  "title": "Kaotik Puzzle",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Kaotik Puzzle (Title ID: 585503E8, v0.0.0.0).",
+  "title_id": "585503E8",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Kaotik%20Puzzle_585503E8_v0.0.0.0.zip",
+  "size_bytes": 44081350,
+  "sha1": "42C7F6285BEB0288EE705D7131EB8AA4817F2792",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

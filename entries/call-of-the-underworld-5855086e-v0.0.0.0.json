@@ -1,0 +1,19 @@
+{
+  "id": "call-of-the-underworld-5855086e-v0.0.0.0",
+  "title": "Call of the Underworld",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Call of the Underworld (Title ID: 5855086E, v0.0.0.0).",
+  "title_id": "5855086E",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Call%20of%20the%20Underworld_5855086E_v0.0.0.0.zip",
+  "size_bytes": 74244294,
+  "sha1": "A928FAF00AF4A7BFF4618CDE94A37CF7811BFC0C",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

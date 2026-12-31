@@ -1,0 +1,19 @@
+{
+  "id": "425307f7-v0.0.0.3",
+  "title": "サイコブレイク",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.3",
+  "description": "サイコブレイク (Title ID: 425307F7, v0.0.0.3).",
+  "title_id": "425307F7",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_8/%E3%82%B5%E3%82%A4%E3%82%B3%E3%83%96%E3%83%AC%E3%82%A4%E3%82%AF_425307F7_v0.0.0.3.zip",
+  "size_bytes": 7144677670,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "F0DBA1DD600D631AD53B8928E58CE546086BFB74",
+  "requires_auth": false
+}

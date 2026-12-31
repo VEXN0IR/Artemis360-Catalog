@@ -1,0 +1,19 @@
+{
+  "id": "cheneystar-585506ca-v0.0.0.0",
+  "title": "CheneyStar",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "CheneyStar (Title ID: 585506CA, v0.0.0.0).",
+  "title_id": "585506CA",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/CheneyStar_585506CA_v0.0.0.0.zip",
+  "size_bytes": 53330118,
+  "sha1": "F2D59D0DBD296417334CCA60AFA2A3A08659F970",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

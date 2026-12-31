@@ -1,0 +1,19 @@
+{
+  "id": "head-banger-58550103-v0.0.0.0",
+  "title": "Head Banger",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Head Banger (Title ID: 58550103, v0.0.0.0).",
+  "title_id": "58550103",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Head%20Banger_58550103_v0.0.0.0.zip",
+  "size_bytes": 20873414,
+  "sha1": "81C235A556FDDB0863B0CFED3CA6CEB147E60F0D",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

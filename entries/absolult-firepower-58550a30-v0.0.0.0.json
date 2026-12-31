@@ -1,0 +1,19 @@
+{
+  "id": "absolult-firepower-58550a30-v0.0.0.0",
+  "title": "Absolult Firepower",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Absolult Firepower (Title ID: 58550A30, v0.0.0.0).",
+  "title_id": "58550A30",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Absolult%20Firepower_58550A30_v0.0.0.0.zip",
+  "size_bytes": 73420998,
+  "sha1": "645D7B5313E40674E4546C8627C2A083F19B6319",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

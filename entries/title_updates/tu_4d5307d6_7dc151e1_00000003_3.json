@@ -1,0 +1,25 @@
+{
+  "id": "tu_4d5307d6_7dc151e1_00000003_3",
+  "title": "Shadowrun · Title Update 3",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU3",
+  "title_id": "4D5307D6",
+  "media_id": "7DC151E1",
+  "base_version": "00000003",
+  "package_type": "raw_tu",
+  "tu_file": "TU_16L61UM_000000C000000.00000000000O3",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=23349",
+  "size_bytes": 1544192,
+  "added_date": "2013-11-26",
+  "description": "Official title update 3 for the disc with media ID 7DC151E1 (base version 00000003), from XboxUnity.",
+  "_unity": {
+    "tuid": "23349",
+    "xboxunity_media": "7DC151E1",
+    "xboxunity_base": "00000003",
+    "xboxunity_hash": "5539D14EA3E74104EC1B42A355A57AC2BB1000BC",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

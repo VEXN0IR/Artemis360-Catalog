@@ -1,0 +1,19 @@
+{
+  "id": "geroneko-58550f01-v0.0.0.0",
+  "title": "GERONEKO",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "GERONEKO (Title ID: 58550F01, v0.0.0.0).",
+  "title_id": "58550F01",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/GERONEKO_58550F01_v0.0.0.0.zip",
+  "size_bytes": 46923974,
+  "sha1": "0E2B0D02E8464AE8CF11CC110FC5D824963B3B80",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

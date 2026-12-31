@@ -1,0 +1,25 @@
+{
+  "id": "tu_454108cf_55dc7af2_00000005_2",
+  "title": "Dante's Inferno · Title Update 2",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU2",
+  "title_id": "454108CF",
+  "media_id": "55DC7AF2",
+  "base_version": "00000005",
+  "package_type": "raw_tu",
+  "tu_file": "tu00000005_00000000",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=23250",
+  "size_bytes": 2166784,
+  "added_date": "2013-10-14",
+  "description": "Official title update 2 for the disc with media ID 55DC7AF2 (base version 00000005), from XboxUnity.",
+  "_unity": {
+    "tuid": "23250",
+    "xboxunity_media": "55DC7AF2",
+    "xboxunity_base": "00000005",
+    "xboxunity_hash": "01918C4B534A6AB7343C46E3D637CDDF17B5481E",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

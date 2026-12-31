@@ -1,0 +1,19 @@
+{
+  "id": "risk-urban-assault-58411461-v0.0.0.2",
+  "title": "Risk Urban Assault",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.2",
+  "description": "Risk Urban Assault (Title ID: 58411461, v0.0.0.2).",
+  "title_id": "58411461",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Risk%20Urban%20Assault_58411461_v0.0.0.2.zip",
+  "size_bytes": 1594929350,
+  "sha1": "636FB1D1EF8AA931AF1EA744F82CDF99DB53618C",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

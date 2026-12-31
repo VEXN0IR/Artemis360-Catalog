@@ -1,0 +1,19 @@
+{
+  "id": "oil-magnate-58550ac1-v0.0.0.0",
+  "title": "Oil Magnate",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Oil Magnate (Title ID: 58550AC1, v0.0.0.0).",
+  "title_id": "58550AC1",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Oil%20Magnate_58550AC1_v0.0.0.0.zip",
+  "size_bytes": 95948998,
+  "sha1": "46D49065CCE43A1AA79EC72910CEEE0CF6CBB192",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

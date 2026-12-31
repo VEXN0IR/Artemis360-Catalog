@@ -1,0 +1,19 @@
+{
+  "id": "foul-play-58411409-v0.0.0.1",
+  "title": "Foul Play",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.1",
+  "description": "Foul Play (Title ID: 58411409, v0.0.0.1).",
+  "title_id": "58411409",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Foul%20Play_58411409_v0.0.0.1.zip",
+  "size_bytes": 2117349574,
+  "sha1": "10D8D9884227A366EC4E0609EB32C3243DD786F8",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

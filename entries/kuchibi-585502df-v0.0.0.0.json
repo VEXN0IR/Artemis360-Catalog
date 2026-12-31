@@ -1,0 +1,19 @@
+{
+  "id": "kuchibi-585502df-v0.0.0.0",
+  "title": "Kuchibi",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Kuchibi (Title ID: 585502DF, v0.0.0.0).",
+  "title_id": "585502DF",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Kuchibi_585502DF_v0.0.0.0.zip",
+  "size_bytes": 46530758,
+  "sha1": "8C91779D3438BCBD9BC75FDDE91B59623902ECA4",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

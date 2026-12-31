@@ -1,0 +1,25 @@
+{
+  "id": "tu_54540853_493a9201_00000001_1",
+  "title": "NHL 2K10 · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "54540853",
+  "media_id": "493A9201",
+  "base_version": "00000001",
+  "package_type": "raw_tu",
+  "tu_file": "TU_1A5822J_0000004000000.0000000000081",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=20961",
+  "size_bytes": 3420160,
+  "added_date": "2011-06-08",
+  "description": "Official title update 1 for the disc with media ID 493A9201 (base version 00000001), from XboxUnity.",
+  "_unity": {
+    "tuid": "20961",
+    "xboxunity_media": "493A9201",
+    "xboxunity_base": "00000001",
+    "xboxunity_hash": "E19BDC06A17413BC847E973498CA1331F1289B91",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

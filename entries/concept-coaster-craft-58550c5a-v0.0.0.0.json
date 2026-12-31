@@ -1,0 +1,19 @@
+{
+  "id": "concept-coaster-craft-58550c5a-v0.0.0.0",
+  "title": "Concept Coaster Craft",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Concept Coaster Craft (Title ID: 58550C5A, v0.0.0.0).",
+  "title_id": "58550C5A",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Concept%20Coaster%20Craft_58550C5A_v0.0.0.0.zip",
+  "size_bytes": 34943174,
+  "sha1": "D4654B2E82FDA6A90FD87DEE097321B38B998A62",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

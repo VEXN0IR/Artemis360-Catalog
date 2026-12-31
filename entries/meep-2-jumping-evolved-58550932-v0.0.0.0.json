@@ -1,0 +1,19 @@
+{
+  "id": "meep-2-jumping-evolved-58550932-v0.0.0.0",
+  "title": "Meep 2 - Jumping Evolved",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Meep 2 - Jumping Evolved (Title ID: 58550932, v0.0.0.0).",
+  "title_id": "58550932",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Meep%202%20-%20Jumping%20Evolved_58550932_v0.0.0.0.zip",
+  "size_bytes": 10444998,
+  "sha1": "C8CE1B0C50394816B7B2E7514A2A68F0AA7D6B69",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

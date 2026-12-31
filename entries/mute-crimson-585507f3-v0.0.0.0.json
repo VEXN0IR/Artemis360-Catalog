@@ -1,0 +1,19 @@
+{
+  "id": "mute-crimson-585507f3-v0.0.0.0",
+  "title": "Mute Crimson",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Mute Crimson (Title ID: 585507F3, v0.0.0.0).",
+  "title_id": "585507F3",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Mute%20Crimson_585507F3_v0.0.0.0.zip",
+  "size_bytes": 20218054,
+  "sha1": "9C20E9716D8C8858ABFBD092E15B32EC987DC771",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

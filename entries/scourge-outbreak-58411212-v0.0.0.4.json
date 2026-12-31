@@ -1,0 +1,19 @@
+{
+  "id": "scourge-outbreak-58411212-v0.0.0.4",
+  "title": "Scourge Outbreak",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.4",
+  "description": "Scourge Outbreak (Title ID: 58411212, v0.0.0.4).",
+  "title_id": "58411212",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Scourge%20Outbreak_58411212_v0.0.0.4.zip",
+  "size_bytes": 2013081798,
+  "sha1": "0D2BAE80AD98B274591AEF77DC7C7C1793B229F8",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

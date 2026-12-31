@@ -1,0 +1,19 @@
+{
+  "id": "barnstormer-58550816-v0.0.0.0",
+  "title": "Barnstormer",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Barnstormer (Title ID: 58550816, v0.0.0.0).",
+  "title_id": "58550816",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Barnstormer_58550816_v0.0.0.0.zip",
+  "size_bytes": 7737542,
+  "sha1": "BF778CE7BD5794D3A83804084FA843C8ED08D174",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

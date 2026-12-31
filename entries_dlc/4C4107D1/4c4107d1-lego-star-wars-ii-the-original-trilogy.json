@@ -1,0 +1,15 @@
+{
+  "id": "4c4107d1-lego-star-wars-ii-the-original-trilogy",
+  "title": "LEGO Star Wars II The Original Trilogy",
+  "name": "LEGO Star Wars II The Original Trilogy",
+  "title_id": "4C4107D1",
+  "game_title": "LEGO Star Wars II",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/LEGO%20Star%20Wars%20II%20The%20Original%20Trilogy_4C4107D1.zip",
+  "size_bytes": 57594,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

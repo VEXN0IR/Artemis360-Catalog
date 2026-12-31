@@ -1,0 +1,19 @@
+{
+  "id": "way-of-the-dogg-58411291-v0.0.0.2",
+  "title": "Way of the Dogg",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.2",
+  "description": "Way of the Dogg (Title ID: 58411291, v0.0.0.2).",
+  "title_id": "58411291",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Way%20of%20the%20Dogg_58411291_v0.0.0.2.zip",
+  "size_bytes": 853647558,
+  "sha1": "3FBB304553ADE488C00C9367AB2D677DE8BB6593",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

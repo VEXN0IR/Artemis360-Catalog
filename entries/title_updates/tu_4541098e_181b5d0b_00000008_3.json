@@ -1,0 +1,25 @@
+{
+  "id": "tu_4541098e_181b5d0b_00000008_3",
+  "title": "Crysis 3 · Title Update 3",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU3",
+  "title_id": "4541098E",
+  "media_id": "181B5D0B",
+  "base_version": "00000008",
+  "package_type": "raw_tu",
+  "tu_file": "tu00000008_00000000",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=23121",
+  "size_bytes": 28274688,
+  "added_date": "2013-07-29",
+  "description": "Official title update 3 for the disc with media ID 181B5D0B (base version 00000008), from XboxUnity.",
+  "_unity": {
+    "tuid": "23121",
+    "xboxunity_media": "181B5D0B",
+    "xboxunity_base": "00000008",
+    "xboxunity_hash": "048D4F2896D932EBE82A6960538E9EEB3BB786D9",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

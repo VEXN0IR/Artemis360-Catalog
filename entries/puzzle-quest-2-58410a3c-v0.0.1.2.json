@@ -1,0 +1,19 @@
+{
+  "id": "puzzle-quest-2-58410a3c-v0.0.1.2",
+  "title": "Puzzle Quest 2",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.1.2",
+  "description": "Puzzle Quest 2 (Title ID: 58410A3C, v0.0.1.2).",
+  "title_id": "58410A3C",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Puzzle%20Quest%202_58410A3C_v0.0.1.2.zip",
+  "size_bytes": 430469318,
+  "sha1": "03CA478334283B7152F770CEB43962952FADCA03",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

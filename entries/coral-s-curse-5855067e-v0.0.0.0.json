@@ -1,0 +1,19 @@
+{
+  "id": "coral-s-curse-5855067e-v0.0.0.0",
+  "title": "Coral's Curse",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Coral's Curse (Title ID: 5855067E, v0.0.0.0).",
+  "title_id": "5855067E",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Coral%27s%20Curse_5855067E_v0.0.0.0.zip",
+  "size_bytes": 57053382,
+  "sha1": "B690542E5666CE0FF1E44EC1ACAE9DD3BBA2732A",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,15 @@
+{
+  "id": "584109c1-puzzle-bobble-live",
+  "title": "PUZZLE BOBBLE Live!",
+  "name": "PUZZLE BOBBLE Live!",
+  "title_id": "584109C1",
+  "game_title": "PUZZLE BOBBLE Live!",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/PUZZLE%20BOBBLE%20Live%21_584109C1.zip",
+  "size_bytes": 131514,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

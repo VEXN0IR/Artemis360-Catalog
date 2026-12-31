@@ -1,0 +1,19 @@
+{
+  "id": "sacred-citadel-58411236-v0.0.0.3",
+  "title": "Sacred Citadel",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.3",
+  "description": "Sacred Citadel (Title ID: 58411236, v0.0.0.3).",
+  "title_id": "58411236",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Sacred%20Citadel_58411236_v0.0.0.3.zip",
+  "size_bytes": 457138374,
+  "sha1": "8BC231443C3A071F984BD099E5CC6739EE8735AD",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

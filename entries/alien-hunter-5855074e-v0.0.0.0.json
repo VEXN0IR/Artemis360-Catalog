@@ -1,0 +1,19 @@
+{
+  "id": "alien-hunter-5855074e-v0.0.0.0",
+  "title": "Alien Hunter",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Alien Hunter (Title ID: 5855074E, v0.0.0.0).",
+  "title_id": "5855074E",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Alien%20Hunter_5855074E_v0.0.0.0.zip",
+  "size_bytes": 27762886,
+  "sha1": "B54495AFC57F4A3918CB6E460B450FA3FE0B4962",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

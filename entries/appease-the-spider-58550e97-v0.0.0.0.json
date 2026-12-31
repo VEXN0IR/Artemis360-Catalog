@@ -1,0 +1,19 @@
+{
+  "id": "appease-the-spider-58550e97-v0.0.0.0",
+  "title": "Appease the Spider",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Appease the Spider (Title ID: 58550E97, v0.0.0.0).",
+  "title_id": "58550E97",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Appease%20the%20Spider_58550E97_v0.0.0.0.zip",
+  "size_bytes": 95613126,
+  "sha1": "99E2AA1E357DFF9CE583BB336822D4ABD647430D",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

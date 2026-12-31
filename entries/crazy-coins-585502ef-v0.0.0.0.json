@@ -1,0 +1,19 @@
+{
+  "id": "crazy-coins-585502ef-v0.0.0.0",
+  "title": "Crazy Coins",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Crazy Coins (Title ID: 585502EF, v0.0.0.0).",
+  "title_id": "585502EF",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Crazy%20Coins_585502EF_v0.0.0.0.zip",
+  "size_bytes": 3211462,
+  "sha1": "AC1510D1BD33CBCA0EDEE177C6512B65903B591D",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

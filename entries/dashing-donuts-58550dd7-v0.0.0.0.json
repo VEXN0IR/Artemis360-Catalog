@@ -1,0 +1,19 @@
+{
+  "id": "dashing-donuts-58550dd7-v0.0.0.0",
+  "title": "Dashing Donuts",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Dashing Donuts (Title ID: 58550DD7, v0.0.0.0).",
+  "title_id": "58550DD7",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Dashing%20Donuts_58550DD7_v0.0.0.0.zip",
+  "size_bytes": 7479494,
+  "sha1": "7E8F8EA0F1DA3F7416651DA84840F676B3EF0CFD",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

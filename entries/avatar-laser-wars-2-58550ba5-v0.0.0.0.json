@@ -1,0 +1,19 @@
+{
+  "id": "avatar-laser-wars-2-58550ba5-v0.0.0.0",
+  "title": "Avatar Laser Wars 2",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Avatar Laser Wars 2 (Title ID: 58550BA5, v0.0.0.0).",
+  "title_id": "58550BA5",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Avatar%20Laser%20Wars%202_58550BA5_v0.0.0.0.zip",
+  "size_bytes": 28262598,
+  "sha1": "C4604661A4F25DB473FBC006B12978AEE6A71510",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

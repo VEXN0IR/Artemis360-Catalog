@@ -1,0 +1,19 @@
+{
+  "id": "star-wars-kotor-42560834-v0.0.0.0-ea22e1",
+  "title": "STAR WARS KOTOR",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "STAR WARS KOTOR (Title ID: 42560834, v0.0.0.0).",
+  "title_id": "42560834",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbox_original_games/STAR%20WARS%20KOTOR_42560834_v0.0.0.0_B9ED6F4B970507D2E68AD42FAB34283CBF20FA8B.zip",
+  "size_bytes": 4054704422,
+  "sha1": "18350BF4469AD3D27F452B3E023BE41AA3884628",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

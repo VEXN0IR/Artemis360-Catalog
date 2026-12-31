@@ -1,0 +1,19 @@
+{
+  "id": "death-tank-58410910-v0.0.1.3",
+  "title": "Death Tank",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.1.3",
+  "description": "Death Tank (Title ID: 58410910, v0.0.1.3).",
+  "title_id": "58410910",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Death%20Tank_58410910_v0.0.1.3.zip",
+  "size_bytes": 56627398,
+  "sha1": "A304DB0D7921F7AB6DC7074462177CA40A5DB11F",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

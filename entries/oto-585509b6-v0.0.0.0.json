@@ -1,0 +1,19 @@
+{
+  "id": "oto-585509b6-v0.0.0.0",
+  "title": "OTO",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "OTO (Title ID: 585509B6, v0.0.0.0).",
+  "title_id": "585509B6",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/OTO_585509B6_v0.0.0.0.zip",
+  "size_bytes": 32895174,
+  "sha1": "B1CA61A1AABA6B9D477376E16E71EA682D6F2709",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

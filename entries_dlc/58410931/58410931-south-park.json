@@ -1,0 +1,15 @@
+{
+  "id": "58410931-south-park",
+  "title": "South Park",
+  "name": "South Park",
+  "title_id": "58410931",
+  "game_title": "South Park",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/South%20Park_58410931.zip",
+  "size_bytes": 115198,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

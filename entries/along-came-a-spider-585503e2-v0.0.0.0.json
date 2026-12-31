@@ -1,0 +1,19 @@
+{
+  "id": "along-came-a-spider-585503e2-v0.0.0.0",
+  "title": "Along Came A Spider",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Along Came A Spider (Title ID: 585503E2, v0.0.0.0).",
+  "title_id": "585503E2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Along%20Came%20A%20Spider_585503E2_v0.0.0.0.zip",
+  "size_bytes": 43647174,
+  "sha1": "B0A43CF70AC16BF6DFC96BC1981DDBE54BD3BAD0",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

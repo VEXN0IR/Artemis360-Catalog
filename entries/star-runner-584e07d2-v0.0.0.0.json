@@ -1,0 +1,19 @@
+{
+  "id": "star-runner-584e07d2-v0.0.0.0",
+  "title": "Star Runner",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Star Runner (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Star%20Runner_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 9760966,
+  "sha1": "21F5F445BDB1665E7EC41F34EECD2BF85AA9935D",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

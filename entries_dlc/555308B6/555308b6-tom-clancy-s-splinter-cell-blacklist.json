@@ -1,0 +1,15 @@
+{
+  "id": "555308b6-tom-clancy-s-splinter-cell-blacklist",
+  "title": "Tom Clancy's Splinter Cell Blacklist",
+  "name": "Tom Clancy's Splinter Cell Blacklist",
+  "title_id": "555308B6",
+  "game_title": "Tom Clancy's Splinter Cell Blacklist",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Tom%20Clancy%27s%20Splinter%20Cell%20Blacklist_555308B6.zip",
+  "size_bytes": 180666,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

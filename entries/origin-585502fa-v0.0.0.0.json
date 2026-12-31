@@ -1,0 +1,19 @@
+{
+  "id": "origin-585502fa-v0.0.0.0",
+  "title": "Origin",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Origin (Title ID: 585502FA, v0.0.0.0).",
+  "title_id": "585502FA",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Origin_585502FA_v0.0.0.0.zip",
+  "size_bytes": 28942534,
+  "sha1": "AE09DDF23A9A4264A65C2C2CD0BA87D1CAAF08FD",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

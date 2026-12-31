@@ -1,0 +1,25 @@
+{
+  "id": "tu_534507f2_3a8d6f4b_00000001_1",
+  "title": "Iron Man · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "534507F2",
+  "media_id": "3A8D6F4B",
+  "base_version": "00000001",
+  "package_type": "raw_tu",
+  "tu_file": "TU_19KA1VI_0000004000000.0000000000081",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=21073",
+  "size_bytes": 2199552,
+  "added_date": "2011-06-08",
+  "description": "Official title update 1 for the disc with media ID 3A8D6F4B (base version 00000001), from XboxUnity.",
+  "_unity": {
+    "tuid": "21073",
+    "xboxunity_media": "3A8D6F4B",
+    "xboxunity_base": "00000001",
+    "xboxunity_hash": "34F01B41D96C3A73DEF911187CAEC0D21F021550",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "uc2-455007d2-v0.0.0.0",
+  "title": "UC2",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "UC2 (Title ID: 455007D2, v0.0.0.0).",
+  "title_id": "455007D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbox_original_games/UC2_455007D2_v0.0.0.0.zip",
+  "size_bytes": 2442719526,
+  "sha1": "A7D567442914817461D26D15ABDBD79EAB06AECE",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

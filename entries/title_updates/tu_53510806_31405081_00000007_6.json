@@ -1,0 +1,25 @@
+{
+  "id": "tu_53510806_31405081_00000007_6",
+  "title": "FINAL FANTASY XIII-2 · Title Update 6",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU6",
+  "title_id": "53510806",
+  "media_id": "31405081",
+  "base_version": "00000007",
+  "package_type": "raw_tu",
+  "tu_file": "tu00000007_00000000",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=22595",
+  "size_bytes": 28585984,
+  "added_date": "2012-11-06",
+  "description": "Official title update 6 for the disc with media ID 31405081 (base version 00000007), from XboxUnity.",
+  "_unity": {
+    "tuid": "22595",
+    "xboxunity_media": "31405081",
+    "xboxunity_base": "00000007",
+    "xboxunity_hash": "19E9ADB6495D5FB329F2548E26CC0465D59BC475",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

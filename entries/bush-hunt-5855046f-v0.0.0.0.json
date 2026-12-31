@@ -1,0 +1,19 @@
+{
+  "id": "bush-hunt-5855046f-v0.0.0.0",
+  "title": "Bush Hunt",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Bush Hunt (Title ID: 5855046F, v0.0.0.0).",
+  "title_id": "5855046F",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Bush%20Hunt_5855046F_v0.0.0.0.zip",
+  "size_bytes": 28950726,
+  "sha1": "708064BE10742BD28E80DA4D0778F55B76E37FBB",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

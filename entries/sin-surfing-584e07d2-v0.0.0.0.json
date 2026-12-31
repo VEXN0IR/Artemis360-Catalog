@@ -1,0 +1,19 @@
+{
+  "id": "sin-surfing-584e07d2-v0.0.0.0",
+  "title": "sin(Surfing)",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "sin(Surfing) (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/sin%28Surfing%29_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 6660294,
+  "sha1": "3B23EB5474698BF29083E0DB9D30E7D64039DC82",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

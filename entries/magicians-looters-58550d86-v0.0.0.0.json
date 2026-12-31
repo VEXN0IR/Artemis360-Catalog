@@ -1,0 +1,19 @@
+{
+  "id": "magicians-looters-58550d86-v0.0.0.0",
+  "title": "Magicians & Looters",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Magicians & Looters (Title ID: 58550D86, v0.0.0.0).",
+  "title_id": "58550D86",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Magicians%20%26%20Looters_58550D86_v0.0.0.0.zip",
+  "size_bytes": 161996998,
+  "sha1": "DC14A386E7BAFDFAEBDDD6904AF905B5289515FF",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "level-zero-58550e6b-v0.0.0.0",
+  "title": "Level Zero",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Level Zero (Title ID: 58550E6B, v0.0.0.0).",
+  "title_id": "58550E6B",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Level%20Zero_58550E6B_v0.0.0.0.zip",
+  "size_bytes": 8380614,
+  "sha1": "523191E4C65DD1A81C003BEA2BAD1218BD86AC87",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

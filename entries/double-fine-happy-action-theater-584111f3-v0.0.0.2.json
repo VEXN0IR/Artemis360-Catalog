@@ -1,0 +1,19 @@
+{
+  "id": "double-fine-happy-action-theater-584111f3-v0.0.0.2",
+  "title": "Double Fine Happy Action Theater",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.2",
+  "description": "Double Fine Happy Action Theater (Title ID: 584111F3, v0.0.0.2).",
+  "title_id": "584111F3",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Double%20Fine%20Happy%20Action%20Theater_584111F3_v0.0.0.2.zip",
+  "size_bytes": 337588422,
+  "sha1": "86857D539B7E505E1C5E448590ECE16F079297B6",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

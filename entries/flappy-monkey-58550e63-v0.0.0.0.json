@@ -1,0 +1,19 @@
+{
+  "id": "flappy-monkey-58550e63-v0.0.0.0",
+  "title": "Flappy Monkey",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Flappy Monkey (Title ID: 58550E63, v0.0.0.0).",
+  "title_id": "58550E63",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Flappy%20Monkey_58550E63_v0.0.0.0.zip",
+  "size_bytes": 9105606,
+  "sha1": "EF38A6E610BB326549EEF48B57ED2F6F8B371059",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

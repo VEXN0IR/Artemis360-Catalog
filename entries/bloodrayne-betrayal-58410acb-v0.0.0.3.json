@@ -1,0 +1,19 @@
+{
+  "id": "bloodrayne-betrayal-58410acb-v0.0.0.3",
+  "title": "BloodRayne Betrayal",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.3",
+  "description": "BloodRayne Betrayal (Title ID: 58410ACB, v0.0.0.3).",
+  "title_id": "58410ACB",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/BloodRayne%20Betrayal_58410ACB_v0.0.0.3.zip",
+  "size_bytes": 1045176518,
+  "sha1": "972B3CEF1A5ADA435B31568A847D2B464F9D08EE",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

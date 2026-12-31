@@ -1,0 +1,19 @@
+{
+  "id": "the-warriors-sb-58410930-v0.0.1.2",
+  "title": "The Warriors SB",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Demos",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.1.2",
+  "description": "The Warriors SB (Title ID: 58410930, v0.0.1.2).",
+  "title_id": "58410930",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_game_trials/The%20Warriors%20SB_58410930_v0.0.1.2.zip",
+  "size_bytes": 449261766,
+  "sha1": "27A831B9700DE2EB4BCD5021E0318E3F33366352",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

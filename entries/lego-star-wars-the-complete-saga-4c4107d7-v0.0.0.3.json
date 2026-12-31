@@ -1,0 +1,19 @@
+{
+  "id": "lego-star-wars-the-complete-saga-4c4107d7-v0.0.0.3",
+  "title": "LEGO Star Wars The Complete Saga",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.3",
+  "description": "LEGO Star Wars The Complete Saga (Title ID: 4C4107D7, v0.0.0.3).",
+  "title_id": "4C4107D7",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_5/LEGO%20Star%20Wars%20The%20Complete%20Saga_4C4107D7_v0.0.0.3.zip",
+  "size_bytes": 6132511014,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "74FC25B20597BAD90662A4950A274F81D9D40260",
+  "requires_auth": false
+}

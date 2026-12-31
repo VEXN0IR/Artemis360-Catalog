@@ -1,0 +1,25 @@
+{
+  "id": "tu_4541085b_27a09b47_0000000a_1",
+  "title": "FIFA 09 · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "4541085B",
+  "media_id": "27A09B47",
+  "base_version": "0000000A",
+  "package_type": "raw_tu",
+  "tu_file": "tu0000000a_00000000",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=24745",
+  "size_bytes": 2682880,
+  "added_date": "2026-12-26",
+  "description": "Official title update 1 for the disc with media ID 27A09B47 (base version 0000000A), from XboxUnity.",
+  "_unity": {
+    "tuid": "24745",
+    "xboxunity_media": "27A09B47",
+    "xboxunity_base": "0000000A",
+    "xboxunity_hash": "C2F9FD1AE7A8A6D40CECE1255ACEA4CEA9DAE772",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

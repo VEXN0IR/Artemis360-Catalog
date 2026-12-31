@@ -1,0 +1,15 @@
+{
+  "id": "4e4d0811-2",
+  "title": "마그나카르타2",
+  "name": "마그나카르타2",
+  "title_id": "4E4D0811",
+  "game_title": "Magna Carta II (마그나카르타2)",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/%EB%A7%88%EA%B7%B8%EB%82%98%EC%B9%B4%EB%A5%B4%ED%83%802_4E4D0811.zip",
+  "size_bytes": 89956862,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

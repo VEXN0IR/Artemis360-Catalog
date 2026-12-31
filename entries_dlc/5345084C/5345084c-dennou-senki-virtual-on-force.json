@@ -1,0 +1,15 @@
+{
+  "id": "5345084c-dennou-senki-virtual-on-force",
+  "title": "Dennou Senki Virtual-On Force",
+  "name": "Dennou Senki Virtual-On Force",
+  "title_id": "5345084C",
+  "game_title": "Virtual-On Force",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Dennou%20Senki%20Virtual-On%20Force_5345084C.zip",
+  "size_bytes": 508684,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

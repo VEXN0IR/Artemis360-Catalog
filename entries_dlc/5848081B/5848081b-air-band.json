@@ -1,0 +1,15 @@
+{
+  "id": "5848081b-air-band",
+  "title": "Air Band",
+  "name": "Air Band",
+  "title_id": "5848081B",
+  "game_title": "Air Band",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Air%20Band_5848081B.zip",
+  "size_bytes": 425910488,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

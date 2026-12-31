@@ -1,0 +1,19 @@
+{
+  "id": "kissy-poo-5855036d-v0.0.0.0",
+  "title": "Kissy Poo",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Kissy Poo (Title ID: 5855036D, v0.0.0.0).",
+  "title_id": "5855036D",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Kissy%20Poo_5855036D_v0.0.0.0.zip",
+  "size_bytes": 7954630,
+  "sha1": "7F453957C6340698997CC1EBACCE017E6773BE78",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

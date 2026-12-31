@@ -1,0 +1,19 @@
+{
+  "id": "yu-gi-oh-millennium-duels-58411442-v0.0.0.2",
+  "title": "Yu-Gi-Oh! Millennium Duels",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.2",
+  "description": "Yu-Gi-Oh! Millennium Duels (Title ID: 58411442, v0.0.0.2).",
+  "title_id": "58411442",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Yu-Gi-Oh%21%20Millennium%20Duels_58411442_v0.0.0.2.zip",
+  "size_bytes": 527835334,
+  "sha1": "3540FE0FC60A66ADF62FD604F90DD2B2AB8471F5",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,25 @@
+{
+  "id": "tu_5553083e_28015e83_00000001_1",
+  "title": "Prince of Persia The Forgotten Sands · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "5553083E",
+  "media_id": "28015E83",
+  "base_version": "00000001",
+  "package_type": "raw_tu",
+  "tu_file": "TU_1AL621U_0000004000000.0000000000081",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=21238",
+  "size_bytes": 1359872,
+  "added_date": "2011-06-08",
+  "description": "Official title update 1 for the disc with media ID 28015E83 (base version 00000001), from XboxUnity.",
+  "_unity": {
+    "tuid": "21238",
+    "xboxunity_media": "28015E83",
+    "xboxunity_base": "00000001",
+    "xboxunity_hash": "6873DC904F0CECAF45B8D3642E7E42DF0A253D20",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

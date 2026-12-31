@@ -1,0 +1,19 @@
+{
+  "id": "9-ball-champion-live-58550bfa-v0.0.0.0",
+  "title": "9 Ball Champion LIVE",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "9 Ball Champion LIVE (Title ID: 58550BFA, v0.0.0.0).",
+  "title_id": "58550BFA",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/9%20Ball%20Champion%20LIVE_58550BFA_v0.0.0.0.zip",
+  "size_bytes": 87027910,
+  "sha1": "0C0AD555958829AAA347A16A9C5F5C68B7DB0A74",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

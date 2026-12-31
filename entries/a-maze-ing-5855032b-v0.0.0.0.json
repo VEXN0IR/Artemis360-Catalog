@@ -1,0 +1,19 @@
+{
+  "id": "a-maze-ing-5855032b-v0.0.0.0",
+  "title": "A-Maze!-ING",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "A-Maze!-ING (Title ID: 5855032B, v0.0.0.0).",
+  "title_id": "5855032B",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/A-Maze%21-ING_5855032B_v0.0.0.0.zip",
+  "size_bytes": 2076870,
+  "sha1": "3103BEAC7668B00F2284A3AB3B8159DAEBEF11CD",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

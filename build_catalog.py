@@ -1,0 +1,3483 @@
+#!/usr/bin/env python3
+"""
+build_catalog.py - make an Artemis 360 catalog.json from a list of your own
+direct download links. Python 3 standard library only. Created by V£XNØIR.
+
+    py build_catalog.py links.txt -o catalog.json
+
+links.txt: one direct HTTP(S) link per line; '#' starts a comment. Optional
+fields after the link, separated by '|':
+
+    https://my.server/backups/My Game.7z | My Game | 4D5307E6
+    https://my.server/homebrew/tool.zip  | My Tool |          | homebrew
+    https://my.server/backups/Other.iso
+    https://archive.org/download/my-item/My Disc.rar | My Disc | | | auth
+
+The 5th field "auth" marks an item that needs a login ("requires_auth": true:
+a lock badge on the console). Items are also marked automatically when the
+server answers 401/403 without a login and works with yours (see --auth-cfg).
+
+Multi-volume RAR: list the volumes in order (x.part1.rar, x.part2.rar, ...);
+they become one item with "archive_parts".
+
+Logins on the PC: --auth-cfg auth.cfg (the console's own file format) and/or
+--cookies cookies.txt (a browser export). They're used only to ask YOUR
+servers for sizes/hashes, sent only to the hosts they're for (also after
+redirects), and NEVER written into catalog.json.
+
+For each link it:
+  - asks the server for the size (HEAD; if HEAD isn't allowed, a 1-byte
+    Range GET), following redirects, and notes whether Range works (Artemis
+    needs it to resume and to use several connections);
+  - looks for a SHA-256 next to the file: <file>.sha256, then a SHA256SUMS or
+    sha256sums.txt in the same folder, then <file>.json with any of
+    "title", "title_id", "sha256", "kind";
+  - with --compute-sha256, downloads files that have no SHA-256 and hashes
+    them (slow for big files);
+  - writes items in the short artemis.catalog/1 form. The link itself is kept
+    (not the redirect target), so signed links can be resolved again.
+
+Put the catalog in Hdd1:\\Artemis360\\catalog.json (or on a USB drive), or host
+it and point an "https_catalog" source in sources.json at it.
+
+LIVE CATALOG (2.0) - the VEXN0IR/Artemis360-Catalog repo:
+
+    py build_catalog.py live Artemis360-Catalog
+
+reads   entries/*.json   one item per file (your words, numbers and links)
+        raw_art/         your pictures, any size: <id>_cover.png, <id>_banner.png,
+                         <id>_shot1.png ... <id>_shot8.png (png, jpg, webp or bmp)
+writes  catalog.json     every entry, checked, with the picture links filled in
+        art/             covers 240x340 and banners 960x540 (baseline JPEG: the
+                         console's decoder doesn't do progressive JPEG)
+        shots/           screenshots 1920x1080 (baseline JPEG), fetched on demand
+        art_pack.zip     art/ in one file: the console downloads it once per change
+        version.txt      the version (made from the hashes of catalog.json and
+                         art_pack.zip); the console reads only this at start and
+                         downloads the rest only when it changed. Store 0.6.3 doesn't
+                         check catalog_sha256 any more: any catalog.json is used
+The pictures need Pillow (py -m pip install pillow). Nothing is uploaded: commit
+and push the folder yourself.
+
+LOCAL CATALOG (your own links):
+
+    py build_catalog.py local Artemis360-Catalog        (build_local.bat)
+
+reads   catalog.json        what build.bat made (picture links are pointed at the published repo)
+        user_sources.json   your entries from import_sources.py (import_sources.bat), checked like entries/*.json
+        user_dlc_sources.json  2.12: your add-ons from import_dlc.py (import_dlc.bat), merged with dlc.json
+writes  local_catalog/Artemis360/catalog.json (+ dlc.json, ia/): copy the Artemis360 folder to a USB drive's root and pick the
+        USB copy in Settings > Store catalog. catalog.json, version.txt and art_pack.zip in the repo aren't touched.
+        2.9: --out . (the catalog folder itself) writes your entries straight into its own catalog.json instead, with
+        version.txt updated, so consoles pick it up at their next start (your covers go in art/local/). Running it
+        again replaces the entries it added last time (.local_merge.json lists them); build.bat goes back to entries/ only.
+        2.9: sha256 / sha1 are optional for every kind, ports and patches included: missing, "" or all zeros = not checked.
+
+Covers (2.1): an entry with a title_id and no <id>_cover.* in raw_art gets one from
+XboxUnity, fetched once and kept as raw_art/<id>_cover.jpg (CoverInfo.php?titleid=
+picks the cover - official first, then the best rated - and Cover.php?size=large&cid=
+downloads it). Titles XboxUnity has no cover for are remembered in .unity_cache.json
+for 30 days. Any entry still without a cover gets a Night Hunt placeholder made at
+build time (not saved in raw_art, so a real cover dropped there later wins).
+--unity-covers retail fetches only for games, title updates, DLC and anything in
+the xbox360 / og_xbox sections (ports and homebrew are left to placeholders); off
+fetches nothing; --no-placeholders.
+2.6: covers come straight from XboxUnity's picture server (assets.xboxunity.net/web/Covers/
+<TID>/<CoverID>/Cover.jpg), with Cover.php as the second way; redirects are followed the way
+browsers read them (XboxUnity moved to https and Cover.php's redirect target was one Python
+refused: "no host given"), and such an address problem isn't counted as XboxUnity being down.
+2.5: only a proper "no cover" answer from XboxUnity is remembered (an error or a
+timeout never is, and "no cover" notes from 2.4 and older are asked again once);
+each cover request may take 25 s in all; after 3 failed lookups in a row the build
+stops asking XboxUnity (the pull: after 8). The pull saves its progress every minute.
+2.4: Original Xbox entries work the same way: XboxUnity keeps Original Xbox covers
+under the XBE's title ID (5454000E GTA III, 54540073 Vice City, 545400A3 San
+Andreas Rev 1). "section" also takes "original_xbox" / "xbox_360" (written as
+og_xbox / xbox360). A cover pull_all_tus.bat already saved in raw_art/titles is
+used without asking XboxUnity again. Entry fields are listed in entries/README.txt
+(and in LIVE_FIELDS below).
+2.7: community_art/ - covers, banners and screenshots other people make (XboxUnity takes no new uploads), in
+community_art/<id>/ (one entry) or community_art/<TITLEID>/ (every entry with that title ID): cover.png,
+banner.png, shot1.png ... shot8.png (png, jpg, webp or bmp) and an optional credit.txt (the artist's name, shown
+on the console as "art by ..."). CONTRIBUTING_ART.md says how. Each picture comes from the first of:
+raw_art (your own) -> community_art -> XboxUnity -> a placeholder. XboxUnity covers now go to
+raw_art/xboxunity/<TITLEID>.jpg (pushed with the repo, like raw_art) instead of raw_art/<id>_cover.jpg, where
+2.6 and older put them and where they beat community art: such a copy that is the same as the one in
+raw_art/xboxunity or raw_art/titles is still treated as XboxUnity's; for any other, the build says so.
+Every real cover is also written full size to art/hd/<id>_cover.jpg (a whole case wrap at 900x600, a front cover
+600 pixels tall) as "cover_hd_url": the console's Download Artwork uses it for Aurora. Not in art_pack.zip.
+Placeholder covers are marked "cover_placeholder": true, so the console never puts one over Aurora's own.
+2.8: 2.7 merged with the newer "local", pull-titles and games_index work (store 0.6.1 kits). Title update covers,
+games_index.json and the local catalog also take a title's cover from raw_art/xboxunity (after raw_art/titles), so a
+fresh copy of the repo doesn't ask XboxUnity again; the cover summary counts covers shared by title ID on their own.
+2.9 (store 0.6.3): per-item sha256 is optional for every kind (ports and patches too); missing, "" or all zeros
+("0000...") is left out of catalog.json and the console doesn't check that download; a non-zero value must still be
+64 hex digits (sha1: 40). "local --out <the catalog folder>" is allowed: it writes the folder's own catalog.json and
+version.txt. Nothing adds user_sources.json or local_catalog/ to .gitignore any more.
+2.10 (store 0.6.4): title-id reads one-file packages (PIRS / LIVE / CON with no .data folder) in any content folder of a
+Content title folder (000D0000 Arcade, 00080000 demo ...), not just 00007000 / 00005000 / 000B0000, and names their type.
+A "raw" entry whose file is a one-file package installs into Content\\0000000000000000\\<title ID>\\<type> by its header.
+2.11 (store 0.6.5): every link written to catalog.json (archive_url, archive_parts, tu_url, boxart_url, banner_url,
+cover_hd_url, screenshots; the legacy builder's archive_url too) is UTF-8 percent-encoded: spaces, accents and other
+non-ASCII letters become %XX (Viva Pi\u00f1ata -> Viva%20Pi%C3%B1ata), a %XX already there stays as it is (never
+%25XX), the ://, /, :, ?, & and = delimiters stay, an international host name gets its xn-- form. A "raw" entry may be
+a Games on Demand game kept as one file (SVOD header + its parts): the store splits it on the console.
+2.12: "local" also reads user_dlc_sources.json (import_dlc.py's add-ons): its items are checked the way the store
+checks dlc.json items (id, title ID, add-on content type, install path, http(s) link with no token, package type,
+sha256, FATX file names) and merged with the folder's dlc.json, keyed by title ID, into local_catalog/Artemis360/
+dlc.json (artemis.dlc/1, sparse: no game without add-ons; a link already in dlc.json is left out; each game's name
+from dlc.json, catalog.json, games_index.json, then the entry's game_title). The folder's own dlc.json and
+entries_dlc/ are never written; with --out . your add-ons aren't merged at all (that dlc.json is the public one).
+The store's limits are checked (4 MiB, 4,096 games, 16,384 add-ons, 512 per game). user_sources.json may be
+missing when user_dlc_sources.json is there (only your add-ons are added then). --no-dlc leaves your add-ons out.
+"""
+import argparse, hashlib, json, os, re, ssl, sys, time, urllib.error, urllib.parse, urllib.request
+
+VERSION = "2.12"
+UA = "Artemis360-build_catalog/" + VERSION
+HEX64 = re.compile(r"\b([0-9a-fA-F]{64})\b")
+TID = re.compile(r"^[0-9A-Fa-f]{8}$")
+KINDS = ("game", "port", "patch", "homebrew", "title_update", "dlc")
+
+# 2.11: UTF-8 percent-encoding for every link catalog.json gets (the same as import_sources.py 1.4's)
+PCT_ESC = re.compile(r"%[0-9A-Fa-f]{2}")
+URL_PATH_SAFE = "/:@!$&'()*+,;=~-._"
+URL_QUERY_SAFE = "/?:@!$&'()*+,;=~-._"
+
+
+def _pct(s, safe):
+    out, pos = [], 0
+    for m in PCT_ESC.finditer(s):                 # a %XX already there stays (upper-case hex): never encoded twice
+        out.append(urllib.parse.quote(s[pos:m.start()], safe=safe))
+        out.append(m.group(0).upper())
+        pos = m.end()
+    out.append(urllib.parse.quote(s[pos:], safe=safe))
+    return "".join(out)
+
+
+def url_encode(url):
+    """a link as the console wants it: spaces and non-ASCII characters in the path, query and fragment UTF-8
+    percent-encoded, %XX kept as it is, the ://, /, :, ?, & and = delimiters kept, an international host name in its
+    IDNA (xn--) form; a relative link (art/x.jpg) gets the same path rule. Running it again changes nothing."""
+    if not isinstance(url, str) or not url.strip():
+        return url
+    u = urllib.parse.urlsplit(url.strip())
+    netloc = u.netloc
+    if netloc and "@" not in netloc and not netloc.startswith("["):
+        host, port = (netloc.rsplit(":", 1) + [""])[:2] if netloc.count(":") == 1 else (netloc, "")
+        if not host.isascii():
+            try:
+                host = ".".join(lab.encode("idna").decode("ascii") if not lab.isascii() else lab for lab in host.split("."))
+            except UnicodeError:
+                pass
+        netloc = host + (":" + port if port else "")
+    return urllib.parse.urlunsplit((u.scheme, netloc, _pct(u.path, URL_PATH_SAFE), _pct(u.query, URL_QUERY_SAFE),
+                                    _pct(u.fragment, URL_QUERY_SAFE)))
+
+URL_FIELDS = ("archive_url", "tu_url", "boxart_url", "banner_url", "cover_hd_url", "cover_url")
+URL_LISTS = ("archive_parts", "screenshots")
+
+
+def encode_entry_urls(e):
+    """every link field of an entry through url_encode (in place); -> e"""
+    for k in URL_FIELDS:
+        if isinstance(e.get(k), str) and e[k]:
+            e[k] = url_encode(e[k])
+    for k in URL_LISTS:
+        if isinstance(e.get(k), list):
+            e[k] = [url_encode(x) if isinstance(x, str) else x for x in e[k]]
+    return e
+
+
+# ------------------------------------------------------------------ logins
+# The same rules as the console's art_auth: a login goes only to the hosts its
+# [site] lists ("x.org" exact, "*.x.org" = the domain and its sub-domains,
+# optional ":port"), only over https unless "https_only = no", worked out again
+# for every redirect hop.
+class Auth:
+    def __init__(self):
+        self.sites = []   # dicts: hosts, cookies [(name, value, path, secure)], basic, low, bearer, header, https_only, path
+
+    @staticmethod
+    def _match(pat, host, port):
+        base, _, p = pat.partition(":")
+        if p and int(p) != port:
+            return 0
+        wild = base.startswith("*.")
+        if wild:
+            base = base[2:]
+        host = host.lower()
+        if host == base:
+            return (500 if wild else 1000) + len(base) + (1 if p else 0)
+        if wild and host.endswith("." + base):
+            return len(base) + 1 + (1 if p else 0)
+        return 0
+
+    def load_cfg(self, path):
+        cur = None
+        for no, line in enumerate(open(path, encoding="utf-8-sig"), 1):
+            line = line.strip()
+            if not line or line[0] in "#;":
+                continue
+            if line.lower().startswith("[site]"):
+                cur = {"hosts": [], "cookies": [], "https_only": True, "path": "/"}
+                self.sites.append(cur)
+                continue
+            if cur is None or "=" not in line:
+                continue
+            k, v = [x.strip() for x in line.split("=", 1)]
+            k = k.lower()
+            if k in ("host", "hosts"):
+                cur["hosts"] += [h.strip().lower() for h in v.split(",") if h.strip()]
+            elif k == "cookie":
+                bits = [b.strip() for b in v.split(";")]
+                n, _, val = bits[0].partition("=")
+                path = next((b[5:] for b in bits[1:] if b.lower().startswith("path=")), "/")
+                self.add_cookie(cur, n, val, path, any(b.lower() == "secure" for b in bits[1:]))
+            elif k in ("basic", "low", "bearer", "header", "name"):
+                cur[k] = v
+            elif k == "https_only":
+                cur["https_only"] = not v[:1].lower() in ("n", "0", "f")
+            elif k == "path":
+                cur["path"] = v
+        self.sites = [s for s in self.sites if s["hosts"]]
+
+    @staticmethod
+    def add_cookie(site, n, v, path, secure):
+        if "\r" in v or "\n" in v or ";" in v or not n:
+            return
+        site["cookies"] = [c for c in site["cookies"] if c[0] != n] + [(n, v, path, secure)]
+
+    def load_cookies_txt(self, path, allow_hosts):
+        kept = other = 0
+        for line in open(path, encoding="utf-8", errors="replace"):
+            line = line.rstrip("\r\n")
+            if line.startswith("#HttpOnly_"):
+                line = line[10:]
+            elif line.startswith("#") or not line.strip():
+                continue
+            f = line.split("\t")
+            if len(f) != 7:
+                continue
+            dom, sub, path, secure, exp, name, value = f
+            sub = sub.upper() == "TRUE" or dom.startswith(".")
+            dom = dom.lstrip(".").lower()
+            if exp.isdigit() and int(exp) and int(exp) < time.time():
+                continue
+            if not any(self._match(h, dom, 0) or self._match("*." + h, dom, 0) for h in allow_hosts):
+                other += 1
+                continue
+            pat = ("*." if sub else "") + dom
+            site = next((s for s in self.sites if pat in s["hosts"]), None)
+            if site is None:
+                site = {"hosts": [pat] + ([dom] if sub else []), "cookies": [], "https_only": True, "path": "/"}
+                self.sites.append(site)
+            self.add_cookie(site, name, value, path or "/", secure.upper() == "TRUE")
+            kept += 1
+        return kept, other
+
+    def headers(self, url):
+        u = urllib.parse.urlsplit(url)
+        https = u.scheme == "https"
+        port = u.port or (443 if https else 80)
+        path = u.path or "/"
+        best, bs = None, 0
+        for s in self.sites:
+            if not path.startswith(s.get("path", "/")):
+                continue
+            for h in s["hosts"]:
+                sc = self._match(h, u.hostname or "", port)
+                if sc > bs:
+                    best, bs = s, sc
+        if not best or (best["https_only"] and not https):
+            return {}
+        out = {}
+        ck = ["%s=%s" % (n, v) for (n, v, p, sec) in best["cookies"] if (https or not sec) and path.startswith(p)]
+        if ck:
+            out["Cookie"] = "; ".join(ck)
+        if best.get("low"):
+            out["Authorization"] = "LOW " + best["low"]
+        elif best.get("basic"):
+            import base64
+            out["Authorization"] = "Basic " + base64.b64encode(best["basic"].encode("utf-8")).decode()
+        elif best.get("bearer"):
+            out["Authorization"] = "Bearer " + best["bearer"]
+        if best.get("header") and ":" in best["header"]:
+            k, v = best["header"].split(":", 1)
+            out[k.strip()] = v.strip()
+        return out
+
+
+AUTH = Auth()
+USE_AUTH = [False]          # switched on per request by request(..., auth=True)
+
+
+class ScopedRedirect(urllib.request.HTTPRedirectHandler):
+    """Keep Range etc. on redirects, but work the login out again for the new host."""
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        new = super().redirect_request(req, fp, code, msg, headers, newurl)
+        if new is None:
+            return None
+        for k in ("Cookie", "Authorization"):
+            new.headers.pop(k, None)
+            new.unredirected_hdrs.pop(k, None)
+        for h in list(new.headers):
+            if h.lower() not in ("range", "user-agent", "accept"):
+                new.headers.pop(h, None)
+        if getattr(req, "_art_auth", False):
+            for k, v in AUTH.headers(newurl).items():
+                new.add_unredirected_header(k, v)
+            new._art_auth = True
+        return new
+
+
+def opener():
+    ctx = ssl.create_default_context()
+    return urllib.request.build_opener(urllib.request.HTTPSHandler(context=ctx), ScopedRedirect())
+
+
+OPEN = opener()
+
+
+def request(url, method="GET", headers=None, timeout=20, auth=None):
+    h = {"User-Agent": UA}
+    h.update(headers or {})
+    r = urllib.request.Request(url, method=method, headers=h)
+    if USE_AUTH[0] if auth is None else auth:
+        for k, v in AUTH.headers(url).items():
+            r.add_unredirected_header(k, v)      # this host only; ScopedRedirect redoes it per hop
+        r._art_auth = True
+    return OPEN.open(r, timeout=timeout)
+
+
+def probe(url, timeout):
+    """-> (size or None, range_ok, final_url, note)"""
+    note = ""
+    try:
+        with request(url, "HEAD", timeout=timeout) as r:
+            size = r.headers.get("Content-Length")
+            ranges = (r.headers.get("Accept-Ranges") or "").lower() == "bytes"
+            final = r.geturl()
+            if size is not None and size.isdigit():
+                if not ranges:   # some servers don't say it on HEAD: ask once
+                    ranges = range_works(final, timeout)
+                return int(size), ranges, final, note
+    except urllib.error.HTTPError as e:
+        if e.code not in (400, 403, 405, 501):
+            return None, False, url, "HTTP %d" % e.code
+        note = "HEAD refused (HTTP %d), used a Range GET" % e.code
+    except (urllib.error.URLError, OSError) as e:
+        return None, False, url, "can't connect: %s" % getattr(e, "reason", e)
+    try:
+        with request(url, headers={"Range": "bytes=0-0"}, timeout=timeout) as r:
+            final = r.geturl()
+            cr = r.headers.get("Content-Range") or ""
+            m = re.match(r"bytes\s+\d+-\d+/(\d+)", cr)
+            if r.status == 206 and m:
+                return int(m.group(1)), True, final, note
+            size = r.headers.get("Content-Length")
+            return (int(size) if size and size.isdigit() else None), False, final, note or "no Range support"
+    except urllib.error.HTTPError as e:
+        return None, False, url, "HTTP %d" % e.code
+    except (urllib.error.URLError, OSError) as e:
+        return None, False, url, "can't connect: %s" % getattr(e, "reason", e)
+
+
+def range_works(url, timeout):
+    try:
+        with request(url, headers={"Range": "bytes=0-0"}, timeout=timeout) as r:
+            return r.status == 206
+    except (urllib.error.URLError, OSError):
+        return False
+
+
+def fetch_small(url, timeout, limit=1 << 20):
+    try:
+        with request(url, timeout=timeout) as r:
+            if r.status != 200:
+                return None
+            data = r.read(limit + 1)
+            return None if len(data) > limit else data
+    except (urllib.error.URLError, OSError, ValueError):
+        return None
+
+
+def sidecars(url, timeout):
+    """-> (sha256 or None, metadata dict, where the sha came from)"""
+    meta = {}
+    name = urllib.parse.unquote(os.path.basename(urllib.parse.urlsplit(url).path))
+    folder = url.rsplit("/", 1)[0] + "/"
+    d = fetch_small(url + ".json", timeout)
+    if d:
+        try:
+            j = json.loads(d.decode("utf-8-sig"))
+            if isinstance(j, dict):
+                meta = j
+        except (ValueError, UnicodeDecodeError):
+            pass
+    sha = meta.get("sha256") if isinstance(meta.get("sha256"), str) and HEX64.fullmatch(meta.get("sha256", "")) else None
+    if sha:
+        return sha.lower(), meta, "metadata .json"
+    d = fetch_small(url + ".sha256", timeout)
+    if d:
+        m = HEX64.search(d.decode("utf-8", "replace"))
+        if m:
+            return m.group(1).lower(), meta, ".sha256 file"
+    for listing in ("SHA256SUMS", "sha256sums.txt", "SHA256SUMS.txt"):
+        d = fetch_small(folder + listing, timeout, 8 << 20)
+        if not d:
+            continue
+        for line in d.decode("utf-8", "replace").splitlines():
+            m = re.match(r"^([0-9a-fA-F]{64})\s+\*?(.+?)\s*$", line)
+            if m and os.path.basename(m.group(2)) == name:
+                return m.group(1).lower(), meta, listing
+    return None, meta, ""
+
+
+def compute_sha256(url, size, timeout):
+    h = hashlib.sha256()
+    got, t0, last = 0, time.time(), 0
+    with request(url, timeout=timeout) as r:
+        while True:
+            b = r.read(1 << 20)
+            if not b:
+                break
+            h.update(b)
+            got += len(b)
+            if time.time() - last > 2:
+                last = time.time()
+                pct = " (%d%%)" % (got * 100 // size) if size else ""
+                print("      hashing %d MiB%s, %.1f MiB/s" % (got >> 20, pct, got / 1048576 / max(0.1, time.time() - t0)), flush=True)
+    if size and got != size:
+        raise IOError("got %d bytes, expected %d" % (got, size))
+    return h.hexdigest()
+
+
+def fmt_of(name):
+    n = name.lower()
+    for ext, f in ((".7z", "7z"), (".zip", "zip"), (".rar", "rar"), (".iso", "iso")):
+        if n.endswith(ext):
+            return f
+    return "raw"
+
+
+PART = re.compile(r"^(.*)\.part(\d+)\.rar$", re.I)
+
+
+def title_of(name):
+    base = re.sub(r"\.part\d+\.rar$", "", name, flags=re.I)
+    base = re.sub(r"\.(7z|zip|rar|iso|bin|xex)$", "", base, flags=re.I)
+    return re.sub(r"[_]+", " ", base).strip() or "Untitled"
+
+
+def parse_line(line):
+    line = line.strip()
+    if not line or line.startswith("#"):
+        return None
+    parts = [p.strip() for p in line.split("|")]
+    while len(parts) < 5:
+        parts.append("")
+    return parts[:5]
+
+
+def main():
+    ap = argparse.ArgumentParser(description="Make an Artemis 360 catalog.json from your own direct links.")
+    ap.add_argument("links", help="text file: one direct HTTP(S) link per line, optional | title | title_id | kind")
+    ap.add_argument("-o", "--output", default="catalog.json")
+    ap.add_argument("--kind", default="game", choices=KINDS, help="kind for lines that don't say (default game)")
+    ap.add_argument("--compute-sha256", action="store_true", help="download and hash files with no SHA-256 next to them")
+    ap.add_argument("--catalog-id", default="", help="optional catalog id (a-z 0-9 . _ -)")
+    ap.add_argument("--name", default="", help="optional catalog name shown on the console")
+    ap.add_argument("--timeout", type=float, default=20)
+    ap.add_argument("--auth-cfg", help="auth.cfg with your logins (same format as on the console); never copied into the catalog")
+    ap.add_argument("--cookies", help="cookies.txt export; only cookies for hosts in links.txt are used")
+    ap.add_argument("--requires-auth", action="store_true", help="mark every item as needing a login")
+    a = ap.parse_args()
+    try:
+        sys.stdout.reconfigure(errors="replace")
+    except Exception:
+        pass
+
+    with open(a.links, encoding="utf-8-sig") as f:
+        lines = f.readlines()
+    items, problems = [], 0
+    print("build_catalog %s - created by V\u00a3XN\u00d8IR" % VERSION)
+    if a.auth_cfg:
+        AUTH.load_cfg(a.auth_cfg)
+        print("  logins: %d site(s) from %s (used only for your own links, never written to the catalog)" % (len(AUTH.sites), a.auth_cfg))
+    if a.cookies:
+        hosts = sorted({(urllib.parse.urlsplit(p[0]).hostname or "").lower() for p in map(parse_line, lines) if p})
+        kept, other = AUTH.load_cookies_txt(a.cookies, [h for h in hosts if h])
+        print("  cookies.txt: kept %d cookie(s) for the hosts in %s, ignored %d for other sites" % (kept, a.links, other))
+    for no, raw in enumerate(lines, 1):
+        p = parse_line(raw)
+        if not p:
+            continue
+        url, title, tid, kind, flags = p
+        needs_auth = a.requires_auth or "auth" in flags.lower().split()
+        u = urllib.parse.urlsplit(url)
+        if u.scheme not in ("http", "https") or not u.netloc:
+            print("  line %d: not an http(s) link, skipped: %s" % (no, url))
+            problems += 1
+            continue
+        name = urllib.parse.unquote(os.path.basename(u.path)) or u.netloc
+        print("  %s" % url)
+        USE_AUTH[0] = False
+        size, range_ok, final, note = probe(url, a.timeout)
+        if size is None and note in ("HTTP 401", "HTTP 403") and AUTH.headers(url):
+            USE_AUTH[0] = True                    # it wants a login: try yours
+            size, range_ok, final, note2 = probe(url, a.timeout)
+            if size is not None:
+                needs_auth = True
+                note = "needs a login (works with yours)"
+            else:
+                note = note2 + " (also with your login)"
+        elif size is None and note in ("HTTP 401", "HTTP 403"):
+            note += ": needs a login - give --auth-cfg or --cookies"
+        m = PART.match(name)
+        if m and int(m.group(2)) > 1 and items and items[-1].get("_part_base") == m.group(1).lower():
+            if size is None:
+                print("    volume skipped: %s" % note)
+                problems += 1
+                continue
+            items[-1].setdefault("archive_parts", []).append(url_encode(url))
+            items[-1]["_parts_total"] += size
+            print("    volume %s of %s: %s bytes" % (m.group(2), items[-1]["title"], format(size, ",")))
+            continue
+        if size is None:
+            print("    skipped: %s" % (note or "the server didn't give a size"))
+            problems += 1
+            continue
+        sha, meta, where = sidecars(final if final else url, a.timeout)
+        if not sha and final != url:
+            sha, meta2, where = sidecars(url, a.timeout)
+            meta = meta or meta2
+        if not sha and a.compute_sha256:
+            try:
+                sha = compute_sha256(url, size, a.timeout)
+                where = "computed"
+            except (urllib.error.URLError, OSError) as e:
+                print("    couldn't hash it: %s" % e)
+        title = title or (meta.get("title") if isinstance(meta.get("title"), str) else "") or title_of(name)
+        tid = tid or (meta.get("title_id") if isinstance(meta.get("title_id"), str) else "")
+        kind = kind or (meta.get("kind") if meta.get("kind") in KINDS else "") or a.kind
+        if tid and not TID.match(tid):
+            print("    title_id %r isn't 8 hex digits: left out" % tid)
+            tid = ""
+            problems += 1
+        if kind not in KINDS:
+            print("    kind %r unknown: using %s" % (kind, a.kind))
+            kind = a.kind
+        it = {"title": title[:128]}
+        if tid:
+            it["title_id"] = tid.upper()
+        if kind != "game":
+            it["kind"] = kind
+        it["archive_url"] = url_encode(url)          # 2.11
+        it["archive_format"] = fmt_of(name)
+        it["size"] = size
+        it["sha256"] = sha or ""
+        it["boxart_url"] = ""
+        if needs_auth:
+            it["requires_auth"] = True
+        if m and int(m.group(2)) == 1:
+            it["_part_base"] = m.group(1).lower()
+            it["_parts_total"] = size
+        items.append(it)
+        bits = ["%s bytes" % format(size, ","), "Range ok" if range_ok else "NO Range (no resume, one connection)",
+                "sha256 from %s" % where if sha else "no sha256"]
+        if note:
+            bits.append(note)
+        if final != url:
+            bits.append("redirects to %s" % urllib.parse.urlsplit(final).netloc)
+        print("    " + ", ".join(bits))
+        if not tid and kind == "game":
+            print("    (no title_id: Artemis reads it from default.xex after the download)")
+    cat = {"format": "artemis.catalog/1"}
+    if a.catalog_id:
+        cat["catalog_id"] = a.catalog_id
+    if a.name:
+        cat["name"] = a.name
+    cat["generated"] = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())
+    for it in items:
+        if it.pop("_part_base", None) is not None:
+            total = it.pop("_parts_total")
+            if it.get("archive_parts"):
+                print("  %s: %d volumes, %s bytes in all" % (it["title"], 1 + len(it["archive_parts"]), format(total, ",")))
+        it.pop("_parts_total", None)
+    cat["items"] = items
+    with open(a.output, "w", encoding="utf-8", newline="\n") as f:
+        json.dump(cat, f, indent=2, ensure_ascii=False)
+        f.write("\n")
+    print("Wrote %s: %d item%s%s." % (a.output, len(items), "" if len(items) == 1 else "s",
+                                     ", %d line%s skipped or with problems" % (problems, "" if problems == 1 else "s") if problems else ""))
+    return 0 if items else 1
+
+
+# ------------------------------------------------------------------ 2.0: the Live Catalog
+LIVE_FIELDS = {   # field: (type, required) - the order catalog.json gets them in
+    "id": ("id", True), "title": ("str128", True), "section": ("section", True), "kind": ("kind", False),
+    "category": ("str48", False), "featured_rank": ("rank", False), "weekly_downloads": ("count", False),
+    "likes": ("count", False), "added_date": ("date", False), "version": ("str32", False),
+    "description": ("str4096", False), "changelog": ("lines", False), "title_id": ("hex8", False),
+    "media_id": ("hex8", False), "works_with": ("list", False), "needs_title_id": ("hex8", False),
+    "needs_tu": ("count", False), "package_type": ("format", True), "archive_url": ("url", True),
+    "archive_parts": ("urls", False), "size_bytes": ("count", False), "uncompressed_size": ("count", False),
+    "sha256": ("sha", False), "sha1": ("sha1", False), "base_version": ("hex8", False), "tu_file": ("fatx", False),
+    "requires_auth": ("bool", False), "install_path": ("str128", False),
+    "platform": ("platform", False), "screenshots": ("urls", False), "boxart_url": ("str1024", False),
+    "banner_url": ("str1024", False),
+    "cover_hd_url": ("str1024", False), "cover_placeholder": ("bool", False), "art_by": ("str64", False),   # 2.7
+}
+SECTIONS = ("ports", "og_xbox", "xbox360", "homebrew")
+SECTION_ALIAS = {"xbox_360": "xbox360", "360": "xbox360", "x360": "xbox360", "xbox360": "xbox360",   # 2.4: other spellings
+                 "original_xbox": "og_xbox", "og_xbox": "og_xbox", "ogxbox": "og_xbox", "og": "og_xbox", "xbox1": "og_xbox",
+                 "xbox_1": "og_xbox", "xbox": "og_xbox", "classic": "og_xbox", "xbox_classic": "og_xbox",
+                 "port": "ports", "ports": "ports", "homebrew": "homebrew"}
+COVER_SECTIONS = ("xbox360", "og_xbox")   # 2.4: sections whose title IDs are the games' own (XboxUnity has their covers)
+FORMATS = ("god", "zip", "7z", "rar", "iso", "raw", "raw_tu", "port")
+FATX_NAME = re.compile(r"^[A-Za-z0-9 !#$%&'()\-.@\[\]^_`{}~]{1,42}$")
+ID_RE = re.compile(r"^[a-z0-9._-]{1,64}$")
+DATE_RE = re.compile(r"^(\d{4})-(\d{2})-(\d{2})$")
+HASH_ZEROS = re.compile(r"^\s*0+\s*$")     # 2.9: a sha256 / sha1 placeholder ("0000..."): not checked
+IMG_EXT = (".png", ".jpg", ".jpeg", ".webp", ".bmp")
+COMMUNITY = "community_art"              # 2.7
+HD_COVER_H = 600                         # 2.7: art/hd front covers (whole case wraps: 900x600, Aurora's size)
+COVER = (240, 340)
+BANNER = (960, 540)
+SHOT = (1920, 1080)
+MAX_SHOTS = 8
+
+
+def live_check(e, fname):
+    """-> (clean entry, [problems], [warnings])"""
+    out, bad, warn = {}, [], []
+    for k in e:
+        if k.startswith("_"):
+            continue
+        if k not in LIVE_FIELDS:
+            if k in ("auth", "cookie", "cookies", "password", "token", "authorization", "credentials"):
+                bad.append("%s: logins never go in the catalog (they live in Hdd1:\\Artemis360\\auth.cfg on the console)" % k)
+            elif k in ("archive_format", "size"):
+                bad.append("%s: use %s in a Live Catalog entry" % (k, "package_type" if k == "archive_format" else "size_bytes"))
+            else:
+                warn.append("%s: not a catalog field, left out" % k)
+    for k, (t, req) in LIVE_FIELDS.items():
+        if k not in e or e[k] is None or e[k] == "" or e[k] == []:
+            if req:
+                bad.append("%s: missing" % k)
+            continue
+        v = e[k]
+        ok = True
+        if t == "id":
+            ok = isinstance(v, str) and bool(ID_RE.match(v))
+        elif t.startswith("str"):
+            if k in URL_FIELDS and isinstance(v, str):   # 2.11: boxart_url / banner_url / cover_hd_url: links too
+                v = url_encode(v)
+            ok = isinstance(v, str) and len(v.encode("utf-8")) <= int(t[3:])
+        elif t == "section":
+            if isinstance(v, str):                    # 2.4: "original_xbox", "xbox_360", "Original Xbox" ... -> og_xbox / xbox360
+                v = SECTION_ALIAS.get(re.sub(r"[\s-]+", "_", v.strip().lower()), v)
+            ok = v in SECTIONS
+        elif t == "kind":
+            ok = v in KINDS
+        elif t == "platform":
+            ok = v in ("xbox360", "xbox")
+        elif t == "format":
+            if v == "title_update":                   # 2.2: the same as raw_tu
+                v = "raw_tu"
+            ok = v in FORMATS
+        elif t == "sha1":
+            if isinstance(v, str) and HASH_ZEROS.match(v):    # 2.9: "0000..." = not filled in: left out, not checked
+                continue
+            ok = isinstance(v, str) and bool(re.match(r"^[0-9a-fA-F]{40}$", v))
+            if ok:
+                v = v.upper()
+        elif t == "fatx":
+            ok = isinstance(v, str) and bool(FATX_NAME.match(v)) and v not in (".", "..") and not v.endswith((" ", "."))
+        elif t == "rank":
+            ok = isinstance(v, int) and not isinstance(v, bool) and 0 <= v <= 10
+        elif t == "count":
+            ok = isinstance(v, int) and not isinstance(v, bool) and v >= 0
+        elif t == "bool":
+            ok = isinstance(v, bool)
+        elif t == "date":
+            m = DATE_RE.match(v) if isinstance(v, str) else None
+            ok = bool(m) and 1 <= int(m.group(2)) <= 12 and 1 <= int(m.group(3)) <= 31
+        elif t == "hex8":
+            ok = isinstance(v, str) and bool(TID.match(v))
+            if ok:
+                v = v.upper()
+        elif t == "sha":
+            if isinstance(v, str) and HASH_ZEROS.match(v):    # 2.9: "0000..." = not filled in: left out, not checked
+                continue
+            ok = isinstance(v, str) and bool(re.match(r"^[0-9a-fA-F]{64}$", v))
+            if ok:
+                v = v.lower()
+        elif t == "lines":
+            ok = isinstance(v, str) or (isinstance(v, list) and all(isinstance(x, str) for x in v))
+            if ok and isinstance(v, str):
+                v = [x for x in v.splitlines()]
+            if ok:
+                v = [x.strip() for x in v if x.strip()]
+                ok = len("\n".join(v).encode("utf-8")) <= 4096
+        elif t == "list":
+            ok = isinstance(v, str) or (isinstance(v, list) and all(isinstance(x, str) for x in v))
+            if ok and isinstance(v, str):
+                v = [v]
+            ok = ok and len(", ".join(v).encode("utf-8")) <= 160
+        elif t == "url":
+            u = urllib.parse.urlsplit(v) if isinstance(v, str) else None
+            ok = bool(u and u.scheme in ("http", "https") and u.netloc)
+            if ok:
+                v = url_encode(v)                     # 2.11: UTF-8 percent-encoded, %XX never doubled
+        elif t == "urls":
+            ok = isinstance(v, list) and all(isinstance(x, str) and x for x in v)
+            if ok:
+                v = [url_encode(x) for x in v]
+        if not ok:
+            bad.append("%s: %r isn't valid (%s)" % (k, v, {"id": "a-z 0-9 . _ -, up to 64", "rank": "a whole number 0-10",
+                       "count": "a whole number", "date": "YYYY-MM-DD", "hex8": "8 hex digits", "sha": "64 hex digits",
+                       "url": "an absolute http(s) link", "format": "/".join(FORMATS), "section": "/".join(SECTIONS),
+                       "sha1": "40 hex digits", "fatx": "a file name the console can use (42 characters at most)"}.get(t, t)))
+            continue
+        out[k] = v
+    if out.get("id") and os.path.splitext(fname)[0] != out["id"]:
+        warn.append("the file is %s but the id is %s (fine, but easy to mix up)" % (fname, out["id"]))
+    kind = out.get("kind") or {"ports": "port", "homebrew": "homebrew"}.get(out.get("section"), "game")
+    if out.get("package_type") == "raw" and kind == "title_update":
+        out["package_type"] = "raw_tu"
+    if out.get("package_type") == "raw_tu":           # 2.2: one title update file, installed by the store itself
+        if out.get("kind") not in (None, "title_update"):
+            bad.append("package_type raw_tu: only for kind title_update")
+        kind = out["kind"] = "title_update"
+        if "tu_file" not in out:
+            warn.append("no tu_file: the console names it tu<version>_00000000 (fine for most; cache updates named TU_... need their name)")
+        if out.pop("install_path", None):
+            warn.append("install_path: a raw_tu goes to its game's 000B0000 folder (or Hdd1:\\Cache), left out")
+    elif "tu_file" in out:
+        warn.append("tu_file: only used by package_type raw_tu, left out")
+        out.pop("tu_file")
+    if kind not in ("game", "homebrew") and "title_id" not in out:
+        bad.append("title_id: required for a %s" % kind)
+    if "sha256" not in out and "sha1" not in out:      # 2.9: optional for every kind (ports and patches too)
+        warn.append("no sha256 or sha1: the download can't be checked")
+    if "size_bytes" not in out:
+        warn.append("no size_bytes: the free-space check before a download is skipped for it")
+    if "needs_tu" in out and "needs_title_id" not in out:
+        bad.append("needs_tu: needs needs_title_id too")
+    if "added_date" not in out:
+        warn.append("no added_date: it sorts last under Newest added")
+    return out, bad, warn
+
+
+def live_art_index(raw):
+    """2.3: every id's pictures in raw_art, from one listing -> {id: live_art_files(...)}"""
+    idx = {}
+    if os.path.isdir(raw):
+        for n in os.listdir(raw):
+            m = re.match(r"^(.+?)[_-](cover|boxart|box|banner|hero|shot|screenshot)(\d*)$", os.path.splitext(n)[0], re.I)
+            if m and os.path.splitext(n)[1].lower() in IMG_EXT:
+                idx.setdefault(m.group(1).lower(), None)
+    return {i: live_art_files(raw, i) for i in idx}
+
+
+def live_art_files(raw, iid):
+    """-> {"cover": path, "banner": path, "shots": [paths in order]}"""
+    found = {"cover": None, "banner": None, "shots": []}
+    if not os.path.isdir(raw):
+        return found
+    shots = []
+    for n in sorted(os.listdir(raw)):
+        b, x = os.path.splitext(n)
+        if x.lower() not in IMG_EXT:
+            continue
+        m = re.match(r"^(.+?)[_-](cover|boxart|box|banner|hero|shot|screenshot)(\d*)$", b, re.I)
+        if not m or m.group(1).lower() != iid:
+            continue
+        what = m.group(2).lower()
+        p = os.path.join(raw, n)
+        if what in ("cover", "boxart", "box"):
+            found["cover"] = found["cover"] or p
+        elif what in ("banner", "hero"):
+            found["banner"] = found["banner"] or p
+        else:
+            shots.append((int(m.group(3) or 0), n, p))
+    found["shots"] = [p for _, _, p in sorted(shots)][:MAX_SHOTS]
+    return found
+
+
+def community_files(folder):
+    """2.7: one community_art folder -> {"cover", "banner", "shots", "credit"}"""
+    found = {"cover": None, "banner": None, "shots": [], "credit": None}
+    shots = []
+    for nm in sorted(os.listdir(folder)):
+        p = os.path.join(folder, nm)
+        if not os.path.isfile(p):
+            continue
+        b, ext = os.path.splitext(nm)
+        if ext.lower() in IMG_EXT:
+            m = re.match(r"^(cover|boxart|box|front|banner|hero|shot|screenshot)[_-]?(\d*)$", b, re.I)
+            if not m:
+                continue
+            what = m.group(1).lower()
+            if what in ("cover", "boxart", "box", "front"):
+                found["cover"] = found["cover"] or p
+            elif what in ("banner", "hero"):
+                found["banner"] = found["banner"] or p
+            else:
+                shots.append((int(m.group(2) or 0), nm, p))
+        elif nm.lower() in ("credit.txt", "credits.txt", "artist.txt"):
+            try:
+                with open(p, encoding="utf-8-sig", errors="replace") as f:
+                    for line in f:
+                        line = line.strip()
+                        if line and not line.startswith("#"):
+                            found["credit"] = line.encode("utf-8")[:64].decode("utf-8", "ignore").strip()
+                            break
+            except OSError:
+                pass
+    found["shots"] = [p for _, _, p in sorted(shots)][:MAX_SHOTS]
+    return found
+
+
+def community_index(repo):
+    """2.7: every folder in community_art -> {name (lower case): community_files(...)}"""
+    root = os.path.join(repo, COMMUNITY)
+    idx = {}
+    if not os.path.isdir(root):
+        return idx
+    for nm in sorted(os.listdir(root)):
+        p = os.path.join(root, nm)
+        if os.path.isdir(p) and not nm.startswith("."):
+            f = community_files(p)
+            if f["cover"] or f["banner"] or f["shots"]:
+                idx[nm.lower()] = f
+    return idx
+
+
+def same_file(a, b):
+    try:
+        if os.path.getsize(a) != os.path.getsize(b):
+            return False
+        with open(a, "rb") as fa, open(b, "rb") as fb:
+            return fa.read() == fb.read()
+    except OSError:
+        return False
+
+
+def live_hd(src, dst):
+    """2.7: the cover at full size for the console's Download Artwork: a whole case wrap (wider than 1.2:1) at
+    900x600 (Aurora's cover size), a front cover HD_COVER_H pixels tall (never enlarged); baseline JPEG"""
+    from PIL import Image, ImageOps
+    with Image.open(src) as im:
+        im = ImageOps.exif_transpose(im)
+        if im.mode in ("RGBA", "LA", "P"):
+            im = im.convert("RGBA")
+            bg = Image.new("RGBA", im.size, (10, 15, 30, 255))
+            bg.alpha_composite(im)
+            im = bg
+        im = im.convert("RGB")
+        w, h = im.size
+        if w > h * 1.2:
+            im = im.resize((900, 600), Image.LANCZOS)
+        elif h > HD_COVER_H:
+            im = im.resize((max(1, round(w * HD_COVER_H / h)), HD_COVER_H), Image.LANCZOS)
+        os.makedirs(os.path.dirname(dst), exist_ok=True)
+        im.save(dst, "JPEG", quality=90, progressive=False, optimize=True, subsampling="4:2:0")
+    return os.path.getsize(dst)
+
+
+def live_picture(src, dst, size):
+    """center-crop to the shape, resize, save as a baseline (not progressive) JPEG; -> bytes written"""
+    from PIL import Image
+    with Image.open(src) as im:
+        return live_save(im, dst, size)
+
+
+def live_save(im, dst, size):
+    from PIL import Image, ImageOps
+    if True:
+        im = ImageOps.exif_transpose(im)
+        if im.mode in ("RGBA", "LA", "P"):
+            im = im.convert("RGBA")
+            bg = Image.new("RGBA", im.size, (10, 15, 30, 255))
+            bg.alpha_composite(im)
+            im = bg
+        im = im.convert("RGB")
+        w, h = im.size
+        tw_, th_ = size
+        if size == COVER and w > h * 1.2:      # a full case wrap (back | spine | front): the front is the right 129 of 273 mm
+            fw = min(w, int(round(h * 129.0 / 183.0)))
+            im = im.crop((w - fw, 0, w, h))
+            w, h = im.size
+        if w * th_ > tw_ * h:               # too wide: crop the sides
+            nw = h * tw_ // th_
+            im = im.crop(((w - nw) // 2, 0, (w - nw) // 2 + nw, h))
+        else:                                # too tall: crop top and bottom
+            nh = w * th_ // tw_
+            im = im.crop((0, (h - nh) // 2, w, (h - nh) // 2 + nh))
+        im = im.resize(size, Image.LANCZOS)
+        os.makedirs(os.path.dirname(dst), exist_ok=True)
+        im.save(dst, "JPEG", quality=90 if size != SHOT else 88, progressive=False, optimize=True, subsampling="4:2:0")
+    return os.path.getsize(dst)
+
+
+UNITY = "http://xboxunity.net/Resources/Lib/"
+UNITY_ASSETS = "http://assets.xboxunity.net/web/Covers/"   # 2.6: where Cover.php's pictures live: <TID>/<CoverID>/Cover.jpg
+
+
+def fix_location(loc, base):
+    """2.6: a redirect target read the way browsers read it (the WHATWG URL rules for http/https). XboxUnity's site
+    moved to https, and Cover.php then answers with a target like "http:\\assets.xboxunity.net\\web\\..." or
+    "http:/assets..." - fine in a browser, "no host given" in Python. Backslashes count as slashes; with a scheme other
+    than the page's, any number of slashes may come before the host."""
+    loc = "".join(ch for ch in loc.strip() if ch not in "\t\r\n")
+    m = re.match(r"^([A-Za-z][A-Za-z0-9+.-]*):(.*)$", loc)
+    bscheme = urllib.parse.urlsplit(base).scheme.lower()
+    if not m:
+        return loc.replace("\\", "/") if bscheme in ("http", "https") else loc
+    scheme, rest = m.group(1).lower(), m.group(2)
+    if scheme not in ("http", "https"):
+        return loc
+    rest = rest.replace("\\", "/")
+    if scheme == bscheme and not rest.startswith("//"):
+        return rest                                   # same scheme, no "//": a path on the same site
+    return scheme + "://" + rest.lstrip("/")
+
+
+class FixRedirect(urllib.request.HTTPRedirectHandler):
+    """2.6: follow XboxUnity's redirects as a browser would (see fix_location)"""
+
+    def http_error_302(self, req, fp, code, msg, headers):
+        for k in ("location", "uri"):
+            if k in headers:
+                fixed = fix_location(headers[k], req.full_url)
+                if fixed != headers[k]:
+                    del headers[k]
+                    headers[k] = fixed
+                break
+        return urllib.request.HTTPRedirectHandler.http_error_302(self, req, fp, code, msg, headers)
+
+    http_error_301 = http_error_303 = http_error_307 = http_error_302
+
+    def http_error_308(self, req, fp, code, msg, headers):
+        return self.http_error_302(req, fp, code, msg, headers)
+
+
+UNITY_OPENER = urllib.request.build_opener(FixRedirect)
+
+
+def unity_assets_for(a):
+    """the picture server: XboxUnity's own, or - for a stand-in given with --unity-base - the same host"""
+    if getattr(a, "unity_assets", None):
+        return a.unity_assets
+    if getattr(a, "unity_base", UNITY) == UNITY:
+        return UNITY_ASSETS
+    return urllib.parse.urljoin(a.unity_base, "/web/Covers/")
+
+
+def is_conn_error(x):
+    """2.6: a dropped or refused connection or a timeout (worth retrying, and counted towards "XboxUnity is down"),
+    not an address problem like "no host given" (which retrying never fixes)"""
+    if isinstance(x, urllib.error.HTTPError):
+        return False
+    if isinstance(x, urllib.error.URLError):
+        return isinstance(x.reason, OSError)
+    return isinstance(x, OSError)
+
+UNITY_RETRY_DAYS = 30
+COVER_DEADLINE = float(os.environ.get("ARTEMIS_COVER_DEADLINE", "25"))   # 2.5: seconds one cover request may take in all
+COVER_STOP_BUILD = 3       # 2.5: failed cover lookups in a row before build.bat stops asking XboxUnity
+COVER_STOP_PULL = 8        # 2.5: ... before pull_tus / pull_all_tus stop asking for covers
+NONE_V = 2                 # 2.5: "no cover" records written by 2.4 and older can't be trusted (an error could be saved
+                           #      as one), so they are asked again once
+
+
+def none_fresh(c, refresh):
+    """2.5: a "no cover on XboxUnity" record that still holds: made by 2.5 or later, under 30 days old"""
+    import datetime
+    if refresh or not c or c.get("result") != "none" or c.get("v", 1) < NONE_V:
+        return False
+    try:
+        return (datetime.date.today() - datetime.date.fromisoformat(c.get("when", "1970-01-01"))).days < UNITY_RETRY_DAYS
+    except ValueError:
+        return False
+
+
+def none_record():
+    import datetime
+    return {"result": "none", "when": datetime.date.today().isoformat(), "v": NONE_V}
+
+
+def read_capped(r, limit, deadline):
+    """2.5: a response body, at most `limit` bytes, giving up once `deadline` (time.monotonic) has passed"""
+    out = bytearray()
+    while len(out) < limit:
+        if deadline and time.monotonic() > deadline:
+            raise TimeoutError("took longer than %d s" % COVER_DEADLINE)
+        n = min(64 << 10, limit - len(out))
+        b = r.read1(n) if hasattr(r, "read1") else r.read(n)    # read1: whatever has arrived, so a trickle can't hold us
+        if not b:
+            break
+        out += b
+    return bytes(out)
+
+
+def unity_get(url, timeout):
+    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "*/*", "Referer": "http://xboxunity.net/"})
+    with UNITY_OPENER.open(req, timeout=timeout) as r:                                   # 2.6: browser-style redirects
+        return r.status, read_capped(r, 4 << 20, time.monotonic() + COVER_DEADLINE)      # 2.5: a whole-request limit too
+
+
+def unity_cover(tid, base, timeout, assets=UNITY_ASSETS):
+    """-> (image bytes or None, why). CoverInfo.php lists the covers; Cover.php serves one by its id.
+    The title-ID form of Cover.php is tried last.
+    2.5: why is "ok", "none" (XboxUnity answered properly and has no cover), "unreachable: ..." (no connection) or
+    "error: ..." (an HTTP error, a timeout, a cover it lists that won't download) - only "none" is ever remembered."""
+    from PIL import Image
+    import io
+    urls = []
+    try:
+        st, body = unity_get(base + "CoverInfo.php?titleid=" + tid, timeout)
+        covers = (json.loads(body.decode("utf-8", "replace") or "{}") or {}).get("Covers") or []
+    except urllib.error.HTTPError as x:
+        return None, "error: CoverInfo.php answered %d" % x.code
+    except (urllib.error.URLError, OSError) as x:
+        return None, "unreachable: " + str(getattr(x, "reason", x))
+    except ValueError:
+        return None, "error: CoverInfo.php didn't answer with a cover list"
+    covers = sorted(covers, key=lambda c: str(c.get("UploadedDate") or ""), reverse=True)
+    covers = sorted(covers, key=lambda c: (str(c.get("Official")) != "1", -int(c.get("Rating") or 0) if str(c.get("Rating") or "0").isdigit() else 0))
+    for c in covers[:3]:
+        cid = str(c.get("CoverID") or "")
+        if cid.isdigit():                         # 2.6: straight from the picture server, then Cover.php (which redirects there)
+            urls += [assets + "%s/%s/Cover.jpg" % (tid.upper(), cid), base + "Cover.php?size=large&cid=" + cid]
+    urls += [base + "Cover.php?tid=%s&size=large" % tid, base + "Cover.php?tid=" + tid]
+    trouble = None
+    for u in urls:
+        try:
+            st, body = unity_get(u, timeout)
+        except urllib.error.HTTPError as x:
+            trouble = trouble or "Cover.php answered %d" % x.code
+            continue
+        except (urllib.error.URLError, OSError) as x:            # timeouts included
+            trouble = trouble or "%s: %s" % ("the picture server" if u.startswith(assets) else "Cover.php", getattr(x, "reason", x))
+            if not is_conn_error(x) or (len(urls) > 2 and u == urls[0]):
+                continue                                           # an address problem: the next way may work
+            break                                                  # one slow download is enough: don't wait on the rest
+        try:
+            with Image.open(io.BytesIO(body)) as im:
+                im.load()
+                if im.size[0] >= 64 and im.size[1] >= 64:
+                    return body, "ok"
+        except Exception:                                          # noqa: BLE001 - not a picture (XboxUnity's "none" is empty)
+            continue
+    if covers:
+        return None, "error: the cover%s CoverInfo.php lists didn't download (%s)" % ("" if len(covers) == 1 else "s", trouble or "not a picture")
+    if trouble:
+        return None, "error: " + trouble
+    return None, "none"
+
+
+def unity_fetch_cover(raw, iid, tid, cache, a, stats, dst=None):
+    """one cover from XboxUnity into raw_art/<id>_cover.jpg; each title ID is asked once per build,
+    and a title with no cover there is remembered (asked again after 30 days, or with --refresh-unity).
+    2.5: only a proper "no cover" answer is remembered; after COVER_STOP_BUILD failed lookups in a row the build stops
+    asking XboxUnity (nothing is remembered as missing, so the next build asks again)."""
+    import io
+    from PIL import Image
+    mem = stats["mem"]
+    if tid in mem:
+        body = mem[tid]
+    else:
+        if none_fresh(cache.get(tid), a.refresh_unity):
+            stats["none_tids"].add(tid)
+            mem[tid] = None
+            return False
+        body, why = unity_cover(tid, a.unity_base, min(a.timeout, 15), unity_assets_for(a))
+        time.sleep(0.2)                           # gently: one title at a time
+        if body is None and why != "none":
+            mem[tid] = None                       # not again this build - but not remembered either
+            stats["err_row"] = stats.get("err_row", 0) + 1
+            if why.startswith("unreachable"):
+                stats["unreachable"] += 1
+                stats["why"] = why
+            elif stats["err_row"] >= COVER_STOP_BUILD:
+                stats["unreachable"] = max(stats["unreachable"], 2)
+                stats["why"] = why
+                stats["errors"] = True
+            stats["failed"] = stats.get("failed", 0) + 1
+            return False
+        stats["err_row"] = 0
+        mem[tid] = body
+        if body is None:
+            cache[tid] = none_record()
+            stats["none_tids"].add(tid)
+    if body is None:
+        return False
+    os.makedirs(raw, exist_ok=True)
+    dst = dst or os.path.join(raw, iid + "_cover.jpg")
+    if body[:3] == b"\xff\xd8\xff":
+        with open(dst, "wb") as f:
+            f.write(body)
+    else:
+        with Image.open(io.BytesIO(body)) as im:
+            im.convert("RGB").save(dst, "JPEG", quality=95, progressive=False)
+    cache.pop(tid, None)
+    stats["fetched"] += 1
+    return True
+
+
+SECTION_LABEL = {"ports": "PORT", "og_xbox": "ORIGINAL XBOX", "xbox360": "XBOX 360", "homebrew": "HOMEBREW"}
+KIND_LABEL = {"port": "PORT", "patch": "PATCH", "homebrew": "HOMEBREW", "title_update": "TITLE UPDATE", "dlc": "DLC"}
+
+
+def night_font(repo, bold, size):
+    from PIL import ImageFont
+    name = "Outfit-Bold.ttf" if bold else "Outfit-Regular.ttf"
+    here = os.path.dirname(os.path.abspath(__file__))
+    for d in (os.path.join(repo, "fonts"), os.path.join(here, "fonts"), os.path.join(here, "..", "app", "fonts")):
+        p = os.path.join(d, name)
+        if os.path.exists(p):
+            return ImageFont.truetype(p, size)
+    try:
+        return ImageFont.load_default(size)
+    except TypeError:
+        return ImageFont.load_default()
+
+
+def night_hunt_cover(repo, it):
+    """a placeholder box art in the store's Night Hunt look: night sky, moon, mountains, the title"""
+    import random
+    from PIL import Image, ImageDraw
+    W, H = 480, 680
+    im = Image.new("RGB", (W, H))
+    px = ImageDraw.Draw(im)
+    for y in range(H):                            # sky: #16224A at the top to #0A0F1E at the bottom
+        t = y / (H - 1)
+        px.line([(0, y), (W, y)], fill=(int(22 + (10 - 22) * t), int(34 + (15 - 34) * t), int(74 + (30 - 74) * t)))
+    rnd = random.Random(hashlib.sha256(it["id"].encode()).digest())
+    for _ in range(26):                           # stars, the same for the same id
+        x, y, r = rnd.randrange(12, W - 12), rnd.randrange(12, 330), rnd.choice((1, 1, 1, 2))
+        px.ellipse([x - r, y - r, x + r, y + r], fill=(200, 208, 232))
+    moon = Image.new("L", (W, H), 0)              # crescent: a disc minus an offset disc
+    md = ImageDraw.Draw(moon)
+    mx, my, mr = 352, 150, 62
+    md.ellipse([mx - mr, my - mr, mx + mr, my + mr], fill=255)
+    md.ellipse([mx - mr + 34, my - mr - 22, mx + mr + 34, my + mr - 22], fill=0)
+    im.paste((94, 100, 128), (0, 0), moon)
+    px.polygon([(0, 430), (70, 350), (130, 400), (210, 300), (300, 410), (370, 340), (480, 420), (480, 520), (0, 520)], fill=(24, 34, 66))
+    px.polygon([(0, 470), (90, 390), (160, 450), (250, 370), (330, 455), (420, 395), (480, 440), (480, 680), (0, 680)], fill=(11, 18, 38))
+    kind = it.get("kind") or {"ports": "port", "homebrew": "homebrew"}.get(it.get("section"), "game")
+    label = KIND_LABEL.get(kind) or SECTION_LABEL.get(it.get("section"), "XBOX 360")
+    f = night_font(repo, True, 19)
+    x = 34
+    widths = [px.textlength(ch, font=f) for ch in label]
+    cw = int(sum(widths) + 3 * (len(label) - 1)) + 28
+    px.rounded_rectangle([28, 30, 28 + cw, 66], radius=7, outline=(94, 234, 212), width=2, fill=(10, 15, 30))
+    for ch, w in zip(label, widths):              # letter-spaced, like the store's chips
+        px.text((x + 8, 37), ch, font=f, fill=(94, 234, 212))
+        x += w + 3
+    title = str(it.get("title") or it["id"])
+    for size in (46, 42, 38, 34, 30, 27, 24):     # the biggest size that fits in 3 lines
+        ft = night_font(repo, True, size)
+        words, lines, cur = title.split(), [], ""
+        for w in words:
+            t = (cur + " " + w).strip()
+            if px.textlength(t, font=ft) <= W - 64:
+                cur = t
+            else:
+                if cur:
+                    lines.append(cur)
+                cur = w
+        if cur:
+            lines.append(cur)
+        if len(lines) <= 3 and all(px.textlength(l, font=ft) <= W - 64 for l in lines):
+            break
+    lines = lines[:3]
+    y = 600 - len(lines) * int(size * 1.12)
+    for l in lines:
+        px.text((32, y), l, font=ft, fill=(255, 255, 255))
+        y += int(size * 1.12)
+    px.text((32, 628), "ARTEMIS 360", font=night_font(repo, True, 16), fill=(90, 100, 128))
+    return im
+
+
+def live_zip(path, files):
+    """a zip that's byte-identical when the pictures are: sorted names, fixed dates, stored (JPEG is packed already)"""
+    import zipfile
+    tmp = path + ".part"
+    with zipfile.ZipFile(tmp, "w", zipfile.ZIP_STORED) as z:
+        for arc, src in sorted(files):
+            zi = zipfile.ZipInfo(arc, date_time=(2026, 1, 1, 0, 0, 0))
+            zi.compress_type = zipfile.ZIP_STORED
+            zi.external_attr = 0o644 << 16
+            with open(src, "rb") as f:
+                z.writestr(zi, f.read())
+    os.replace(tmp, path)
+
+
+def sha256_file(path):
+    h = hashlib.sha256()
+    with open(path, "rb") as f:
+        for b in iter(lambda: f.read(1 << 20), b""):
+            h.update(b)
+    return h.hexdigest()
+
+
+def main_live(argv):
+    ap = argparse.ArgumentParser(prog="build_catalog.py live", description="Build the Artemis 360 Live Catalog (catalog.json, art_pack.zip, version.txt) from entries/ and raw_art/.")
+    ap.add_argument("repo", help="the Artemis360-Catalog folder (has entries/ and raw_art/)")
+    ap.add_argument("--catalog-id", default="artemis360-catalog")
+    ap.add_argument("--name", default="Artemis 360 Catalog")
+    ap.add_argument("--check-links", action="store_true", help="ask each archive_url's server for its size (fills a missing size_bytes, reports broken links)")
+    ap.add_argument("--compute-sha256", action="store_true", help="with --check-links: download and hash files that have no sha256")
+    ap.add_argument("--timeout", type=float, default=20)
+    ap.add_argument("--keep-going", action="store_true", help="leave out entries with problems instead of stopping")
+    ap.add_argument("--unity-covers", choices=("all", "retail", "off"), default="all",
+                    help="fetch missing covers from XboxUnity by title_id: all entries (default), retail only (games, title updates, DLC "
+                         "and everything in the xbox360 / og_xbox sections), or off")
+    ap.add_argument("--refresh-unity", action="store_true", help="ask XboxUnity again for titles it had no cover for")
+    ap.add_argument("--no-placeholders", action="store_true", help="no Night Hunt placeholder for entries without a cover")
+    ap.add_argument("--pack-title-covers", action="store_true",
+                    help="put the games' covers that title updates use (art/titles) in art_pack.zip too; by default the store "
+                         "fetches each one when it's first shown")
+    ap.add_argument("--unity-base", default=UNITY, help=argparse.SUPPRESS)
+    ap.add_argument("--unity-assets", default=None, help=argparse.SUPPRESS)
+    a = ap.parse_args(argv)
+    try:
+        sys.stdout.reconfigure(errors="replace")
+    except Exception:
+        pass
+    print("build_catalog %s (Live Catalog) - created by V\u00a3XN\u00d8IR" % VERSION, flush=True)
+    repo = a.repo
+    ed, raw = os.path.join(repo, "entries"), os.path.join(repo, "raw_art")
+    if not os.path.isdir(ed):
+        print("No entries folder in %s - make %s with one .json file per item." % (repo, ed))
+        return 1
+    try:
+        import PIL  # noqa: F401
+        have_pil = True
+    except ImportError:
+        have_pil = False
+    items, ids, problems, art, shots_made = [], set(), 0, [], 0
+    ucache_path = os.path.join(repo, ".unity_cache.json")
+    try:
+        with open(ucache_path, encoding="utf-8") as f:
+            ucache = json.load(f)
+    except (OSError, ValueError):
+        ucache = {}
+    ustats = {"fetched": 0, "none_tids": set(), "mem": {}, "unreachable": 0, "placeholders": 0, "why": ""}
+    names = sorted(n for n in os.listdir(ed) if n.lower().endswith(".json"))
+    tdir = os.path.join(ed, TU_DIR)
+    if os.path.isdir(tdir):                    # 2.3: what pull_tus.bat / pull_all_tus.bat made
+        names += sorted(TU_DIR + "/" + n for n in os.listdir(tdir) if n.lower().endswith(".json"))
+    acache_path = os.path.join(repo, ".art_cache.json")
+    try:
+        with open(acache_path, encoding="utf-8") as f:
+            acache = json.load(f)
+    except (OSError, ValueError):
+        acache = {}
+    acache_new = {}
+
+    def picture(src, dst, size):
+        """live_picture, skipped when the source is the one made last time (2.3: thousands of covers)"""
+        k = os.path.relpath(dst, repo).replace("\\", "/")
+        st = os.stat(src)
+        sig = [os.path.relpath(src, repo).replace("\\", "/"), st.st_size, st.st_mtime_ns, list(size), VERSION]
+        if acache.get(k) == sig and os.path.exists(dst):
+            acache_new[k] = sig
+            return
+        live_picture(src, dst, size)
+        acache_new[k] = sig
+
+    def hd_picture(src, dst):
+        """2.7: live_hd, skipped when the source is the one made last time"""
+        k = os.path.relpath(dst, repo).replace("\\", "/")
+        st = os.stat(src)
+        sig = [os.path.relpath(src, repo).replace("\\", "/"), st.st_size, st.st_mtime_ns, "hd", VERSION]
+        if acache.get(k) == sig and os.path.exists(dst):
+            acache_new[k] = sig
+            return
+        live_hd(src, dst)
+        acache_new[k] = sig
+
+    def placeholder(it, dst):
+        k = os.path.relpath(dst, repo).replace("\\", "/")
+        sig = ["placeholder", it["id"], it.get("title"), it.get("kind"), it.get("section"), VERSION]
+        if acache.get(k) == sig and os.path.exists(dst):
+            acache_new[k] = sig
+            return
+        live_save(night_hunt_cover(repo, it), dst, COVER)
+        acache_new[k] = sig
+    art_index = live_art_index(raw)
+    comm_index = community_index(repo)               # 2.7
+    cstats = {"cover": 0, "banner": 0, "shots": 0, "entries": 0, "beaten": [], "unused": set(comm_index)}
+    hd_keep = set()
+    raw_titles = os.path.join(repo, *RAW_TITLES)
+    unity_dir = os.path.join(raw, "xboxunity")       # 2.7: XboxUnity's covers, by title ID (pushed)
+
+    def unity_known(tid):
+        """2.7: XboxUnity's cover for a title ID that is already here: raw_art/xboxunity, then raw_art/titles"""
+        return [os.path.join(d, tid + x) for d in (unity_dir, raw_titles) for x in (".jpg", ".png", ".jpeg") if os.path.exists(os.path.join(d, tid + x))]
+    title_art, art_titles, tstats = {}, [], {"cover": 0, "placeholder": 0, "game": 0, "missing": set(), "budget": 40, "entries": 0, "tids": set()}
+    loaded = []
+    for n in names:
+        try:
+            with open(os.path.join(ed, n), encoding="utf-8-sig") as f:
+                e = json.load(f)
+        except (OSError, ValueError) as x:
+            print("  %s: not valid JSON - %s" % (n, x))
+            problems += 1
+            continue
+        if not isinstance(e, dict):
+            print("  %s: must be one JSON object {...}" % n)
+            problems += 1
+            continue
+        loaded.append((n, e))
+    # 2.2: title updates last, so they can share their game's cover (one picture per title ID, not one each)
+    loaded.sort(key=lambda ne: (ne[1].get("kind") == "title_update" or ne[1].get("package_type") in ("raw_tu", "title_update"), ne[0]))
+    tid_cover = {}
+
+    def title_cover(tid, game):
+        """2.3: one cover per game for its title updates: its game entry's, raw_art/titles/<TID>, XboxUnity (a few
+        per build - pull_all_tus.bat fetches the rest), else a placeholder with the game's name -> (url, what)"""
+        if tid in tid_cover:
+            tstats["game"] += 1
+            return tid_cover[tid], "its game's cover"
+        src = tid_raw_cover(repo, tid)
+        if not src and have_pil and a.unity_covers != "off" and ustats["unreachable"] < 2:
+            if tstats["budget"] > 0:
+                tstats["budget"] -= 1
+                if unity_fetch_cover(raw_titles, tid, tid, ucache, a, ustats, dst=os.path.join(raw_titles, tid + ".jpg")):
+                    src = os.path.join(raw_titles, tid + ".jpg")
+            elif tid not in ustats["none_tids"]:
+                tstats["missing"].add(tid)
+        dst = os.path.join(repo, "art", "titles", tid + ".jpg")
+        url = "art/titles/%s.jpg" % tid
+        if src and have_pil:
+            picture(src, dst, COVER)
+            art_titles.append((url, dst))
+            tstats["cover"] += 1
+            return url, "cover"
+        if have_pil and not a.no_placeholders:
+            placeholder({"id": "title-" + tid.lower(), "title": game, "kind": "title_update", "section": "xbox360"}, dst)
+            art_titles.append((url, dst))
+            tstats["placeholder"] += 1
+            return url, "placeholder cover"
+        return None, None
+    tu_notes = []
+    for n, e in loaded:
+        e.setdefault("id", os.path.splitext(os.path.basename(n))[0].lower())
+        it, bad, warn = live_check(e, os.path.basename(n))
+        if it.get("id") in ids:
+            bad.append("id: %s is used by another entry" % it["id"])
+        if bad:
+            problems += 1
+            print("  %s: %s" % (n, "; ".join(bad)))
+            continue
+        ids.add(it["id"])
+        iid = it["id"]
+        pics = art_index.get(iid) or {"cover": None, "banner": None, "shots": []}
+        made = []
+        quiet = n.startswith(TU_DIR + "/")         # 2.3: pulled title updates are summed up, not listed one by one
+        if any([pics["cover"], pics["banner"], pics["shots"]]) and not have_pil:
+            print("  %s: pictures in raw_art need Pillow - run: py -m pip install pillow" % n)
+            return 1
+        kind = it.get("kind") or {"ports": "port", "homebrew": "homebrew"}.get(it.get("section"), "game")
+        if kind == "title_update" and not pics["cover"] and not it.get("boxart_url") and it.get("title_id"):
+            tid = it["title_id"]
+            if tid not in title_art:
+                title_art[tid] = title_cover(tid, re.sub(r"\s*\u00b7\s*Title Update \d+$", "", it["title"]))
+            elif title_art[tid][1] == "its game's cover":
+                tstats["game"] += 1
+            if title_art[tid][0]:
+                it["boxart_url"] = title_art[tid][0]
+                made.append(title_art[tid][1])
+        # 2.7: raw_art (yours) -> community_art/<id>, then community_art/<TITLEID> -> XboxUnity -> placeholder, per picture
+        tid = it.get("title_id")
+        com = [c for c in (comm_index.get(iid.lower()), comm_index.get(tid.lower()) if tid else None) if c]
+        for key in (iid.lower(), (tid or "").lower()):
+            cstats["unused"].discard(key)
+        unity_raw = None
+        if pics["cover"] and tid:                     # 2.6 and older copied XboxUnity's cover into raw_art
+            for t in unity_known(tid):
+                if same_file(t, pics["cover"]):
+                    unity_raw = pics["cover"]
+                    break
+        credit = None
+        com_cover = next((c for c in com if c["cover"]), None)
+        if kind != "title_update" and com_cover and pics["cover"] and not unity_raw:
+            cstats["beaten"].append(iid)
+        if kind != "title_update" and com_cover and (not pics["cover"] or unity_raw):
+            pics = dict(pics, cover=com_cover["cover"])
+            credit = credit or com_cover["credit"]
+            made.append("cover from community_art")
+            cstats["cover"] += 1
+            unity_raw = None
+        if not pics["banner"]:
+            com_banner = next((c for c in com if c["banner"]), None)
+            if com_banner:
+                pics = dict(pics, banner=com_banner["banner"])
+                credit = credit or com_banner["credit"]
+                made.append("banner from community_art")
+                cstats["banner"] += 1
+        if not pics["shots"]:
+            com_shots = next((c for c in com if c["shots"]), None)
+            if com_shots:
+                pics = dict(pics, shots=com_shots["shots"])
+                credit = credit or com_shots["credit"]
+                cstats["shots"] += len(com_shots["shots"])
+        if credit:
+            cstats["entries"] += 1
+            if not it.get("art_by"):
+                it["art_by"] = credit
+        if unity_raw:
+            made.append("cover from XboxUnity")
+        if (kind != "title_update" and not pics["cover"] and not it.get("boxart_url") and it.get("title_id") and have_pil and a.unity_covers != "off" and
+                (a.unity_covers == "all" or kind in ("game", "title_update", "dlc") or it.get("section") in COVER_SECTIONS)):
+            # 2.4: the same XboxUnity cover for Xbox 360 and Original Xbox entries (an XBE's title ID works the same as a
+            # XEX's: 5454000E GTA III, 54540073 Vice City, 545400A3 / 54540086 San Andreas); one pull_all_tus.bat already
+            # fetched (raw_art/titles/<TID>) is used without asking again. 2.7: kept in raw_art/titles only (a copy in
+            # raw_art would beat community art later); raw_art/xboxunity is pushed with the repo, raw_art/titles is not
+            known = unity_known(tid)
+            have = known[0] if known else None
+            from_titles = bool(have) and not have.startswith(unity_dir + os.sep)
+            if from_titles:
+                import shutil                             # pulled into the local cache: keep a copy that is pushed
+                os.makedirs(unity_dir, exist_ok=True)
+                keep = os.path.join(unity_dir, tid + os.path.splitext(have)[1].lower().replace(".jpeg", ".jpg"))
+                shutil.copyfile(have, keep)
+                have = keep
+            if have:
+                pics = dict(pics, cover=have)
+                made.append("cover from XboxUnity")
+                # raw_art/titles = pulled by pull_tus / pull_all_tus; raw_art/xboxunity = fetched earlier (this build or
+                # a past one) for this title ID, so entries that share a game's ID ask XboxUnity once
+                k = "reused" if from_titles else "shared"
+                ustats[k] = ustats.get(k, 0) + 1
+            elif ustats["unreachable"] < 2 and unity_fetch_cover(unity_dir, iid, tid, ucache, a, ustats, dst=os.path.join(unity_dir, tid + ".jpg")):
+                pics = dict(pics, cover=os.path.join(unity_dir, tid + ".jpg"))
+                made.append("cover from XboxUnity")
+        if pics["cover"]:
+            picture(pics["cover"], os.path.join(repo, "art", iid + "_cover.jpg"), COVER)
+            it["boxart_url"] = "art/%s_cover.jpg" % iid
+            art.append(("art/%s_cover.jpg" % iid, os.path.join(repo, "art", iid + "_cover.jpg")))
+            if not any(m.startswith("cover from") for m in made):
+                made.append("cover")
+            if it.get("title_id") and kind in ("game", "title_update"):
+                tid_cover.setdefault(it["title_id"], it["boxart_url"])
+            if kind not in ("title_update", "dlc"):           # 2.7: full size, for Download Artwork (Aurora)
+                hd_picture(pics["cover"], os.path.join(repo, "art", "hd", iid + "_cover.jpg"))
+                it["cover_hd_url"] = "art/hd/%s_cover.jpg" % iid
+                hd_keep.add(iid + "_cover.jpg")
+        elif not it.get("boxart_url") and have_pil and not a.no_placeholders:
+            placeholder(it, os.path.join(repo, "art", iid + "_cover.jpg"))
+            it["boxart_url"] = "art/%s_cover.jpg" % iid
+            it["cover_placeholder"] = True                    # 2.7: never put over a dashboard's own cover
+            art.append(("art/%s_cover.jpg" % iid, os.path.join(repo, "art", iid + "_cover.jpg")))
+            made.append("placeholder cover")
+            ustats["placeholders"] += 1
+        if pics["banner"]:
+            picture(pics["banner"], os.path.join(repo, "art", iid + "_banner.jpg"), BANNER)
+            it["banner_url"] = "art/%s_banner.jpg" % iid
+            art.append(("art/%s_banner.jpg" % iid, os.path.join(repo, "art", iid + "_banner.jpg")))
+            made.append("banner")
+        if pics["shots"]:
+            it["screenshots"] = []
+            for k, sp in enumerate(pics["shots"], 1):
+                picture(sp, os.path.join(repo, "shots", "%s_%d.jpg" % (iid, k)), SHOT)
+                it["screenshots"].append("shots/%s_%d.jpg" % (iid, k))
+                shots_made += 1
+            made.append("%d screenshot%s" % (len(pics["shots"]), "" if len(pics["shots"]) == 1 else "s"))
+        if a.check_links:
+            size, range_ok, final, note = probe(it["archive_url"], a.timeout)
+            if size is None:
+                warn.append("archive_url: %s" % (note or "no answer"))
+            else:
+                if "size_bytes" in it and it["size_bytes"] != size:
+                    warn.append("size_bytes says %s, the server says %s - using the server's" % (format(it["size_bytes"], ","), format(size, ",")))
+                it["size_bytes"] = size
+                if not range_ok:
+                    warn.append("the server doesn't do Range: no resume, one connection")
+                if a.compute_sha256 and "sha256" not in it:
+                    try:
+                        it["sha256"] = compute_sha256(it["archive_url"], size, a.timeout)
+                    except (urllib.error.URLError, OSError) as x:
+                        warn.append("couldn't hash it: %s" % x)
+        items.append(it)
+        if quiet:
+            tstats["entries"] += 1
+            tstats["tids"].add(it.get("title_id"))
+            if any(w.startswith("no sha256 or sha1") for w in warn):    # 2.5: summed up below instead of one note each
+                tstats["nohash"] = tstats.get("nohash", 0) + 1
+                warn = [w for w in warn if not w.startswith("no sha256 or sha1")]
+            tu_notes += ["%s: %s" % (iid, w) for w in warn]
+            continue
+        print("  %-22s %-9s %s%s" % (iid, it["section"], it["title"], " (+ %s)" % ", ".join(made) if made else ""))
+        for w in warn:
+            print("      note: %s" % w)
+    if tstats["entries"]:
+        bits = ["%s for %s game%s" % (format(tstats["entries"], ","), format(len(tstats["tids"]), ","), "" if len(tstats["tids"]) == 1 else "s")]
+        cov = []
+        if tstats["cover"]:
+            cov.append("%s cover%s" % (format(tstats["cover"], ","), "" if tstats["cover"] == 1 else "s"))
+        if tstats["placeholder"]:
+            cov.append("%s placeholder%s" % (format(tstats["placeholder"], ","), "" if tstats["placeholder"] == 1 else "s"))
+        if cov:
+            bits.append("game covers: " + ", ".join(cov) + (" (in art_pack.zip)" if a.pack_title_covers else " (the store fetches each one when it's shown)"))
+        if tstats.get("nohash"):
+            bits.append("%s without a hash (XboxUnity's hashes aren't the files' SHA-1s; the store checks each file's header "
+                        "before installing it)" % format(tstats["nohash"], ","))
+        print("  title updates (entries\\%s): %s" % (TU_DIR, "; ".join(bits)))
+        for w in tu_notes[:5]:
+            print("      note: %s" % w)
+        if len(tu_notes) > 5:
+            print("      ... %d more notes on title update entries" % (len(tu_notes) - 5))
+        if tstats["missing"]:
+            print("      %s game%s have no cover yet - pull_all_tus.bat (or pull_tus.bat) fetches them" % (
+                format(len(tstats["missing"]), ","), "" if len(tstats["missing"]) == 1 else "s"))
+    ustats["placeholders"] += tstats["placeholder"]       # 2.3: + the one-per-game placeholders title updates share
+    if ustats["fetched"] or ustats["none_tids"] or ustats["unreachable"] or ustats["placeholders"] or ustats.get("reused") or ustats.get("shared"):
+        bits = []
+        if ustats["fetched"]:
+            bits.append("%d cover%s fetched (kept in raw_art)" % (ustats["fetched"], "" if ustats["fetched"] == 1 else "s"))
+        if ustats.get("reused"):
+            bits.append("%d taken from raw_art\\titles (pulled before, not asked again)" % ustats["reused"])
+        if ustats.get("shared"):
+            bits.append("%d already in raw_art\\xboxunity (not asked again)" % ustats["shared"])
+        if ustats["none_tids"]:
+            bits.append("%d title%s without a cover there" % (len(ustats["none_tids"]), "" if len(ustats["none_tids"]) == 1 else "s"))
+        if ustats.get("errors"):
+            bits.append("XboxUnity isn't answering cover requests properly (%s) - stopped asking for this build; nothing was "
+                        "marked as missing, so the next build asks again" % ustats["why"].replace("error: ", ""))
+        elif ustats["unreachable"]:
+            bits.append("XboxUnity not reachable (%s) - tried again next build" % ustats["why"].replace("unreachable: ", ""))
+        if ustats["placeholders"]:
+            bits.append("%d placeholder cover%s made" % (ustats["placeholders"], "" if ustats["placeholders"] == 1 else "s"))
+        print("  covers: " + "; ".join(bits))
+    if comm_index:                                # 2.7
+        bits = []
+        if cstats["cover"]:
+            bits.append("%d cover%s" % (cstats["cover"], "" if cstats["cover"] == 1 else "s"))
+        if cstats["banner"]:
+            bits.append("%d banner%s" % (cstats["banner"], "" if cstats["banner"] == 1 else "s"))
+        if cstats["shots"]:
+            bits.append("%d screenshot%s" % (cstats["shots"], "" if cstats["shots"] == 1 else "s"))
+        print("  community_art: %s%s" % (", ".join(bits) or "nothing used", " (%d credited)" % cstats["entries"] if cstats["entries"] else ""))
+        for iid in cstats["beaten"][:5]:
+            print("      note: %s - raw_art's cover comes first; if raw_art\\%s_cover.* came from XboxUnity (build_catalog 2.6 "
+                  "and older copied it there), delete it so community_art\\%s is used" % (iid, iid, iid))
+        unused = sorted(k for k in cstats["unused"] if not TID.match(k))
+        for k in unused[:5]:
+            print("      note: community_art\\%s matches no entry id (folder names are entry ids or 8-hex title IDs)" % k)
+    try:
+        with open(ucache_path + ".part", "w", encoding="utf-8") as f:
+            json.dump(ucache, f, indent=1, sort_keys=True)
+        os.replace(ucache_path + ".part", ucache_path)
+    except OSError:
+        pass
+    if problems and not a.keep_going:
+        print("Stopped: %d entr%s with problems (fix them, or --keep-going to leave them out). Nothing was written." % (problems, "y" if problems == 1 else "ies"))
+        return 1
+    ranks = {}
+    for it in items:
+        r = it.get("featured_rank", 0)
+        if r:
+            ranks.setdefault(r, []).append(it["id"])
+    for r, who in sorted(ranks.items()):
+        if len(who) > 1:
+            print("  note: featured_rank %d is used by %s - they show in file order" % (r, ", ".join(who)))
+    # the XboxUnity game directory (pull_titles.bat): each game's cover the way the store shows it, in art/titles
+    try:
+        idoc, ititles = index_load(repo)
+    except ValueError as x:
+        print("Stopped: %s. Nothing was written." % x)
+        return 1
+    isha = icount = icov = 0
+    if idoc is not None:
+        have_rel = {u for u, _ in art_titles}
+        for t in ititles:
+            tid = t["title_id"]
+            rel = "art/titles/%s.jpg" % tid
+            dst = os.path.join(repo, "art", "titles", tid + ".jpg")
+            t.pop("cover_url", None)
+            src = tid_raw_cover(repo, tid)
+            if src and have_pil:
+                if rel not in acache_new:
+                    picture(src, dst, COVER)
+                t["cover_url"] = rel
+            elif isinstance(acache_new.get(rel), list) and acache_new[rel][0] != "placeholder":
+                t["cover_url"] = rel
+            elif os.path.exists(dst) and isinstance(acache.get(rel), list) and acache[rel][0] != "placeholder":
+                acache_new[rel] = acache[rel]                # a cover made before; its source isn't on this PC
+                t["cover_url"] = rel
+            if t.get("cover_url"):
+                icov += 1
+                if rel not in have_rel:
+                    art_titles.append((rel, dst))
+                    have_rel.add(rel)
+        isha, icount = index_write(repo, ititles, idoc.get("source") or "XboxUnity title list (metadata only - no download links)")
+        print("  game directory (%s): %s games, %s with a cover" % (INDEX_FILE, format(icount, ","), format(icov, ",")))
+    # 2.3: compact, one item per line - about a third smaller than indented, and still easy to diff
+    head = json.dumps({"schema": "artemis.catalog/1", "catalog_id": a.catalog_id, "name": a.name}, ensure_ascii=False, separators=(",", ":"))
+    body = head[:-1] + ',"items":[\n' + ",\n".join(json.dumps(it, ensure_ascii=False, separators=(",", ":")) for it in items) + "\n]}\n"
+    cpath = os.path.join(repo, "catalog.json")
+    with open(cpath + ".part", "w", encoding="utf-8", newline="\n") as f:
+        f.write(body)
+    os.replace(cpath + ".part", cpath)
+    ppath = os.path.join(repo, "art_pack.zip")
+    title_keep = {os.path.basename(p) for _, p in art_titles}
+    if a.pack_title_covers:
+        art = art + art_titles
+    if art:
+        live_zip(ppath, art)
+    elif os.path.exists(ppath):
+        os.remove(ppath)                     # no pictures yet: no pack, and version.txt names none
+    # pictures no entry uses any more
+    for sub, keep in (("art", {os.path.basename(p) for _, p in art}), (os.path.join("art", "titles"), title_keep), (os.path.join("art", "hd"), hd_keep),
+                      ("shots", {os.path.basename(s) for it in items for s in it.get("screenshots", []) if s.startswith("shots/")})):
+        d = os.path.join(repo, sub)
+        if os.path.isdir(d):
+            for n in os.listdir(d):
+                if n.lower().endswith(".jpg") and n not in keep:
+                    os.remove(os.path.join(d, n))
+    try:
+        with open(acache_path + ".part", "w", encoding="utf-8") as f:
+            json.dump(acache_new, f, separators=(",", ":"), sort_keys=True)
+        os.replace(acache_path + ".part", acache_path)
+    except OSError:
+        pass
+    csha = sha256_file(cpath)
+    psha, psize = (sha256_file(ppath), os.path.getsize(ppath)) if art else ("", 0)
+    vpath = os.path.join(repo, "version.txt")
+    built = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())
+    own = ("version", "catalog_sha256", "art_pack_sha256", "art_pack_size", "items", "built", "index_sha256", "index_titles")
+    foreign = []                                     # other tools' lines (build_dlc: dlc_*, build_ia: ia_*): kept as they are
+    try:
+        with open(vpath, encoding="utf-8") as f:
+            old = f.read()
+        if ("catalog_sha256=" + csha) in old and ("art_pack_sha256=" + psha) in old and (not isha or ("index_sha256=" + isha) in old):
+            m = re.search(r"^built=(\S+)", old, re.M)
+            built = m.group(1) if m else built
+        foreign = [ln for ln in old.splitlines() if "=" in ln and not ln.lstrip().startswith("#") and ln.split("=", 1)[0].strip() not in own]
+    except OSError:
+        pass
+    ver = hashlib.sha256((csha + psha + (isha or "")).encode()).hexdigest()[:12]
+    with open(vpath, "w", encoding="utf-8", newline="\n") as f:
+        f.write("# Artemis360-Catalog - read by the store at every start; made by build_catalog.py %s (created by V\u00a3XN\u00d8IR)\n" % VERSION)
+        f.write("version=%s\ncatalog_sha256=%s\nart_pack_sha256=%s\nart_pack_size=%d\nitems=%d\nbuilt=%s\n" % (ver, csha, psha, psize, len(items), built))
+        if isha:
+            f.write("index_sha256=%s\nindex_titles=%d\n" % (isha, icount))
+        f.write("".join(ln + "\n" for ln in foreign))
+    print("Wrote catalog.json (%d item%s, %s bytes), %s, %d screenshot%s, version.txt (version %s)." % (
+        len(items), "" if len(items) == 1 else "s", format(len(body.encode("utf-8")), ","),
+        "art_pack.zip (%d picture%s, %s bytes)" % (len(art), "" if len(art) == 1 else "s", format(psize, ",")) if art else "no art_pack.zip (no pictures in raw_art yet)",
+        shots_made, "" if shots_made == 1 else "s", ver))
+    print("Next: commit and push the folder (catalog.json, version.txt%s%s). Consoles pick it up at their next start." % (
+        ", art_pack.zip, art/ (with art/hd), shots/" if art else "", ", %s, art/titles/" % INDEX_FILE if isha else ""))
+    return 0
+
+
+# ------------------------------------------------------------------ 2.2: title updates from XboxUnity
+TU_LIST = "tu_titles.txt"
+TU_TEMPLATE = """# tu_titles.txt - the games pull_tus.bat gets official title updates for (from XboxUnity).
+# One title ID per line. Add disc media IDs after it to get only the updates for those discs;
+# with none, every disc version XboxUnity knows gets its newest update.
+# '#' starts a comment.
+#
+# Remove the # at the start of a line below to use it:
+#
+#415608C3              # Call of Duty: Black Ops II, every disc version
+#415608C3 05C7492A     # Black Ops II, just the disc with media ID 05C7492A
+#
+# Your game's media ID: Artemis shows it next to each title update on the game's page
+# ("disc ..."), and Aurora shows it under the game's details.
+"""
+TU_HDR = 0x491          # enough of the STFS header for the fields read below
+
+
+def tu_titles(path):
+    """-> ([(title ID, set of media IDs or None, line number)], [(line number, text that isn't a title ID)])"""
+    out, other = [], []
+    with open(path, encoding="utf-8-sig") as f:
+        for no, line in enumerate(f, 1):
+            line = line.split("#", 1)[0].strip()
+            if not line:
+                continue
+            bits = line.replace(",", " ").split()
+            if TID.match(bits[0]) and all(TID.match(b) for b in bits[1:]):
+                media = {b.upper() for b in bits[1:]} or None
+                for k, (t, m, _) in enumerate(out):
+                    if t == bits[0].upper():          # the same game twice: the media lists add up
+                        out[k] = (t, None if m is None or media is None else m | media, out[k][2])
+                        break
+                else:
+                    out.append((bits[0].upper(), media, no))
+            else:
+                other.append((no, line))
+    return out, other
+
+
+def tu_header(b):
+    """the fields of a title update's STFS header, or None when it isn't one"""
+    if len(b) < TU_HDR or b[:4] not in (b"LIVE", b"PIRS", b"CON "):
+        return None
+    be = lambda o: int.from_bytes(b[o:o + 4], "big")
+    name = b[0x411:0x491].decode("utf-16-be", "replace").split("\x00", 1)[0].strip()
+    return {"magic": b[:4].decode("ascii").strip(), "content_type": be(0x344), "media_id": "%08X" % be(0x354),
+            "version": be(0x358), "base_version": "%08X" % be(0x35C), "title_id": "%08X" % be(0x360), "name": name}
+
+
+def tu_disposition(cd):
+    if not cd:
+        return None
+    m = re.search(r"filename\*\s*=\s*(?:UTF-8|utf-8)''([^;]+)", cd) or re.search(r'filename\s*=\s*"([^"]+)"', cd) or \
+        re.search(r"filename\s*=\s*([^;]+)", cd)
+    if not m:
+        return None
+    return os.path.basename(urllib.parse.unquote(m.group(1).strip().strip('"')).replace("\\", "/"))
+
+
+TU_DIR = "title_updates"                 # 2.3: entries\title_updates\ - what pull_tus.bat / pull_all_tus.bat write
+RAW_TITLES = ("raw_art", "titles")       # 2.3: one cover per title ID as XboxUnity sent it (a cache: not pushed)
+RAW_UNITY = ("raw_art", "xboxunity")     # 2.7: XboxUnity covers by title ID that build.bat fetched (pushed with the repo)
+
+
+def tid_raw_cover(repo, tid):
+    """2.8: a title ID's XboxUnity cover already on this PC: raw_art/titles (pull_tus / pull_all_tus; not pushed), then
+    raw_art/xboxunity (build.bat 2.7 and newer; pushed, so it's there on any PC with the repo) -> path or None"""
+    for d in (os.path.join(repo, *RAW_TITLES), os.path.join(repo, *RAW_UNITY)):
+        for x in (".jpg", ".png", ".jpeg"):
+            p = os.path.join(d, tid + x)
+            if os.path.exists(p):
+                return p
+    return None
+PULL_GIVE_UP = 10                        # connection failures in a row before a full pull stops asking
+
+
+class UnityDown(Exception):
+    pass
+
+
+class Unity:
+    """Requests to XboxUnity from any number of threads: one shared pace (rate per second), retries with
+    backoff on 429 / 5xx / dropped connections (Retry-After honoured, and the pace halves each time), and
+    a stop once `give_up` connections in a row have failed. XboxUnity is a community site: be gentle."""
+
+    def __init__(self, base, rate, timeout, give_up):
+        import threading
+        self.base, self.timeout, self.give_up = base, timeout, give_up
+        local = urllib.parse.urlsplit(base).hostname in ("127.0.0.1", "localhost")    # the tests' stand-in only
+        self.gap = 1.0 / max(0.5, min(float(rate), 1000.0 if local else 10.0))
+        self.next_t = 0.0
+        self.lock = threading.Lock()
+        self.fails = 0
+        self.down = None
+        self.stop = threading.Event()
+        self.requests = self.retries = self.slowdowns = 0
+
+    def _turn(self):
+        with self.lock:
+            now = time.monotonic()
+            t = max(now, self.next_t)
+            self.next_t = t + self.gap
+        if t > now:
+            time.sleep(t - now)
+
+    def _slow(self, wait):
+        with self.lock:
+            self.gap = min(self.gap * 2, 2.0)
+            self.slowdowns += 1
+            self.next_t = max(self.next_t, time.monotonic() + min(wait, 120))
+
+    def fetch(self, url, headers=None, limit=4 << 20, sink=None, deadline=0, attempts=4):
+        """-> (status, body (at most `limit` bytes; b"" with sink), response headers, final url).
+        2.5: deadline = seconds the whole request may take (0: no limit); attempts = tries in all."""
+        h = {"User-Agent": UA, "Accept": "*/*", "Referer": "http://xboxunity.net/"}
+        h.update(headers or {})
+        last = None
+        for attempt in range(attempts):
+            if self.stop.is_set():
+                raise KeyboardInterrupt
+            if self.down:
+                raise UnityDown(self.down)
+            self._turn()
+            with self.lock:
+                self.requests += 1
+            try:
+                with UNITY_OPENER.open(urllib.request.Request(url, headers=h), timeout=self.timeout) as r:    # 2.6
+                    if sink:
+                        while True:
+                            b = r.read(1 << 20)
+                            if not b:
+                                break
+                            sink(b)
+                        body = b""
+                    else:
+                        body = read_capped(r, limit, time.monotonic() + deadline) if deadline else r.read(limit)
+                    with self.lock:
+                        self.fails = 0
+                    return r.status, body, r.headers, r.geturl()
+            except urllib.error.HTTPError as x:
+                if x.code in (429, 502, 503, 504) and attempt < attempts - 1:
+                    ra = (x.headers.get("Retry-After") or "").strip() if x.headers else ""
+                    self._slow(float(ra) if ra.isdigit() else 2 ** attempt)
+                    with self.lock:
+                        self.retries += 1
+                    last = x
+                    continue
+                raise
+            except (urllib.error.URLError, OSError) as x:
+                if not is_conn_error(x):          # 2.6: "no host given" and the like: not XboxUnity being down, no retry
+                    raise
+                last = x
+                with self.lock:
+                    self.fails += 1
+                    if self.fails >= self.give_up and not self.down:
+                        self.down = str(getattr(x, "reason", x))
+                    self.retries += 1
+                if self.down:
+                    raise UnityDown(self.down)
+                if attempt < attempts - 1:
+                    time.sleep(min(2 ** attempt, 8))
+        if isinstance(last, urllib.error.HTTPError):
+            raise last
+        raise UnityDown(str(getattr(last, "reason", last)))
+
+    def json(self, page):
+        st, body, hd, fin = self.fetch(self.base + page)
+        return json.loads(body.decode("utf-8", "replace") or "{}") or {}
+
+
+class Progress:
+    """a progress line every 5 seconds (and at the end) for long phases"""
+
+    def __init__(self, label, total, show):
+        self.label, self.total, self.done, self.show = label, total, 0, show
+        self.t0 = self.last = time.monotonic()
+
+    def step(self):
+        self.done += 1
+        now = time.monotonic()
+        if self.show and (now - self.last >= 5 or self.done == self.total):
+            self.last = now
+            el = now - self.t0
+            left = el / self.done * (self.total - self.done)
+            print("    %s: %s of %s%s" % (self.label, format(self.done, ","), format(self.total, ","),
+                                       " (about %s left)" % secs_text(left) if self.done < self.total and el > 4 else ""), flush=True)
+
+
+def secs_text(s):
+    s = int(s + 0.5)
+    return "%d s" % s if s < 90 else "%d min" % ((s + 30) // 60)
+
+
+def run_pool(items, fn, workers, un, prog, tick=None):
+    """fn(item) on up to `workers` threads -> [result or the exception it raised], in the items' order.
+    Ctrl+C stops it (the threads finish the request they're in, nothing new starts)."""
+    import concurrent.futures as cf
+    out = [None] * len(items)
+    if not items:
+        return out
+    ex = cf.ThreadPoolExecutor(max_workers=max(1, min(workers, len(items))))
+    futs = {ex.submit(fn, it): k for k, it in enumerate(items)}
+    pending = set(futs)
+    try:
+        while pending:
+            done, pending = cf.wait(pending, timeout=0.5, return_when=cf.FIRST_COMPLETED)   # short waits: Ctrl+C gets through
+            if tick:
+                tick()
+            for f in done:
+                try:
+                    out[futs[f]] = f.result()
+                except Exception as x:              # noqa: BLE001 - reported per item
+                    out[futs[f]] = x
+                prog.step()
+    except KeyboardInterrupt:
+        un.stop.set()
+        for f in pending:
+            f.cancel()
+        ex.shutdown(wait=True)
+        raise
+    ex.shutdown(wait=True)
+    return out
+
+
+def tu_probe(un, url):
+    """-> (info dict or None, why). One small Range request: the exact size, the file name the server
+    gives it, and the STFS header (title ID, disc media ID, base version, version, name)."""
+    try:
+        st, head, hd, fin = un.fetch(url, {"Range": "bytes=0-%d" % (TU_HDR - 1)}, limit=TU_HDR)
+    except urllib.error.HTTPError as x:
+        return None, "the download answered %d" % x.code
+    except UnityDown as x:
+        return None, "unreachable: %s" % x
+    cr, cl = hd.get("Content-Range") or "", hd.get("Content-Length")
+    if st == 206 and "/" in cr and cr.rsplit("/", 1)[1].strip().isdigit():
+        size = int(cr.rsplit("/", 1)[1])
+    elif st == 200 and cl and cl.isdigit():
+        size = int(cl)
+    else:
+        size = None
+    name = tu_disposition(hd.get("Content-Disposition"))
+    if not name:
+        last = os.path.basename(urllib.parse.urlsplit(fin).path)
+        if last and not last.lower().endswith((".php", ".asp", ".aspx", ".html")):
+            name = urllib.parse.unquote(last)
+    h = tu_header(head)
+    if not h:
+        return None, "the download isn't an Xbox package (no LIVE/PIRS header)"
+    if h["magic"] == "CON":
+        return None, "the download is a CON package, not an official (LIVE/PIRS) title update"
+    if h["content_type"] != 0x000B0000:
+        return None, "the download isn't a title update (content type %08X)" % h["content_type"]
+    if not size:
+        return None, "the server didn't say how big the file is"
+    h.update({"size": size, "file": name if name and FATX_NAME.match(name) and not name.endswith((" ", ".")) else None,
+              "server_name": name})
+    return h, "ok"
+
+
+def tu_hash(un, url):
+    """-> (sha1 upper, sha256 lower, size) of the whole file"""
+    h1, h2, n = hashlib.sha1(), hashlib.sha256(), [0]
+
+    def sink(b):
+        h1.update(b)
+        h2.update(b)
+        n[0] += len(b)
+    un.fetch(url, sink=sink)
+    return h1.hexdigest().upper(), h2.hexdigest(), n[0]
+
+
+def tu_title_cover(un, repo, tid, cache, refresh):
+    """one cover for a title ID into raw_art\\titles\\<TID>.jpg (the same choice as build.bat makes:
+    official first, then the best rated). -> "got" / "have" / "none" / "error: why".
+    2.5: "none" (remembered for 30 days) only when XboxUnity answered properly that it has no cover; an HTTP error,
+    a timeout or a listed cover that won't download is an "error" and is asked again next time."""
+    import io
+    dst = os.path.join(repo, *RAW_TITLES, tid + ".jpg")
+    if os.path.exists(dst):
+        return "have"
+    if none_fresh(cache.get(tid), refresh):
+        return "none"
+    try:
+        from PIL import Image
+    except ImportError:
+        return "error: Pillow isn't installed"
+    try:
+        st, body, hd, fin = un.fetch(un.base + "CoverInfo.php?titleid=" + tid, deadline=COVER_DEADLINE, attempts=2)
+        covers = (json.loads(body.decode("utf-8", "replace") or "{}") or {}).get("Covers") or []
+    except urllib.error.HTTPError as x:
+        return "error: CoverInfo.php answered %d" % x.code
+    except urllib.error.URLError as x:
+        return "error: CoverInfo.php: %s" % x.reason
+    except ValueError:
+        return "error: CoverInfo.php didn't answer with a cover list"
+    covers = sorted(covers, key=lambda c: str(c.get("UploadedDate") or ""), reverse=True)
+    covers = sorted(covers, key=lambda c: (str(c.get("Official")) != "1", -int(c.get("Rating") or 0) if str(c.get("Rating") or "0").isdigit() else 0))
+    urls = []
+    assets = getattr(un, "assets", UNITY_ASSETS)
+    for c in covers[:2]:
+        cid = str(c.get("CoverID") or "")
+        if cid.isdigit():                         # 2.6: straight from the picture server, then Cover.php (which redirects there)
+            urls += [assets + "%s/%s/Cover.jpg" % (tid.upper(), cid), un.base + "Cover.php?size=large&cid=" + cid]
+    urls += [un.base + "Cover.php?tid=%s&size=large" % tid]
+    trouble = None
+    for u in urls:
+        where = "the picture server" if u.startswith(assets) else "Cover.php"
+        try:
+            st, body, hd, fin = un.fetch(u, deadline=COVER_DEADLINE, attempts=2)
+        except urllib.error.HTTPError as x:
+            trouble = trouble or "%s answered %d" % (where, x.code)
+            continue
+        except urllib.error.URLError as x:        # 2.6: an address it can't follow - try the next way
+            trouble = trouble or "%s: %s" % (where, x.reason)
+            continue
+        except TimeoutError as x:
+            trouble = trouble or "%s: %s" % (where, x)
+            break
+        try:
+            with Image.open(io.BytesIO(body)) as im:
+                im.load()
+                if im.size[0] < 64 or im.size[1] < 64:
+                    continue
+                os.makedirs(os.path.dirname(dst), exist_ok=True)
+                if body[:3] == b"\xff\xd8\xff":
+                    with open(dst + ".part", "wb") as f:
+                        f.write(body)
+                else:
+                    im.convert("RGB").save(dst + ".part", "JPEG", quality=95, progressive=False)
+                os.replace(dst + ".part", dst)
+                cache.pop(tid, None)
+                return "got"
+        except Exception:                           # noqa: BLE001 - not a picture Pillow reads
+            continue
+    if covers:
+        return "error: the cover%s CoverInfo.php lists didn't download (%s)" % ("" if len(covers) == 1 else "s", trouble or "not a picture")
+    if trouble:
+        return "error: " + trouble
+    cache[tid] = none_record()
+    return "none"
+
+
+def tu_game_titles(ed):
+    """title ID -> the title of your own game entry for it (nicer than XboxUnity's short names)"""
+    t = {}
+    for n in sorted(os.listdir(ed)):
+        if not n.lower().endswith(".json"):
+            continue
+        try:
+            with open(os.path.join(ed, n), encoding="utf-8-sig") as f:
+                e = json.load(f)
+        except (OSError, ValueError):
+            continue
+        if isinstance(e, dict) and e.get("kind", "game") == "game" and isinstance(e.get("title_id"), str) and \
+                isinstance(e.get("title"), str) and "_unity" not in e:
+            t.setdefault(e["title_id"].upper(), e["title"])
+    return t
+
+
+def tu_write(path, e):
+    with open(path + ".part", "w", encoding="utf-8", newline="\n") as f:
+        json.dump(e, f, indent=2, ensure_ascii=False)
+        f.write("\n")
+    os.replace(path + ".part", path)
+
+
+def tu_entry_files(ed):
+    """-> {id: (path, entry)} of every pulled entry (with "_unity"), wherever it is, and the set of ids of
+    your own entries (which a pull never overwrites or duplicates)"""
+    pulled, own = {}, set()
+    for d in (ed, os.path.join(ed, TU_DIR)):
+        if not os.path.isdir(d):
+            continue
+        for n in sorted(os.listdir(d)):
+            if not n.lower().endswith(".json"):
+                continue
+            p = os.path.join(d, n)
+            try:
+                with open(p, encoding="utf-8-sig") as f:
+                    e = json.load(f)
+            except (OSError, ValueError):
+                continue
+            if not isinstance(e, dict):
+                continue
+            iid = str(e.get("id") or n[:-5]).lower()
+            if "_unity" in e:
+                pulled[iid] = (p, e)
+            else:
+                own.add(iid)
+    return pulled, own
+
+
+def save_cache(path, cache):
+    """2.5: safe while worker threads add to it - a snapshot first (list() / dict() copies are atomic in CPython;
+    the values inside are replaced, never changed in place)"""
+    for _ in range(5):
+        try:
+            snap = {k: (dict(v) if isinstance(v, dict) else v) for k, v in list(cache.items())}
+            break
+        except RuntimeError:
+            continue
+    else:
+        return
+    try:
+        with open(path + ".part", "w", encoding="utf-8") as f:
+            json.dump(snap, f, separators=(",", ":"), sort_keys=True)
+        os.replace(path + ".part", path)
+    except OSError:
+        pass
+
+
+def main_pull_tus(argv):
+    ap = argparse.ArgumentParser(prog="build_catalog.py pull-tus",
+                                 description="Make entries\\title_updates\\tu_*.json for the official title updates of the games in "
+                                             "tu_titles.txt (or of every Xbox 360 game on XboxUnity with --all), with their covers.")
+    ap.add_argument("repo", nargs="?", default=".", help="the catalog repo folder (default: here)")
+    ap.add_argument("--titles", help="the list of title IDs (default: <repo>\\tu_titles.txt)")
+    ap.add_argument("--all", "--all-unity-tus", dest="all", action="store_true",
+                    help="every Xbox 360 game on XboxUnity that has title updates (pull_all_tus.bat)")
+    ap.add_argument("--include-xbla", action="store_true", help="with --all: Xbox Live Arcade games too")
+    ap.add_argument("--all-versions", action="store_true", help="every title update, not only the newest for each disc version")
+    ap.add_argument("--verify-tus", choices=("first", "all", "off"), default="first",
+                    help="first (default): download one title update once to check that XboxUnity's hash is the file's SHA-1; "
+                         "all: download every one and record its SHA-1 and SHA-256; off: take XboxUnity's hash as it is")
+    ap.add_argument("--no-covers", action="store_true", help="don't fetch the games' covers")
+    ap.add_argument("--refresh-unity", action="store_true", help="ask again about games that had no cover, and every game's update list")
+    ap.add_argument("--workers", type=int, default=6, help="requests in flight at once, 1-8 (default 6)")
+    ap.add_argument("--rate", type=float, default=6, help="requests per second at most, 0.5-10 (default 6)")
+    ap.add_argument("--timeout", type=float, default=20)
+    ap.add_argument("--unity-base", default=UNITY, help=argparse.SUPPRESS)
+    ap.add_argument("--unity-assets", default=None, help=argparse.SUPPRESS)
+    a = ap.parse_args(argv)
+    try:
+        sys.stdout.reconfigure(errors="replace")
+    except Exception:
+        pass
+    print("build_catalog %s (title updates from XboxUnity) - created by V\u00a3XN\u00d8IR" % VERSION, flush=True)
+    repo = a.repo
+    ed = os.path.join(repo, "entries")
+    if not os.path.isdir(ed):
+        print("No entries folder in %s." % repo)
+        return 1
+    workers = max(1, min(a.workers, 8))
+    un = Unity(a.unity_base, a.rate, a.timeout, PULL_GIVE_UP if a.all else 2)
+    un.assets = unity_assets_for(a)
+    ucache_path = os.path.join(repo, ".unity_cache.json")
+    try:
+        with open(ucache_path, encoding="utf-8") as f:
+            ucache = json.load(f)
+    except (OSError, ValueError):
+        ucache = {}
+    try:
+        return pull_tus_run(a, repo, ed, un, workers, ucache)
+    except KeyboardInterrupt:
+        print("\nStopped. Everything checked so far is kept: run it again to carry on from here.", flush=True)
+        return 130
+    finally:
+        save_cache(ucache_path, ucache)
+
+
+def pull_tus_run(a, repo, ed, un, workers, ucache):
+    import datetime, shutil
+    today = datetime.date.today().isoformat()
+    every = float(os.environ.get("ARTEMIS_CACHE_SAVE_SECS", "60"))
+    saved = [time.monotonic()]
+
+    def tick():                                  # 2.5: from the main thread, between results
+        if time.monotonic() - saved[0] >= every:
+            save_cache(os.path.join(repo, ".unity_cache.json"), ucache)
+            saved[0] = time.monotonic()
+    tcache = ucache.setdefault("title_updates", {})       # TitleUpdateID -> the file's size, name and header
+    lcache = ucache.setdefault("titles", {})              # title ID -> XboxUnity's update list, and its Updates / NewestContent
+    t0 = time.monotonic()
+
+    # 1. the games: tu_titles.txt, or XboxUnity's whole list
+    names, unity_meta = {}, {}
+    if a.all:
+        print("  asking XboxUnity for its list of games...", flush=True)
+        try:
+            first = un.json("TitleList.php?page=0&count=100&search=&sort=3&direction=1&category=0&filter=0")
+        except (UnityDown, urllib.error.HTTPError, ValueError) as x:
+            print("  XboxUnity not reachable (%s) - nothing changed." % x)
+            return 1
+        pages = int(first.get("Pages") or 1)
+        lists = [first] + run_pool(list(range(1, pages)), lambda n: un.json(
+            "TitleList.php?page=%d&count=100&search=&sort=3&direction=1&category=0&filter=0" % n), workers, un,
+            Progress("game list pages", max(pages - 1, 0), pages > 10))
+        types = ("360", "XBLA") if a.include_xbla else ("360",)
+        missing_pages = sum(1 for x in lists if not isinstance(x, dict))
+        for lst in lists:
+            if not isinstance(lst, dict):
+                continue
+            for it in lst.get("Items") or []:
+                tid = str(it.get("TitleID") or "").upper()
+                if not TID.match(tid) or str(it.get("TitleType")) not in types or not str(it.get("Updates") or "0").isdigit() or int(it.get("Updates")) < 1:
+                    continue
+                names[tid] = str(it.get("Name") or "").strip()
+                unity_meta[tid] = {"updates": int(it["Updates"]), "newest": str(it.get("NewestContent") or ""),
+                                   "covers": int(it.get("Covers") or 0) if str(it.get("Covers") or "0").isdigit() else 0}
+        titles = [(t, None, 0) for t in sorted(names)]
+        print("  XboxUnity: %s games with title updates (%s)%s" % (format(len(titles), ","), " + ".join(types),
+              " - %d page%s of the list didn't come, those games are left as they were" % (missing_pages, "" if missing_pages == 1 else "s") if missing_pages else ""), flush=True)
+    else:
+        lst = a.titles or os.path.join(repo, TU_LIST)
+        if not os.path.exists(lst):
+            with open(lst, "w", encoding="utf-8", newline="\r\n") as f:
+                f.write(TU_TEMPLATE)
+            print("Made %s - add your games' title IDs to it (one per line), then run this again." % lst)
+            return 1
+        titles, other = tu_titles(lst)
+        for no, text in other:
+            hint = ""
+            try:
+                found = un.json("TitleList.php?page=0&count=5&search=%s&sort=3&direction=1&category=0&filter=0" % urllib.parse.quote(text)).get("Items") or []
+                hint = "; ".join("%s %s" % (x.get("TitleID"), x.get("Name")) for x in found[:5] if x.get("TitleID"))
+            except (UnityDown, urllib.error.HTTPError, ValueError):
+                pass
+            print("  line %d: \"%s\" isn't a title ID%s" % (no, text, " - XboxUnity has: " + hint if hint else ""))
+        if not titles:
+            print("No title IDs in %s yet." % lst)
+            return 1
+    few = len(titles) <= 20
+
+    # 2. each game's update list (a full pull asks again only for games whose Updates / NewestContent changed)
+    def ask(t):
+        tid = t[0]
+        m = unity_meta.get(tid)
+        c = lcache.get(tid)
+        if m and c and not a.refresh_unity and c.get("updates") == m["updates"] and c.get("newest") == m["newest"] and "medias" in c:
+            return c["medias"], True
+        info = un.json("TitleUpdateInfo.php?titleid=" + tid)
+        medias = []
+        for md in info.get("MediaIDS") or []:
+            mid = str(md.get("MediaID") or "").upper()
+            if not TID.match(mid):
+                continue
+            ups = [[str(u.get("TitleUpdateID")), int(u.get("Version")), str(u.get("BaseVersion") or ""), str(u.get("hash") or "").upper(),
+                    str(u.get("UploadDate") or "")[:10], str(u.get("Name") or "").strip()]
+                   for u in md.get("Updates") or [] if str(u.get("TitleUpdateID") or "").isdigit() and str(u.get("Version") or "").isdigit()]
+            medias.append([mid, ups])
+        entry = {"medias": medias, "when": today}
+        if m:
+            entry.update(updates=m["updates"], newest=m["newest"])
+        lcache[tid] = entry
+        return medias, False
+    todo = [t for t in titles]
+    asked = sum(1 for t in todo if not (unity_meta.get(t[0]) and lcache.get(t[0]) and not a.refresh_unity and
+                                        lcache[t[0]].get("updates") == unity_meta[t[0]]["updates"] and
+                                        lcache[t[0]].get("newest") == unity_meta[t[0]]["newest"] and "medias" in lcache[t[0]]))
+    if a.all:
+        print("  %s game%s to ask about (the other %s haven't changed since the last pull)" % (
+            format(asked, ","), "" if asked == 1 else "s", format(len(todo) - asked, ",")), flush=True)
+    res = run_pool(todo, ask, workers, un, Progress("update lists", len(todo), asked > 20), tick)
+    plan, failed_tids, down_said = [], set(), False
+    for (tid, media_want, no), r in zip(todo, res):
+        if isinstance(r, KeyboardInterrupt):
+            raise r
+        if isinstance(r, Exception):
+            failed_tids.add(tid)
+            if isinstance(r, UnityDown):
+                if not down_said:
+                    print("  XboxUnity not reachable (%s) - stopped asking" % r)
+                    down_said = True
+            elif isinstance(r, urllib.error.HTTPError):
+                print("  %s: XboxUnity answered %d" % (tid, r.code))
+            else:
+                print("  %s: XboxUnity's answer wasn't readable" % tid)
+            continue
+        medias, cached = r
+        picked, seen = [], set()
+        for mid, ups in medias:
+            seen.add(mid)
+            if media_want and mid not in media_want:
+                continue
+            groups = {}
+            for u in ups:
+                groups.setdefault(u[2], []).append(u)
+            for bv, us in sorted(groups.items()):
+                us.sort(key=lambda u: (u[1], u[4]), reverse=True)
+                for u in (us if a.all_versions else us[:1]):
+                    picked.append((mid, u))
+        if media_want:
+            for mid in sorted(media_want - seen):
+                print("  %s: XboxUnity has no updates for disc %s (it lists %s)" % (tid, mid, ", ".join(sorted(seen)) or "none"))
+        if few:
+            if not picked:
+                print("  %s: no title updates on XboxUnity%s" % (tid, " for those discs" if media_want else ""))
+            else:
+                print("  %s: %d disc version%s on XboxUnity - %d update%s" % (
+                    tid, len(seen), "" if len(seen) == 1 else "s", len(picked), "" if len(picked) == 1 else "s"), flush=True)
+        for mid, u in picked:
+            plan.append({"tid": tid, "media": mid, "u": u, "url": un.base + "TitleUpdate.php?tuid=" + u[0]})
+
+    # 3. each update's real file: size, name, header - once per TitleUpdateID (kept in the cache, and in the entries)
+    pulled, own = tu_entry_files(ed)
+    for iid, (p, e) in pulled.items():                   # a fresh copy of the repo: what the entries say counts as checked
+        tuid = str((e.get("_unity") or {}).get("tuid") or "")
+        if tuid and tuid not in tcache and e.get("size_bytes") and e.get("tu_file") and e.get("media_id") and e.get("base_version"):
+            tcache[tuid] = {"size": e["size_bytes"], "file": e["tu_file"], "media_id": e["media_id"], "base_version": e["base_version"],
+                            "title_id": str(e.get("title_id") or "").upper(), "magic": "LIVE", "content_type": 0x000B0000, "name": "",
+                            "server_name": e["tu_file"], "when": today}
+            if e.get("sha256") and e.get("sha1"):
+                tcache[tuid].update(sha1=e["sha1"], sha256=e["sha256"])
+    probe = [p for p in plan if not (tcache.get(p["u"][0]) or {}).get("size")]
+    if a.all or len(probe) > 20:
+        print("  %s update%s to check (one small request each), %s already checked" % (
+            format(len(probe), ","), "" if len(probe) == 1 else "s", format(len(plan) - len(probe), ",")), flush=True)
+    seq = {id(p): k for k, p in enumerate(probe, 1)}
+
+    def check(p):
+        h, why = tu_probe(un, p["url"])
+        if few and len(probe) <= 20:
+            print("    checked %d of %d: %s TU%s, disc %s - %s" % (seq[id(p)], len(probe), p["tid"], p["u"][1], p["media"],
+                  "ok, %s bytes" % format(h["size"], ",") if h else why), flush=True)
+        return h, why
+    res = run_pool(probe, check, workers, un, Progress("updates checked", len(probe), len(probe) > 20), tick)
+    for p, r in zip(probe, res):
+        if isinstance(r, KeyboardInterrupt):
+            raise r
+        h, why = (None, str(r)) if isinstance(r, Exception) else r
+        p["hdr"], p["why"] = h, why
+        if h:
+            h["when"] = today
+            tcache[p["u"][0]] = h
+    for p in plan:
+        if "hdr" not in p:
+            p["hdr"], p["why"] = tcache[p["u"][0]], "ok"
+
+    # 4. is XboxUnity's hash the whole file's SHA-1? (checked once, on the smallest one)
+    check_r = ucache.get("tu_hash_check") or {}
+    usable = [p for p in plan if p["hdr"]]
+    if a.verify_tus == "first" and usable and check_r.get("result") not in ("file_sha1", "not_file_sha1"):
+        p = min(usable, key=lambda q: q["hdr"]["size"])
+        print("  checking XboxUnity's hashes once: downloading %s TU%s (%s bytes)..." % (p["tid"], p["u"][1], format(p["hdr"]["size"], ",")), flush=True)
+        try:
+            s1, s2, n = tu_hash(un, p["url"])
+            if n != p["hdr"]["size"]:
+                print("    the download was %s bytes, not %s - not decided, tried again next time" % (format(n, ","), format(p["hdr"]["size"], ",")))
+            else:
+                ok = s1 == p["u"][3]
+                check_r = {"result": "file_sha1" if ok else "not_file_sha1", "tuid": p["u"][0], "when": today}
+                ucache["tu_hash_check"] = check_r
+                p["hdr"].update({"sha1": s1, "sha256": s2})
+                print("    %s" % ("it is: XboxUnity's hashes are used as the files' SHA-1" if ok else
+                                   "it isn't: entries get a SHA-1 only when the file was downloaded here (--verify-tus all)"))
+        except (UnityDown, urllib.error.HTTPError, OSError) as x:
+            print("    couldn't download it (%s) - tried again next time" % x)
+    trust = a.verify_tus == "off" or check_r.get("result") == "file_sha1"
+    if a.verify_tus == "all":
+        need = [p for p in usable if not (p["hdr"].get("sha1") and p["hdr"].get("sha256"))]
+        if need:
+            print("  downloading %d update%s for their hashes (%s bytes in all)..." % (
+                len(need), "" if len(need) == 1 else "s", format(sum(p["hdr"]["size"] for p in need), ",")), flush=True)
+
+        def full(p):
+            return tu_hash(un, p["url"])
+        res = run_pool(need, full, min(workers, 3), un, Progress("downloaded", len(need), len(need) > 3))
+        for p, r in zip(need, res):
+            if isinstance(r, KeyboardInterrupt):
+                raise r
+            if isinstance(r, Exception):
+                print("    %s TU%s: couldn't download it (%s)" % (p["tid"], p["u"][1], r))
+            elif r[2] == p["hdr"]["size"]:
+                p["hdr"].update({"sha1": r[0], "sha256": r[1]})
+            else:
+                print("    %s TU%s: the download was %s bytes, not %s - left without hashes" % (p["tid"], p["u"][1], format(r[2], ","), format(p["hdr"]["size"], ",")))
+
+    # 5. covers: one per game, into raw_art\titles (build.bat turns them into the store's 240x340 covers)
+    cover_stats = {}
+    if not a.no_covers:
+        try:
+            import PIL  # noqa: F401
+            have_pil = True
+        except ImportError:
+            have_pil = False
+            print("  covers skipped: Pillow isn't installed (py -m pip install pillow)")
+        want = sorted({p["tid"] for p in usable})
+        want = [t for t in want if not os.path.exists(os.path.join(repo, *RAW_TITLES, t + ".jpg")) and
+                not (unity_meta.get(t, {}).get("covers", 1) == 0)]
+        if have_pil and want and not un.down:
+            print("  %s cover%s to fetch" % (format(len(want), ","), "" if len(want) == 1 else "s"), flush=True)
+            import threading
+            row = {"n": 0, "stopped": None, "why": None}
+            rlock = threading.Lock()
+
+            def one_cover(t):
+                with rlock:
+                    if row["stopped"]:
+                        return "skipped"
+                try:
+                    r = tu_title_cover(un, repo, t, ucache, a.refresh_unity)
+                except (UnityDown, TimeoutError, OSError) as x:
+                    r = "error: %s" % x
+                with rlock:
+                    if r.startswith("error"):
+                        row["n"] += 1
+                        row["why"] = r[7:]
+                        if row["n"] >= COVER_STOP_PULL and not row["stopped"]:
+                            row["stopped"] = row["why"]
+                    else:
+                        row["n"] = 0
+                return r
+            res = run_pool(want, one_cover, workers, un, Progress("covers", len(want), len(want) > 20), tick)
+            for t, r in zip(want, res):
+                if isinstance(r, KeyboardInterrupt):
+                    raise r
+                k = r if isinstance(r, str) and r in ("got", "have", "none", "skipped") else "failed"
+                cover_stats[k] = cover_stats.get(k, 0) + 1
+            if row["stopped"]:
+                print("  covers: stopped after %d failed in a row - XboxUnity isn't serving covers right now (%s). Nothing was "
+                      "marked as missing: run it again later (pull_all_tus.bat) and it fetches just the covers." % (COVER_STOP_PULL, row["stopped"]),
+                      flush=True)
+
+    # 6. the entries, in entries\title_updates\
+    td = os.path.join(ed, TU_DIR)
+    os.makedirs(td, exist_ok=True)
+    moved = 0
+    for iid, (p, e) in list(pulled.items()):             # 2.2's pulls sat in entries\: move them in with the rest
+        if os.path.dirname(os.path.abspath(p)) != os.path.abspath(td):
+            dst = os.path.join(td, os.path.basename(p))
+            if not os.path.exists(dst):
+                shutil.move(p, dst)
+                pulled[iid] = (dst, e)
+                moved += 1
+    if moved:
+        print("  moved %d earlier pulled entr%s into entries\\%s\\" % (moved, "y" if moved == 1 else "ies", TU_DIR))
+    game_title = tu_game_titles(ed)
+    loud = len(plan) <= 50
+    written, updated, same, kept_own, skipped, produced, skipped_tids, own_wins = 0, 0, 0, 0, 0, set(), set(), []
+    for p in plan:
+        h, u = p["hdr"], p["u"]
+        why = None
+        if not h:
+            why = "left out - %s" % p["why"]
+        elif h["title_id"] != p["tid"]:
+            why = "left out - the file is for title ID %s" % h["title_id"]
+        elif not h.get("file"):
+            why = "left out - the server gave no usable file name (%s)" % (h.get("server_name") or "none")
+        if why:
+            if loud or skipped < 20:
+                print("  %s TU%s (disc %s): %s" % (p["tid"], u[1], p["media"], why))
+            skipped += 1
+            skipped_tids.add(p["tid"])
+            continue
+        if h["media_id"] != p["media"] and loud:
+            print("  note: %s TU%s is listed under disc %s, but the file says %s - using the file's" % (p["tid"], u[1], p["media"], h["media_id"]))
+        num = u[1]
+        # the id names the game, the disc, the base version and the update, so it stays the same pull after pull
+        iid = "tu_%s_%s_%s_%d" % (p["tid"].lower(), h["media_id"].lower(), h["base_version"].lower(), num)
+        if iid in produced:
+            continue
+        produced.add(iid)
+        if iid in own:
+            if loud or kept_own < 20:
+                print("  %s: your own entry has this id - kept as it is" % iid)
+            kept_own += 1
+            if iid in pulled:                           # an earlier pull of it: yours replaces it
+                own_wins.append(pulled[iid][0])
+            continue
+        game = game_title.get(p["tid"]) or names.get(p["tid"]) or u[5] or h.get("name") or p["tid"]
+        sha1 = h.get("sha1") or (u[3] if trust and re.match(r"^[0-9A-F]{40}$", u[3]) else None)
+        gen = {
+            "title": "%s \u00b7 Title Update %d" % (game[:100], num),
+            "section": "xbox360", "kind": "title_update", "category": "Title Update", "version": "TU%d" % num,
+            "title_id": p["tid"], "media_id": h["media_id"], "base_version": h["base_version"],
+            "package_type": "raw_tu", "tu_file": h["file"], "archive_url": p["url"], "size_bytes": h["size"],
+        }
+        if sha1:
+            gen["sha1"] = sha1
+        if h.get("sha256"):
+            gen["sha256"] = h["sha256"]
+        meta = {"tuid": u[0], "xboxunity_media": p["media"], "xboxunity_base": u[2], "xboxunity_hash": u[3], "pulled": today,
+                "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"}
+        path = os.path.join(td, iid + ".json")
+        old = pulled.get(iid, (None, None))[1]
+        if old is not None:
+            path = pulled[iid][0]
+        if old is None:
+            e = {"id": iid}
+            e.update(gen)
+            if DATE_RE.match(u[4]):
+                e["added_date"] = u[4]
+            e["description"] = "Official title update %d for the disc with media ID %s (base version %s), from XboxUnity." % (num, h["media_id"], h["base_version"])
+            e["_unity"] = meta
+            tu_write(path, e)
+            written += 1
+            if loud:
+                print("  + %-34s %s, %s bytes%s" % (iid, h["file"], format(h["size"], ","), "" if sha1 else " (no hash)"))
+        else:
+            e = dict(old)                              # title, category, description, dates: yours to edit
+            for k, v in gen.items():
+                if k in ("title", "category"):
+                    e.setdefault(k, v)
+                else:
+                    e[k] = v
+            if not sha1:
+                e.pop("sha1", None)
+            if not h.get("sha256"):
+                e.pop("sha256", None)
+            m2 = dict(old.get("_unity") or {})
+            pulled_before = m2.get("pulled")
+            m2.update(meta)
+            e["_unity"] = m2
+            if {k: v for k, v in e.items() if k != "_unity"} == {k: v for k, v in old.items() if k != "_unity"}:
+                m2["pulled"] = pulled_before or today
+                same += 1
+                continue
+            tu_write(path, e)
+            updated += 1
+            if loud:
+                print("  ~ %-34s updated (%s)" % (iid, ", ".join(k for k in gen if old.get(k) != e.get(k)) or "details"))
+    if skipped > 20 and not loud:
+        print("  ... %d left out in all" % skipped)
+
+    # 7. older pulls of these games that this pull didn't make again (a newer update replaced them): backed up,
+    #    then removed - not for a game where something went wrong this time (XboxUnity may just have had a bad moment)
+    done_tids = {t for t, _, _ in titles} - failed_tids - skipped_tids
+    listed = {t for t, _, _ in titles}
+    stale, gone_list = [], 0
+    for iid, (p, e) in sorted(tu_entry_files(ed)[0].items()):
+        if iid in produced:
+            continue
+        tid = str(e.get("title_id") or "").upper()
+        if tid in done_tids:
+            stale.append(p)
+        elif tid not in listed:
+            gone_list += 1
+    if stale or own_wins:
+        bk = os.path.join(repo, ".sync_backup", datetime.datetime.now().strftime("%Y%m%d-%H%M%S") + "-pull_tus")
+        os.makedirs(bk, exist_ok=True)
+        for p in own_wins:
+            shutil.move(p, os.path.join(bk, os.path.basename(p)))
+        for p in stale:
+            shutil.move(p, os.path.join(bk, os.path.basename(p)))
+            if loud or len(stale) <= 20:
+                print("  - %-34s replaced by a newer update (backed up in .sync_backup)" % os.path.basename(p)[:-5])
+    el = time.monotonic() - t0
+    print("Title updates: %d new, %d updated, %d unchanged%s%s%s%s." % (
+        written, updated, same, ", %d removed (replaced)" % len(stale) if stale else "",
+        ", %d left out" % skipped if skipped else "", ", %d of your own entries kept" % kept_own if kept_own else "",
+        "; %d game%s couldn't be asked" % (len(failed_tids), "" if len(failed_tids) == 1 else "s") if failed_tids else ""))
+    if cover_stats:
+        print("Covers: %s." % ", ".join("%d %s" % (v, {"got": "fetched", "have": "already here", "none": "with no cover on XboxUnity",
+                                                       "failed": "not fetched (tried again next time)",
+                                                       "skipped": "not asked (XboxUnity stopped answering; asked next time)"}[k])
+                                       for k, v in sorted(cover_stats.items())))
+    if a.all or el > 30:
+        print("  (%s, %s requests to XboxUnity%s)" % (secs_text(el), format(un.requests, ","),
+              ", it asked us to slow down %d time%s" % (un.slowdowns, "" if un.slowdowns == 1 else "s") if un.slowdowns else ""))
+    if gone_list and not a.all:
+        print("  (%d title update entr%s for games no longer in %s are still in entries\\%s - delete them if you don't want them)"
+              % (gone_list, "y" if gone_list == 1 else "ies", TU_LIST, TU_DIR))
+    if usable and not trust and a.verify_tus != "all":
+        print("  note: XboxUnity's hashes aren't checked yet, so these entries have no SHA-1 - Artemis still checks each file's header.")
+    if failed_tids and not (written or updated or same):
+        return 1
+    return 0
+
+
+# ---------------------------------------------------------------------------- 2.4: title-id
+def game_id(path):
+    """the title ID of a game file or folder, read the way the store reads it (core art_gameid):
+    default.xex (XEX2 execution info), default.xbe (Original Xbox certificate), or a GOD / STFS header
+    (00007000 Xbox 360, 00005000 Original Xbox, 000B0000 title update) -> dict or None"""
+    if os.path.isdir(path):
+        for n in ("default.xex", "default.xbe"):
+            hit = next((os.path.join(path, f) for f in os.listdir(path) if f.lower() == n), None)
+            if hit:
+                r = game_id(hit)
+                if r:
+                    return r
+        subs = [x for x in ("00007000", "00005000", "000B0000") if os.path.isdir(os.path.join(path, x))]
+        subs += sorted(x for x in os.listdir(path) if re.fullmatch(r"[0-9A-Fa-f]{8}", x) and x.upper() not in subs and
+                       os.path.isdir(os.path.join(path, x)))           # 2.10: one-file packages in any content folder
+        for sub in subs:                                          # a Content title folder (Content\0000000000000000\<TID>)
+            d = os.path.join(path, sub)
+            if os.path.isdir(d):
+                for f in sorted(os.listdir(d)):
+                    if os.path.isfile(os.path.join(d, f)):
+                        r = game_id(os.path.join(d, f))
+                        if r:
+                            return r
+        return None
+    try:
+        with open(path, "rb") as f:
+            b = f.read(0x200)
+            if b[:4] == b"XEX2" and len(b) >= 0x18:
+                b += f.read(max(0, min(int.from_bytes(b[8:12], "big"), 256 * 1024) - len(b)))
+            elif b[:4] == b"XBEH" and len(b) >= 0x10C:
+                b += f.read(max(0, min(int.from_bytes(b[0x108:0x10C], "little"), 64 * 1024) - len(b)))
+            elif b[:4] in (b"LIVE", b"PIRS", b"CON "):
+                b += f.read(TU_HDR - len(b))
+    except OSError:
+        return None
+    be = lambda o: int.from_bytes(b[o:o + 4], "big")
+    le = lambda o: int.from_bytes(b[o:o + 4], "little")
+    if b[:4] == b"XEX2":
+        for i in range(min(be(0x14), 0x400)):
+            o = 0x18 + i * 8
+            if o + 8 > len(b):
+                break
+            if be(o) == 0x00040006:
+                x = be(o + 4)
+                if x + 16 <= len(b) and be(x + 12) not in (0, 0xFFFFFFFF):
+                    return {"file": path, "kind": "Xbox 360 (default.xex)", "title_id": "%08X" % be(x + 12),
+                            "media_id": "%08X" % be(x), "base_version": "%08X" % be(x + 8), "name": ""}
+        return None
+    if b[:4] == b"XBEH":
+        base, cert = le(0x104), le(0x118)
+        c = cert - base
+        if cert < base or c + 12 > len(b) or le(c + 8) in (0, 0xFFFFFFFF):
+            return None
+        name = b[c + 0x0C:c + 0x0C + 80].decode("utf-16-le", "replace").split("\x00", 1)[0].strip() if c + 0x5C <= len(b) else ""
+        return {"file": path, "kind": "Original Xbox (default.xbe)", "title_id": "%08X" % le(c + 8), "name": name}
+    h = tu_header(b)
+    if h and h["title_id"] not in ("00000000", "FFFFFFFF"):
+        kinds = {0x00007000: "Xbox 360 GOD (00007000)", 0x00005000: "Original Xbox GOD (00005000)", 0x000B0000: "title update (000B0000)",
+                 0x000D0000: "Xbox Live Arcade (000D0000)", 0x00080000: "game demo (00080000)", 0x00000002: "add-on (00000002)",
+                 0x00004000: "installed game (00004000)", 0x000E0000: "XNA game (000E0000)", 0x02000000: "community game (02000000)"}
+        return {"file": path, "kind": kinds.get(h["content_type"], "package %08X" % h["content_type"]), "title_id": h["title_id"],
+                "media_id": h["media_id"], "base_version": h["base_version"], "name": h["name"]}
+    return None
+
+
+def main_title_id(argv):
+    """py build_catalog.py title-id <game folder or file> ... - the 8-hex title_id for an entry (and its XboxUnity cover)"""
+    if not argv:
+        print("Drag a game folder (with default.xex or default.xbe), a GOD package or a title update onto title_id.bat,")
+        print("or: py build_catalog.py title-id <folder or file> ...")
+        return 2
+    bad = 0
+    for p in argv:
+        r = game_id(p.strip('"'))
+        if not r:
+            print("%s: no default.xex, default.xbe or package header with a title ID found" % p)
+            bad += 1
+            continue
+        extra = ""
+        if r.get("media_id") and r["media_id"] != "00000000":
+            extra = ", media ID %s, base version %s" % (r["media_id"], r["base_version"])
+        print("%s" % r["file"])
+        print("    %s: title_id %s%s%s" % (r["kind"], r["title_id"], extra, (' - "%s"' % r["name"]) if r.get("name") else ""))
+        print('    in an entry:  "title_id": "%s",  "needs_title_id": "%s"' % (r["title_id"], r["title_id"]))
+    return 1 if bad else 0
+
+
+# ------------------------------------------------------------------ pull-titles: the XboxUnity game directory (games_index.json)
+# Metadata only: title ID, name, section and a cover picture per game - no download links, ever. The store shows these
+# games (covers, title updates, Download artwork) even before you link a source for them; build_local.bat binds your
+# own links (user_sources.json) to them, on your PC only.
+INDEX_FILE = "games_index.json"
+INDEX_SCHEMA = "artemis.index/1"
+INDEX_TYPES = {"360": "xbox360", "XBLA": "xbox360"}
+INDEX_KEYS = ("title_id", "title", "section", "arcade", "cover_url", "updates")
+INDEX_MAX = 12000                                 # the console's limit (art_index)
+
+
+def index_load(repo):
+    """-> (doc, [titles]) or (None, []) when there's no games_index.json; links of any kind are refused"""
+    path = os.path.join(repo, INDEX_FILE)
+    try:
+        with open(path, encoding="utf-8-sig") as f:
+            doc = json.load(f)
+    except OSError:
+        return None, []
+    if not isinstance(doc, dict) or not isinstance(doc.get("titles"), list):
+        raise ValueError("%s has no \"titles\" list" % INDEX_FILE)
+    out = []
+    for t in doc["titles"]:
+        if not isinstance(t, dict) or not TID.match(str(t.get("title_id", ""))) or not isinstance(t.get("title"), str):
+            continue
+        bad = [k for k in t if k not in INDEX_KEYS]
+        if any(k.endswith("_url") and k != "cover_url" or k in ("archive_url", "archive_parts", "mirrors", "size_bytes") for k in bad):
+            raise ValueError("%s: %s has %s - the game directory never holds download links" % (INDEX_FILE, t.get("title_id"), ", ".join(bad)))
+        out.append({k: t[k] for k in INDEX_KEYS if k in t})
+    return doc, out
+
+
+def index_write(repo, titles, source_note):
+    """games_index.json: one game per line, A-Z, compact; -> (sha256, count)"""
+    titles = sorted(titles, key=lambda t: (t["title"].casefold(), t["title_id"]))[:INDEX_MAX]
+    for t in titles:
+        if any(k not in INDEX_KEYS for k in t):
+            raise ValueError("index entry %s has a field the directory doesn't allow" % t.get("title_id"))
+        cu = t.get("cover_url")
+        if cu and (urllib.parse.urlsplit(cu).scheme or ".." in cu):
+            raise ValueError("index entry %s: cover_url must be a relative path in this repo" % t["title_id"])
+    head = json.dumps({"schema": INDEX_SCHEMA, "source": source_note, "count": len(titles)}, ensure_ascii=False, separators=(",", ":"))
+    body = head[:-1] + ',"titles":[\n' + ",\n".join(json.dumps({k: t[k] for k in INDEX_KEYS if k in t}, ensure_ascii=False,
+                                                                 separators=(",", ":")) for t in titles) + "\n]}\n"
+    path = os.path.join(repo, INDEX_FILE)
+    with open(path + ".part", "w", encoding="utf-8", newline="\n") as f:
+        f.write(body)
+    os.replace(path + ".part", path)
+    return hashlib.sha256(body.encode("utf-8")).hexdigest(), len(titles)
+
+
+def main_pull_titles(argv):
+    ap = argparse.ArgumentParser(prog="build_catalog.py pull-titles",
+                                 description="XboxUnity's list of Xbox 360 / XBLA games -> games_index.json (metadata only: no download links) "
+                                             "and their covers in raw_art\\titles. Then run build.bat.")
+    ap.add_argument("repo", help="the Artemis360-Catalog folder")
+    ap.add_argument("--no-xbla", action="store_true", help="Xbox 360 games only, no Xbox Live Arcade")
+    ap.add_argument("--covers", choices=("missing", "off"), default="missing",
+                    help="missing (default): fetch the covers raw_art\\titles doesn't have yet (kept, so a rerun is quick); off: none")
+    ap.add_argument("--refresh-unity", action="store_true", help="ask again about games that had no cover")
+    ap.add_argument("--workers", type=int, default=6, help="requests in flight at once, 1-8 (default 6)")
+    ap.add_argument("--rate", type=float, default=6, help="requests per second at most, 0.5-10 (default 6)")
+    ap.add_argument("--timeout", type=float, default=20)
+    ap.add_argument("--unity-base", default=UNITY, help=argparse.SUPPRESS)
+    ap.add_argument("--unity-assets", default=None, help=argparse.SUPPRESS)
+    a = ap.parse_args(argv)
+    try:
+        sys.stdout.reconfigure(errors="replace")
+    except Exception:
+        pass
+    print("build_catalog %s (the XboxUnity game directory) - created by V\u00a3XN\u00d8IR" % VERSION, flush=True)
+    repo = a.repo
+    if not os.path.isdir(repo):
+        print("No folder %s." % repo)
+        return 1
+    workers = max(1, min(a.workers, 8))
+    un = Unity(a.unity_base, a.rate, a.timeout, PULL_GIVE_UP)
+    un.assets = unity_assets_for(a)
+    ucache_path = os.path.join(repo, ".unity_cache.json")
+    try:
+        with open(ucache_path, encoding="utf-8") as f:
+            ucache = json.load(f)
+    except (OSError, ValueError):
+        ucache = {}
+    t0 = time.monotonic()
+    try:
+        print("  asking XboxUnity for its list of games...", flush=True)
+        try:
+            first = un.json("TitleList.php?page=0&count=100&search=&sort=3&direction=1&category=0&filter=0")
+        except (UnityDown, urllib.error.HTTPError, urllib.error.URLError, ValueError) as x:
+            print("  XboxUnity not reachable (%s) - nothing changed." % x)
+            return 1
+        pages = int(first.get("Pages") or 1)
+        lists = [first] + run_pool(list(range(1, pages)), lambda n: un.json(
+            "TitleList.php?page=%d&count=100&search=&sort=3&direction=1&category=0&filter=0" % n), workers, un,
+            Progress("game list pages", max(pages - 1, 0), pages > 10))
+        missing_pages = sum(1 for x in lists if not isinstance(x, dict))
+        if missing_pages:
+            print("  %d page%s of the list didn't come - nothing changed; run pull_titles.bat again." % (missing_pages, "" if missing_pages == 1 else "s"))
+            return 1
+        types = {"360": "xbox360"} if a.no_xbla else INDEX_TYPES
+        found, other = {}, 0
+        for lst in lists:
+            for it in lst.get("Items") or []:
+                tid = str(it.get("TitleID") or "").upper()
+                typ = str(it.get("TitleType") or "")
+                name = re.sub(r"\s+", " ", str(it.get("Name") or "")).strip()
+                if not TID.match(tid) or tid in ("00000000", "FFFFFFFF") or not name:
+                    continue
+                if typ not in types:
+                    other += 1
+                    continue
+                t = {"title_id": tid, "title": name.encode("utf-8")[:128].decode("utf-8", "ignore").strip(), "section": types[typ]}
+                if typ == "XBLA":
+                    t["arcade"] = True
+                ups = str(it.get("Updates") or "0")
+                if ups.isdigit() and int(ups):
+                    t["updates"] = int(ups)
+                found.setdefault(tid, t)
+        print("  XboxUnity: %s games (%s)%s" % (format(len(found), ","), " + ".join(sorted(t for t in types)),
+              ", %s other titles left out" % format(other, ",") if other else ""), flush=True)
+        # covers into raw_art\titles (build.bat makes the 240x340 ones the store shows)
+        got = {"got": 0, "have": 0, "none": 0, "error": 0}
+        if a.covers != "off":
+            need = [t for t in sorted(found) if not any(os.path.exists(os.path.join(repo, *RAW_TITLES, t + x)) for x in (".jpg", ".png", ".jpeg"))]
+            got["have"] = len(found) - len(need)
+            if need:
+                print("  covers: %s to fetch (%s kept from before)%s" % (format(len(need), ","), format(got["have"], ","),
+                      " - this takes a while the first time; Ctrl+C stops, run it again to carry on" if len(need) > 200 else ""), flush=True)
+            every = float(os.environ.get("ARTEMIS_CACHE_SAVE_SECS", "60"))
+            saved = [time.monotonic()]
+
+            def tick():
+                if time.monotonic() - saved[0] >= every:
+                    save_cache(ucache_path, ucache)
+                    saved[0] = time.monotonic()
+            res = run_pool(need, lambda t: tu_title_cover(un, repo, t, ucache, a.refresh_unity), workers, un,
+                           Progress("covers", len(need), len(need) > 20), tick)
+            for r in res:
+                k = r if r in ("got", "none", "have") else "error"
+                got[k] += 1
+        doc, old = index_load(repo)
+        keep_cover = {t["title_id"]: t["cover_url"] for t in old if t.get("cover_url")}
+        titles = []
+        for tid in sorted(found):
+            t = dict(found[tid])
+            if tid in keep_cover:
+                t["cover_url"] = keep_cover[tid]            # build.bat refreshes these
+            titles.append(t)
+        sha, n = index_write(repo, titles, "XboxUnity title list (metadata only - no download links)")
+        bits = []
+        if a.covers != "off":
+            bits.append("covers: %d fetched, %d kept from before, %d without one%s" % (got["got"], got["have"], got["none"],
+                        ", %d to ask again next time" % got["error"] if got["error"] else ""))
+        print("Wrote %s: %s games (%s). %s" % (INDEX_FILE, format(n, ","), secs_text(time.monotonic() - t0), "; ".join(bits)), flush=True)
+        print("Next: build.bat (it makes the covers the store shows and adds index_sha256 to version.txt), then push.")
+        return 0
+    except KeyboardInterrupt:
+        print("\nStopped. The covers fetched so far are kept: run it again to carry on.", flush=True)
+        return 130
+    finally:
+        save_cache(ucache_path, ucache)
+
+
+# ------------------------------------------------------------------ local: your catalog + user_sources.json (stays on your PC)
+# import_sources.py writes user_sources.json ("artemis.user_sources/1": items in the same form as entries/*.json).
+# By default "local" writes local_catalog/Artemis360/catalog.json (+ dlc.json) for the USB copy and leaves this folder's
+# catalog.json, version.txt and art_pack.zip alone. 2.9: --out <this folder> merges your entries into its own catalog.json
+# (and version.txt) instead; .local_merge.json remembers which ids that added, so the next run replaces them.
+USER_SOURCES_SCHEMA = "artemis.user_sources/1"
+LOCAL_MERGE = ".local_merge.json"        # 2.9: the ids "local --out ." put into the folder's own catalog.json last time
+LOCAL_BASE_URL = "https://raw.githubusercontent.com/VEXN0IR/Artemis360-Catalog/main/"   # the store's default catalog_url
+LOCAL_SECRET = re.compile(r"^(?:token|access_?token|auth|auth_?token|authorization|api_?key|apikey|key|sig|signature|secret|session|"
+                          r"session_?id|sessid|sid|cookie|password|passwd|pass|pwd|expires|policy|key-pair-id|x-amz-.*|x-goog-.*|"
+                          r"googleaccessid|se|sp|sv|sr|st|skoid|sktid|skt|ske|sks|skv)$", re.I)
+
+
+def local_url_secret(u):
+    s = urllib.parse.urlsplit(u)
+    if "@" in s.netloc:
+        return "user:password@ in the link"
+    bad = [k for k, _ in urllib.parse.parse_qsl(s.query, keep_blank_values=True) if LOCAL_SECRET.match(k)]
+    return ("token-like parameter %s in the link" % ", ".join(bad)) if bad else ""
+
+
+def local_absolute(v, base):
+    if isinstance(v, str) and v and not urllib.parse.urlsplit(v).scheme:
+        return urllib.parse.urljoin(base, v.replace("\\", "/"))
+    return v
+
+
+def local_rebase(obj, base):
+    """relative picture and file links -> links on the published repo (the USB catalog sits somewhere else)"""
+    if isinstance(obj, dict):
+        for k, v in list(obj.items()):
+            if k.endswith("_url") and isinstance(v, str):
+                obj[k] = local_absolute(v, base)
+            elif k in ("screenshots", "archive_parts") and isinstance(v, list):
+                obj[k] = [local_absolute(x, base) for x in v]
+            elif isinstance(v, (dict, list)):
+                local_rebase(v, base)
+    elif isinstance(obj, list):
+        for x in obj:
+            local_rebase(x, base)
+    return obj
+
+
+def local_version(repo, csha, count):
+    """2.9: version.txt after "local --out ." rewrote catalog.json: catalog_sha256 / items / built / version updated (the
+    version made the way build.bat makes it, so consoles download the new catalog.json); every other line is kept"""
+    vpath = os.path.join(repo, "version.txt")
+    try:
+        with open(vpath, encoding="utf-8-sig") as f:
+            lines = f.read().splitlines()
+    except OSError:
+        lines = ["# Artemis360-Catalog - read by the store at every start; made by build_catalog.py %s (created by V\u00a3XN\u00d8IR)" % VERSION]
+    kv = {ln.split("=", 1)[0].strip(): ln.split("=", 1)[1].strip() for ln in lines if "=" in ln and not ln.lstrip().startswith("#")}
+    ver = hashlib.sha256((csha + kv.get("art_pack_sha256", "") + kv.get("index_sha256", "")).encode()).hexdigest()[:12]
+    new = {"version": ver, "catalog_sha256": csha, "items": str(count), "built": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())}
+    out, seen = [], set()
+    for ln in lines:
+        k = ln.split("=", 1)[0].strip() if "=" in ln and not ln.lstrip().startswith("#") else None
+        if k in new:
+            out.append("%s=%s" % (k, new[k]))
+            seen.add(k)
+        else:
+            out.append(ln)
+    for k in ("version", "catalog_sha256", "items", "built"):
+        if k not in seen:
+            out.append("%s=%s" % (k, new[k]))
+    with open(vpath + ".part", "w", encoding="utf-8", newline="\n") as f:
+        f.write("\n".join(out) + "\n")
+    os.replace(vpath + ".part", vpath)
+    return ver
+
+
+LOCAL_NAME_ID = re.compile(r"^(?P<name>.*?\S)[\s_]*[\[(]?\b(?P<tid>[0-9A-Fa-f]{8})\b[\])]?(?:[\s_]+v?(?P<ver>\d+(?:\.\d+){1,3}))?\s*$")
+
+
+def local_title_id(title):
+    """'Call of Duty Black Ops 41560855 v0.0.0.19' -> ('Call of Duty Black Ops', '41560855', '0.0.0.19'); no ID -> (title, '', '')"""
+    m = LOCAL_NAME_ID.match(title or "")
+    if not m:
+        return title, "", ""
+    tid = m.group("tid").upper()
+    name = m.group("name").strip(" -_[(")
+    if tid in ("00000000", "FFFFFFFF") or not name:
+        return title, "", ""
+    return name, tid, m.group("ver") or ""
+
+
+def local_names(items):
+    """your entries' names that carry the game's title ID (and version): the ID goes in title_id (covers, title updates,
+    installed badges), the name is shown without it; same-named entries keep their version to tell them apart"""
+    found, seen = 0, {}
+    for e in items:
+        if not isinstance(e, dict) or not isinstance(e.get("title"), str):
+            continue
+        name, tid, ver = local_title_id(e["title"])
+        if not tid:
+            continue
+        if e.get("title_id") and str(e["title_id"]).upper() != tid:
+            continue                              # you set another ID by hand: yours wins, the name stays as it is
+        e["title_id"] = tid
+        e["title"] = name
+        if ver and not e.get("version"):
+            e["version"] = ver
+        e["_name_ver"] = ver
+        e["_named"] = True
+        found += 1
+        seen.setdefault(name.casefold(), []).append(e)
+    for group in seen.values():
+        if len(group) > 1:
+            for e in group:
+                e["title"] = "%s (%s)" % (e["title"], "v" + e["_name_ver"] if e["_name_ver"] else e["title_id"])
+    for e in items:
+        if isinstance(e, dict):
+            e.pop("_name_ver", None)
+    return found
+
+
+def local_covers(repo, out, mine, tid_src, a, sub="art"):
+    """a cover for each of your entries with a title ID: your catalog's own (title updates carry their game's), your
+    pulled covers in raw_art/titles, else XboxUnity (kept in raw_art/titles, so it's asked once). They go on the USB
+    copy as art/<TITLEID>.jpg (240x340 baseline JPEG, like the published ones); the console reads them from the drive."""
+    import shutil
+    try:
+        import PIL  # noqa: F401
+    except ImportError:
+        print("  covers: skipped - they need Pillow (py -m pip install pillow)")
+        return
+    raw_titles = os.path.join(repo, *RAW_TITLES)
+    ucache_path = os.path.join(repo, ".unity_cache.json")
+    try:
+        with open(ucache_path, encoding="utf-8") as f:
+            ucache = json.load(f)
+    except (OSError, ValueError):
+        ucache = {}
+    ustats = {"fetched": 0, "none_tids": set(), "mem": {}, "unreachable": 0, "why": "", "placeholders": 0}
+    tids = sorted({it["title_id"] for it in mine if it.get("title_id") and not it.get("boxart_url")})
+    made, got = {}, {"catalog": 0, "raw_art": 0, "xboxunity": 0, "none": 0}
+    adir = os.path.join(out, *sub.split("/"))       # 2.9: art/local in the catalog folder itself (art/ is build.bat's)
+    os.makedirs(adir, exist_ok=True)
+    t0, last = time.time(), time.time()
+    for k, tid in enumerate(tids, 1):
+        dst = os.path.join(adir, tid + ".jpg")
+        src, how = tid_src.get(tid), "catalog"
+        if not src:
+            src = tid_raw_cover(repo, tid)
+            how = "raw_art"
+        if not src and ustats["unreachable"] < 2 and not a.no_unity:
+            if unity_fetch_cover(raw_titles, tid, tid, ucache, a, ustats, dst=os.path.join(raw_titles, tid + ".jpg")):
+                src, how = os.path.join(raw_titles, tid + ".jpg"), "xboxunity"
+        try:
+            if src and how == "catalog":
+                shutil.copyfile(src, dst)
+            elif src:
+                live_picture(src, dst, COVER)
+        except (OSError, ValueError) as x:
+            print("  cover %s: %s" % (tid, x))
+            src = None
+        made[tid] = "%s/%s.jpg" % (sub, tid) if src else None
+        got[how if src else "none"] += 1
+        if time.time() - last > 10:
+            last = time.time()
+            print("  covers: %d of %d games (%d fetched from XboxUnity so far)" % (k, len(tids), got["xboxunity"]), flush=True)
+    for it in mine:
+        if it.get("title_id") and not it.get("boxart_url") and made.get(it["title_id"]):
+            it["boxart_url"] = made[it["title_id"]]
+    keep = {t + ".jpg" for t, v in made.items() if v}
+    for fn in os.listdir(adir):
+        if fn.lower().endswith(".jpg") and fn not in keep:
+            os.remove(os.path.join(adir, fn))
+    try:
+        with open(ucache_path + ".part", "w", encoding="utf-8") as f:
+            json.dump(ucache, f, indent=1, sort_keys=True)
+        os.replace(ucache_path + ".part", ucache_path)
+    except OSError:
+        pass
+    bits = ["%d from your catalog" % got["catalog"]] if got["catalog"] else []
+    if got["raw_art"]:
+        bits.append("%d from raw_art\\titles" % got["raw_art"])
+    if got["xboxunity"]:
+        bits.append("%d fetched from XboxUnity (kept in raw_art\\titles)" % got["xboxunity"])
+    if got["none"]:
+        bits.append("%d without one%s" % (got["none"], " (XboxUnity not asked: --no-unity)" if a.no_unity else
+                                          " (XboxUnity has none)" if not ustats["unreachable"] else
+                                          " (XboxUnity didn't answer: %s - run build_local.bat again later)" % ustats["why"]))
+    print("  covers for %d game%s: %s (%.0f s)" % (len(tids), "" if len(tids) == 1 else "s", ", ".join(bits) or "none needed",
+                                                  time.time() - t0), flush=True)
+
+
+# 2.12: your add-ons (import_dlc.py -> user_dlc_sources.json) merged with dlc.json for the USB copy only
+USER_DLC_SCHEMA = "artemis.user_dlc_sources/1"
+USER_DLC = "user_dlc_sources.json"
+DLC_SCHEMA = "artemis.dlc/1"
+DLC_ROOT = "Hdd1:\\Content\\0000000000000000"
+DLC_TYPES = {0x00000002: None, 0x000B0000: "title_update", 0x00030000: "theme", 0x00020000: "gamer_picture", 0x00009000: "avatar_item"}
+DLC_ID = re.compile(r"^[a-z0-9][a-z0-9._-]{0,63}$")
+DLC_MAX_BYTES, DLC_MAX_TITLES, DLC_MAX_ITEMS, DLC_MAX_PER_TITLE, DLC_MAX_FILES, DLC_NAME_MAX = 4 << 20, 4096, 16384, 512, 16, 200
+_DLC_TU = re.compile(r"\s*(?:\u00b7|-|\u2013|:)?\s*(?:Title Update|TU)\s*#?\s*\d+\s*$", re.I)
+
+
+def local_dlc_item(e):
+    """one user_dlc_sources.json item -> (dlc.json item, title ID, game name hint, [problems]) - the store's own rules
+    for a dlc.json item (core dlc.c parse_item)"""
+    bad = []
+    tid = str(e.get("title_id") or "").strip().upper()
+    if not re.fullmatch(r"[0-9A-F]{8}", tid) or tid in ("00000000", "FFFFFFFF"):
+        bad.append("title_id: missing or not 8 hex digits")
+    iid = e.get("id")
+    if not isinstance(iid, str) or not DLC_ID.match(iid):
+        bad.append("id: missing or not a-z 0-9 . _ - (64 at most)")
+    try:
+        ct = int(str(e.get("content_type") or "00000002"), 16)
+    except ValueError:
+        ct = -1
+    if ct not in DLC_TYPES:
+        bad.append("content_type: %s isn't an add-on type" % e.get("content_type"))
+    want = "%s\\%s\\%08X\\" % (DLC_ROOT, tid, max(ct, 0))
+    ip = e.get("install_path")
+    if isinstance(ip, str) and ip and ip.replace("/", "\\").rstrip("\\").lower() != want.rstrip("\\").lower():
+        bad.append("install_path: isn't %s" % want)
+    url = e.get("archive_url")
+    if not isinstance(url, str) or not re.match(r"https?://", url, re.I):
+        bad.append("archive_url: not an http(s) link")
+        url = ""
+    else:
+        url = url_encode(url)
+        if local_url_secret(url):
+            bad.append("archive_url: %s - links can't carry logins (they live in Hdd1:\\Artemis360\\auth.cfg)" % local_url_secret(url))
+    pt = e.get("package_type") or os.path.splitext(urllib.parse.urlsplit(url).path)[1].lstrip(".").lower()
+    if pt not in ("raw", "zip", "7z", "rar"):
+        bad.append("package_type: not raw, zip, 7z or rar")
+    size = e.get("size_bytes", 0)
+    if size is None:
+        size = 0
+    if isinstance(size, bool) or not isinstance(size, int) or size < 0:
+        bad.append("size_bytes: not a whole number")
+    sha = e.get("sha256") or ""
+    if not isinstance(sha, str) or (sha and not re.fullmatch(r"[0-9a-fA-F]{64}", sha)):
+        bad.append("sha256: not 64 hex digits")
+    files = e.get("files")
+    if files is not None and (not isinstance(files, list) or len(files) > DLC_MAX_FILES or not all(
+            isinstance(x, str) and FATX_NAME.match(x) and not x.endswith((" ", ".")) for x in files)):
+        bad.append("files: a name that doesn't fit FATX (42 plain characters, 16 names at most)")
+    name = e.get("name") if isinstance(e.get("name"), str) and e["name"].strip() else iid
+    if isinstance(name, str):
+        name = name.strip().encode("utf-8")[:DLC_NAME_MAX].decode("utf-8", "ignore").rstrip()
+    if bad:
+        return None, tid, "", bad
+    it = {"id": iid, "name": name, "content_type": "%08X" % ct, "install_path": want, "archive_url": url,
+          "size_bytes": size, "sha256": sha.lower(), "package_type": pt}
+    if DLC_TYPES[ct]:
+        it["kind"] = DLC_TYPES[ct]
+    if files:
+        it["files"] = files
+    if isinstance(e.get("magic"), (str, list)) and e["magic"]:
+        it["magic"] = e["magic"]
+    if e.get("inspected") is False:
+        it["inspected"] = False
+    if e.get("requires_auth") is True:
+        it["requires_auth"] = True
+    hint = e.get("game_title") if isinstance(e.get("game_title"), str) else ""
+    return it, tid, hint.strip(), []
+
+
+def local_dlc_names(items, ititles):
+    """title ID -> game name: catalog entries (game_title, games, title updates' titles), then games_index.json"""
+    names, rank = {}, {}
+    for it in items:
+        t = it.get("title_id")
+        if not isinstance(t, str) or not re.fullmatch(r"[0-9A-Fa-f]{8}", t):
+            continue
+        t = t.upper()
+        title = it.get("title") if isinstance(it.get("title"), str) else ""
+        for r, nm in ((0, it.get("game_title") if isinstance(it.get("game_title"), str) else ""),
+                      (1, title if it.get("kind", "game") == "game" else ""),
+                      (2, _DLC_TU.sub("", title) if it.get("kind") == "title_update" and _DLC_TU.search(title) else "")):
+            nm = re.sub(r" \((?:v[\d.]+|[0-9A-F]{8})\)$", "", (nm or "").strip())
+            if nm and r < rank.get(t, 99):
+                names[t], rank[t] = nm, r
+    for t in ititles or []:
+        if isinstance(t, dict) and isinstance(t.get("title_id"), str) and t.get("title"):
+            names.setdefault(t["title_id"].upper(), str(t["title"]).strip())
+    return names
+
+
+def local_dlc_write(out, doc):
+    with open(os.path.join(out, "dlc.json.part"), "w", encoding="utf-8", newline="\n") as f:
+        f.write(json.dumps(doc, ensure_ascii=False, separators=(",", ":")))
+    os.replace(os.path.join(out, "dlc.json.part"), os.path.join(out, "dlc.json"))
+
+
+def local_dlc(repo, out, dsrc, a, base, catalog_items, ititles):
+    """the folder's dlc.json (links rebased) + user_dlc_sources.json -> <out>/dlc.json; never the folder's own.
+    -> (note for the summary, False when the result was too big for the store)"""
+    public, pub_path = None, os.path.join(repo, "dlc.json")
+    if not a.only_mine and os.path.exists(pub_path):
+        try:
+            with open(pub_path, encoding="utf-8-sig") as f:
+                public = json.load(f)
+            if not isinstance(public, dict) or not isinstance(public.get("titles"), dict):
+                raise ValueError("no \"titles\" object")
+        except (OSError, ValueError) as x:
+            print("  note: dlc.json not copied (%s)" % x)
+            public = None
+    user = None
+    if dsrc and not a.no_dlc and os.path.exists(dsrc):
+        try:
+            with open(dsrc, encoding="utf-8-sig") as f:
+                user = json.load(f)
+            if not isinstance(user, dict) or not isinstance(user.get("items"), list):
+                raise ValueError("no \"items\" list (it should be an %s file from import_dlc.py)" % USER_DLC_SCHEMA)
+            if user.get("schema") not in (None, USER_DLC_SCHEMA):
+                print("  note: %s: schema is %r, expected %s - reading it anyway" % (os.path.basename(dsrc), user.get("schema"), USER_DLC_SCHEMA))
+        except (OSError, ValueError) as x:
+            print("  %s can't be read (%s) - your add-ons are left out of dlc.json." % (os.path.basename(dsrc), x))
+            user = None
+    if public is None and user is None:
+        return "", True
+    if public is not None:
+        local_rebase(public, base)
+    if user is None:                                   # only the published one: copied as before
+        local_dlc_write(out, public)
+        return " and dlc.json", True
+    titles = {k: v for k, v in (public or {}).get("titles", {}).items() if isinstance(v, dict)}
+    urls, ids = set(), set()
+    for t in titles.values():
+        for it in t.get("items") or []:
+            if isinstance(it, dict):
+                if isinstance(it.get("archive_url"), str):
+                    urls.add(url_encode(it["archive_url"]))
+                if isinstance(it.get("id"), str):
+                    ids.add(it["id"])
+    names = local_dlc_names(catalog_items, ititles)
+    added, same, problems, touched, hints = 0, 0, 0, set(), {}
+    for n, e in enumerate(user["items"], 1):
+        if not isinstance(e, dict):
+            print("  add-on %d: not a JSON object" % n)
+            problems += 1
+            continue
+        it, tid, hint, bad = local_dlc_item(e)
+        if bad:
+            problems += 1
+            print("  add-on %s: %s" % (e.get("id") or n, "; ".join(bad)))
+            continue
+        if it["archive_url"] in urls:
+            same += 1
+            continue
+        first, k = it["id"], 2
+        while it["id"] in ids:
+            it["id"] = "%s-%d" % (first[:60].rstrip("-._"), k)
+            k += 1
+        ids.add(it["id"])
+        urls.add(it["archive_url"])
+        t = titles.get(tid)
+        if t is None:
+            t = titles[tid] = {"game_title": None, "dlc_count": 0, "items": []}
+        if not isinstance(t.get("items"), list):
+            t["items"] = []
+        t["items"].append(it)
+        if hint:
+            hints.setdefault(tid, hint)
+        touched.add(tid)
+        added += 1
+    for tid in touched:
+        t = titles[tid]
+        if not t.get("game_title"):
+            t["game_title"] = names.get(tid) or hints.get(tid) or "Title %s" % tid
+        t["items"].sort(key=lambda i: (str(i.get("name") or "").casefold(), str(i.get("id"))))
+        t["dlc_count"] = len(t["items"])
+    titles = {k: titles[k] for k in sorted(titles) if titles[k].get("items")}           # sparse: no game without add-ons
+    nitems = sum(len(t["items"]) for t in titles.values())
+    if same:
+        print("  your add-ons: %d already in dlc.json (the same link) - left out" % same)
+    if problems:
+        print("  your add-ons: %d with problems left out (fix them in %s)" % (problems, os.path.basename(dsrc)))
+    over = [k for k, t in titles.items() if len(t["items"]) > DLC_MAX_PER_TITLE]
+    if over:
+        print("  note: %d game%s more than %d add-ons (%s) - the store shows the first %d" % (
+            len(over), " has" if len(over) == 1 else "s have", DLC_MAX_PER_TITLE, ", ".join(over[:4]), DLC_MAX_PER_TITLE))
+    missing = sorted(t for t in touched if t not in names)
+    if missing:
+        print("  your add-ons: %d game%s not in your catalog or game directory (%s%s) - the store shows add-ons on a game's page"
+              % (len(missing), " is" if len(missing) == 1 else "s are", ", ".join(missing[:6]), " ..." if len(missing) > 6 else ""))
+    doc = {"schema": DLC_SCHEMA, "generated_at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
+           "generator": "build_catalog.py %s local (created by V\u00a3XN\u00d8IR)" % VERSION, "titles": titles}
+    size = len(json.dumps(doc, ensure_ascii=False, separators=(",", ":")).encode("utf-8"))
+    if len(titles) > DLC_MAX_TITLES or nitems > DLC_MAX_ITEMS or size > DLC_MAX_BYTES:
+        print("WARNING: the local dlc.json would hold %s games, %s add-ons, %.1f MB - the store reads up to %s games, %s add-ons "
+              "and 4 MB and would ignore all of it, so dlc.json was NOT written. Take some add-ons out of %s." % (
+                  format(len(titles), ","), format(nitems, ","), size / 1048576.0, format(DLC_MAX_TITLES, ","),
+                  format(DLC_MAX_ITEMS, ","), os.path.basename(dsrc)))
+        return "", False
+    local_dlc_write(out, doc)
+    print("  dlc.json: %d add-on%s of yours for %d game%s%s - %s add-ons for %s games in all" % (
+        added, "" if added == 1 else "s", len(touched), "" if len(touched) == 1 else "s",
+        " + the published dlc.json" if public is not None else "", format(nitems, ","), format(len(titles), ",")))
+    return " and dlc.json", True
+
+
+def main_local(argv):
+    ap = argparse.ArgumentParser(prog="build_catalog.py local",
+                                 description="Your published catalog.json + user_sources.json -> local_catalog/Artemis360/catalog.json "
+                                             "for the USB copy, or with --out . straight into the folder's own catalog.json.")
+    ap.add_argument("repo", help="the Artemis360-Catalog folder (run build.bat there first)")
+    ap.add_argument("sources", nargs="?", help="user_sources.json (default: the one in the repo folder)")
+    ap.add_argument("--out", help="output folder (default: <repo>/local_catalog); Artemis360\\ is made inside it. "
+                                  "The catalog folder itself (--out .) writes its own catalog.json and version.txt")
+    ap.add_argument("--base-url", default=LOCAL_BASE_URL,
+                    help="where the published catalog lives, for its relative picture links (default: %(default)s)")
+    ap.add_argument("--only-mine", action="store_true", help="just your entries, without the published catalog")
+    ap.add_argument("--keep-going", action="store_true", help="leave out entries with problems instead of stopping")
+    ap.add_argument("--catalog-id", default="artemis360-local")
+    ap.add_argument("--name", default="Artemis 360 + my links")
+    ap.add_argument("--no-covers", action="store_true", help="no cover pictures for your entries")
+    ap.add_argument("--no-unity", action="store_true", help="covers only from your catalog and raw_art\\titles, don't ask XboxUnity")
+    ap.add_argument("--tu-titles", action="store_true",
+                    help="add your games' title IDs to tu_titles.txt, so pull_tus.bat gets their official title updates")
+    ap.add_argument("--refresh-unity", action="store_true", help="ask XboxUnity again for titles it had no cover for")
+    ap.add_argument("--dlc-sources", help="2.12: your add-ons from import_dlc.py (default: user_dlc_sources.json in the repo folder)")
+    ap.add_argument("--no-dlc", action="store_true", help="2.12: leave your add-ons (user_dlc_sources.json) out of dlc.json")
+    ap.add_argument("--timeout", type=float, default=20)
+    ap.add_argument("--unity-base", default=UNITY, help=argparse.SUPPRESS)
+    ap.add_argument("--unity-assets", default=None, help=argparse.SUPPRESS)
+    a = ap.parse_args(argv)
+    try:
+        sys.stdout.reconfigure(errors="replace")
+    except Exception:
+        pass
+    print("build_catalog %s (local catalog: yours + user_sources.json + user_dlc_sources.json) - created by V\u00a3XN\u00d8IR" % VERSION, flush=True)
+    repo = os.path.abspath(a.repo)
+    src = os.path.abspath(a.sources or os.path.join(repo, "user_sources.json"))
+    dsrc = os.path.abspath(a.dlc_sources or os.path.join(repo, USER_DLC))
+    has_dlc = os.path.exists(dsrc) and not a.no_dlc
+    out_root = os.path.abspath(a.out or os.path.join(repo, "local_catalog"))
+    root = os.path.normcase(out_root) == os.path.normcase(repo)      # 2.9: straight into the folder's own catalog.json
+    out = repo if root else os.path.join(out_root, "Artemis360")
+    for d in (os.path.join(repo, "entries"), os.path.join(repo, "raw_art")):    # build.bat reads these two: nothing goes in them
+        if os.path.normcase(out).startswith(os.path.normcase(d) + os.sep) or os.path.normcase(out_root) == os.path.normcase(d):
+            print("--out %s is inside %s, which build.bat reads - pick another folder (or --out . for the catalog folder itself)." % (
+                a.out, os.path.basename(d)))
+            return 1
+    if root and a.only_mine:
+        print("--only-mine with --out . would leave only your entries in the folder's catalog.json - drop one of them.")
+        return 1
+    try:
+        with open(src, encoding="utf-8-sig") as f:
+            doc = json.load(f)
+    except OSError:
+        if not has_dlc:
+            print("No %s - run import_sources.bat first (it writes your links there; import_dlc.bat writes %s)." % (src, USER_DLC))
+            return 1
+        print("  no %s - only your add-ons (%s) are added" % (os.path.basename(src), USER_DLC))
+        doc = {"schema": USER_SOURCES_SCHEMA, "items": []}
+    except ValueError as x:
+        print("%s isn't valid JSON: %s" % (src, x))
+        return 1
+    if not isinstance(doc, dict) or not isinstance(doc.get("items"), list):
+        print("%s has no \"items\" list (it should be an %s file from import_sources.py)." % (src, USER_SOURCES_SCHEMA))
+        return 1
+    if doc.get("schema") not in (None, USER_SOURCES_SCHEMA):
+        print("  note: schema is %r, expected %s - reading it anyway" % (doc.get("schema"), USER_SOURCES_SCHEMA))
+    base_items, tid_src, idoc, ititles, bound = [], {}, None, [], 0
+    named = local_names(doc["items"])
+    cat, dropped = {}, 0
+    # 2.9: your entries replace any copy of them already in catalog.json (a local catalog dropped into the folder, or the
+    # last "--out ." run); with --out . the ids that run added (.local_merge.json) go too, so removed entries don't stay
+    replace = {e.get("id") for e in doc["items"] if isinstance(e, dict) and e.get("id")}
+    if root:
+        try:
+            with open(os.path.join(repo, LOCAL_MERGE), encoding="utf-8") as f:
+                replace |= set(json.load(f).get("ids") or [])
+        except (OSError, ValueError, AttributeError, TypeError):
+            pass
+    if not a.only_mine:
+        cpath = os.path.join(repo, "catalog.json")
+        try:
+            with open(cpath, encoding="utf-8-sig") as f:
+                cat = json.load(f)
+            base_items = [it for it in cat.get("items", []) if isinstance(it, dict)]
+        except (OSError, ValueError, AttributeError) as x:
+            print("Can't read %s (%s) - run build.bat first, or use --only-mine for just your entries." % (cpath, x))
+            return 1
+        n0 = len(base_items)
+        base_items = [it for it in base_items if it.get("id") not in replace]
+        dropped = n0 - len(base_items)
+        if dropped and not root:
+            print("  %d of your entries were in catalog.json already (a local catalog copied into the folder?) - yours are used" % dropped)
+        base = a.base_url if a.base_url.endswith("/") else a.base_url + "/"
+        try:                                          # which of build.bat's pictures are real covers (not placeholders)
+            with open(os.path.join(repo, ".art_cache.json"), encoding="utf-8") as f:
+                acache = json.load(f)
+        except (OSError, ValueError):
+            acache = {}
+        for it in base_items:
+            rel = it.get("boxart_url")
+            sig = acache.get(rel) if isinstance(rel, str) else None
+            if it.get("title_id") and it.get("kind", "game") in ("game", "title_update") and isinstance(sig, list) and sig and \
+                    sig[0] != "placeholder" and not urllib.parse.urlsplit(rel).scheme and os.path.exists(os.path.join(repo, rel.replace("/", os.sep))):
+                if it.get("kind", "game") == "game" or it["title_id"] not in tid_src:
+                    tid_src[it["title_id"]] = os.path.join(repo, rel.replace("/", os.sep))
+            if not root:                              # next to catalog.json its relative links already work
+                local_rebase(it, base)
+        try:                                          # the XboxUnity game directory (pull_titles.bat)
+            idoc, ititles = index_load(repo)
+        except ValueError as x:
+            print("Stopped: %s. Nothing was written." % x)
+            return 1
+        if idoc is not None:
+            tidx = {t["title_id"]: t for t in ititles}
+            for t in ititles:
+                rel = t.get("cover_url")
+                sig = acache.get(rel) if rel else None
+                if rel and isinstance(sig, list) and sig and sig[0] != "placeholder" and os.path.exists(os.path.join(repo, rel.replace("/", os.sep))):
+                    tid_src.setdefault(t["title_id"], os.path.join(repo, rel.replace("/", os.sep)))
+            for e in doc["items"]:                    # your links bound to their games: the directory's name and section
+                if isinstance(e, dict) and e.get("_named") and e.get("title_id") in tidx:
+                    t = tidx[e["title_id"]]
+                    m = re.search(r" \((v[\d.]+|[0-9A-F]{8})\)$", e.get("title", ""))
+                    e["title"] = (t["title"] + (m.group(0) if m else ""))[:128]
+                    e["section"] = t.get("section", e.get("section"))
+                    bound += 1
+    for e in doc["items"]:
+        if isinstance(e, dict):
+            e.pop("_named", None)
+    ids = {it.get("id") for it in base_items}
+    urls = {it.get("archive_url") for it in base_items}
+    mine, problems, same, nohash, nosize = [], 0, 0, 0, 0
+    for n, e in enumerate(doc["items"], 1):
+        if not isinstance(e, dict):
+            print("  item %d: not a JSON object" % n)
+            problems += 1
+            continue
+        name = "%s.json" % (e.get("id") or "item %d" % n)
+        it, bad, warn = live_check(dict(e), name)
+        for u in [it.get("archive_url")] + list(it.get("archive_parts") or []):
+            if isinstance(u, str) and local_url_secret(u):
+                bad.append("archive_url: %s - links can't carry logins (they live in Hdd1:\\Artemis360\\auth.cfg)" % local_url_secret(u))
+        if it.get("id") in ids:
+            bad.append("id: %s is also in your catalog - give this entry another id in %s" % (it["id"], os.path.basename(src)))
+        if it.get("archive_url") in urls and it.get("id") not in ids:
+            same += 1
+            print("  %s: the same link is already in your catalog - left out" % it.get("id"))
+            continue
+        if bad:
+            problems += 1
+            print("  %s: %s" % (e.get("id") or "item %d" % n, "; ".join(bad)))
+            continue
+        nohash += any(w.startswith("no sha256 or sha1") for w in warn)
+        nosize += any(w.startswith("no size_bytes") for w in warn)
+        warn = [w for w in warn if not w.startswith(("the file is ", "no sha256 or sha1", "no size_bytes"))]
+        ids.add(it["id"])
+        urls.add(it["archive_url"])
+        mine.append(it)
+        if len(doc["items"]) <= 40:
+            print("  %-30s %-9s %s%s" % (it["id"], it["section"], it["title"], " (login)" if it.get("requires_auth") else ""))
+            for w in warn:
+                print("      note: %s" % w)
+    if nohash or nosize:
+        print("  %s" % "; ".join(x for x in (
+            "%d without a sha256 or sha1 (the console can't check those downloads)" % nohash if nohash else "",
+            "%d without a size (no free-space check before they download)" % nosize if nosize else "") if x))
+    if problems and not a.keep_going:
+        print("Stopped: %d entr%s with problems (fix them in %s, or --keep-going to leave them out). Nothing was written." % (
+            problems, "y" if problems == 1 else "ies", os.path.basename(src)))
+        return 1
+    if not mine and not base_items and not (has_dlc and not root):
+        print("Nothing to write.")
+        return 1
+    os.makedirs(out, exist_ok=True)
+    if named:
+        print("  title IDs: %d of your entries have one in their name (shown without it; covers and title updates go by it)" % named)
+    if idoc is not None:
+        itids = {t["title_id"] for t in ititles}
+        bound = sum(1 for it in mine if it.get("title_id") in itids)
+        bgames = len({it.get("title_id") for it in mine if it.get("title_id") in itids})
+        print("  game directory: %d of your entries bound to %d of its %s games (they show its names; the rest show "
+              "\"No source linked\")" % (bound, bgames, format(len(ititles), ",")))
+    if mine and not a.no_covers:
+        local_covers(repo, out, mine, tid_src, a, "art/local" if root else "art")
+    tu_tids = {it.get("title_id") for it in base_items if it.get("kind") == "title_update"}
+    my_tids = {it.get("title_id") for it in mine if it.get("title_id")}
+    if my_tids:
+        print("  title updates: your catalog has some for %d of your %d games%s" % (
+            len(my_tids & tu_tids), len(my_tids), "" if my_tids <= tu_tids or a.tu_titles else
+            " (build_local.bat --tu-titles, then pull_tus.bat, gets the official ones for the rest)"))
+    if a.tu_titles and my_tids:
+        tpath = os.path.join(repo, TU_LIST)
+        try:
+            with open(tpath, encoding="utf-8-sig") as f:
+                ttext = f.read()
+        except OSError:
+            ttext = TU_TEMPLATE
+        have = {m.group(1).upper() for m in re.finditer(r"^\s*([0-9A-Fa-f]{8})\b", ttext, re.M)}
+        names = {}
+        for it in mine:
+            if it.get("title_id"):
+                names.setdefault(it["title_id"], re.sub(r" \(v[\d.]+\)$", "", it["title"]))
+        add = sorted(t for t in my_tids if t not in have)
+        if add:
+            if os.path.exists(tpath):
+                import shutil
+                shutil.copyfile(tpath, tpath + ".bak")
+            with open(tpath, "w", encoding="utf-8", newline="\n") as f:
+                f.write(ttext.rstrip("\n") + "\n\n# your games (build_local.bat --tu-titles)\n")
+                f.write("".join("%s   # %s\n" % (t, names.get(t, "")[:80]) for t in add))
+        print("  tu_titles.txt: %d of your games added (%d were in it already). Next: pull_tus.bat, build.bat, build_local.bat." % (
+            len(add), len(my_tids) - len(add)))
+    mine.sort(key=lambda it: it["title"].casefold())      # A-Z: the store's grids open A-Z and load covers in this order
+    items = base_items + mine
+    if root and has_dlc:                              # 2.12: the folder's dlc.json is the public one - never yours
+        print("  %s: not merged with --out . (the folder's dlc.json stays as build_dlc.bat made it); build_local.bat without"
+              " --out puts your add-ons in local_catalog\\Artemis360\\dlc.json" % USER_DLC)
+    hd = {"schema": "artemis.catalog/1", "catalog_id": a.catalog_id, "name": a.name}
+    if root:                                          # 2.9: the folder's own catalog keeps its name
+        hd.update({k: cat[k] for k in ("schema", "catalog_id", "name") if isinstance(cat.get(k), str) and cat[k]})
+    head = json.dumps(hd, ensure_ascii=False, separators=(",", ":"))
+    body = head[:-1] + ',"items":[\n' + ",\n".join(json.dumps(it, ensure_ascii=False, separators=(",", ":")) for it in items) + "\n]}\n"
+    cpath = os.path.join(out, "catalog.json")
+    with open(cpath + ".part", "w", encoding="utf-8", newline="\n") as f:
+        f.write(body)
+    os.replace(cpath + ".part", cpath)
+    if root:                                          # 2.9: version.txt names the new catalog.json; dlc.json, ia\ and
+        ver = local_version(repo, sha256_file(cpath), len(items))   # games_index.json are already in this folder
+        with open(os.path.join(repo, LOCAL_MERGE + ".part"), "w", encoding="utf-8", newline="\n") as f:
+            json.dump({"about": "ids build_catalog.py local --out . added to catalog.json (replaced on its next run)",
+                       "ids": sorted(it["id"] for it in mine)}, f, indent=1)
+        os.replace(os.path.join(repo, LOCAL_MERGE + ".part"), os.path.join(repo, LOCAL_MERGE))
+        print("Wrote %s: %d entr%s of yours + %d from your published catalog%s%s; version.txt (version %s)." % (
+            cpath, len(mine), "y" if len(mine) == 1 else "ies", len(base_items),
+            " (%d earlier cop%s of yours replaced)" % (dropped, "y" if dropped == 1 else "ies") if dropped else "",
+            ", %d left out" % (problems + same) if problems or same else "", ver))
+        print("Next: push the folder; consoles pick the new catalog.json up at their next start. build.bat rebuilds catalog.json from"
+              " entries\\ alone, so run this again after it.")
+        return 0
+    if idoc is not None:                              # the directory, its covers pointed at the published repo
+        local_rebase(ititles, base)
+        ihead = json.dumps({"schema": INDEX_SCHEMA, "source": idoc.get("source") or "", "count": len(ititles)}, ensure_ascii=False, separators=(",", ":"))
+        ibody = ihead[:-1] + ',"titles":[\n' + ",\n".join(json.dumps(t, ensure_ascii=False, separators=(",", ":")) for t in ititles) + "\n]}\n"
+        with open(os.path.join(out, INDEX_FILE + ".part"), "w", encoding="utf-8", newline="\n") as f:
+            f.write(ibody)
+        os.replace(os.path.join(out, INDEX_FILE + ".part"), os.path.join(out, INDEX_FILE))
+    dlc_note, _ = local_dlc(repo, out, dsrc, a, a.base_url if a.base_url.endswith("/") else a.base_url + "/",
+                            items, ititles)       # 2.12: dlc.json + your add-ons (user_dlc_sources.json)
+    ia_note = ""
+    isrc = os.path.join(repo, "ia", "catalog.json")
+    if not a.only_mine and os.path.exists(isrc):      # store 0.6.0: the Internet Archive catalog (manifests are relative to it)
+        import shutil
+        try:
+            iout = os.path.join(out, "ia")
+            if os.path.isdir(os.path.join(iout, "manifests")):
+                shutil.rmtree(os.path.join(iout, "manifests"))
+            os.makedirs(os.path.join(iout, "manifests"), exist_ok=True)
+            shutil.copyfile(isrc, os.path.join(iout, "catalog.json"))
+            mdir = os.path.join(repo, "ia", "manifests")
+            nman = 0
+            if os.path.isdir(mdir):
+                for fn in os.listdir(mdir):
+                    if fn.lower().endswith(".json"):
+                        shutil.copyfile(os.path.join(mdir, fn), os.path.join(iout, "manifests", fn))
+                        nman += 1
+            ia_note = ", ia\\catalog.json (+ %d manifest%s)" % (nman, "" if nman == 1 else "s")
+        except OSError as x:
+            print("  note: ia\\ not copied (%s)" % x)
+    nauth = sum(1 for it in mine if it.get("requires_auth"))
+    print("Wrote %s%s%s: %d entr%s of yours%s%s." % (
+        cpath, dlc_note, ia_note, len(mine), "y" if len(mine) == 1 else "ies",
+        " + %d from your published catalog" % len(base_items) if base_items else "",
+        ", %d left out" % (problems + same) if problems or same else ""))
+    print("Next: copy the Artemis360 folder from %s to the root of a USB drive (Usb0:\\Artemis360\\catalog.json) and pick the"
+          " USB copy in Artemis's Settings > Store catalog." % out_root)
+    if nauth:
+        print("      %d of your entr%s a login: put an auth.cfg (or cookies.txt) for those sites on the same USB drive, or enter it"
+              " on Settings > Network > Server logins from your phone/PC." % (nauth, "y needs" if nauth == 1 else "ies need"))
+    ncov = sum(1 for it in mine if it.get("boxart_url"))
+    print("      %s" % ("%d of your entries have a cover (in %s)." % (ncov, os.path.join(out, "art")) if ncov else
+                       "Your entries have no cover pictures."))
+    return 0
+
+
+if __name__ == "__main__":
+    if len(sys.argv) > 1 and sys.argv[1] == "live":
+        sys.exit(main_live(sys.argv[2:]))
+    if len(sys.argv) > 1 and sys.argv[1] in ("pull-tus", "--pull-unity"):
+        sys.exit(main_pull_tus(sys.argv[2:]))
+    if len(sys.argv) > 1 and sys.argv[1] in ("title-id", "--title-id"):   # 2.4
+        sys.exit(main_title_id(sys.argv[2:]))
+    if len(sys.argv) > 1 and sys.argv[1] == "pull-titles":                 # the XboxUnity game directory (no links)
+        sys.exit(main_pull_titles(sys.argv[2:]))
+    if len(sys.argv) > 1 and sys.argv[1] == "local":                       # your links -> local_catalog (never the repo)
+        sys.exit(main_local(sys.argv[2:]))
+    sys.exit(main())

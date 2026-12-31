@@ -1,0 +1,19 @@
+{
+  "id": "every-other-shooter-58550ba3-v0.0.0.0",
+  "title": "Every Other Shooter",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Every Other Shooter (Title ID: 58550BA3, v0.0.0.0).",
+  "title_id": "58550BA3",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Every%20Other%20Shooter_58550BA3_v0.0.0.0.zip",
+  "size_bytes": 15220934,
+  "sha1": "41B2004D449D21D356E5510F4A8B74E5CF94D47C",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

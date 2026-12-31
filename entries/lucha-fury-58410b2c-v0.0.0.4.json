@@ -1,0 +1,19 @@
+{
+  "id": "lucha-fury-58410b2c-v0.0.0.4",
+  "title": "Lucha Fury",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Demos",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.4",
+  "description": "Lucha Fury (Title ID: 58410B2C, v0.0.0.4).",
+  "title_id": "58410B2C",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_game_trials/Lucha%20Fury_58410B2C_v0.0.0.4.zip",
+  "size_bytes": 1401340102,
+  "sha1": "438AA059A0F9D92E22E57ECF6D503FB395A0C8B5",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,15 @@
+{
+  "id": "4b4f07fa-dynasty-warriors-strikeforce",
+  "title": "Dynasty Warriors Strikeforce",
+  "name": "Dynasty Warriors Strikeforce",
+  "title_id": "4B4F07FA",
+  "game_title": "DW: Strikeforce",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Dynasty%20Warriors%20Strikeforce_4B4F07FA.zip",
+  "size_bytes": 287842,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

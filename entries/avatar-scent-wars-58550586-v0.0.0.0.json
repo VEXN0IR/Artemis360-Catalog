@@ -1,0 +1,19 @@
+{
+  "id": "avatar-scent-wars-58550586-v0.0.0.0",
+  "title": "Avatar Scent Wars",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Avatar Scent Wars (Title ID: 58550586, v0.0.0.0).",
+  "title_id": "58550586",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Avatar%20Scent%20Wars_58550586_v0.0.0.0.zip",
+  "size_bytes": 34615494,
+  "sha1": "AD95C8A73F894A0855A32BADEBB5D9FF5D1167CF",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

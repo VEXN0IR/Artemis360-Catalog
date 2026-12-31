@@ -1,0 +1,15 @@
+{
+  "id": "45410915-fight-night-champion",
+  "title": "Fight Night Champion",
+  "name": "Fight Night Champion",
+  "title_id": "45410915",
+  "game_title": "FIGHT NIGHT CHAMPION",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Fight%20Night%20Champion_45410915.zip",
+  "size_bytes": 65549672,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

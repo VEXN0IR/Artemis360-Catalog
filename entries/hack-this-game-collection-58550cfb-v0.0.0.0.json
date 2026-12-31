@@ -1,0 +1,19 @@
+{
+  "id": "hack-this-game-collection-58550cfb-v0.0.0.0",
+  "title": "Hack This Game Collection",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Hack This Game Collection (Title ID: 58550CFB, v0.0.0.0).",
+  "title_id": "58550CFB",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Hack%20This%20Game%20Collection_58550CFB_v0.0.0.0.zip",
+  "size_bytes": 15712454,
+  "sha1": "F8797E282FC8A365500B7C6010B821A24338C743",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "a-light-start-58550d7d-v0.0.0.0",
+  "title": "A Light Start",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "A Light Start (Title ID: 58550D7D, v0.0.0.0).",
+  "title_id": "58550D7D",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/A%20Light%20Start_58550D7D_v0.0.0.0.zip",
+  "size_bytes": 14278854,
+  "sha1": "294152017E13FEFB151B5DD74A78AD31552CD2F0",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "the-path-of-go-5841099f-v0.0.0.2",
+  "title": "The Path of Go",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.2",
+  "description": "The Path of Go (Title ID: 5841099F, v0.0.0.2).",
+  "title_id": "5841099F",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/The%20Path%20of%20Go_5841099F_v0.0.0.2.zip",
+  "size_bytes": 196432070,
+  "sha1": "7F643B86052AECBBC79CAD3DE4AE9073A7DC354D",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "apple-orchard-math-58550864-v0.0.0.0",
+  "title": "Apple Orchard Math",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Apple Orchard Math (Title ID: 58550864, v0.0.0.0).",
+  "title_id": "58550864",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Apple%20Orchard%20Math_58550864_v0.0.0.0.zip",
+  "size_bytes": 5914822,
+  "sha1": "73401C4D62944476C1983008E36B80422789588D",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

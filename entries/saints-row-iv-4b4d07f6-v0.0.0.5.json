@@ -1,0 +1,19 @@
+{
+  "id": "saints-row-iv-4b4d07f6-v0.0.0.5",
+  "title": "Saints Row IV",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.5",
+  "description": "Saints Row IV (Title ID: 4B4D07F6, v0.0.0.5).",
+  "title_id": "4B4D07F6",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_7/Saints%20Row%20IV_4B4D07F6_v0.0.0.5.zip",
+  "size_bytes": 7463166246,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "F8E437F252EBBDD775723155861FC8EA925291E9",
+  "requires_auth": false
+}

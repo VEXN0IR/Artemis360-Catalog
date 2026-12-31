@@ -1,0 +1,19 @@
+{
+  "id": "blood-tempest-5855053b-v0.0.0.0",
+  "title": "Blood Tempest",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Blood Tempest (Title ID: 5855053B, v0.0.0.0).",
+  "title_id": "5855053B",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Blood%20Tempest_5855053B_v0.0.0.0.zip",
+  "size_bytes": 49889478,
+  "sha1": "0BBD4F36BADFE0BE24271D04A106F1E30320E7F1",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "perplaxis-5855060f-v0.0.0.0",
+  "title": "Perplaxis",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Perplaxis (Title ID: 5855060F, v0.0.0.0).",
+  "title_id": "5855060F",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Perplaxis_5855060F_v0.0.0.0.zip",
+  "size_bytes": 77402310,
+  "sha1": "55E4AC59EBAFC80D4AF2945DCF242385416B09C9",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "king-s-quest-41560926-v0.0.0.2",
+  "title": "King's Quest",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.2",
+  "description": "King's Quest (Title ID: 41560926, v0.0.0.2).",
+  "title_id": "41560926",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_5/King%27s%20Quest_41560926_v0.0.0.2.zip",
+  "size_bytes": 3222233382,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "D5C1CC2FAFACBF29FC2B7F74BE5E00D9B6CE31E9",
+  "requires_auth": false
+}

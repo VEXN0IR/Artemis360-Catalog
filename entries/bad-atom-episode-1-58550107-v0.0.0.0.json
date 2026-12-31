@@ -1,0 +1,19 @@
+{
+  "id": "bad-atom-episode-1-58550107-v0.0.0.0",
+  "title": "Bad Atom Episode 1",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Bad Atom Episode 1 (Title ID: 58550107, v0.0.0.0).",
+  "title_id": "58550107",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Bad%20Atom%20Episode%201_58550107_v0.0.0.0.zip",
+  "size_bytes": 35799238,
+  "sha1": "A1A230C2D4C87A2E23329CA85A81284562DBB2FF",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,25 @@
+{
+  "id": "tu_5a4507da_5715737e_0000000a_1",
+  "title": "Two Worlds II · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "5A4507DA",
+  "media_id": "5715737E",
+  "base_version": "0000000A",
+  "package_type": "raw_tu",
+  "tu_file": "tu0000000a_00000000",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=24754",
+  "size_bytes": 3600384,
+  "added_date": "2026-12-26",
+  "description": "Official title update 1 for the disc with media ID 5715737E (base version 0000000A), from XboxUnity.",
+  "_unity": {
+    "tuid": "24754",
+    "xboxunity_media": "5715737E",
+    "xboxunity_base": "0000000A",
+    "xboxunity_hash": "243519AB90F543A948D1CCDEA4F972CF556C33BC",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

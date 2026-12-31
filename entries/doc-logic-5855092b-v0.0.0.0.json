@@ -1,0 +1,19 @@
+{
+  "id": "doc-logic-5855092b-v0.0.0.0",
+  "title": "Doc Logic",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Doc Logic (Title ID: 5855092B, v0.0.0.0).",
+  "title_id": "5855092B",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Doc%20Logic_5855092B_v0.0.0.0.zip",
+  "size_bytes": 46248134,
+  "sha1": "D135BCBD871988CA15503BCEA4B3035F009BB5F4",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

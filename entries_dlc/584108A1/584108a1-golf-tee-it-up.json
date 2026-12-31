@@ -1,0 +1,15 @@
+{
+  "id": "584108a1-golf-tee-it-up",
+  "title": "Golf Tee It Up!",
+  "name": "Golf Tee It Up!",
+  "title_id": "584108A1",
+  "game_title": "Golf: Tee It Up!",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Golf%20Tee%20It%20Up%21_584108A1.zip",
+  "size_bytes": 51852006,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

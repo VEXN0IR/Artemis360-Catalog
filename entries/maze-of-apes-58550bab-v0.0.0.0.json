@@ -1,0 +1,19 @@
+{
+  "id": "maze-of-apes-58550bab-v0.0.0.0",
+  "title": "Maze of Apes",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Maze of Apes (Title ID: 58550BAB, v0.0.0.0).",
+  "title_id": "58550BAB",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Maze%20of%20Apes_58550BAB_v0.0.0.0.zip",
+  "size_bytes": 5243078,
+  "sha1": "2840AAC03B4B203D9FF7AEE6F011660D323FE564",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

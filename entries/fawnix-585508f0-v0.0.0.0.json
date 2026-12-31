@@ -1,0 +1,19 @@
+{
+  "id": "fawnix-585508f0-v0.0.0.0",
+  "title": "Fawnix",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Fawnix (Title ID: 585508F0, v0.0.0.0).",
+  "title_id": "585508F0",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Fawnix_585508F0_v0.0.0.0.zip",
+  "size_bytes": 49684678,
+  "sha1": "B9D9B9BAF1C10AC50B160077940D9539E2E00009",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

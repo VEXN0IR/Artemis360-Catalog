@@ -1,0 +1,19 @@
+{
+  "id": "pelleteuse-58550969-v0.0.0.0",
+  "title": "Pelleteuse",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Pelleteuse (Title ID: 58550969, v0.0.0.0).",
+  "title_id": "58550969",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Pelleteuse_58550969_v0.0.0.0.zip",
+  "size_bytes": 17072326,
+  "sha1": "EFF1D4F3D3EE172A38E0DF3A94D0559C601CF35B",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

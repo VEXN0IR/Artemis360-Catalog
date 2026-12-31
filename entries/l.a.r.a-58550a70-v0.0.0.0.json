@@ -1,0 +1,19 @@
+{
+  "id": "l.a.r.a-58550a70-v0.0.0.0",
+  "title": "L.A.R.A",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "L.A.R.A (Title ID: 58550A70, v0.0.0.0).",
+  "title_id": "58550A70",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/L.A.R.A_58550A70_v0.0.0.0.zip",
+  "size_bytes": 41771206,
+  "sha1": "D9D317CEB01CB7AE409E5FF7E344201396B3B9BA",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

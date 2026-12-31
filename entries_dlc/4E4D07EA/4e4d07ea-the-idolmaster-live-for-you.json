@@ -1,0 +1,15 @@
+{
+  "id": "4e4d07ea-the-idolmaster-live-for-you",
+  "title": "The Idolmaster Live for You!",
+  "name": "The Idolmaster Live for You!",
+  "title_id": "4E4D07EA",
+  "game_title": "アイドルマスター ライブフォーユー！",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/The%20Idolmaster%20Live%20for%20You%21_4E4D07EA.zip",
+  "size_bytes": 4954428324,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

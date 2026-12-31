@@ -1,0 +1,19 @@
+{
+  "id": "bailout-585502e7-v0.0.0.0",
+  "title": "Bailout!",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Bailout! (Title ID: 585502E7, v0.0.0.0).",
+  "title_id": "585502E7",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Bailout%21_585502E7_v0.0.0.0.zip",
+  "size_bytes": 18251974,
+  "sha1": "D2C5A007D7575BE2F5A3E3B2B3B9BE6F60DA172B",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

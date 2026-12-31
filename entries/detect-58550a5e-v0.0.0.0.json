@@ -1,0 +1,19 @@
+{
+  "id": "detect-58550a5e-v0.0.0.0",
+  "title": "Detect",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Detect (Title ID: 58550A5E, v0.0.0.0).",
+  "title_id": "58550A5E",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Detect_58550A5E_v0.0.0.0.zip",
+  "size_bytes": 34533574,
+  "sha1": "2E34B0905E8EC4AD50936254DA62445301C32170",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

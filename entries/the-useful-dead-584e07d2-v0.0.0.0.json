@@ -1,0 +1,19 @@
+{
+  "id": "the-useful-dead-584e07d2-v0.0.0.0",
+  "title": "The Useful Dead",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "The Useful Dead (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/The%20Useful%20Dead_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 26763462,
+  "sha1": "C049979B31D3C761D3F6D7EE36FB7C1B8A03261B",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

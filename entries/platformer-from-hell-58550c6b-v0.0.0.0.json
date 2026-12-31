@@ -1,0 +1,19 @@
+{
+  "id": "platformer-from-hell-58550c6b-v0.0.0.0",
+  "title": "Platformer From Hell",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Platformer From Hell (Title ID: 58550C6B, v0.0.0.0).",
+  "title_id": "58550C6B",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Platformer%20From%20Hell_58550C6B_v0.0.0.0.zip",
+  "size_bytes": 52932806,
+  "sha1": "062750279E3B678F09B83860965E2092A5BA89FB",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

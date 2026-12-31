@@ -1,0 +1,25 @@
+{
+  "id": "tu_454108c0_186a1115_00000001_7",
+  "title": "Dragon Age: Origins · Title Update 7",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU7",
+  "title_id": "454108C0",
+  "media_id": "186A1115",
+  "base_version": "00000001",
+  "package_type": "raw_tu",
+  "tu_file": "TU_12K2260_0000004000000.00000000001O1",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=21500",
+  "size_bytes": 3506176,
+  "added_date": "2011-06-08",
+  "description": "Official title update 7 for the disc with media ID 186A1115 (base version 00000001), from XboxUnity.",
+  "_unity": {
+    "tuid": "21500",
+    "xboxunity_media": "186A1115",
+    "xboxunity_base": "00000001",
+    "xboxunity_hash": "55E6AD0A1E2B6220B0195A76DCF37F598CA0A01E",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

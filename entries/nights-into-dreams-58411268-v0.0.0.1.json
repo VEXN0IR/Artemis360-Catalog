@@ -1,0 +1,19 @@
+{
+  "id": "nights-into-dreams-58411268-v0.0.0.1",
+  "title": "NiGHTS into dreams",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.1",
+  "description": "NiGHTS into dreams (Title ID: 58411268, v0.0.0.1).",
+  "title_id": "58411268",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/NiGHTS%20into%20dreams_58411268_v0.0.0.1.zip",
+  "size_bytes": 2159653158,
+  "sha1": "48D14EE49CD27C71552156440EBB57B454F5FE8F",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,25 @@
+{
+  "id": "tu_4e4d0862_4f4f04ac_00000003_1",
+  "title": "DBX · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "4E4D0862",
+  "media_id": "4F4F04AC",
+  "base_version": "00000003",
+  "package_type": "raw_tu",
+  "tu_file": "tu00000003_00000000",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=24206",
+  "size_bytes": 140488704,
+  "added_date": "2015-02-15",
+  "description": "Official title update 1 for the disc with media ID 4F4F04AC (base version 00000003), from XboxUnity.",
+  "_unity": {
+    "tuid": "24206",
+    "xboxunity_media": "4F4F04AC",
+    "xboxunity_base": "00000003",
+    "xboxunity_hash": "DB96D199C126746A57560CCD8BC3191338E479DB",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

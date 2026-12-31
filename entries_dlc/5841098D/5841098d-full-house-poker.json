@@ -1,0 +1,15 @@
+{
+  "id": "5841098d-full-house-poker",
+  "title": "Full House Poker",
+  "name": "Full House Poker",
+  "title_id": "5841098D",
+  "game_title": "Full House Poker",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Full%20House%20Poker_5841098D.zip",
+  "size_bytes": 1041120,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

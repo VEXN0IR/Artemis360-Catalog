@@ -1,0 +1,19 @@
+{
+  "id": "explosionade-58550684-v0.0.0.0",
+  "title": "Explosionade",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Explosionade (Title ID: 58550684, v0.0.0.0).",
+  "title_id": "58550684",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Explosionade_58550684_v0.0.0.0.zip",
+  "size_bytes": 30687430,
+  "sha1": "0AE94464F8AFC3450AF2F2A5EA2EB8129698CAB6",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "crawlers-and-brawlers-58550ef4-v0.0.0.0",
+  "title": "Crawlers and Brawlers",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Crawlers and Brawlers (Title ID: 58550EF4, v0.0.0.0).",
+  "title_id": "58550EF4",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Crawlers%20and%20Brawlers_58550EF4_v0.0.0.0.zip",
+  "size_bytes": 62685382,
+  "sha1": "B08AB17F7F43A0B1456243B51C6141F5593944F3",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

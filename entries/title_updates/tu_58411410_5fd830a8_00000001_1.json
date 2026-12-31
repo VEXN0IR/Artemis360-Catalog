@@ -1,0 +1,25 @@
+{
+  "id": "tu_58411410_5fd830a8_00000001_1",
+  "title": "PAC-MAN MUSEUM · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "58411410",
+  "media_id": "5FD830A8",
+  "base_version": "00000001",
+  "package_type": "raw_tu",
+  "tu_file": "TU_1C4250G_0000004000000.0000000000081",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=23517",
+  "size_bytes": 335872,
+  "added_date": "2014-02-26",
+  "description": "Official title update 1 for the disc with media ID 5FD830A8 (base version 00000001), from XboxUnity.",
+  "_unity": {
+    "tuid": "23517",
+    "xboxunity_media": "5FD830A8",
+    "xboxunity_base": "00000001",
+    "xboxunity_hash": "18B96B4EF881A12E3DB17B5BBE1FC8E62F9C03CB",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

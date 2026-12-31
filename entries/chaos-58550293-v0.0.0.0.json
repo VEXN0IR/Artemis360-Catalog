@@ -1,0 +1,19 @@
+{
+  "id": "chaos-58550293-v0.0.0.0",
+  "title": "Chaos",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Chaos (Title ID: 58550293, v0.0.0.0).",
+  "title_id": "58550293",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Chaos_58550293_v0.0.0.0.zip",
+  "size_bytes": 12398790,
+  "sha1": "4AE5BEE571EB19E629135E0EB640061E46916159",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

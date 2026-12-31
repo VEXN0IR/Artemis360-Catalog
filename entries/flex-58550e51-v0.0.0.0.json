@@ -1,0 +1,19 @@
+{
+  "id": "flex-58550e51-v0.0.0.0",
+  "title": "Flex",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Flex (Title ID: 58550E51, v0.0.0.0).",
+  "title_id": "58550E51",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Flex_58550E51_v0.0.0.0.zip",
+  "size_bytes": 11722950,
+  "sha1": "A2A798978A8487CC73B20F6B030637B8864BCD51",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "are-you-smart-enough-585507e4-v0.0.0.0",
+  "title": "Are You Smart Enough",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Are You Smart Enough (Title ID: 585507E4, v0.0.0.0).",
+  "title_id": "585507E4",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Are%20You%20Smart%20Enough_585507E4_v0.0.0.0.zip",
+  "size_bytes": 26738886,
+  "sha1": "A81548F3D7D86AC7E0732312F366F6072F537544",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

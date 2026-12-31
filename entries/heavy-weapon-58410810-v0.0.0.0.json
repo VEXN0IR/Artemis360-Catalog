@@ -1,0 +1,19 @@
+{
+  "id": "heavy-weapon-58410810-v0.0.0.0",
+  "title": "Heavy Weapon",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Heavy Weapon (Title ID: 58410810, v0.0.0.0).",
+  "title_id": "58410810",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Heavy%20Weapon_58410810_v0.0.0.0.zip",
+  "size_bytes": 38342854,
+  "sha1": "98E9393039BC30C165EAEF6E924BCE1DDE619AAB",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

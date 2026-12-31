@@ -1,0 +1,19 @@
+{
+  "id": "change-of-color-585504c3-v0.0.0.0",
+  "title": "Change of color",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Change of color (Title ID: 585504C3, v0.0.0.0).",
+  "title_id": "585504C3",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Change%20of%20color_585504C3_v0.0.0.0.zip",
+  "size_bytes": 44376262,
+  "sha1": "4F1107B11050FEECAB5C86E80C5ED89E9C04B625",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

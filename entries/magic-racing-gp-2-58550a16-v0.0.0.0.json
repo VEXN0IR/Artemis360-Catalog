@@ -1,0 +1,19 @@
+{
+  "id": "magic-racing-gp-2-58550a16-v0.0.0.0",
+  "title": "Magic Racing GP 2",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Magic Racing GP 2 (Title ID: 58550A16, v0.0.0.0).",
+  "title_id": "58550A16",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Magic%20Racing%20GP%202_58550A16_v0.0.0.0.zip",
+  "size_bytes": 160755910,
+  "sha1": "53D8A44E20A883EEEF9864FE73C9ECE2AD03787C",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

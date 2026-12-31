@@ -1,0 +1,25 @@
+{
+  "id": "tu_5451082c_2122f82e_00000003_4",
+  "title": "Warhammer 40,000: Space Marine · Title Update 4",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU4",
+  "title_id": "5451082C",
+  "media_id": "2122F82E",
+  "base_version": "00000003",
+  "package_type": "raw_tu",
+  "tu_file": "tu00000003_00000000",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=22108",
+  "size_bytes": 16769024,
+  "added_date": "2012-01-24",
+  "description": "Official title update 4 for the disc with media ID 2122F82E (base version 00000003), from XboxUnity.",
+  "_unity": {
+    "tuid": "22108",
+    "xboxunity_media": "2122F82E",
+    "xboxunity_base": "00000003",
+    "xboxunity_hash": "ADAEC7D6F6D8FDECDADFFF7D5845929A14659619",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

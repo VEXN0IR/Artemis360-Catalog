@@ -1,0 +1,19 @@
+{
+  "id": "chaos-shift-585506da-v0.0.0.0",
+  "title": "Chaos Shift",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Chaos Shift (Title ID: 585506DA, v0.0.0.0).",
+  "title_id": "585506DA",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Chaos%20Shift_585506DA_v0.0.0.0.zip",
+  "size_bytes": 36749510,
+  "sha1": "FE546A61B3E032FEA055867E13D9CE5903409F62",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

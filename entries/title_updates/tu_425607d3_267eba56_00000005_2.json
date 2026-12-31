@@ -1,0 +1,25 @@
+{
+  "id": "tu_425607d3_267eba56_00000005_2",
+  "title": "Turok · Title Update 2",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU2",
+  "title_id": "425607D3",
+  "media_id": "267EBA56",
+  "base_version": "00000005",
+  "package_type": "raw_tu",
+  "tu_file": "TU_115C1UJ_000000K000000.00000000000G5",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=21461",
+  "size_bytes": 1617920,
+  "added_date": "2011-06-08",
+  "description": "Official title update 2 for the disc with media ID 267EBA56 (base version 00000005), from XboxUnity.",
+  "_unity": {
+    "tuid": "21461",
+    "xboxunity_media": "267EBA56",
+    "xboxunity_base": "00000005",
+    "xboxunity_hash": "FD74559F40F3298D86F9165CC043AD7CD46CB3C3",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

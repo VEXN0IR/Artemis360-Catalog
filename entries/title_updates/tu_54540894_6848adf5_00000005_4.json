@@ -1,0 +1,25 @@
+{
+  "id": "tu_54540894_6848adf5_00000005_4",
+  "title": "NBA 2K12 · Title Update 4",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU4",
+  "title_id": "54540894",
+  "media_id": "6848ADF5",
+  "base_version": "00000005",
+  "package_type": "raw_tu",
+  "tu_file": "TU_1A5824K_000000K000000.0000000000105",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=22045",
+  "size_bytes": 2408448,
+  "added_date": "2011-12-15",
+  "description": "Official title update 4 for the disc with media ID 6848ADF5 (base version 00000005), from XboxUnity.",
+  "_unity": {
+    "tuid": "22045",
+    "xboxunity_media": "6848ADF5",
+    "xboxunity_base": "00000005",
+    "xboxunity_hash": "75ACA4462584F16CE4177372BE560A8A94A9C216",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

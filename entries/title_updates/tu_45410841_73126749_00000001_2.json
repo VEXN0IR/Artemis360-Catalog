@@ -1,0 +1,25 @@
+{
+  "id": "tu_45410841_73126749_00000001_2",
+  "title": "NFL Head Coach 09 · Title Update 2",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU2",
+  "title_id": "45410841",
+  "media_id": "73126749",
+  "base_version": "00000001",
+  "package_type": "raw_tu",
+  "tu_file": "TU_12K2221_0000004000000.00000000000G1",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=24572",
+  "size_bytes": 1298432,
+  "added_date": "2026-09-05",
+  "description": "Official title update 2 for the disc with media ID 73126749 (base version 00000001), from XboxUnity.",
+  "_unity": {
+    "tuid": "24572",
+    "xboxunity_media": "73126749",
+    "xboxunity_base": "00000001",
+    "xboxunity_hash": "D5D967FC9987935A20FD67101756EC15149FC4F2",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

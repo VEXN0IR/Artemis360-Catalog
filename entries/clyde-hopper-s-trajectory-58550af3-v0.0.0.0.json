@@ -1,0 +1,19 @@
+{
+  "id": "clyde-hopper-s-trajectory-58550af3-v0.0.0.0",
+  "title": "Clyde Hopper's Trajectory",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Clyde Hopper's Trajectory (Title ID: 58550AF3, v0.0.0.0).",
+  "title_id": "58550AF3",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Clyde%20Hopper%27s%20Trajectory_58550AF3_v0.0.0.0.zip",
+  "size_bytes": 56496326,
+  "sha1": "C7D9F1670ACE43533A6522DF5D8A238441CD2F20",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

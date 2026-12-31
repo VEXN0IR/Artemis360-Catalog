@@ -1,0 +1,19 @@
+{
+  "id": "full-auto-534507d5-v0.0.0.5",
+  "title": "Full Auto",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.5",
+  "description": "Full Auto (Title ID: 534507D5, v0.0.0.5).",
+  "title_id": "534507D5",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_4/Full%20Auto_534507D5_v0.0.0.5.zip",
+  "size_bytes": 3506442534,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "4CFB28B1605884296EF06877324BBEC1B5E4EA73",
+  "requires_auth": false
+}

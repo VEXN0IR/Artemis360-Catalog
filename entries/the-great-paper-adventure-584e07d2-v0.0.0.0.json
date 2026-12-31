@@ -1,0 +1,19 @@
+{
+  "id": "the-great-paper-adventure-584e07d2-v0.0.0.0",
+  "title": "The Great Paper Adventure",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "The Great Paper Adventure (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/The%20Great%20Paper%20Adventure_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 155087046,
+  "sha1": "DD1DEB0D9412864F4ABCE218DF8262B843170E6D",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

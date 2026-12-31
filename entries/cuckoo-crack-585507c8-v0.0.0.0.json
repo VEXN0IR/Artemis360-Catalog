@@ -1,0 +1,19 @@
+{
+  "id": "cuckoo-crack-585507c8-v0.0.0.0",
+  "title": "Cuckoo Crack",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Cuckoo Crack (Title ID: 585507C8, v0.0.0.0).",
+  "title_id": "585507C8",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Cuckoo%20Crack_585507C8_v0.0.0.0.zip",
+  "size_bytes": 13627590,
+  "sha1": "6F9EEB432801E5821EF76B98ECDA5DE0A0289BDA",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

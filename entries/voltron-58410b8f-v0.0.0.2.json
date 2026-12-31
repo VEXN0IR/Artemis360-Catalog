@@ -1,0 +1,19 @@
+{
+  "id": "voltron-58410b8f-v0.0.0.2",
+  "title": "Voltron",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.2",
+  "description": "Voltron (Title ID: 58410B8F, v0.0.0.2).",
+  "title_id": "58410B8F",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Voltron_58410B8F_v0.0.0.2.zip",
+  "size_bytes": 1211695302,
+  "sha1": "48799CB01CE20EAC30CD76D6506169314745D530",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

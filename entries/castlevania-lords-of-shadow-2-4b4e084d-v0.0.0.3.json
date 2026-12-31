@@ -1,0 +1,19 @@
+{
+  "id": "castlevania-lords-of-shadow-2-4b4e084d-v0.0.0.3",
+  "title": "Castlevania Lords of Shadow 2",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.3",
+  "description": "Castlevania Lords of Shadow 2 (Title ID: 4B4E084D, v0.0.0.3).",
+  "title_id": "4B4E084D",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_2/Castlevania%20Lords%20of%20Shadow%202_4B4E084D_v0.0.0.3.zip",
+  "size_bytes": 4354728230,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "948A1EE74A1CE94FCB6791F0A208DA4877A2A6F9",
+  "requires_auth": false
+}

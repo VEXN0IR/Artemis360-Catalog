@@ -1,0 +1,25 @@
+{
+  "id": "tu_4e4d0859_5d762d06_00000002_3",
+  "title": "TEKKEN TAG TOURNAMENT 2 · Title Update 3",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU3",
+  "title_id": "4E4D0859",
+  "media_id": "5D762D06",
+  "base_version": "00000002",
+  "package_type": "raw_tu",
+  "tu_file": "TU_174Q22P_0000008000000.00000000000O2",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=22647",
+  "size_bytes": 3153920,
+  "added_date": "2012-11-25",
+  "description": "Official title update 3 for the disc with media ID 5D762D06 (base version 00000002), from XboxUnity.",
+  "_unity": {
+    "tuid": "22647",
+    "xboxunity_media": "5D762D06",
+    "xboxunity_base": "00000002",
+    "xboxunity_hash": "AEA28FCD57130BB3E217DD6B011AA5C0DE5974F0",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

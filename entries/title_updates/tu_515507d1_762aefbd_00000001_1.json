@@ -1,0 +1,25 @@
+{
+  "id": "tu_515507d1_762aefbd_00000001_1",
+  "title": "ESCHATOS · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "515507D1",
+  "media_id": "762AEFBD",
+  "base_version": "00000001",
+  "package_type": "raw_tu",
+  "tu_file": "TU_18LA1UH_0000004000000.0000000000081",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=23844",
+  "size_bytes": 294912,
+  "added_date": "2014-09-05",
+  "description": "Official title update 1 for the disc with media ID 762AEFBD (base version 00000001), from XboxUnity.",
+  "_unity": {
+    "tuid": "23844",
+    "xboxunity_media": "762AEFBD",
+    "xboxunity_base": "00000001",
+    "xboxunity_hash": "10FE60DC5A17F10213423D2F1961FF5DE40ECFF2",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

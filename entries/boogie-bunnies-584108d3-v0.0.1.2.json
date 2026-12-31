@@ -1,0 +1,19 @@
+{
+  "id": "boogie-bunnies-584108d3-v0.0.1.2",
+  "title": "Boogie Bunnies",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.1.2",
+  "description": "Boogie Bunnies (Title ID: 584108D3, v0.0.1.2).",
+  "title_id": "584108D3",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Boogie%20Bunnies_584108D3_v0.0.1.2.zip",
+  "size_bytes": 41754822,
+  "sha1": "8766E80C18C6BC6CB4E929F4C4AB1C6DC21A48B0",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

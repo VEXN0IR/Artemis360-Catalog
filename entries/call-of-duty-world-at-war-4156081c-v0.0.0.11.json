@@ -1,0 +1,19 @@
+{
+  "id": "call-of-duty-world-at-war-4156081c-v0.0.0.11",
+  "title": "Call of Duty World at War",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.11",
+  "description": "Call of Duty World at War (Title ID: 4156081C, v0.0.0.11).",
+  "title_id": "4156081C",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_2/Call%20of%20Duty%20World%20at%20War_4156081C_v0.0.0.11.zip",
+  "size_bytes": 6836207910,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "D958D7899B477EBD84A05FD96267C99099F647E7",
+  "requires_auth": false
+}

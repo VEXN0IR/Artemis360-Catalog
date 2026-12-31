@@ -1,0 +1,19 @@
+{
+  "id": "the-wolf-among-us-58411216-v0.0.0.2",
+  "title": "The Wolf Among Us",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.2",
+  "description": "The Wolf Among Us (Title ID: 58411216, v0.0.0.2).",
+  "title_id": "58411216",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/The%20Wolf%20Among%20Us_58411216_v0.0.0.2.zip",
+  "size_bytes": 924659910,
+  "sha1": "BA2392D9742808DBE95BDE3A8471147974F5AA9F",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

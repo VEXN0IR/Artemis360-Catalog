@@ -1,0 +1,19 @@
+{
+  "id": "rushn-attack-ex-patriot-58410a17-v0.0.0.1",
+  "title": "Rush’N Attack Ex-Patriot",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.1",
+  "description": "Rush’N Attack Ex-Patriot (Title ID: 58410A17, v0.0.0.1).",
+  "title_id": "58410A17",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Rush%E2%80%99N%20Attack%20Ex-Patriot_58410A17_v0.0.0.1.zip",
+  "size_bytes": 751263942,
+  "sha1": "BDD3C66390C35E37514210632E5ECA79854AA938",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

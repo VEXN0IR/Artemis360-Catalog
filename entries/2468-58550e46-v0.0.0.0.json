@@ -1,0 +1,19 @@
+{
+  "id": "2468-58550e46-v0.0.0.0",
+  "title": "2468",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "2468 (Title ID: 58550E46, v0.0.0.0).",
+  "title_id": "58550E46",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/2468_58550E46_v0.0.0.0.zip",
+  "size_bytes": 3834054,
+  "sha1": "97A2406FB490C111F7AB2CEE6EFA0786BF97E7BC",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "fast-food-585506d4-v0.0.0.0",
+  "title": "Fast Food",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Fast Food (Title ID: 585506D4, v0.0.0.0).",
+  "title_id": "585506D4",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Fast%20Food_585506D4_v0.0.0.0.zip",
+  "size_bytes": 6459590,
+  "sha1": "011E699B5A8C291D4DD5355110482D79278D0C85",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

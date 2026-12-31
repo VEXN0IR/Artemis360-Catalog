@@ -1,0 +1,25 @@
+{
+  "id": "tu_535107fa_2f2ba55e_0000000a_1",
+  "title": "DEUS EX: HUMAN REVOLUTION · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "535107FA",
+  "media_id": "2F2BA55E",
+  "base_version": "0000000A",
+  "package_type": "raw_tu",
+  "tu_file": "tu0000000a_00000000",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=24729",
+  "size_bytes": 1355776,
+  "added_date": "2026-12-26",
+  "description": "Official title update 1 for the disc with media ID 2F2BA55E (base version 0000000A), from XboxUnity.",
+  "_unity": {
+    "tuid": "24729",
+    "xboxunity_media": "2F2BA55E",
+    "xboxunity_base": "0000000A",
+    "xboxunity_hash": "E8C1AC5FA71406BA3277B658BCB31EEF37461E46",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

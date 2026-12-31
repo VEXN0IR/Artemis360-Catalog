@@ -1,0 +1,19 @@
+{
+  "id": "the-evil-within-425307f4-v0.0.0.3",
+  "title": "The Evil Within",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.3",
+  "description": "The Evil Within (Title ID: 425307F4, v0.0.0.3).",
+  "title_id": "425307F4",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_8/The%20Evil%20Within_425307F4_v0.0.0.3.zip",
+  "size_bytes": 7413268774,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "D1D9E47C6FF4C9F36A7C0F7A1EB1967B33BCA33D",
+  "requires_auth": false
+}

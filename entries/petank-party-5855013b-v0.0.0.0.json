@@ -1,0 +1,19 @@
+{
+  "id": "petank-party-5855013b-v0.0.0.0",
+  "title": "Petank Party",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Petank Party (Title ID: 5855013B, v0.0.0.0).",
+  "title_id": "5855013B",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Petank%20Party_5855013B_v0.0.0.0.zip",
+  "size_bytes": 109252806,
+  "sha1": "F53BE24A9D41DAFC505D04144B074A51637E4DE0",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

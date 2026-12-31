@@ -1,0 +1,19 @@
+{
+  "id": "pastels-square-585502bd-v0.0.0.0",
+  "title": "Pastels Square",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Pastels Square (Title ID: 585502BD, v0.0.0.0).",
+  "title_id": "585502BD",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Pastels%20Square_585502BD_v0.0.0.0.zip",
+  "size_bytes": 49008838,
+  "sha1": "BA2A9480BAD3448E9033161E16FE4C4E8833CB1C",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

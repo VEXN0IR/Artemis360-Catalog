@@ -1,0 +1,19 @@
+{
+  "id": "584e07d2-v0.0.0.0-359f32",
+  "title": "鉄鋼歩兵",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "鉄鋼歩兵 (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/%E9%89%84%E9%8B%BC%E6%AD%A9%E5%85%B5_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 23548102,
+  "sha1": "8C6E07B0F2712CCABBC675CC39D83F0118A8446E",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

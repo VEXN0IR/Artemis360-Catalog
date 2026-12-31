@@ -1,0 +1,19 @@
+{
+  "id": "p3-58550a46-v0.0.0.0",
+  "title": "P3",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "P3 (Title ID: 58550A46, v0.0.0.0).",
+  "title_id": "58550A46",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/P3_58550A46_v0.0.0.0.zip",
+  "size_bytes": 32137414,
+  "sha1": "2F4B1C1479E97876AF15AF26A1599611D95041FA",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

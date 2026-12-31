@@ -1,0 +1,19 @@
+{
+  "id": "run-away-584e07d2-v0.0.0.0",
+  "title": "Run Away",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Run Away (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Run%20Away_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 9085126,
+  "sha1": "8164A2845F0A7008C418B1C80ECC60B8A850BB52",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

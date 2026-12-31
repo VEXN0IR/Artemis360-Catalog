@@ -1,0 +1,15 @@
+{
+  "id": "5451085d-wwe-smackdown-vs.-raw-2011",
+  "title": "WWE SmackDown vs. Raw 2011",
+  "name": "WWE SmackDown vs. Raw 2011",
+  "title_id": "5451085D",
+  "game_title": "WWE Smackdown vs. Raw 2011",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/WWE%20SmackDown%20vs.%20Raw%202011_5451085D.zip",
+  "size_bytes": 274948618,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

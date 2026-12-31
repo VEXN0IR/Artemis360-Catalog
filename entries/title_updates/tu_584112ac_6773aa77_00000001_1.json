@@ -1,0 +1,25 @@
+{
+  "id": "tu_584112ac_6773aa77_00000001_1",
+  "title": "Darts Vs Zombies · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "584112AC",
+  "media_id": "6773AA77",
+  "base_version": "00000001",
+  "package_type": "raw_tu",
+  "tu_file": "tu00000001_00000000",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=24736",
+  "size_bytes": 1753088,
+  "added_date": "2026-12-26",
+  "description": "Official title update 1 for the disc with media ID 6773AA77 (base version 00000001), from XboxUnity.",
+  "_unity": {
+    "tuid": "24736",
+    "xboxunity_media": "6773AA77",
+    "xboxunity_base": "00000001",
+    "xboxunity_hash": "6A8510F9E890DE3394394EDC5541A7541ABF565D",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "jamsouls-58550d0d-v0.0.0.0",
+  "title": "JamSouls !",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "JamSouls ! (Title ID: 58550D0D, v0.0.0.0).",
+  "title_id": "58550D0D",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/JamSouls%20%21_58550D0D_v0.0.0.0.zip",
+  "size_bytes": 162066630,
+  "sha1": "D20831CF699B93F378A8DF02323C9DA6F2AA4E20",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

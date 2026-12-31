@@ -1,0 +1,19 @@
+{
+  "id": "this-way-that-way-584e07d2-v0.0.0.0",
+  "title": "This Way That Way",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "This Way That Way (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/This%20Way%20That%20Way_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 19562694,
+  "sha1": "11EE8F70B8E9BE33A1CBD7E9E4F70DC3A05B9B06",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "mage-cage-58550bce-v0.0.0.0",
+  "title": "Mage Cage",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Mage Cage (Title ID: 58550BCE, v0.0.0.0).",
+  "title_id": "58550BCE",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Mage%20Cage_58550BCE_v0.0.0.0.zip",
+  "size_bytes": 106631366,
+  "sha1": "7AC3CEA8B274FCA2BBDB5F9ABA58AB83D9CA384F",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

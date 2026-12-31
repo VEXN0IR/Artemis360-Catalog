@@ -1,0 +1,19 @@
+{
+  "id": "angry-wizards-585508c7-v0.0.0.0",
+  "title": "Angry Wizards",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Angry Wizards (Title ID: 585508C7, v0.0.0.0).",
+  "title_id": "585508C7",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Angry%20Wizards_585508C7_v0.0.0.0.zip",
+  "size_bytes": 82067654,
+  "sha1": "DEF1F60E8F2B4E19FA6F1EE7ABAB632FAFD808B3",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

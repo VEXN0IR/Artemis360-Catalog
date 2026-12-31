@@ -1,0 +1,19 @@
+{
+  "id": "i-heart-shift-585502e1-v0.0.0.0",
+  "title": "I Heart Shift",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "I Heart Shift (Title ID: 585502E1, v0.0.0.0).",
+  "title_id": "585502E1",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/I%20Heart%20Shift_585502E1_v0.0.0.0.zip",
+  "size_bytes": 1208518,
+  "sha1": "EF8E1A42BE7BEEF595AB9DB87B5C9064BD7B8720",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

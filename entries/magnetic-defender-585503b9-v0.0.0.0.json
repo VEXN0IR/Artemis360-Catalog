@@ -1,0 +1,19 @@
+{
+  "id": "magnetic-defender-585503b9-v0.0.0.0",
+  "title": "Magnetic Defender",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Magnetic Defender (Title ID: 585503B9, v0.0.0.0).",
+  "title_id": "585503B9",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Magnetic%20Defender_585503B9_v0.0.0.0.zip",
+  "size_bytes": 55820486,
+  "sha1": "8679E729DA7404B55829178A2E36353E6901EBE7",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "state-of-decay-584111e8-v0.0.0.5",
+  "title": "State of Decay",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.5",
+  "description": "State of Decay (Title ID: 584111E8, v0.0.0.5).",
+  "title_id": "584111E8",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/State%20of%20Decay_584111E8_v0.0.0.5.zip",
+  "size_bytes": 1945510086,
+  "sha1": "5F7D40D38E6E251BF618B057F727B5240EBDD38A",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

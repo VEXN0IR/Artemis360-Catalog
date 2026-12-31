@@ -1,0 +1,19 @@
+{
+  "id": "project-windstorm-584e07d2-v0.0.0.0",
+  "title": "Project Windstorm",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Project Windstorm (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Project%20Windstorm_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 52388038,
+  "sha1": "9FC4606A00E33D113C6F9C504C735571388B3A36",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

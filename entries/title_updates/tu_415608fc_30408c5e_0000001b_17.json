@@ -1,0 +1,25 @@
+{
+  "id": "tu_415608fc_30408c5e_0000001b_17",
+  "title": "Call of Duty : Ghosts · Title Update 17",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU17",
+  "title_id": "415608FC",
+  "media_id": "30408C5E",
+  "base_version": "0000001B",
+  "package_type": "raw_tu",
+  "tu_file": "tu0000001b_00000000",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=24483",
+  "size_bytes": 144363520,
+  "added_date": "2016-05-29",
+  "description": "Official title update 17 for the disc with media ID 30408C5E (base version 0000001B), from XboxUnity.",
+  "_unity": {
+    "tuid": "24483",
+    "xboxunity_media": "30408C5E",
+    "xboxunity_base": "0000001B",
+    "xboxunity_hash": "C0AAFCACC060B02C6C3E843C50BE6BF2842715FC",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

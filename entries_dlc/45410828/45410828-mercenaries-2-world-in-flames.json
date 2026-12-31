@@ -1,0 +1,15 @@
+{
+  "id": "45410828-mercenaries-2-world-in-flames",
+  "title": "Mercenaries 2 World in Flames",
+  "name": "Mercenaries 2 World in Flames",
+  "title_id": "45410828",
+  "game_title": "Mercenaries 2",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Mercenaries%202%20World%20in%20Flames_45410828.zip",
+  "size_bytes": 698823158,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

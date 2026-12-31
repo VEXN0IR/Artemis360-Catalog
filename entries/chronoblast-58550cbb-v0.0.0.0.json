@@ -1,0 +1,19 @@
+{
+  "id": "chronoblast-58550cbb-v0.0.0.0",
+  "title": "Chronoblast",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Chronoblast (Title ID: 58550CBB, v0.0.0.0).",
+  "title_id": "58550CBB",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Chronoblast_58550CBB_v0.0.0.0.zip",
+  "size_bytes": 119771334,
+  "sha1": "DB4AB36C7B6DA63CCDE9E314E935F328339CA4E4",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

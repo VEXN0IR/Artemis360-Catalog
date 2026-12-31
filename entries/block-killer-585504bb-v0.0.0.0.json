@@ -1,0 +1,19 @@
+{
+  "id": "block-killer-585504bb-v0.0.0.0",
+  "title": "Block Killer",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Block Killer (Title ID: 585504BB, v0.0.0.0).",
+  "title_id": "585504BB",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Block%20Killer_585504BB_v0.0.0.0.zip",
+  "size_bytes": 15536326,
+  "sha1": "6D0588DC3CC22DDCB125A597C0346886350E6700",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

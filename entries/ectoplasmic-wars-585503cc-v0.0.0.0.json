@@ -1,0 +1,19 @@
+{
+  "id": "ectoplasmic-wars-585503cc-v0.0.0.0",
+  "title": "Ectoplasmic Wars",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Ectoplasmic Wars (Title ID: 585503CC, v0.0.0.0).",
+  "title_id": "585503CC",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Ectoplasmic%20Wars_585503CC_v0.0.0.0.zip",
+  "size_bytes": 113287366,
+  "sha1": "D1289CA293C9773053EDBD768B03710B31F3AFB1",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

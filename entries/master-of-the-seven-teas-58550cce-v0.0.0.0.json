@@ -1,0 +1,19 @@
+{
+  "id": "master-of-the-seven-teas-58550cce-v0.0.0.0",
+  "title": "Master of the Seven Teas",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Master of the Seven Teas (Title ID: 58550CCE, v0.0.0.0).",
+  "title_id": "58550CCE",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Master%20of%20the%20Seven%20Teas_58550CCE_v0.0.0.0.zip",
+  "size_bytes": 63373510,
+  "sha1": "5B17878EEFAF9993A7D08C9B2CA9A29F1F5EB444",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

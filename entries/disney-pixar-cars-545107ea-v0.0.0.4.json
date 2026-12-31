@@ -1,0 +1,19 @@
+{
+  "id": "disney-pixar-cars-545107ea-v0.0.0.4",
+  "title": "Disney Pixar Cars",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.4",
+  "description": "Disney Pixar Cars (Title ID: 545107EA, v0.0.0.4).",
+  "title_id": "545107EA",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_3/Disney%20Pixar%20Cars_545107EA_v0.0.0.4.zip",
+  "size_bytes": 5883904294,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "D50907488513D024678EC751C1E8CC1494BD5177",
+  "requires_auth": false
+}

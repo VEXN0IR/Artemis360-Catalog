@@ -1,0 +1,19 @@
+{
+  "id": "dot-58550a4d-v0.0.0.0",
+  "title": "Dot",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Dot (Title ID: 58550A4D, v0.0.0.0).",
+  "title_id": "58550A4D",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Dot_58550A4D_v0.0.0.0.zip",
+  "size_bytes": 131270,
+  "sha1": "23C37EE4E6A7232CC42DB08364E3024DBB8FF52A",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

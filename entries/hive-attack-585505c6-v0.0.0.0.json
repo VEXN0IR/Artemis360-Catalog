@@ -1,0 +1,19 @@
+{
+  "id": "hive-attack-585505c6-v0.0.0.0",
+  "title": "Hive Attack",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Hive Attack (Title ID: 585505C6, v0.0.0.0).",
+  "title_id": "585505C6",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Hive%20Attack_585505C6_v0.0.0.0.zip",
+  "size_bytes": 3260614,
+  "sha1": "A81072664461C82B8F23BD0ADAB42D3CA2C3061C",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

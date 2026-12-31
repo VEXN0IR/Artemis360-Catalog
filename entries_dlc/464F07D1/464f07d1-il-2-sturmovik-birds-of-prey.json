@@ -1,0 +1,15 @@
+{
+  "id": "464f07d1-il-2-sturmovik-birds-of-prey",
+  "title": "IL-2 Sturmovik Birds of Prey",
+  "name": "IL-2 Sturmovik Birds of Prey",
+  "title_id": "464F07D1",
+  "game_title": "IL-2: Birds of Prey",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/IL-2%20Sturmovik%20Birds%20of%20Prey_464F07D1.zip",
+  "size_bytes": 168384,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

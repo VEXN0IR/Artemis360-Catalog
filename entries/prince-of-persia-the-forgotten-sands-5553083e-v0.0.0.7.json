@@ -1,0 +1,19 @@
+{
+  "id": "prince-of-persia-the-forgotten-sands-5553083e-v0.0.0.7",
+  "title": "Prince of Persia The Forgotten Sands",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.7",
+  "description": "Prince of Persia The Forgotten Sands (Title ID: 5553083E, v0.0.0.7).",
+  "title_id": "5553083E",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_6/Prince%20of%20Persia%20The%20Forgotten%20Sands_5553083E_v0.0.0.7.zip",
+  "size_bytes": 4924539174,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "83DC4D10EC0819F153C91B2553653D00B8D3F526",
+  "requires_auth": false
+}

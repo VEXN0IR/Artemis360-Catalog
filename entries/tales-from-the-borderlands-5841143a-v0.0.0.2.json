@@ -1,0 +1,19 @@
+{
+  "id": "tales-from-the-borderlands-5841143a-v0.0.0.2",
+  "title": "Tales from the Borderlands",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Demos",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.2",
+  "description": "Tales from the Borderlands (Title ID: 5841143A, v0.0.0.2).",
+  "title_id": "5841143A",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_game_trials/Tales%20from%20the%20Borderlands_5841143A_v0.0.0.2.zip",
+  "size_bytes": 905519302,
+  "sha1": "27641A070778DAF919579131E0826C62CB5C1001",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

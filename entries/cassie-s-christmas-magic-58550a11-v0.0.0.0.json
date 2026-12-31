@@ -1,0 +1,19 @@
+{
+  "id": "cassie-s-christmas-magic-58550a11-v0.0.0.0",
+  "title": "Cassie's Christmas Magic",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Cassie's Christmas Magic (Title ID: 58550A11, v0.0.0.0).",
+  "title_id": "58550A11",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Cassie%27s%20Christmas%20Magic_58550A11_v0.0.0.0.zip",
+  "size_bytes": 36638918,
+  "sha1": "21336144AE198582597D6CE83FD8F203BD5E54F3",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

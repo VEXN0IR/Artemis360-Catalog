@@ -1,0 +1,19 @@
+{
+  "id": "alien-breed-episode-1-58410964-v0.0.1.2",
+  "title": "Alien Breed Episode 1",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.1.2",
+  "description": "Alien Breed Episode 1 (Title ID: 58410964, v0.0.1.2).",
+  "title_id": "58410964",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Alien%20Breed%20Episode%201_58410964_v0.0.1.2.zip",
+  "size_bytes": 445313222,
+  "sha1": "BED035B54EB3830DAB36C42A59EBC52EEA19DC66",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

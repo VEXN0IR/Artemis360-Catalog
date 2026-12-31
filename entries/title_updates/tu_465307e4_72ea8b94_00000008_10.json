@@ -1,0 +1,25 @@
+{
+  "id": "tu_465307e4_72ea8b94_00000008_10",
+  "title": "DARK SOULS II · Title Update 10",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU10",
+  "title_id": "465307E4",
+  "media_id": "72EA8B94",
+  "base_version": "00000008",
+  "package_type": "raw_tu",
+  "tu_file": "tu00000008_00000000",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=24198",
+  "size_bytes": 119324672,
+  "added_date": "2015-02-05",
+  "description": "Official title update 10 for the disc with media ID 72EA8B94 (base version 00000008), from XboxUnity.",
+  "_unity": {
+    "tuid": "24198",
+    "xboxunity_media": "72EA8B94",
+    "xboxunity_base": "00000008",
+    "xboxunity_hash": "A0E725A34A0D475941568CD8F5ECA19F5AD78AA8",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

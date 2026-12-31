@@ -1,0 +1,19 @@
+{
+  "id": "battleship-arcade-58550dbb-v0.0.0.0",
+  "title": "BattleShip Arcade",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "BattleShip Arcade (Title ID: 58550DBB, v0.0.0.0).",
+  "title_id": "58550DBB",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/BattleShip%20Arcade_58550DBB_v0.0.0.0.zip",
+  "size_bytes": 83255494,
+  "sha1": "A80A40EC54E0615B2F394A24F3C4C46C2D193888",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

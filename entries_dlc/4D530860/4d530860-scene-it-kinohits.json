@@ -1,0 +1,15 @@
+{
+  "id": "4d530860-scene-it-kinohits",
+  "title": "Scene It Kinohits",
+  "name": "Scene It Kinohits",
+  "title_id": "4D530860",
+  "game_title": "Scene It? BOS!",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Scene%20It%20Kinohits_4D530860.zip",
+  "size_bytes": 593477858,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

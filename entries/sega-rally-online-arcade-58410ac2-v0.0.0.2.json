@@ -1,0 +1,19 @@
+{
+  "id": "sega-rally-online-arcade-58410ac2-v0.0.0.2",
+  "title": "SEGA Rally Online Arcade",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Demos",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.2",
+  "description": "SEGA Rally Online Arcade (Title ID: 58410AC2, v0.0.0.2).",
+  "title_id": "58410AC2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_game_trials/SEGA%20Rally%20Online%20Arcade_58410AC2_v0.0.0.2.zip",
+  "size_bytes": 1314652358,
+  "sha1": "3F2DDC47C509DF4FBE53F4C529D3C2CBF7131353",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "solar-hoops-584e07d2-v0.0.0.0",
+  "title": "Solar Hoops",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Solar Hoops (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Solar%20Hoops_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 17248454,
+  "sha1": "42431C80CD50BF9022ECDD88A1E3FB9D314E608D",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

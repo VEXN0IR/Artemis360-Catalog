@@ -1,0 +1,19 @@
+{
+  "id": "pushy-584e07d2-v0.0.0.0",
+  "title": "Pushy",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Pushy (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Pushy_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 124539078,
+  "sha1": "3E26A07F4627CE49E221DD790F02FF6F73CD8FC1",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

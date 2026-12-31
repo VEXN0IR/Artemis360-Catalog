@@ -1,0 +1,25 @@
+{
+  "id": "tu_584112c1_326d510c_00000002_1",
+  "title": "Pacific Rim · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "584112C1",
+  "media_id": "326D510C",
+  "base_version": "00000002",
+  "package_type": "raw_tu",
+  "tu_file": "TU_1C424M1_0000008000000.0000000000082",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=23249",
+  "size_bytes": 1286144,
+  "added_date": "2013-10-14",
+  "description": "Official title update 1 for the disc with media ID 326D510C (base version 00000002), from XboxUnity.",
+  "_unity": {
+    "tuid": "23249",
+    "xboxunity_media": "326D510C",
+    "xboxunity_base": "00000002",
+    "xboxunity_hash": "90E8CB7AFA6D3BD8D179F70F83B18E9762C14EF5",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

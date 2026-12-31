@@ -1,0 +1,25 @@
+{
+  "id": "tu_415608fc_3c5991bd_00000023_6",
+  "title": "Call of Duty : Ghosts · Title Update 6",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU6",
+  "title_id": "415608FC",
+  "media_id": "3C5991BD",
+  "base_version": "00000023",
+  "package_type": "raw_tu",
+  "tu_file": "tu00000023_00000000",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=23450",
+  "size_bytes": 100790272,
+  "added_date": "2014-01-17",
+  "description": "Official title update 6 for the disc with media ID 3C5991BD (base version 00000023), from XboxUnity.",
+  "_unity": {
+    "tuid": "23450",
+    "xboxunity_media": "3C5991BD",
+    "xboxunity_base": "00000023",
+    "xboxunity_hash": "147614DFB8D214EEBC9701BA287502CED984AB41",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

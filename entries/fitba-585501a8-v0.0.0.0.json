@@ -1,0 +1,19 @@
+{
+  "id": "fitba-585501a8-v0.0.0.0",
+  "title": "Fitba",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Fitba (Title ID: 585501A8, v0.0.0.0).",
+  "title_id": "585501A8",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Fitba_585501A8_v0.0.0.0.zip",
+  "size_bytes": 23224518,
+  "sha1": "E69586666BB682671F35DD1B5ED85A2701782008",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

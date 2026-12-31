@@ -1,0 +1,19 @@
+{
+  "id": "abronium-tournament-585507fc-v0.0.0.0",
+  "title": "Abronium Tournament",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Abronium Tournament (Title ID: 585507FC, v0.0.0.0).",
+  "title_id": "585507FC",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Abronium%20Tournament_585507FC_v0.0.0.0.zip",
+  "size_bytes": 247001286,
+  "sha1": "84101B0E921DA4A3DC22D037598ACF1D6C49C677",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

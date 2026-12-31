@@ -1,0 +1,15 @@
+{
+  "id": "58410a73-stacking",
+  "title": "Stacking",
+  "name": "Stacking",
+  "title_id": "58410A73",
+  "game_title": "Stacking",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Stacking_58410A73.zip",
+  "size_bytes": 196595966,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "ring-of-fire-584e07d2-v0.0.0.0",
+  "title": "Ring of Fire",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Ring of Fire (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Ring%20of%20Fire_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 6377670,
+  "sha1": "218D408D8EC7A57BBE1DF82D2B01C1B2AD78AF63",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

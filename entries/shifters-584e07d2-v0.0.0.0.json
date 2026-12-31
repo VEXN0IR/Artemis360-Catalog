@@ -1,0 +1,19 @@
+{
+  "id": "shifters-584e07d2-v0.0.0.0",
+  "title": "Shifters",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Shifters (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Shifters_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 47317190,
+  "sha1": "A313CA764A2C0C8CB32D264D002146F95734FF15",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

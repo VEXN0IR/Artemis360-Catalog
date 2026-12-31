@@ -1,0 +1,19 @@
+{
+  "id": "pinky-vs-blocks-585504b3-v0.0.0.0",
+  "title": "Pinky vs Blocks",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Pinky vs Blocks (Title ID: 585504B3, v0.0.0.0).",
+  "title_id": "585504B3",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Pinky%20vs%20Blocks_585504B3_v0.0.0.0.zip",
+  "size_bytes": 27517126,
+  "sha1": "533C1E9A0E452D2FE9F9D5874CDB7ECE33F7392A",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

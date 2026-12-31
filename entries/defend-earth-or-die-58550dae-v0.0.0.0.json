@@ -1,0 +1,19 @@
+{
+  "id": "defend-earth-or-die-58550dae-v0.0.0.0",
+  "title": "Defend Earth or Die!",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Defend Earth or Die! (Title ID: 58550DAE, v0.0.0.0).",
+  "title_id": "58550DAE",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Defend%20Earth%20or%20Die%21_58550DAE_v0.0.0.0.zip",
+  "size_bytes": 136011974,
+  "sha1": "883FB724431E684967908703D8976B233CAF3C33",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

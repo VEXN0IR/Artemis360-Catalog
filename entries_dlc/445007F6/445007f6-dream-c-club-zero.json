@@ -1,0 +1,15 @@
+{
+  "id": "445007f6-dream-c-club-zero",
+  "title": "Dream C Club Zero",
+  "name": "Dream C Club Zero",
+  "title_id": "445007F6",
+  "game_title": "Dream C Club Zero",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Dream%20C%20Club%20Zero_445007F6.zip",
+  "size_bytes": 11368586720,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

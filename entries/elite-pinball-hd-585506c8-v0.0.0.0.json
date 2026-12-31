@@ -1,0 +1,19 @@
+{
+  "id": "elite-pinball-hd-585506c8-v0.0.0.0",
+  "title": "Elite Pinball HD",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Elite Pinball HD (Title ID: 585506C8, v0.0.0.0).",
+  "title_id": "585506C8",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Elite%20Pinball%20HD_585506C8_v0.0.0.0.zip",
+  "size_bytes": 20480198,
+  "sha1": "9DBB78A068E469CBC299A0EA691E39EC7D157034",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

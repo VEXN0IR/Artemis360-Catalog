@@ -1,0 +1,19 @@
+{
+  "id": "plasma-spheres-3-58550b05-v0.0.0.0",
+  "title": "Plasma Spheres 3",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Plasma Spheres 3 (Title ID: 58550B05, v0.0.0.0).",
+  "title_id": "58550B05",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Plasma%20Spheres%203_58550B05_v0.0.0.0.zip",
+  "size_bytes": 11157702,
+  "sha1": "4C5DFF1A806DB68A70B0B5C64FEF974B1FCD5520",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "sideral-defense-584e07d2-v0.0.0.0",
+  "title": "Sideral Defense",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Sideral Defense (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Sideral%20Defense_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 29446342,
+  "sha1": "73FD7E2C80F02EF1BD2958AF2FA65258E750608D",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

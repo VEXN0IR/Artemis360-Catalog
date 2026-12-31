@@ -1,0 +1,19 @@
+{
+  "id": "influence-58550334-v0.0.0.0",
+  "title": "Influence",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Influence (Title ID: 58550334, v0.0.0.0).",
+  "title_id": "58550334",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Influence_58550334_v0.0.0.0.zip",
+  "size_bytes": 37953734,
+  "sha1": "BD4483E8251A04004B74BAC947DD436336AA5EDD",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

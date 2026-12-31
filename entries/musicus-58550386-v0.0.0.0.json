@@ -1,0 +1,19 @@
+{
+  "id": "musicus-58550386-v0.0.0.0",
+  "title": "Musicus",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Musicus (Title ID: 58550386, v0.0.0.0).",
+  "title_id": "58550386",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Musicus_58550386_v0.0.0.0.zip",
+  "size_bytes": 155246790,
+  "sha1": "67AF113D3AE20548E73036946BC3CEC88B281C77",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

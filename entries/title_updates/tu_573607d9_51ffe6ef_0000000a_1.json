@@ -1,0 +1,25 @@
+{
+  "id": "tu_573607d9_51ffe6ef_0000000a_1",
+  "title": "Handball Challenge 14 · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "573607D9",
+  "media_id": "51FFE6EF",
+  "base_version": "0000000A",
+  "package_type": "raw_tu",
+  "tu_file": "tu0000000a_00000000",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=24763",
+  "size_bytes": 5709824,
+  "added_date": "2026-12-26",
+  "description": "Official title update 1 for the disc with media ID 51FFE6EF (base version 0000000A), from XboxUnity.",
+  "_unity": {
+    "tuid": "24763",
+    "xboxunity_media": "51FFE6EF",
+    "xboxunity_base": "0000000A",
+    "xboxunity_hash": "3947455066452F73775590263D6F5C0BEBCF93F0",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

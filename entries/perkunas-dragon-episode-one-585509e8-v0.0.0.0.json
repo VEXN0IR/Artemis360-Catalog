@@ -1,0 +1,19 @@
+{
+  "id": "perkunas-dragon-episode-one-585509e8-v0.0.0.0",
+  "title": "Perkunas' Dragon Episode One",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Perkunas' Dragon Episode One (Title ID: 585509E8, v0.0.0.0).",
+  "title_id": "585509E8",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Perkunas%27%20Dragon%20Episode%20One_585509E8_v0.0.0.0.zip",
+  "size_bytes": 162992326,
+  "sha1": "3622CACE0B46089FF0F6FAB4EC1264BC709E56CC",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

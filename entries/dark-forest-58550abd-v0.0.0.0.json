@@ -1,0 +1,19 @@
+{
+  "id": "dark-forest-58550abd-v0.0.0.0",
+  "title": "Dark Forest",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Dark Forest (Title ID: 58550ABD, v0.0.0.0).",
+  "title_id": "58550ABD",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Dark%20Forest_58550ABD_v0.0.0.0.zip",
+  "size_bytes": 55689414,
+  "sha1": "F4B15D41C36623A8F4190E9D172521B1CE4AA116",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

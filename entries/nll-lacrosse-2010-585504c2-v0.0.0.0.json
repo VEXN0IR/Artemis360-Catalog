@@ -1,0 +1,19 @@
+{
+  "id": "nll-lacrosse-2010-585504c2-v0.0.0.0",
+  "title": "NLL Lacrosse 2010",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "NLL Lacrosse 2010 (Title ID: 585504C2, v0.0.0.0).",
+  "title_id": "585504C2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/NLL%20Lacrosse%202010_585504C2_v0.0.0.0.zip",
+  "size_bytes": 103628998,
+  "sha1": "43D32B57079CB6CA11A936C232B91EC98605C535",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "sealife-safari-584108f9-v0.0.1.1",
+  "title": "Sealife Safari",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.1.1",
+  "description": "Sealife Safari (Title ID: 584108F9, v0.0.1.1).",
+  "title_id": "584108F9",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Sealife%20Safari_584108F9_v0.0.1.1.zip",
+  "size_bytes": 67264710,
+  "sha1": "7B37FE8B598396518E987EE524B3EBF221FDA63B",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

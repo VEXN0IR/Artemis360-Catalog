@@ -1,0 +1,19 @@
+{
+  "id": "motocross-madness-58410b0f-v0.0.0.3",
+  "title": "Motocross Madness",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.3",
+  "description": "Motocross Madness (Title ID: 58410B0F, v0.0.0.3).",
+  "title_id": "58410B0F",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Motocross%20Madness_58410B0F_v0.0.0.3.zip",
+  "size_bytes": 1587388614,
+  "sha1": "A6821A013503A6C97E0F6257A51348924DB2E2AC",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

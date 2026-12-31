@@ -1,0 +1,19 @@
+{
+  "id": "ancients-of-ooga-5841095e-v0.0.1.1",
+  "title": "Ancients of Ooga",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.1.1",
+  "description": "Ancients of Ooga (Title ID: 5841095E, v0.0.1.1).",
+  "title_id": "5841095E",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Ancients%20of%20Ooga_5841095E_v0.0.1.1.zip",
+  "size_bytes": 66433222,
+  "sha1": "8C2C3A16BCF01A7D48BF5F618F2C007BD55A8550",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

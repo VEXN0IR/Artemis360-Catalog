@@ -1,0 +1,15 @@
+{
+  "id": "415607dc-cabela-s-alaskan-adventures",
+  "title": "Cabela's Alaskan Adventures",
+  "name": "Cabela's Alaskan Adventures",
+  "title_id": "415607DC",
+  "game_title": "Alaskan Adventures",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Cabela%27s%20Alaskan%20Adventures_415607DC.zip",
+  "size_bytes": 57584,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

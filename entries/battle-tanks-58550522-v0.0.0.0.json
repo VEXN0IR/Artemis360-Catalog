@@ -1,0 +1,19 @@
+{
+  "id": "battle-tanks-58550522-v0.0.0.0",
+  "title": "Battle Tanks",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Battle Tanks (Title ID: 58550522, v0.0.0.0).",
+  "title_id": "58550522",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Battle%20Tanks_58550522_v0.0.0.0.zip",
+  "size_bytes": 92283078,
+  "sha1": "D7FD85AE3A993EC4BC209E34250F33D2A6836455",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

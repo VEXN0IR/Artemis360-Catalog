@@ -1,0 +1,25 @@
+{
+  "id": "tu_545907d1_44a69661_00000010_1",
+  "title": "Defiance · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "545907D1",
+  "media_id": "44A69661",
+  "base_version": "00000010",
+  "package_type": "raw_tu",
+  "tu_file": "TU_1A5I1UH_0000020000000.000000000008G",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=22976",
+  "size_bytes": 3497984,
+  "added_date": "2013-04-17",
+  "description": "Official title update 1 for the disc with media ID 44A69661 (base version 00000010), from XboxUnity.",
+  "_unity": {
+    "tuid": "22976",
+    "xboxunity_media": "44A69661",
+    "xboxunity_base": "00000010",
+    "xboxunity_hash": "694476FF3C5DA25022916E0171BE737F0C3522DD",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "4e4d0826-dragon-ball-raging-blast-2",
+  "title": "Dragon Ball Raging Blast 2",
+  "name": "Dragon Ball Raging Blast 2",
+  "title_id": "4E4D0826",
+  "game_title": "DB: Raging Blast 2",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Dragon%20Ball%20Raging%20Blast%202_4E4D0826.zip",
+  "size_bytes": 345502,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

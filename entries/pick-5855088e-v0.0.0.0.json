@@ -1,0 +1,19 @@
+{
+  "id": "pick-5855088e-v0.0.0.0",
+  "title": "Pick",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Pick (Title ID: 5855088E, v0.0.0.0).",
+  "title_id": "5855088E",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Pick_5855088E_v0.0.0.0.zip",
+  "size_bytes": 688326,
+  "sha1": "EB83A3FB4EDF484749378854D4CAA4FFF51F395C",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

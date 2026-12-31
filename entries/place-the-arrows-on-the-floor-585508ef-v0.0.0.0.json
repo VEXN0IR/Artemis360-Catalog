@@ -1,0 +1,19 @@
+{
+  "id": "place-the-arrows-on-the-floor-585508ef-v0.0.0.0",
+  "title": "Place The Arrows On The Floor",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Place The Arrows On The Floor (Title ID: 585508EF, v0.0.0.0).",
+  "title_id": "585508EF",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Place%20The%20Arrows%20On%20The%20Floor_585508EF_v0.0.0.0.zip",
+  "size_bytes": 5902534,
+  "sha1": "48FF9D49C1CA0FC5B0D84AE7A757725F6DBA209B",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,25 @@
+{
+  "id": "tu_425307d2_00000000_00000001_1",
+  "title": "Star Trek Legacy · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "425307D2",
+  "media_id": "00000000",
+  "base_version": "00000001",
+  "package_type": "raw_tu",
+  "tu_file": "TU_11561UI_0000004000000.0000000000081",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=20970",
+  "size_bytes": 790528,
+  "added_date": "2011-06-08",
+  "description": "Official title update 1 for the disc with media ID 00000000 (base version 00000001), from XboxUnity.",
+  "_unity": {
+    "tuid": "20970",
+    "xboxunity_media": "2E05061C",
+    "xboxunity_base": "00000001",
+    "xboxunity_hash": "E8827D2B82A23576C1D9A5B5FD44B2120AA4F7E5",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

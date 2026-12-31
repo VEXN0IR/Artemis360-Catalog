@@ -1,0 +1,19 @@
+{
+  "id": "ascension-58550a3e-v0.0.0.0",
+  "title": "Ascension",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Ascension (Title ID: 58550A3E, v0.0.0.0).",
+  "title_id": "58550A3E",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Ascension_58550A3E_v0.0.0.0.zip",
+  "size_bytes": 45465798,
+  "sha1": "8B123F547F8D5376E31F85E09ABFFE8EF330482C",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

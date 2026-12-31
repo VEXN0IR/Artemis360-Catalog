@@ -1,0 +1,19 @@
+{
+  "id": "noyd-58550dfe-v0.0.0.0",
+  "title": "Noyd",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Noyd (Title ID: 58550DFE, v0.0.0.0).",
+  "title_id": "58550DFE",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Noyd_58550DFE_v0.0.0.0.zip",
+  "size_bytes": 13430982,
+  "sha1": "0A449FA12E677474FB9E31F79F69E704E2276293",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

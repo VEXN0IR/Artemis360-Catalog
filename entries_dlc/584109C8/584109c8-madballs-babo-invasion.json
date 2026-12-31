@@ -1,0 +1,15 @@
+{
+  "id": "584109c8-madballs-babo-invasion",
+  "title": "Madballs Babo Invasion",
+  "name": "Madballs Babo Invasion",
+  "title_id": "584109C8",
+  "game_title": "Madballs Babo:Invasion",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Madballs%20Babo%20Invasion_584109C8.zip",
+  "size_bytes": 3392024,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "explodimals-3d-58550dd2-v0.0.0.0",
+  "title": "Explodimals 3D",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Explodimals 3D (Title ID: 58550DD2, v0.0.0.0).",
+  "title_id": "58550DD2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Explodimals%203D_58550DD2_v0.0.0.0.zip",
+  "size_bytes": 26681542,
+  "sha1": "73C33612433A2DCECE9ACE0B0851C3CBBA005E2B",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

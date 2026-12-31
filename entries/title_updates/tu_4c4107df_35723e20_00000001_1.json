@@ -1,0 +1,25 @@
+{
+  "id": "tu_4c4107df_35723e20_00000001_1",
+  "title": "LEGO Indiana Jones · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "4C4107DF",
+  "media_id": "35723E20",
+  "base_version": "00000001",
+  "package_type": "raw_tu",
+  "tu_file": "TU_16421UV_0000004000000.0000000000081",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=21062",
+  "size_bytes": 548864,
+  "added_date": "2011-06-08",
+  "description": "Official title update 1 for the disc with media ID 35723E20 (base version 00000001), from XboxUnity.",
+  "_unity": {
+    "tuid": "21062",
+    "xboxunity_media": "35723E20",
+    "xboxunity_base": "00000001",
+    "xboxunity_hash": "5379B971641C22FF8D11147B13DCB55B9168C9D8",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

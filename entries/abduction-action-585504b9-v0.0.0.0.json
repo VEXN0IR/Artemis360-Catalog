@@ -1,0 +1,19 @@
+{
+  "id": "abduction-action-585504b9-v0.0.0.0",
+  "title": "Abduction Action!",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Abduction Action! (Title ID: 585504B9, v0.0.0.0).",
+  "title_id": "585504B9",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Abduction%20Action%21_585504B9_v0.0.0.0.zip",
+  "size_bytes": 53391558,
+  "sha1": "676189297789A7030736CEF5C53F84F526992F04",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

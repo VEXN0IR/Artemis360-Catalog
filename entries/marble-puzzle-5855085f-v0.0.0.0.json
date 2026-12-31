@@ -1,0 +1,19 @@
+{
+  "id": "marble-puzzle-5855085f-v0.0.0.0",
+  "title": "Marble Puzzle",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Marble Puzzle (Title ID: 5855085F, v0.0.0.0).",
+  "title_id": "5855085F",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Marble%20Puzzle_5855085F_v0.0.0.0.zip",
+  "size_bytes": 48812230,
+  "sha1": "6BF873CC587AB50A2499758731F6779CF442980E",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

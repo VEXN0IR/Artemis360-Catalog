@@ -1,0 +1,15 @@
+{
+  "id": "53450836-iron-man-2",
+  "title": "Iron Man 2",
+  "name": "Iron Man 2",
+  "title_id": "53450836",
+  "game_title": "Iron Man 2",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Iron%20Man%202_53450836.zip",
+  "size_bytes": 57572,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "gravity-58550381-v0.0.0.0",
+  "title": "Gravity",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Gravity (Title ID: 58550381, v0.0.0.0).",
+  "title_id": "58550381",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Gravity_58550381_v0.0.0.0.zip",
+  "size_bytes": 43577542,
+  "sha1": "CC65B6A5EE4B42B754C57A98E298713F5DD4C32A",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

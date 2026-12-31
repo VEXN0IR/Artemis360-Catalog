@@ -1,0 +1,25 @@
+{
+  "id": "tu_45410820_601ca0dd_00000002_1",
+  "title": "NHL 08 · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "45410820",
+  "media_id": "601CA0DD",
+  "base_version": "00000002",
+  "package_type": "raw_tu",
+  "tu_file": "TU_12K2210_0000008000000.0000000000082",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=21428",
+  "size_bytes": 4268032,
+  "added_date": "2011-06-08",
+  "description": "Official title update 1 for the disc with media ID 601CA0DD (base version 00000002), from XboxUnity.",
+  "_unity": {
+    "tuid": "21428",
+    "xboxunity_media": "601CA0DD",
+    "xboxunity_base": "00000002",
+    "xboxunity_hash": "E35B48DC854A6314945822063E361D2E8565438E",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

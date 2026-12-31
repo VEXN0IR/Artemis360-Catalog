@@ -1,0 +1,19 @@
+{
+  "id": "nova-remnant-58550927-v0.0.0.0",
+  "title": "Nova Remnant",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Nova Remnant (Title ID: 58550927, v0.0.0.0).",
+  "title_id": "58550927",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Nova%20Remnant_58550927_v0.0.0.0.zip",
+  "size_bytes": 23806150,
+  "sha1": "442BCA7394832C711B1678B3445AFBFCCCECCFFA",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

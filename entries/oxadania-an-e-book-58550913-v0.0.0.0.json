@@ -1,0 +1,19 @@
+{
+  "id": "oxadania-an-e-book-58550913-v0.0.0.0",
+  "title": "Oxadania An E-book",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Oxadania An E-book (Title ID: 58550913, v0.0.0.0).",
+  "title_id": "58550913",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Oxadania%20An%20E-book_58550913_v0.0.0.0.zip",
+  "size_bytes": 56819910,
+  "sha1": "59F6F462BAA8E7A78BB224732814AD286E83B808",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "kof98um-584108d1-v0.0.1.2",
+  "title": "KOF98UM",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.1.2",
+  "description": "KOF98UM (Title ID: 584108D1, v0.0.1.2).",
+  "title_id": "584108D1",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/KOF98UM_584108D1_v0.0.1.2.zip",
+  "size_bytes": 206856390,
+  "sha1": "1F8037CD864FCAD838664B76EC900FBFA200A39A",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

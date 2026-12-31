@@ -1,0 +1,15 @@
+{
+  "id": "5841125c-kinect-party-base-game",
+  "title": "Kinect Party - Base Game",
+  "name": "Kinect Party - Base Game",
+  "title_id": "5841125C",
+  "game_title": "Kinect Party - Base Game",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Kinect%20Party%20-%20Base%20Game_5841125C.zip",
+  "size_bytes": 57570,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

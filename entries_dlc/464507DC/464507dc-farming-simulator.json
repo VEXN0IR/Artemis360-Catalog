@@ -1,0 +1,15 @@
+{
+  "id": "464507dc-farming-simulator",
+  "title": "Farming Simulator",
+  "name": "Farming Simulator",
+  "title_id": "464507DC",
+  "game_title": "Farming Simulator",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Farming%20Simulator_464507DC.zip",
+  "size_bytes": 201021612,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

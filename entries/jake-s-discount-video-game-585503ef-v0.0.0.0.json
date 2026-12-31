@@ -1,0 +1,19 @@
+{
+  "id": "jake-s-discount-video-game-585503ef-v0.0.0.0",
+  "title": "Jake's Discount Video Game",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Jake's Discount Video Game (Title ID: 585503EF, v0.0.0.0).",
+  "title_id": "585503EF",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Jake%27s%20Discount%20Video%20Game_585503EF_v0.0.0.0.zip",
+  "size_bytes": 7348422,
+  "sha1": "E4457EDEE4DD290E119DDBFD95C6BE3C34852C9C",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

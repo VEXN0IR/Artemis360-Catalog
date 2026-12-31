@@ -1,0 +1,19 @@
+{
+  "id": "loot-steal-destroy-585504f9-v0.0.0.0",
+  "title": "Loot, Steal & Destroy",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Loot, Steal & Destroy (Title ID: 585504F9, v0.0.0.0).",
+  "title_id": "585504F9",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Loot%2C%20Steal%20%26%20Destroy_585504F9_v0.0.0.0.zip",
+  "size_bytes": 38023366,
+  "sha1": "F973A54485B82F780781BEB5A46E7DE2E92F101E",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

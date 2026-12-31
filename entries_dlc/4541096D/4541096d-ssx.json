@@ -1,0 +1,15 @@
+{
+  "id": "4541096d-ssx",
+  "title": "SSX",
+  "name": "SSX",
+  "title_id": "4541096D",
+  "game_title": "SSX",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/SSX_4541096D.zip",
+  "size_bytes": 537856344,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

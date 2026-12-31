@@ -1,0 +1,19 @@
+{
+  "id": "endless-swarm-58550109-v0.0.0.0",
+  "title": "Endless Swarm",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Endless Swarm (Title ID: 58550109, v0.0.0.0).",
+  "title_id": "58550109",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Endless%20Swarm_58550109_v0.0.0.0.zip",
+  "size_bytes": 15634630,
+  "sha1": "CB0C8291A886CD554CBA8410439D50E87A7892F0",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

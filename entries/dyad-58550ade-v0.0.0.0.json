@@ -1,0 +1,19 @@
+{
+  "id": "dyad-58550ade-v0.0.0.0",
+  "title": "Dyad",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Dyad (Title ID: 58550ADE, v0.0.0.0).",
+  "title_id": "58550ADE",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Dyad_58550ADE_v0.0.0.0.zip",
+  "size_bytes": 11313350,
+  "sha1": "C667ADCEA5F6FB4F739C72A99B0825AAD32D4AEF",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

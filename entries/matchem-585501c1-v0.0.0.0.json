@@ -1,0 +1,19 @@
+{
+  "id": "matchem-585501c1-v0.0.0.0",
+  "title": "Matchem",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Matchem (Title ID: 585501C1, v0.0.0.0).",
+  "title_id": "585501C1",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Matchem_585501C1_v0.0.0.0.zip",
+  "size_bytes": 6971590,
+  "sha1": "7D0198AE8CD2E632EC0E96DF7B41D28D9A969666",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

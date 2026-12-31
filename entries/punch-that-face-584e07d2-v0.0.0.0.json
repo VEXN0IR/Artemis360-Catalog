@@ -1,0 +1,19 @@
+{
+  "id": "punch-that-face-584e07d2-v0.0.0.0",
+  "title": "Punch That Face",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Punch That Face (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Punch%20That%20Face_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 13918406,
+  "sha1": "600BD65DAD94225A64674EACD83B4C9D5AC4FBDB",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

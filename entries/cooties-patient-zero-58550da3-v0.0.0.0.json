@@ -1,0 +1,19 @@
+{
+  "id": "cooties-patient-zero-58550da3-v0.0.0.0",
+  "title": "Cooties Patient Zero",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Cooties Patient Zero (Title ID: 58550DA3, v0.0.0.0).",
+  "title_id": "58550DA3",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Cooties%20Patient%20Zero_58550DA3_v0.0.0.0.zip",
+  "size_bytes": 158494918,
+  "sha1": "0C0492E859083E99C961E8BACA5A6C14EA8D5ADC",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

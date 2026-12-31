@@ -1,0 +1,15 @@
+{
+  "id": "5345082a-aliens-vs.-predator",
+  "title": "Aliens vs. Predator",
+  "name": "Aliens vs. Predator",
+  "title_id": "5345082A",
+  "game_title": "Aliens vs Predator",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Aliens%20vs.%20Predator_5345082A.zip",
+  "size_bytes": 753058520,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

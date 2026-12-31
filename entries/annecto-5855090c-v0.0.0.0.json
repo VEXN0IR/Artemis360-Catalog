@@ -1,0 +1,19 @@
+{
+  "id": "annecto-5855090c-v0.0.0.0",
+  "title": "Annecto",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Annecto (Title ID: 5855090C, v0.0.0.0).",
+  "title_id": "5855090C",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Annecto_5855090C_v0.0.0.0.zip",
+  "size_bytes": 21659846,
+  "sha1": "C84F2D3AE4DDD8DC7A70208E295410EF1E345B32",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

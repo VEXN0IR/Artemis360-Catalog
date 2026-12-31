@@ -1,0 +1,19 @@
+{
+  "id": "four-player-tangerine-fight-58550424-v0.0.0.0",
+  "title": "Four Player Tangerine Fight",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Four Player Tangerine Fight (Title ID: 58550424, v0.0.0.0).",
+  "title_id": "58550424",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Four%20Player%20Tangerine%20Fight_58550424_v0.0.0.0.zip",
+  "size_bytes": 54444230,
+  "sha1": "934015D183469F474E95838E15F905D880C808A2",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

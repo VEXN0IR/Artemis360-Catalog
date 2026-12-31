@@ -1,0 +1,15 @@
+{
+  "id": "565707d0-lollipop-chainsaw",
+  "title": "Lollipop Chainsaw",
+  "name": "Lollipop Chainsaw",
+  "title_id": "565707D0",
+  "game_title": "Lollipop Chainsaw",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Lollipop%20Chainsaw_565707D0.zip",
+  "size_bytes": 57634,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

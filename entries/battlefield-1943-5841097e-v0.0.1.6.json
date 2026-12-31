@@ -1,0 +1,19 @@
+{
+  "id": "battlefield-1943-5841097e-v0.0.1.6",
+  "title": "Battlefield 1943",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Demos",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.1.6",
+  "description": "Battlefield 1943 (Title ID: 5841097E, v0.0.1.6).",
+  "title_id": "5841097E",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_game_trials/Battlefield%201943_5841097E_v0.0.1.6.zip",
+  "size_bytes": 586449094,
+  "sha1": "D1E04530629898E45D9366B628373C77EF96EF36",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

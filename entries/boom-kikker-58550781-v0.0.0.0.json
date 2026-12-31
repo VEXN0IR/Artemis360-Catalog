@@ -1,0 +1,19 @@
+{
+  "id": "boom-kikker-58550781-v0.0.0.0",
+  "title": "Boom Kikker",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Boom Kikker (Title ID: 58550781, v0.0.0.0).",
+  "title_id": "58550781",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Boom%20Kikker_58550781_v0.0.0.0.zip",
+  "size_bytes": 47653062,
+  "sha1": "A45C7D151FF0225977E38AA5AA2E93BB1B1884C4",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

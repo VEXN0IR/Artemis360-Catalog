@@ -1,0 +1,19 @@
+{
+  "id": "avatar-man-58550618-v0.0.0.0",
+  "title": "Avatar Man",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Avatar Man (Title ID: 58550618, v0.0.0.0).",
+  "title_id": "58550618",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Avatar%20Man_58550618_v0.0.0.0.zip",
+  "size_bytes": 35942598,
+  "sha1": "B082C9493AC2AA085F303DB75650BBC6B3B1D373",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

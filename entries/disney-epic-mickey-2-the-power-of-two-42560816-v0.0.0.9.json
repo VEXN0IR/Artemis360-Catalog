@@ -1,0 +1,19 @@
+{
+  "id": "disney-epic-mickey-2-the-power-of-two-42560816-v0.0.0.9",
+  "title": "Disney Epic Mickey 2 The Power of Two",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.9",
+  "description": "Disney Epic Mickey 2 The Power of Two (Title ID: 42560816, v0.0.0.9).",
+  "title_id": "42560816",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_3/Disney%20Epic%20Mickey%202%20The%20Power%20of%20Two_42560816_v0.0.0.9.zip",
+  "size_bytes": 7165190438,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "A578899B3201A22D940DF709DC9157C2ADC689F8",
+  "requires_auth": false
+}

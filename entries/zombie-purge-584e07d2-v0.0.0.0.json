@@ -1,0 +1,19 @@
+{
+  "id": "zombie-purge-584e07d2-v0.0.0.0",
+  "title": "Zombie Purge",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Zombie Purge (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Zombie%20Purge_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 24109254,
+  "sha1": "1C53E2EAE58857926770B8DBDABE883B6CFCAD5F",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

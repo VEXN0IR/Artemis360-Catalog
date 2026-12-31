@@ -1,0 +1,19 @@
+{
+  "id": "conquest-58550872-v0.0.0.0",
+  "title": "Conquest",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Conquest (Title ID: 58550872, v0.0.0.0).",
+  "title_id": "58550872",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Conquest_58550872_v0.0.0.0.zip",
+  "size_bytes": 43700422,
+  "sha1": "F86F470EDC7AC2C7FCC29C77F859FCF6703C2EE3",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

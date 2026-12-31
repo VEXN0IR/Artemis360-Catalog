@@ -1,0 +1,19 @@
+{
+  "id": "mobius-58550c12-v0.0.0.0",
+  "title": "Mobius",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Mobius (Title ID: 58550C12, v0.0.0.0).",
+  "title_id": "58550C12",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Mobius_58550C12_v0.0.0.0.zip",
+  "size_bytes": 112046278,
+  "sha1": "1E5D655B570EA252FBD0591C9B83FD920406559A",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

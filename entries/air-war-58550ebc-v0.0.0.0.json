@@ -1,0 +1,19 @@
+{
+  "id": "air-war-58550ebc-v0.0.0.0",
+  "title": "Air War",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Air War (Title ID: 58550EBC, v0.0.0.0).",
+  "title_id": "58550EBC",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Air%20War_58550EBC_v0.0.0.0.zip",
+  "size_bytes": 10408134,
+  "sha1": "CC9E5962A200A26C6FB9660D832B64B33104F3DD",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "kapture-585504de-v0.0.0.0",
+  "title": "Kapture",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Kapture (Title ID: 585504DE, v0.0.0.0).",
+  "title_id": "585504DE",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Kapture_585504DE_v0.0.0.0.zip",
+  "size_bytes": 25747654,
+  "sha1": "26E15D35A3EC584BDBACB14938D5BA025D0B2846",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "tmnt-1989-arcade-58410870-v0.0.1.2",
+  "title": "TMNT 1989 Arcade",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Demos",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.1.2",
+  "description": "TMNT 1989 Arcade (Title ID: 58410870, v0.0.1.2).",
+  "title_id": "58410870",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_game_trials/TMNT%201989%20Arcade_58410870_v0.0.1.2.zip",
+  "size_bytes": 46207174,
+  "sha1": "31F4304373611840B190126331F75DDE72E3EA84",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "ionball-585507c6-v0.0.0.0",
+  "title": "IonBall",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "IonBall (Title ID: 585507C6, v0.0.0.0).",
+  "title_id": "585507C6",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/IonBall_585507C6_v0.0.0.0.zip",
+  "size_bytes": 55869638,
+  "sha1": "18CACC777653086E2A9C0FDEC5E38D4018790A5D",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

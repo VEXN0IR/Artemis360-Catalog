@@ -1,0 +1,19 @@
+{
+  "id": "command-conquer-red-alert-3-45410860-v0.0.0.11",
+  "title": "Command & Conquer Red Alert 3",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.11",
+  "description": "Command & Conquer Red Alert 3 (Title ID: 45410860, v0.0.0.11).",
+  "title_id": "45410860",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_2/Command%20%26%20Conquer%20Red%20Alert%203_45410860_v0.0.0.11.zip",
+  "size_bytes": 6435565862,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "D7764BFED66E974101AC7E6D3AFF05E7B191DC0A",
+  "requires_auth": false
+}

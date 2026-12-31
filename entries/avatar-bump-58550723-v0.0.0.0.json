@@ -1,0 +1,19 @@
+{
+  "id": "avatar-bump-58550723-v0.0.0.0",
+  "title": "Avatar Bump!",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Avatar Bump! (Title ID: 58550723, v0.0.0.0).",
+  "title_id": "58550723",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Avatar%20Bump%21_58550723_v0.0.0.0.zip",
+  "size_bytes": 53457094,
+  "sha1": "C15BE9711DA499A6C5675F8637B5E695413A3B32",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

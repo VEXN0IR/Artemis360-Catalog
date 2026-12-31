@@ -1,0 +1,19 @@
+{
+  "id": "boulder-dash-xl-58410af1-v0.0.0.3",
+  "title": "Boulder Dash-XL",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.3",
+  "description": "Boulder Dash-XL (Title ID: 58410AF1, v0.0.0.3).",
+  "title_id": "58410AF1",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Boulder%20Dash-XL_58410AF1_v0.0.0.3.zip",
+  "size_bytes": 121438406,
+  "sha1": "4AC3497A8C158BC29C735FF1F76B9EE195453558",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

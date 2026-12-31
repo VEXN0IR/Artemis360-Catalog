@@ -1,0 +1,25 @@
+{
+  "id": "tu_545408b6_77bb6c49_00000004_6",
+  "title": "WWE 2K15 · Title Update 6",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU6",
+  "title_id": "545408B6",
+  "media_id": "77BB6C49",
+  "base_version": "00000004",
+  "package_type": "raw_tu",
+  "tu_file": "tu00000004_00000000",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=24253",
+  "size_bytes": 16465920,
+  "added_date": "2015-03-31",
+  "description": "Official title update 6 for the disc with media ID 77BB6C49 (base version 00000004), from XboxUnity.",
+  "_unity": {
+    "tuid": "24253",
+    "xboxunity_media": "77BB6C49",
+    "xboxunity_base": "00000004",
+    "xboxunity_hash": "85FB6067C8E254523A879FA4A3CDDE08EF119D33",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

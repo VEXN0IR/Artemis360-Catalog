@@ -1,0 +1,19 @@
+{
+  "id": "sudoku-x-584e07d2-v0.0.0.0",
+  "title": "Sudoku X",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Sudoku X (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Sudoku%20X_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 23101638,
+  "sha1": "06CDD28B72B3E8A8EB9A3CC3DD03DC080690D40F",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

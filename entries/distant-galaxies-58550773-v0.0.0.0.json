@@ -1,0 +1,19 @@
+{
+  "id": "distant-galaxies-58550773-v0.0.0.0",
+  "title": "Distant Galaxies",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Distant Galaxies (Title ID: 58550773, v0.0.0.0).",
+  "title_id": "58550773",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Distant%20Galaxies_58550773_v0.0.0.0.zip",
+  "size_bytes": 24780998,
+  "sha1": "C41AC0EF55CBFFD031735D9516FE83EE1A032FBF",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

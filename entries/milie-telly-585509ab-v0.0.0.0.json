@@ -1,0 +1,19 @@
+{
+  "id": "milie-telly-585509ab-v0.0.0.0",
+  "title": "Milie & Telly",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Milie & Telly (Title ID: 585509AB, v0.0.0.0).",
+  "title_id": "585509AB",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Milie%20%26%20Telly_585509AB_v0.0.0.0.zip",
+  "size_bytes": 42549446,
+  "sha1": "C6F9BE41BAC6C5F72F53655027FDE11A102FDAEF",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

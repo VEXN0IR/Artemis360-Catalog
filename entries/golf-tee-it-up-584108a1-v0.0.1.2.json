@@ -1,0 +1,19 @@
+{
+  "id": "golf-tee-it-up-584108a1-v0.0.1.2",
+  "title": "Golf Tee It Up!",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.1.2",
+  "description": "Golf Tee It Up! (Title ID: 584108A1, v0.0.1.2).",
+  "title_id": "584108A1",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Golf%20Tee%20It%20Up%21_584108A1_v0.0.1.2.zip",
+  "size_bytes": 150945990,
+  "sha1": "23DCF93B029C3D8C55FD9D1744D32CB9786F12E6",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

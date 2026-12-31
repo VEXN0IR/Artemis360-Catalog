@@ -1,0 +1,15 @@
+{
+  "id": "5553080c-prince-of-persia",
+  "title": "Prince of Persia",
+  "name": "Prince of Persia",
+  "title_id": "5553080C",
+  "game_title": "Prince of Persia",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Prince%20of%20Persia_5553080C.zip",
+  "size_bytes": 1718719068,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "paploader",
+  "title": "PaP Loader",
+  "section": "homebrew",
+  "category": "Tools & apps",
+  "featured_rank": 4,
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-27",
+  "description": "Black Ops 2 GSC loader for Peer Pressure, RGH/JTAG and BadUpdate. Off on Xbox Live.",
+  "works_with": [
+    "Peer Pressure",
+    "RGH",
+    "BadUpdate"
+  ],
+  "package_type": "zip",
+  "archive_url": "https://github.com/VEXN0IR/Artemis360-Catalog/releases/download/paploader/paploader.zip",
+  "size_bytes": 1210342,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

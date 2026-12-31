@@ -1,0 +1,19 @@
+{
+  "id": "penalty-saver-584112b2-v0.0.0.1",
+  "title": "Penalty Saver",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.1",
+  "description": "Penalty Saver (Title ID: 584112B2, v0.0.0.1).",
+  "title_id": "584112B2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Penalty%20Saver_584112B2_v0.0.0.1.zip",
+  "size_bytes": 287101126,
+  "sha1": "DDC4F7CD9A648D08992234060913FE7AF18218EF",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,25 @@
+{
+  "id": "tu_43430824_052149ca_0000000a_1",
+  "title": "DmC · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "43430824",
+  "media_id": "052149CA",
+  "base_version": "0000000A",
+  "package_type": "raw_tu",
+  "tu_file": "tu0000000a_00000000",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=24749",
+  "size_bytes": 3031040,
+  "added_date": "2026-12-26",
+  "description": "Official title update 1 for the disc with media ID 052149CA (base version 0000000A), from XboxUnity.",
+  "_unity": {
+    "tuid": "24749",
+    "xboxunity_media": "052149CA",
+    "xboxunity_base": "0000000A",
+    "xboxunity_hash": "9E70707C0E788059726FA84D189C65162BC43670",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "58410b66-bastion",
+  "title": "Bastion",
+  "name": "Bastion",
+  "title_id": "58410B66",
+  "game_title": "Bastion",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Bastion_58410B66.zip",
+  "size_bytes": 34238686,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

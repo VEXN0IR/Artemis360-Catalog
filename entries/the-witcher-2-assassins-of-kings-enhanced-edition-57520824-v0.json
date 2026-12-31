@@ -1,0 +1,19 @@
+{
+  "id": "the-witcher-2-assassins-of-kings-enhanced-edition-57520824-v0",
+  "title": "The Witcher 2 Assassins of Kings Enhanced Edition",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.9",
+  "description": "The Witcher 2 Assassins of Kings Enhanced Edition (Title ID: 57520824, v0.0.0.9).",
+  "title_id": "57520824",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_8/The%20Witcher%202%20Assassins%20of%20Kings%20Enhanced%20Edition_57520824_v0.0.0.9.zip",
+  "size_bytes": 7559971110,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "E54315F000B627E7C2A1A7971E4F734F61A82798",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "squadron-scramble-584e07d2-v0.0.0.0",
+  "title": "Squadron Scramble",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Squadron Scramble (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Squadron%20Scramble_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 12366022,
+  "sha1": "10F04BB4D32F06F2DCA1E4ABE87E1F6FC6F63B7D",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

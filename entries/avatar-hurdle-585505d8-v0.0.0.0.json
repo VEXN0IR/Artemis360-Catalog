@@ -1,0 +1,19 @@
+{
+  "id": "avatar-hurdle-585505d8-v0.0.0.0",
+  "title": "Avatar Hurdle",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Avatar Hurdle (Title ID: 585505D8, v0.0.0.0).",
+  "title_id": "585505D8",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Avatar%20Hurdle_585505D8_v0.0.0.0.zip",
+  "size_bytes": 19677382,
+  "sha1": "249B204F7A22B86537430DEE4BDA2B461D848946",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

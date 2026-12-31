@@ -1,0 +1,19 @@
+{
+  "id": "bugo-stinko-585507eb-v0.0.0.0",
+  "title": "BugO StinkO",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "BugO StinkO (Title ID: 585507EB, v0.0.0.0).",
+  "title_id": "585507EB",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/BugO%20StinkO_585507EB_v0.0.0.0.zip",
+  "size_bytes": 10547398,
+  "sha1": "7227F1C2B246FC30A950C73C879BD8D3854D9F2A",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

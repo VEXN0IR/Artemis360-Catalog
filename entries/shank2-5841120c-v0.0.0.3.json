@@ -1,0 +1,19 @@
+{
+  "id": "shank2-5841120c-v0.0.0.3",
+  "title": "Shank™2",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.3",
+  "description": "Shank™2 (Title ID: 5841120C, v0.0.0.3).",
+  "title_id": "5841120C",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Shank%E2%84%A22_5841120C_v0.0.0.3.zip",
+  "size_bytes": 1303126214,
+  "sha1": "4A623BA325F0047F13F549C6EDA693B39661C4ED",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

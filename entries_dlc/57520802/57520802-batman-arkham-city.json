@@ -1,0 +1,15 @@
+{
+  "id": "57520802-batman-arkham-city",
+  "title": "Batman Arkham City",
+  "name": "Batman Arkham City",
+  "title_id": "57520802",
+  "game_title": "Batman: Arkham City",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Batman%20Arkham%20City_57520802.zip",
+  "size_bytes": 2200465154,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

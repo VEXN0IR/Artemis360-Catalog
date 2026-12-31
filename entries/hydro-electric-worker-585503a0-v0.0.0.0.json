@@ -1,0 +1,19 @@
+{
+  "id": "hydro-electric-worker-585503a0-v0.0.0.0",
+  "title": "Hydro Electric Worker",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Hydro Electric Worker (Title ID: 585503A0, v0.0.0.0).",
+  "title_id": "585503A0",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Hydro%20Electric%20Worker_585503A0_v0.0.0.0.zip",
+  "size_bytes": 8696006,
+  "sha1": "5C7A1DDA35BB86D1E47DB6986712713C0AEB2761",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

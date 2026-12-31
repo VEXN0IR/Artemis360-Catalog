@@ -1,0 +1,19 @@
+{
+  "id": "final-failure-585509a6-v0.0.0.0",
+  "title": "Final Failure",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Final Failure (Title ID: 585509A6, v0.0.0.0).",
+  "title_id": "585509A6",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Final%20Failure_585509A6_v0.0.0.0.zip",
+  "size_bytes": 53452998,
+  "sha1": "9435DC6A77C859FC7A85A8AEF2A768972311CECA",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

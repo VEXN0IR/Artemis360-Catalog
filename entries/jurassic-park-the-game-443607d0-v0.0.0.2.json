@@ -1,0 +1,19 @@
+{
+  "id": "jurassic-park-the-game-443607d0-v0.0.0.2",
+  "title": "Jurassic Park The Game",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.2",
+  "description": "Jurassic Park The Game (Title ID: 443607D0, v0.0.0.2).",
+  "title_id": "443607D0",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_5/Jurassic%20Park%20The%20Game_443607D0_v0.0.0.2.zip",
+  "size_bytes": 1698463942,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "E3648F7CEDDBFF59FB7DC98DE9AA0DD458917985",
+  "requires_auth": false
+}

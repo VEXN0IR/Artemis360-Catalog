@@ -1,0 +1,15 @@
+{
+  "id": "434407d6-divinity-ii-ego-draconis",
+  "title": "Divinity II Ego Draconis",
+  "name": "Divinity II Ego Draconis",
+  "title_id": "434407D6",
+  "game_title": "Divinity II",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Divinity%20II%20Ego%20Draconis_434407D6.zip",
+  "size_bytes": 402970,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

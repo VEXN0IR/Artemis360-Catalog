@@ -1,0 +1,19 @@
+{
+  "id": "star-wars-jedi-starfighter-42560839-v0.0.0.0-959aeb",
+  "title": "STAR WARS Jedi Starfighter",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "STAR WARS Jedi Starfighter (Title ID: 42560839, v0.0.0.0).",
+  "title_id": "42560839",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbox_original_games/STAR%20WARS%20Jedi%20Starfighter_42560839_v0.0.0.0_CEB5B1A54D74E7972C7DE1879BF9B439B2C4FB02.zip",
+  "size_bytes": 3553157414,
+  "sha1": "F769599CD4E2C766D549B11ACD23C0568F3978A6",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

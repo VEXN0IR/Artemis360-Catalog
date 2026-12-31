@@ -1,0 +1,15 @@
+{
+  "id": "54510851-ufc-undisputed-2010",
+  "title": "UFC Undisputed 2010",
+  "name": "UFC Undisputed 2010",
+  "title_id": "54510851",
+  "game_title": "UFC Undisputed 2010",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/UFC%20Undisputed%202010_54510851.zip",
+  "size_bytes": 131558,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "electron-defense-585502e6-v0.0.0.0",
+  "title": "Electron Defense",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Electron Defense (Title ID: 585502E6, v0.0.0.0).",
+  "title_id": "585502E6",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Electron%20Defense_585502E6_v0.0.0.0.zip",
+  "size_bytes": 25866438,
+  "sha1": "6015C049FDD71A9AD3A48F7A8CC8B23B03C4C08C",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

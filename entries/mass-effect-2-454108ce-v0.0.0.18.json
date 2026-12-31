@@ -1,0 +1,19 @@
+{
+  "id": "mass-effect-2-454108ce-v0.0.0.18",
+  "title": "Mass Effect 2",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.18",
+  "description": "Mass Effect 2 (Title ID: 454108CE, v0.0.0.18).",
+  "title_id": "454108CE",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_5/Mass%20Effect%202_454108CE_v0.0.0.18.zip",
+  "size_bytes": 10195857702,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "9893F8FD2B6B5BF068EF13CFBC788B25CF7F5811",
+  "requires_auth": false
+}

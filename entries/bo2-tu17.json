@@ -1,0 +1,17 @@
+{
+  "id": "bo2-tu17",
+  "title": "Black Ops 2 Title Update 17",
+  "section": "xbox360",
+  "kind": "title_update",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-27",
+  "version": "TU17",
+  "description": "The title update before 18, for anything that still wants it.",
+  "title_id": "415608C3",
+  "package_type": "raw_tu",
+  "archive_url": "https://github.com/VEXN0IR/Artemis360-Catalog/releases/download/title-updates/415608C3/tu17.bin",
+  "size_bytes": 13107200,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

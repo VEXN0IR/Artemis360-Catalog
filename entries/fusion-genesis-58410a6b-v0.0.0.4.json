@@ -1,0 +1,19 @@
+{
+  "id": "fusion-genesis-58410a6b-v0.0.0.4",
+  "title": "Fusion Genesis",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.4",
+  "description": "Fusion Genesis (Title ID: 58410A6B, v0.0.0.4).",
+  "title_id": "58410A6B",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Fusion%20Genesis_58410A6B_v0.0.0.4.zip",
+  "size_bytes": 543019206,
+  "sha1": "CEC6575DF984F90AF7266CF576E714D232C70387",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

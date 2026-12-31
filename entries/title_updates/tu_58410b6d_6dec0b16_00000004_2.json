@@ -1,0 +1,25 @@
+{
+  "id": "tu_58410b6d_6dec0b16_00000004_2",
+  "title": "Dungeon Defenders · Title Update 2",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU2",
+  "title_id": "58410B6D",
+  "media_id": "6DEC0B16",
+  "base_version": "00000004",
+  "package_type": "raw_tu",
+  "tu_file": "tu00000004_00000000",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=22671",
+  "size_bytes": 18206720,
+  "added_date": "2012-12-04",
+  "description": "Official title update 2 for the disc with media ID 6DEC0B16 (base version 00000004), from XboxUnity.",
+  "_unity": {
+    "tuid": "22671",
+    "xboxunity_media": "6DEC0B16",
+    "xboxunity_base": "00000004",
+    "xboxunity_hash": "C96E79F8A11C3ED9846EBC22455E8557D6093008",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "58410b14-crimson-dragon",
+  "title": "Crimson Dragon",
+  "name": "Crimson Dragon",
+  "title_id": "58410B14",
+  "game_title": "Crimson Dragon",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Crimson%20Dragon_58410B14.zip",
+  "size_bytes": 209536,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

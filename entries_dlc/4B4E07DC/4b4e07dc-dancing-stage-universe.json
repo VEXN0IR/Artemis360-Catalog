@@ -1,0 +1,15 @@
+{
+  "id": "4b4e07dc-dancing-stage-universe",
+  "title": "Dancing Stage Universe",
+  "name": "Dancing Stage Universe",
+  "title_id": "4B4E07DC",
+  "game_title": "DDR/DS Universe",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Dancing%20Stage%20Universe_4B4E07DC.zip",
+  "size_bytes": 715458,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

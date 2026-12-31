@@ -1,0 +1,19 @@
+{
+  "id": "insecticide-58550d57-v0.0.0.0",
+  "title": "Insecticide",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Insecticide (Title ID: 58550D57, v0.0.0.0).",
+  "title_id": "58550D57",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Insecticide_58550D57_v0.0.0.0.zip",
+  "size_bytes": 108241094,
+  "sha1": "670938FF2D27DDC60B79390AED0F5D511B58F448",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

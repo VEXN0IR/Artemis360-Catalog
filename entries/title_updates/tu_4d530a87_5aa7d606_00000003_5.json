@@ -1,0 +1,25 @@
+{
+  "id": "tu_4d530a87_5aa7d606_00000003_5",
+  "title": "Fable Anniversary · Title Update 5",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU5",
+  "title_id": "4D530A87",
+  "media_id": "5AA7D606",
+  "base_version": "00000003",
+  "package_type": "raw_tu",
+  "tu_file": "TU_16L62K7_000000C000000.0000000000183",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=24641",
+  "size_bytes": 3186688,
+  "added_date": "2026-12-11",
+  "description": "Official title update 5 for the disc with media ID 5AA7D606 (base version 00000003), from XboxUnity.",
+  "_unity": {
+    "tuid": "24641",
+    "xboxunity_media": "5AA7D606",
+    "xboxunity_base": "00000003",
+    "xboxunity_hash": "2325391C3EB5D8525F48ADBEAC46700DA82AD4CF",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

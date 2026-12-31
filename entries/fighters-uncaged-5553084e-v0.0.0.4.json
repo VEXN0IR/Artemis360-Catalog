@@ -1,0 +1,19 @@
+{
+  "id": "fighters-uncaged-5553084e-v0.0.0.4",
+  "title": "Fighters Uncaged",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.4",
+  "description": "Fighters Uncaged (Title ID: 5553084E, v0.0.0.4).",
+  "title_id": "5553084E",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_4/Fighters%20Uncaged_5553084E_v0.0.0.4.zip",
+  "size_bytes": 2818322726,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "4F1CDF28CC451DCE56F464F978F1C9513501B984",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "chromatism-5855016b-v0.0.0.0",
+  "title": "Chromatism",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Chromatism (Title ID: 5855016B, v0.0.0.0).",
+  "title_id": "5855016B",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Chromatism_5855016B_v0.0.0.0.zip",
+  "size_bytes": 19677382,
+  "sha1": "2F61E224412C57E3BFCDF9D922C5A57C82F86F31",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

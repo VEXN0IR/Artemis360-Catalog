@@ -1,0 +1,15 @@
+{
+  "id": "435907d4-sniper-ghost-warrior-2",
+  "title": "Sniper Ghost Warrior 2",
+  "name": "Sniper Ghost Warrior 2",
+  "title_id": "435907D4",
+  "game_title": "Sniper Ghost Warrior 2",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Sniper%20Ghost%20Warrior%202_435907D4.zip",
+  "size_bytes": 3283217404,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

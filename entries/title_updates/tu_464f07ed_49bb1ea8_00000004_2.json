@@ -1,0 +1,25 @@
+{
+  "id": "tu_464f07ed_49bb1ea8_00000004_2",
+  "title": "Rugby World Cup 2011 · Title Update 2",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU2",
+  "title_id": "464F07ED",
+  "media_id": "49BB1EA8",
+  "base_version": "00000004",
+  "package_type": "raw_tu",
+  "tu_file": "TU_134U1VD_000000G000000.00000000000G4",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=24625",
+  "size_bytes": 565248,
+  "added_date": "2026-12-10",
+  "description": "Official title update 2 for the disc with media ID 49BB1EA8 (base version 00000004), from XboxUnity.",
+  "_unity": {
+    "tuid": "24625",
+    "xboxunity_media": "49BB1EA8",
+    "xboxunity_base": "00000004",
+    "xboxunity_hash": "20052A916FFABC3CDD0CC7272B88D9C7583C0A86",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

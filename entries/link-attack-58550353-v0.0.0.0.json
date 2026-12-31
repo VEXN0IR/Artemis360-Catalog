@@ -1,0 +1,19 @@
+{
+  "id": "link-attack-58550353-v0.0.0.0",
+  "title": "Link Attack",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Link Attack (Title ID: 58550353, v0.0.0.0).",
+  "title_id": "58550353",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Link%20Attack_58550353_v0.0.0.0.zip",
+  "size_bytes": 46461126,
+  "sha1": "05B3526361BEC652AAFD5D248C97E5A44B88D542",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

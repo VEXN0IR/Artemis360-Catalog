@@ -1,0 +1,15 @@
+{
+  "id": "494607d6-agarest-senki-re-appearance",
+  "title": "Agarest Senki Re-appearance",
+  "name": "Agarest Senki Re-appearance",
+  "title_id": "494607D6",
+  "game_title": "Agarest Senki - Rapier Lance",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Agarest%20Senki%20Re-appearance_494607D6.zip",
+  "size_bytes": 2475486,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

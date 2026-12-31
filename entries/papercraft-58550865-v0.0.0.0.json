@@ -1,0 +1,19 @@
+{
+  "id": "papercraft-58550865-v0.0.0.0",
+  "title": "PaperCraft",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "PaperCraft (Title ID: 58550865, v0.0.0.0).",
+  "title_id": "58550865",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/PaperCraft_58550865_v0.0.0.0.zip",
+  "size_bytes": 51257542,
+  "sha1": "A77DF150A8768D8885AA5A7982456784E3A4E2DA",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

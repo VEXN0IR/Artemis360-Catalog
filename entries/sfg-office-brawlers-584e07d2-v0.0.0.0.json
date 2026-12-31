@@ -1,0 +1,19 @@
+{
+  "id": "sfg-office-brawlers-584e07d2-v0.0.0.0",
+  "title": "SFG Office Brawlers",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "SFG Office Brawlers (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/SFG%20Office%20Brawlers_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 53088454,
+  "sha1": "4F5C20DA1786B67869DBC6BF6A8624AC43108779",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

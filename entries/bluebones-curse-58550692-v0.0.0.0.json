@@ -1,0 +1,19 @@
+{
+  "id": "bluebones-curse-58550692-v0.0.0.0",
+  "title": "Bluebones Curse",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Bluebones Curse (Title ID: 58550692, v0.0.0.0).",
+  "title_id": "58550692",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Bluebones%20Curse_58550692_v0.0.0.0.zip",
+  "size_bytes": 41083078,
+  "sha1": "8474EE860A0339EB78AE7742075969DFF927B7FA",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

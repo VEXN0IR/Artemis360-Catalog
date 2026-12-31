@@ -1,0 +1,19 @@
+{
+  "id": "dragoon-5855054a-v0.0.0.0",
+  "title": "Dragoon",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Dragoon (Title ID: 5855054A, v0.0.0.0).",
+  "title_id": "5855054A",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Dragoon_5855054A_v0.0.0.0.zip",
+  "size_bytes": 50421958,
+  "sha1": "D45FE8C3A44773D7E19601141C2D89A605FA164E",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

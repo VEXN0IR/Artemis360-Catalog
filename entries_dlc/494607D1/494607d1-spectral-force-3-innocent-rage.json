@@ -1,0 +1,15 @@
+{
+  "id": "494607d1-spectral-force-3-innocent-rage",
+  "title": "Spectral Force 3 Innocent Rage",
+  "name": "Spectral Force 3 Innocent Rage",
+  "title_id": "494607D1",
+  "game_title": "Spectral Force 3 Innocent Rage",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Spectral%20Force%203%20Innocent%20Rage_494607D1.zip",
+  "size_bytes": 115266,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

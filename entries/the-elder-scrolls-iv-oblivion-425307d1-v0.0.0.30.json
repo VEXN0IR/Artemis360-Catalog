@@ -1,0 +1,19 @@
+{
+  "id": "the-elder-scrolls-iv-oblivion-425307d1-v0.0.0.30",
+  "title": "The Elder Scrolls IV Oblivion",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.30",
+  "description": "The Elder Scrolls IV Oblivion (Title ID: 425307D1, v0.0.0.30).",
+  "title_id": "425307D1",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_8/The%20Elder%20Scrolls%20IV%20Oblivion_425307D1_v0.0.0.30.zip",
+  "size_bytes": 6297473318,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "FBE09955506B02ED08599D2BD071ED95D3C5EF78",
+  "requires_auth": false
+}

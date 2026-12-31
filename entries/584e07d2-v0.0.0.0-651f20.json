@@ -1,0 +1,19 @@
+{
+  "id": "584e07d2-v0.0.0.0-651f20",
+  "title": "龍炎高校伝説",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "龍炎高校伝説 (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/%E9%BE%8D%E7%82%8E%E9%AB%98%E6%A0%A1%E4%BC%9D%E8%AA%AC_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 40300742,
+  "sha1": "A20617186D2A6AA3ABCCCF892008AABFB91D9527",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

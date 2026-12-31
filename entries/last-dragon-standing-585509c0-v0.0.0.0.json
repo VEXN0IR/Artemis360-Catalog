@@ -1,0 +1,19 @@
+{
+  "id": "last-dragon-standing-585509c0-v0.0.0.0",
+  "title": "Last Dragon Standing",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Last Dragon Standing (Title ID: 585509C0, v0.0.0.0).",
+  "title_id": "585509C0",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Last%20Dragon%20Standing_585509C0_v0.0.0.0.zip",
+  "size_bytes": 37994694,
+  "sha1": "80B4151818EEEA9F233DA8AB971B91147E29763D",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

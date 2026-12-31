@@ -1,0 +1,25 @@
+{
+  "id": "tu_54540829_16475785_00000002_1",
+  "title": "NBA 2K9 · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "54540829",
+  "media_id": "16475785",
+  "base_version": "00000002",
+  "package_type": "raw_tu",
+  "tu_file": "TU_1A58219_0000008000000.0000000000082",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=21108",
+  "size_bytes": 1396736,
+  "added_date": "2011-06-08",
+  "description": "Official title update 1 for the disc with media ID 16475785 (base version 00000002), from XboxUnity.",
+  "_unity": {
+    "tuid": "21108",
+    "xboxunity_media": "16475785",
+    "xboxunity_base": "00000002",
+    "xboxunity_hash": "E678D2C2C5DBA2E2C28C2A841FE9EC4D2CC2328D",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

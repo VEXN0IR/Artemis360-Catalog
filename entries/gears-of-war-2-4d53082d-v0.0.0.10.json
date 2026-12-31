@@ -1,0 +1,19 @@
+{
+  "id": "gears-of-war-2-4d53082d-v0.0.0.10",
+  "title": "Gears of War 2",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.10",
+  "description": "Gears of War 2 (Title ID: 4D53082D, v0.0.0.10).",
+  "title_id": "4D53082D",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_4/Gears%20of%20War%202_4D53082D_v0.0.0.10.zip",
+  "size_bytes": 6752133414,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "20CFC5D3CC5C9A60D7304A5F8FCC02A6ED6F9D9B",
+  "requires_auth": false
+}

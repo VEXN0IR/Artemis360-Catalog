@@ -1,0 +1,15 @@
+{
+  "id": "484507d5-rugby-league-live-2",
+  "title": "Rugby League Live 2",
+  "name": "Rugby League Live 2",
+  "title_id": "484507D5",
+  "game_title": "Rugby League Live 2",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Rugby%20League%20Live%202_484507D5.zip",
+  "size_bytes": 453702160,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

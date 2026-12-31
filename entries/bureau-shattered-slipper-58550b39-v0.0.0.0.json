@@ -1,0 +1,19 @@
+{
+  "id": "bureau-shattered-slipper-58550b39-v0.0.0.0",
+  "title": "Bureau - Shattered Slipper",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Bureau - Shattered Slipper (Title ID: 58550B39, v0.0.0.0).",
+  "title_id": "58550B39",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Bureau%20-%20Shattered%20Slipper_58550B39_v0.0.0.0.zip",
+  "size_bytes": 302371014,
+  "sha1": "4043047467DB30BD62490F8E81761C07AE1620FB",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

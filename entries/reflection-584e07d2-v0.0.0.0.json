@@ -1,0 +1,19 @@
+{
+  "id": "reflection-584e07d2-v0.0.0.0",
+  "title": "Reflection",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Reflection (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Reflection_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 77455558,
+  "sha1": "4752C9ED72BCBAF0CDF0C2054EA948E8E1D835CA",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

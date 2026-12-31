@@ -1,0 +1,19 @@
+{
+  "id": "far-cry-3-5553088c-v0.0.0.3",
+  "title": "Far Cry 3",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.3",
+  "description": "Far Cry 3 (Title ID: 5553088C, v0.0.0.3).",
+  "title_id": "5553088C",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_4/Far%20Cry%203_5553088C_v0.0.0.3.zip",
+  "size_bytes": 6126199078,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "E93EABE731C71FE1402D53ACAA7337D1A044C4C9",
+  "requires_auth": false
+}

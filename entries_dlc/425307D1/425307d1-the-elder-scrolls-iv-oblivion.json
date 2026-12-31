@@ -1,0 +1,15 @@
+{
+  "id": "425307d1-the-elder-scrolls-iv-oblivion",
+  "title": "The Elder Scrolls IV Oblivion",
+  "name": "The Elder Scrolls IV Oblivion",
+  "title_id": "425307D1",
+  "game_title": "Oblivion",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/The%20Elder%20Scrolls%20IV%20Oblivion_425307D1.zip",
+  "size_bytes": 7414183608,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

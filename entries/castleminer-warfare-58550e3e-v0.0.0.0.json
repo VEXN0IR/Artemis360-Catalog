@@ -1,0 +1,19 @@
+{
+  "id": "castleminer-warfare-58550e3e-v0.0.0.0",
+  "title": "CastleMiner Warfare",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "CastleMiner Warfare (Title ID: 58550E3E, v0.0.0.0).",
+  "title_id": "58550E3E",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/CastleMiner%20Warfare_58550E3E_v0.0.0.0.zip",
+  "size_bytes": 37576902,
+  "sha1": "1EAAE726AEE831A5D72E5C25DE2C5C714C557752",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

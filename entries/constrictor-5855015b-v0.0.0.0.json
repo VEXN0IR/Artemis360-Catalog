@@ -1,0 +1,19 @@
+{
+  "id": "constrictor-5855015b-v0.0.0.0",
+  "title": "Constrictor",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Constrictor (Title ID: 5855015B, v0.0.0.0).",
+  "title_id": "5855015B",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Constrictor_5855015B_v0.0.0.0.zip",
+  "size_bytes": 6348998,
+  "sha1": "4ACD572225D3B16292205809352B421FBCAE59F3",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

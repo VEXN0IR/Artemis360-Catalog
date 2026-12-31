@@ -1,0 +1,19 @@
+{
+  "id": "minions-5855084f-v0.0.0.0",
+  "title": "Minions!",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Minions! (Title ID: 5855084F, v0.0.0.0).",
+  "title_id": "5855084F",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Minions%21_5855084F_v0.0.0.0.zip",
+  "size_bytes": 53952710,
+  "sha1": "9E6D81FC84DD857EA733EB84E06CCF6A61FEA308",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

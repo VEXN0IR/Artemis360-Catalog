@@ -1,0 +1,15 @@
+{
+  "id": "5841086a-boom-boom-rocket",
+  "title": "Boom Boom Rocket",
+  "name": "Boom Boom Rocket",
+  "title_id": "5841086A",
+  "game_title": "Boom Boom Rocket",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Boom%20Boom%20Rocket_5841086A.zip",
+  "size_bytes": 20541678,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

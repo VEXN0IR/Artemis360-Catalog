@@ -1,0 +1,19 @@
+{
+  "id": "penga-s-peril-58550183-v0.0.0.0",
+  "title": "Penga's Peril",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Penga's Peril (Title ID: 58550183, v0.0.0.0).",
+  "title_id": "58550183",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Penga%27s%20Peril_58550183_v0.0.0.0.zip",
+  "size_bytes": 7684294,
+  "sha1": "BC2C10CB7C67CCEE161E55D107179D562FDC4CF2",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

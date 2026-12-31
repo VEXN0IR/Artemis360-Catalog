@@ -1,0 +1,19 @@
+{
+  "id": "fork-lift-58550628-v0.0.0.0",
+  "title": "Fork Lift",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Fork Lift (Title ID: 58550628, v0.0.0.0).",
+  "title_id": "58550628",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Fork%20Lift_58550628_v0.0.0.0.zip",
+  "size_bytes": 7282886,
+  "sha1": "03606F75757F7DF4BE27193E288D0E703F79FA71",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

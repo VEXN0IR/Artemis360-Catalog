@@ -1,0 +1,19 @@
+{
+  "id": "slidecolors-584e07d2-v0.0.0.0",
+  "title": "SlideColors",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "SlideColors (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/SlideColors_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 11026630,
+  "sha1": "55B423B1E7F4A41F8FDDBAE58A71CF15B7520CF4",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

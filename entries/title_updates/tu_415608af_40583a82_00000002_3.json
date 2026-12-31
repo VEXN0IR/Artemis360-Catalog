@@ -1,0 +1,25 @@
+{
+  "id": "tu_415608af_40583a82_00000002_3",
+  "title": "GoldenEye Reloaded · Title Update 3",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU3",
+  "title_id": "415608AF",
+  "media_id": "40583A82",
+  "base_version": "00000002",
+  "package_type": "raw_tu",
+  "tu_file": "TU_10LC25F_0000008000000.00000000000O2",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=22053",
+  "size_bytes": 1028096,
+  "added_date": "2011-12-17",
+  "description": "Official title update 3 for the disc with media ID 40583A82 (base version 00000002), from XboxUnity.",
+  "_unity": {
+    "tuid": "22053",
+    "xboxunity_media": "40583A82",
+    "xboxunity_base": "00000002",
+    "xboxunity_hash": "5C1CF2B3F50B946B00B2530A1F4DBBC8F1101619",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

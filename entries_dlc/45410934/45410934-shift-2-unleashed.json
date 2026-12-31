@@ -1,0 +1,15 @@
+{
+  "id": "45410934-shift-2-unleashed",
+  "title": "Shift 2 Unleashed",
+  "name": "Shift 2 Unleashed",
+  "title_id": "45410934",
+  "game_title": "SHIFT 2 UNLEASHED",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Shift%202%20Unleashed_45410934.zip",
+  "size_bytes": 57640,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

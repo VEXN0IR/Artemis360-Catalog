@@ -1,0 +1,19 @@
+{
+  "id": "4p-ping-pong-58550a4b-v0.0.0.0",
+  "title": "4P Ping-Pong",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "4P Ping-Pong (Title ID: 58550A4B, v0.0.0.0).",
+  "title_id": "58550A4B",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/4P%20Ping-Pong_58550A4B_v0.0.0.0.zip",
+  "size_bytes": 1437894,
+  "sha1": "72DEB8A826B570C78E473D58C17A3D527AEB456B",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

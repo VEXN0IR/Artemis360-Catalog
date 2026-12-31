@@ -1,0 +1,19 @@
+{
+  "id": "freefall-racers-58411407-v0.0.0.1",
+  "title": "Freefall Racers",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.1",
+  "description": "Freefall Racers (Title ID: 58411407, v0.0.0.1).",
+  "title_id": "58411407",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Freefall%20Racers_58411407_v0.0.0.1.zip",
+  "size_bytes": 672047302,
+  "sha1": "45929690B561592A0180BD8CB1C93AE3BF549E75",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

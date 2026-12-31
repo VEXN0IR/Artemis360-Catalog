@@ -1,0 +1,25 @@
+{
+  "id": "tu_454109c9_7a7716f7_00000004_1",
+  "title": "Plants vs Zombies Garden Warfare · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "454109C9",
+  "media_id": "7A7716F7",
+  "base_version": "00000004",
+  "package_type": "raw_tu",
+  "tu_file": "tu00000004_00000000",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=24310",
+  "size_bytes": 18489344,
+  "added_date": "2015-05-24",
+  "description": "Official title update 1 for the disc with media ID 7A7716F7 (base version 00000004), from XboxUnity.",
+  "_unity": {
+    "tuid": "24310",
+    "xboxunity_media": "7A7716F7",
+    "xboxunity_base": "00000004",
+    "xboxunity_hash": "1F5C8133EA405A7B63FE39046B7A54DB58DDEA34",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

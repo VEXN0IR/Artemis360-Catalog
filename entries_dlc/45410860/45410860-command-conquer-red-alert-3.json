@@ -1,0 +1,15 @@
+{
+  "id": "45410860-command-conquer-red-alert-3",
+  "title": "Command & Conquer Red Alert 3",
+  "name": "Command & Conquer Red Alert 3",
+  "title_id": "45410860",
+  "game_title": "C&C Red Alert 3",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Command%20%26%20Conquer%20Red%20Alert%203_45410860.zip",
+  "size_bytes": 1307608022,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

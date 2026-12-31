@@ -1,0 +1,19 @@
+{
+  "id": "avatar-calendar-5855051e-v0.0.0.0",
+  "title": "Avatar Calendar",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Avatar Calendar (Title ID: 5855051E, v0.0.0.0).",
+  "title_id": "5855051E",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Avatar%20Calendar_5855051E_v0.0.0.0.zip",
+  "size_bytes": 2605254,
+  "sha1": "CE5B8226012039B047FE26EE70D1C1E6B8C8D4CD",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

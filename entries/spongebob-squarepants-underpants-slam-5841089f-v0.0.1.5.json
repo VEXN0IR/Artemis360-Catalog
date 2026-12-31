@@ -1,0 +1,19 @@
+{
+  "id": "spongebob-squarepants-underpants-slam-5841089f-v0.0.1.5",
+  "title": "SpongeBob SquarePants Underpants Slam!",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.1.5",
+  "description": "SpongeBob SquarePants Underpants Slam! (Title ID: 5841089F, v0.0.1.5).",
+  "title_id": "5841089F",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/SpongeBob%20SquarePants%20Underpants%20Slam%21_5841089F_v0.0.1.5.zip",
+  "size_bytes": 152641734,
+  "sha1": "9EBE6C1E5CFA8244941703FD045DDD222580522E",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

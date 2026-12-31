@@ -1,0 +1,19 @@
+{
+  "id": "the-exterminator-584e07d2-v0.0.0.0",
+  "title": "The Exterminator",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "The Exterminator (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/The%20Exterminator_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 2576582,
+  "sha1": "5F13A8D1103D4FF9FFD1484799186C487FBE628E",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

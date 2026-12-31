@@ -1,0 +1,19 @@
+{
+  "id": "fiskal-clif-58550ca0-v0.0.0.0",
+  "title": "Fiskal Clif",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Fiskal Clif (Title ID: 58550CA0, v0.0.0.0).",
+  "title_id": "58550CA0",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Fiskal%20Clif_58550CA0_v0.0.0.0.zip",
+  "size_bytes": 29417670,
+  "sha1": "D603E1956116E5C8645B1C2FAAF34001933EDA67",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

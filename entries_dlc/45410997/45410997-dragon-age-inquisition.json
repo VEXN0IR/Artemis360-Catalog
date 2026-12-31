@@ -1,0 +1,15 @@
+{
+  "id": "45410997-dragon-age-inquisition",
+  "title": "Dragon Age Inquisition",
+  "name": "Dragon Age Inquisition",
+  "title_id": "45410997",
+  "game_title": "Dragon Age™: Inquisition",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Dragon%20Age%20Inquisition_45410997.zip",
+  "size_bytes": 3118991154,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

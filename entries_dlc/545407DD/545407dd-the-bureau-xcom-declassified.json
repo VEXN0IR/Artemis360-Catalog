@@ -1,0 +1,15 @@
+{
+  "id": "545407dd-the-bureau-xcom-declassified",
+  "title": "The Bureau XCOM Declassified",
+  "name": "The Bureau XCOM Declassified",
+  "title_id": "545407DD",
+  "game_title": "The Bureau",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/The%20Bureau%20XCOM%20Declassified_545407DD.zip",
+  "size_bytes": 1236312726,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

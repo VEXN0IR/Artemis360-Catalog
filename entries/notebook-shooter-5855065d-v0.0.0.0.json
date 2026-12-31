@@ -1,0 +1,19 @@
+{
+  "id": "notebook-shooter-5855065d-v0.0.0.0",
+  "title": "Notebook Shooter",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Notebook Shooter (Title ID: 5855065D, v0.0.0.0).",
+  "title_id": "5855065D",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Notebook%20Shooter_5855065D_v0.0.0.0.zip",
+  "size_bytes": 11301062,
+  "sha1": "C9654A429CD6838D23999FDC300C7F052F545490",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

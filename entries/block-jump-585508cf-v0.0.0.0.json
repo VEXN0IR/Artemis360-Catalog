@@ -1,0 +1,19 @@
+{
+  "id": "block-jump-585508cf-v0.0.0.0",
+  "title": "Block Jump",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Block Jump (Title ID: 585508CF, v0.0.0.0).",
+  "title_id": "585508CF",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Block%20Jump_585508CF_v0.0.0.0.zip",
+  "size_bytes": 18206918,
+  "sha1": "DE7749BE309A6483D837D0807647E3B3D36EB164",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

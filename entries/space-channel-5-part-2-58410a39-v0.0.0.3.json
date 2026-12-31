@@ -1,0 +1,19 @@
+{
+  "id": "space-channel-5-part-2-58410a39-v0.0.0.3",
+  "title": "Space Channel 5 Part 2",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.3",
+  "description": "Space Channel 5 Part 2 (Title ID: 58410A39, v0.0.0.3).",
+  "title_id": "58410A39",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Space%20Channel%205%20Part%202_58410A39_v0.0.0.3.zip",
+  "size_bytes": 1784463558,
+  "sha1": "27728A325037A4BF07EC9D40475DE537FADB7ABF",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

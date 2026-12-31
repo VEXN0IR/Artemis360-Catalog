@@ -1,0 +1,19 @@
+{
+  "id": "bomb-disposal-expert-585501f5-v0.0.0.0",
+  "title": "Bomb Disposal Expert",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Bomb Disposal Expert (Title ID: 585501F5, v0.0.0.0).",
+  "title_id": "585501F5",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Bomb%20Disposal%20Expert_585501F5_v0.0.0.0.zip",
+  "size_bytes": 33964230,
+  "sha1": "8D5C7095009A7F6B76F3FD02B5982C011A355AA8",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

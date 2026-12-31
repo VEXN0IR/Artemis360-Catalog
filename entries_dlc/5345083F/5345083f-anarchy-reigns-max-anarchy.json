@@ -1,0 +1,15 @@
+{
+  "id": "5345083f-anarchy-reigns-max-anarchy",
+  "title": "Anarchy Reigns ~ Max Anarchy",
+  "name": "Anarchy Reigns ~ Max Anarchy",
+  "title_id": "5345083F",
+  "game_title": "ANARCHY REIGNS",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Anarchy%20Reigns%20~%20Max%20Anarchy_5345083F.zip",
+  "size_bytes": 9118774,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "life-5855037d-v0.0.0.0",
+  "title": "Life",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Life (Title ID: 5855037D, v0.0.0.0).",
+  "title_id": "5855037D",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Life_5855037D_v0.0.0.0.zip",
+  "size_bytes": 21385414,
+  "sha1": "52FEAE2899BE582A4832E50283A7EEDDC58D7351",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

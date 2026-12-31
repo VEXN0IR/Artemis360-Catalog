@@ -1,0 +1,15 @@
+{
+  "id": "425607fe-disney-pixar-cars-2",
+  "title": "Disney Pixar Cars 2",
+  "name": "Disney Pixar Cars 2",
+  "title_id": "425607FE",
+  "game_title": "Cars 2: The Video Game",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Disney%20Pixar%20Cars%202_425607FE.zip",
+  "size_bytes": 406504942,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

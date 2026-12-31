@@ -1,0 +1,19 @@
+{
+  "id": "junk-fields-58550775-v0.0.0.0",
+  "title": "Junk Fields",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Junk Fields (Title ID: 58550775, v0.0.0.0).",
+  "title_id": "58550775",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Junk%20Fields_58550775_v0.0.0.0.zip",
+  "size_bytes": 155427014,
+  "sha1": "36CFC95AB76E89A5B2EC102E745955EF4FE4A14F",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

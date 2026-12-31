@@ -1,0 +1,19 @@
+{
+  "id": "happy-58550961-v0.0.0.0",
+  "title": "HAPPY",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "HAPPY (Title ID: 58550961, v0.0.0.0).",
+  "title_id": "58550961",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/HAPPY_58550961_v0.0.0.0.zip",
+  "size_bytes": 38191302,
+  "sha1": "0460609EA875D0E85ABA473B9EADE0313931BE30",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

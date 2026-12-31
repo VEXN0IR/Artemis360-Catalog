@@ -1,0 +1,19 @@
+{
+  "id": "guilty-gear-x2-reload-534107d1-v0.0.0.0",
+  "title": "Guilty Gear X2 #Reload",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Guilty Gear X2 #Reload (Title ID: 534107D1, v0.0.0.0).",
+  "title_id": "534107D1",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbox_original_games/Guilty%20Gear%20X2%20%23Reload_534107D1_v0.0.0.0_16D1E4287079B608DE4907E796B0975E1EADCB28.zip",
+  "size_bytes": 1388626118,
+  "sha1": "318639FC395FB4CFD513EC5988E567F0D25471CD",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "impossible-shoota-58550442-v0.0.0.0",
+  "title": "Impossible Shoota",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Impossible Shoota (Title ID: 58550442, v0.0.0.0).",
+  "title_id": "58550442",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Impossible%20Shoota_58550442_v0.0.0.0.zip",
+  "size_bytes": 4870342,
+  "sha1": "4C3B50945EED2A8E530075DC3F0010AB52FB1A7C",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "dirchie-kart-5855078a-v0.0.0.0",
+  "title": "Dirchie Kart",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Dirchie Kart (Title ID: 5855078A, v0.0.0.0).",
+  "title_id": "5855078A",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Dirchie%20Kart_5855078A_v0.0.0.0.zip",
+  "size_bytes": 107053254,
+  "sha1": "EC91F2AF35AFDB0146B15DE326C1BCB01A6AC8BA",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

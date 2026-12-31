@@ -1,0 +1,25 @@
+{
+  "id": "tu_5454082b_5b48af70_00000004_7",
+  "title": "Red Dead Redemption · Title Update 7",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU7",
+  "title_id": "5454082B",
+  "media_id": "5B48AF70",
+  "base_version": "00000004",
+  "package_type": "raw_tu",
+  "tu_file": "TU_1A5821B_000000G000000.00000000001O4",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=23830",
+  "size_bytes": 4149248,
+  "added_date": "2014-08-24",
+  "description": "Official title update 7 for the disc with media ID 5B48AF70 (base version 00000004), from XboxUnity.",
+  "_unity": {
+    "tuid": "23830",
+    "xboxunity_media": "5B48AF70",
+    "xboxunity_base": "00000004",
+    "xboxunity_hash": "55570AE87964BB5AD1D91717A872D52DD2F8C8F0",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

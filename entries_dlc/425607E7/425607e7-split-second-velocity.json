@@ -1,0 +1,15 @@
+{
+  "id": "425607e7-split-second-velocity",
+  "title": "Split Second Velocity",
+  "name": "Split Second Velocity",
+  "title_id": "425607E7",
+  "game_title": "Split/Second",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Split%20Second%20Velocity_425607E7.zip",
+  "size_bytes": 878587804,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

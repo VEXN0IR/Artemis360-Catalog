@@ -1,0 +1,25 @@
+{
+  "id": "tu_4d5307ea_3e3180ae_00000003_4",
+  "title": "Forza Motorsport 2 · Title Update 4",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU4",
+  "title_id": "4D5307EA",
+  "media_id": "3E3180AE",
+  "base_version": "00000003",
+  "package_type": "raw_tu",
+  "tu_file": "TU_16L61VA_000000C000000.0000000000103",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=24296",
+  "size_bytes": 1359872,
+  "added_date": "2015-05-02",
+  "description": "Official title update 4 for the disc with media ID 3E3180AE (base version 00000003), from XboxUnity.",
+  "_unity": {
+    "tuid": "24296",
+    "xboxunity_media": "3E3180AE",
+    "xboxunity_base": "00000003",
+    "xboxunity_hash": "E835C1FB60F1D3CBDE0815F6F53473031C0A6B64",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

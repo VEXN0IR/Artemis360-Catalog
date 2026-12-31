@@ -1,0 +1,25 @@
+{
+  "id": "tu_45410898_02788370_00000003_1",
+  "title": "Trivial Pursuit · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "45410898",
+  "media_id": "02788370",
+  "base_version": "00000003",
+  "package_type": "raw_tu",
+  "tu_file": "TU_12K224O_000000C000000.0000000000083",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=21170",
+  "size_bytes": 331776,
+  "added_date": "2011-06-08",
+  "description": "Official title update 1 for the disc with media ID 02788370 (base version 00000003), from XboxUnity.",
+  "_unity": {
+    "tuid": "21170",
+    "xboxunity_media": "02788370",
+    "xboxunity_base": "00000003",
+    "xboxunity_hash": "F2EEAF8124800C8C3368CF888E4D385EF17F113A",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

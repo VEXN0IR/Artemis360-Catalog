@@ -1,0 +1,25 @@
+{
+  "id": "tu_504307d1_245af362_00000001_1",
+  "title": "Fairytale Fights · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "504307D1",
+  "media_id": "245AF362",
+  "base_version": "00000001",
+  "package_type": "raw_tu",
+  "tu_file": "TU_18461UH_0000004000000.0000000000081",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=23852",
+  "size_bytes": 3391488,
+  "added_date": "2014-09-08",
+  "description": "Official title update 1 for the disc with media ID 245AF362 (base version 00000001), from XboxUnity.",
+  "_unity": {
+    "tuid": "23852",
+    "xboxunity_media": "245AF362",
+    "xboxunity_base": "00000001",
+    "xboxunity_hash": "8C98AAD99CD1595FABA09C6F2F27A4A6A79B29FE",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

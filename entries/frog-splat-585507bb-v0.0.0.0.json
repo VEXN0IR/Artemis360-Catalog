@@ -1,0 +1,19 @@
+{
+  "id": "frog-splat-585507bb-v0.0.0.0",
+  "title": "Frog SPLAT!",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Frog SPLAT! (Title ID: 585507BB, v0.0.0.0).",
+  "title_id": "585507BB",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Frog%20SPLAT%21_585507BB_v0.0.0.0.zip",
+  "size_bytes": 41230534,
+  "sha1": "FBF4D7D86012416CE029B58CC8DC0055985AF620",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

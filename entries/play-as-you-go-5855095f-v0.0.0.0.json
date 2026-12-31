@@ -1,0 +1,19 @@
+{
+  "id": "play-as-you-go-5855095f-v0.0.0.0",
+  "title": "Play As You Go",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Play As You Go (Title ID: 5855095F, v0.0.0.0).",
+  "title_id": "5855095F",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Play%20As%20You%20Go_5855095F_v0.0.0.0.zip",
+  "size_bytes": 52904134,
+  "sha1": "6D2AC0750F29169B19E19537E121DA35A8101F40",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

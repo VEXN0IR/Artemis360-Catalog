@@ -1,0 +1,19 @@
+{
+  "id": "sketchbox-360-584e07d2-v0.0.0.0",
+  "title": "SketchBox 360",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "SketchBox 360 (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/SketchBox%20360_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 48914630,
+  "sha1": "CD983CAF29D3587C865A4817573FD7157B841C0C",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

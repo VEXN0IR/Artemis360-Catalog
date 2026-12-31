@@ -1,0 +1,18 @@
+{
+  "id": "bullyfix360",
+  "title": "BullyFix360",
+  "section": "xbox360",
+  "kind": "patch",
+  "category": "Adventure",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-27",
+  "description": "Bully: Scholarship Edition: 30 fps cap, the PS2 atmosphere back, and mods.",
+  "title_id": "5454081A",
+  "needs_title_id": "5454081A",
+  "package_type": "zip",
+  "archive_url": "https://github.com/VEXN0IR/Artemis360-Catalog/releases/download/bullyfix360/bullyfix360.zip",
+  "size_bytes": 4194304,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

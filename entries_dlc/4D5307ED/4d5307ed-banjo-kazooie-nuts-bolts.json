@@ -1,0 +1,15 @@
+{
+  "id": "4d5307ed-banjo-kazooie-nuts-bolts",
+  "title": "Banjo-Kazooie Nuts & Bolts",
+  "name": "Banjo-Kazooie Nuts & Bolts",
+  "title_id": "4D5307ED",
+  "game_title": "Banjo Kazooie: N n B",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Banjo-Kazooie%20Nuts%20%26%20Bolts_4D5307ED.zip",
+  "size_bytes": 84738296,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

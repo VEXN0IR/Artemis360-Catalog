@@ -1,0 +1,19 @@
+{
+  "id": "classic-spider-585504d3-v0.0.0.0",
+  "title": "Classic Spider",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Classic Spider (Title ID: 585504D3, v0.0.0.0).",
+  "title_id": "585504D3",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Classic%20Spider_585504D3_v0.0.0.0.zip",
+  "size_bytes": 34439366,
+  "sha1": "1D27375FD80FC76F308D3983346FB31B8A8E0183",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

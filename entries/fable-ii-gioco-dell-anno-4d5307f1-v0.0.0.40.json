@@ -1,0 +1,19 @@
+{
+  "id": "fable-ii-gioco-dell-anno-4d5307f1-v0.0.0.40",
+  "title": "Fable II Gioco dell'Anno",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.40",
+  "description": "Fable II Gioco dell'Anno (Title ID: 4D5307F1, v0.0.0.40).",
+  "title_id": "4D5307F1",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_4/Fable%20II%20Gioco%20dell%27Anno_4D5307F1_v0.0.0.40.zip",
+  "size_bytes": 7103897894,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "3B841CEC865C19BD3F169CC0C446D65E7D0CBCE2",
+  "requires_auth": false
+}

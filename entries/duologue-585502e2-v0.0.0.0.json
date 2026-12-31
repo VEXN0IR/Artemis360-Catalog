@@ -1,0 +1,19 @@
+{
+  "id": "duologue-585502e2-v0.0.0.0",
+  "title": "Duologue",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Duologue (Title ID: 585502E2, v0.0.0.0).",
+  "title_id": "585502E2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Duologue_585502E2_v0.0.0.0.zip",
+  "size_bytes": 91295942,
+  "sha1": "E57570E121ECD91BB1379919DCFB4C461647F9DA",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

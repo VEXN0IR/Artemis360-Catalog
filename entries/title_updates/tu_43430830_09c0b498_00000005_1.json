@@ -1,0 +1,25 @@
+{
+  "id": "tu_43430830_09c0b498_00000005_1",
+  "title": "Lost Planet 3 · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "43430830",
+  "media_id": "09C0B498",
+  "base_version": "00000005",
+  "package_type": "raw_tu",
+  "tu_file": "tu00000005_00000000",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=23163",
+  "size_bytes": 6819840,
+  "added_date": "2013-08-27",
+  "description": "Official title update 1 for the disc with media ID 09C0B498 (base version 00000005), from XboxUnity.",
+  "_unity": {
+    "tuid": "23163",
+    "xboxunity_media": "09C0B498",
+    "xboxunity_base": "00000005",
+    "xboxunity_hash": "68ED7D98C8E25C2705A32AC3D220978F4FB43773",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

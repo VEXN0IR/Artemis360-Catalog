@@ -1,0 +1,25 @@
+{
+  "id": "tu_4b5607e8_4c6ba48e_00000005_14",
+  "title": "DOA5 Ultimate · Title Update 14",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU14",
+  "title_id": "4B5607E8",
+  "media_id": "4C6BA48E",
+  "base_version": "00000005",
+  "package_type": "raw_tu",
+  "tu_file": "tu00000005_00000000",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=24405",
+  "size_bytes": 35397632,
+  "added_date": "2015-10-13",
+  "description": "Official title update 14 for the disc with media ID 4C6BA48E (base version 00000005), from XboxUnity.",
+  "_unity": {
+    "tuid": "24405",
+    "xboxunity_media": "4C6BA48E",
+    "xboxunity_base": "00000005",
+    "xboxunity_hash": "4B215F9102D65DD1A893EE6B6B2AE666DF6CE226",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

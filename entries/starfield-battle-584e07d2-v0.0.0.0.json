@@ -1,0 +1,19 @@
+{
+  "id": "starfield-battle-584e07d2-v0.0.0.0",
+  "title": "StarField Battle",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "StarField Battle (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/StarField%20Battle_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 96067782,
+  "sha1": "C6B1B7FCDE08DF5BBCF57D112C4F9B098B407D3D",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

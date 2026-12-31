@@ -1,0 +1,19 @@
+{
+  "id": "burning-rubber-58550bbb-v0.0.0.0",
+  "title": "Burning Rubber",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Burning Rubber (Title ID: 58550BBB, v0.0.0.0).",
+  "title_id": "58550BBB",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Burning%20Rubber_58550BBB_v0.0.0.0.zip",
+  "size_bytes": 154796230,
+  "sha1": "B2250FB54A7DA2C52B7395D1A949FC7ABC30F99E",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

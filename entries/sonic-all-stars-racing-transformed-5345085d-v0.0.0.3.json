@@ -1,0 +1,19 @@
+{
+  "id": "sonic-all-stars-racing-transformed-5345085d-v0.0.0.3",
+  "title": "Sonic & All-Stars Racing Transformed",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.3",
+  "description": "Sonic & All-Stars Racing Transformed (Title ID: 5345085D, v0.0.0.3).",
+  "title_id": "5345085D",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_7/Sonic%20%26%20All-Stars%20Racing%20Transformed_5345085D_v0.0.0.3.zip",
+  "size_bytes": 4980072742,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "89CB5C8135A1A0AAD33D1D3BA274E1DEF6C8FD3E",
+  "requires_auth": false
+}

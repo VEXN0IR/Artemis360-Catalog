@@ -1,0 +1,19 @@
+{
+  "id": "miner-dig-deep-58550182-v0.0.0.0",
+  "title": "Miner Dig Deep",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Miner Dig Deep (Title ID: 58550182, v0.0.0.0).",
+  "title_id": "58550182",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Miner%20Dig%20Deep_58550182_v0.0.0.0.zip",
+  "size_bytes": 9986246,
+  "sha1": "2AE40B947A36E99AB71C1D0425E65A0530CD2F77",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

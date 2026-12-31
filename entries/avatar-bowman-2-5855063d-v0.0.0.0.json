@@ -1,0 +1,19 @@
+{
+  "id": "avatar-bowman-2-5855063d-v0.0.0.0",
+  "title": "Avatar Bowman 2",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Avatar Bowman 2 (Title ID: 5855063D, v0.0.0.0).",
+  "title_id": "5855063D",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Avatar%20Bowman%202_5855063D_v0.0.0.0.zip",
+  "size_bytes": 39993542,
+  "sha1": "FD48185B9482F15E3A968A9A0E29A7E89FE8A156",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

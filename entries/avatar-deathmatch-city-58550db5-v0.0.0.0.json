@@ -1,0 +1,19 @@
+{
+  "id": "avatar-deathmatch-city-58550db5-v0.0.0.0",
+  "title": "Avatar Deathmatch CITY",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Avatar Deathmatch CITY (Title ID: 58550DB5, v0.0.0.0).",
+  "title_id": "58550DB5",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Avatar%20Deathmatch%20CITY_58550DB5_v0.0.0.0.zip",
+  "size_bytes": 60903622,
+  "sha1": "1273D76E725105003F5959201E6601401EA494EE",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

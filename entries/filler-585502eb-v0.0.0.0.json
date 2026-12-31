@@ -1,0 +1,19 @@
+{
+  "id": "filler-585502eb-v0.0.0.0",
+  "title": "Filler",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Filler (Title ID: 585502EB, v0.0.0.0).",
+  "title_id": "585502EB",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Filler_585502EB_v0.0.0.0.zip",
+  "size_bytes": 7299270,
+  "sha1": "9642EBB261A641742FE6074CF59F9E63531FDA40",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

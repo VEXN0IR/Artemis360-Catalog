@@ -1,0 +1,19 @@
+{
+  "id": "jonny-crush-5855020a-v0.0.0.0",
+  "title": "Jonny Crush",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Jonny Crush (Title ID: 5855020A, v0.0.0.0).",
+  "title_id": "5855020A",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Jonny%20Crush_5855020A_v0.0.0.0.zip",
+  "size_bytes": 38760646,
+  "sha1": "CD7ADE76A90ED4B08A27DA106492D1C0A0D1CF0B",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

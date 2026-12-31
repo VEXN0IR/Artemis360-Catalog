@@ -1,0 +1,19 @@
+{
+  "id": "pedro-58550a86-v0.0.0.0",
+  "title": "Pedro",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Pedro (Title ID: 58550A86, v0.0.0.0).",
+  "title_id": "58550A86",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Pedro_58550A86_v0.0.0.0.zip",
+  "size_bytes": 143003846,
+  "sha1": "CD86ECA88908995B0196AAA0D122020E4C0460FC",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

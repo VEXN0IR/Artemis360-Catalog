@@ -1,0 +1,15 @@
+{
+  "id": "434d0811-operation-flashpoint-dragon-rising",
+  "title": "Operation Flashpoint Dragon Rising",
+  "name": "Operation Flashpoint Dragon Rising",
+  "title_id": "434D0811",
+  "game_title": "OF: Dragon Rising",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Operation%20Flashpoint%20Dragon%20Rising_434D0811.zip",
+  "size_bytes": 27615902,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

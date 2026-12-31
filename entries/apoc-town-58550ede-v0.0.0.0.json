@@ -1,0 +1,19 @@
+{
+  "id": "apoc-town-58550ede-v0.0.0.0",
+  "title": "APOC TOWN",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "APOC TOWN (Title ID: 58550EDE, v0.0.0.0).",
+  "title_id": "58550EDE",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/APOC%20TOWN_58550EDE_v0.0.0.0.zip",
+  "size_bytes": 10088646,
+  "sha1": "88D6CE8C5816A50829EEE3F4B4C84A5E3CFF16E8",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

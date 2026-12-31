@@ -1,0 +1,19 @@
+{
+  "id": "basketball-trick-shot-585505f9-v0.0.0.0",
+  "title": "Basketball Trick Shot",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Basketball Trick Shot (Title ID: 585505F9, v0.0.0.0).",
+  "title_id": "585505F9",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Basketball%20Trick%20Shot_585505F9_v0.0.0.0.zip",
+  "size_bytes": 11866310,
+  "sha1": "C90B0824001E60660B23EB16F13CD0DC38DCF1A8",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

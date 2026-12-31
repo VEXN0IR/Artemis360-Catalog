@@ -1,0 +1,25 @@
+{
+  "id": "tu_53510803_32191abe_0000000c_2",
+  "title": "Thief · Title Update 2",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU2",
+  "title_id": "53510803",
+  "media_id": "32191ABE",
+  "base_version": "0000000C",
+  "package_type": "raw_tu",
+  "tu_file": "tu0000000c_00000000",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=23675",
+  "size_bytes": 14393344,
+  "added_date": "2014-04-23",
+  "description": "Official title update 2 for the disc with media ID 32191ABE (base version 0000000C), from XboxUnity.",
+  "_unity": {
+    "tuid": "23675",
+    "xboxunity_media": "32191ABE",
+    "xboxunity_base": "0000000C",
+    "xboxunity_hash": "03AF109A489CC51C2C2529590E57AB58112BFFE4",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

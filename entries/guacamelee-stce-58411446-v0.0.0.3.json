@@ -1,0 +1,19 @@
+{
+  "id": "guacamelee-stce-58411446-v0.0.0.3",
+  "title": "Guacamelee! STCE",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Demos",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.3",
+  "description": "Guacamelee! STCE (Title ID: 58411446, v0.0.0.3).",
+  "title_id": "58411446",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_game_trials/Guacamelee%21%20STCE_58411446_v0.0.0.3.zip",
+  "size_bytes": 723497158,
+  "sha1": "0E1B7F5EB6EA6B8EED40947F9A4DF93768A81852",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

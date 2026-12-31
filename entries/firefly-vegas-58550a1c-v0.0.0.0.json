@@ -1,0 +1,19 @@
+{
+  "id": "firefly-vegas-58550a1c-v0.0.0.0",
+  "title": "FireFly Vegas",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "FireFly Vegas (Title ID: 58550A1C, v0.0.0.0).",
+  "title_id": "58550A1C",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/FireFly%20Vegas_58550A1C_v0.0.0.0.zip",
+  "size_bytes": 16662726,
+  "sha1": "72F2CACDEA0498D0C0FCA1A8A1A15B723CD8E7A1",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

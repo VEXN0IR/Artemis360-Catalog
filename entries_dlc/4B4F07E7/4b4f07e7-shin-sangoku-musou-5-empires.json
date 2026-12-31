@@ -1,0 +1,15 @@
+{
+  "id": "4b4f07e7-shin-sangoku-musou-5-empires",
+  "title": "Shin Sangoku Musou 5 Empires",
+  "name": "Shin Sangoku Musou 5 Empires",
+  "title_id": "4B4F07E7",
+  "game_title": "DW6 Empires",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Shin%20Sangoku%20Musou%205%20Empires_4B4F07E7.zip",
+  "size_bytes": 809101694,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

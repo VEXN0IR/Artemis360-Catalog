@@ -1,0 +1,19 @@
+{
+  "id": "myband-5855059b-v0.0.0.0",
+  "title": "MyBand",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "MyBand (Title ID: 5855059B, v0.0.0.0).",
+  "title_id": "5855059B",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/MyBand_5855059B_v0.0.0.0.zip",
+  "size_bytes": 22057158,
+  "sha1": "AA33B42BE5249E1EA0AAC2443CB0C20DED29C747",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

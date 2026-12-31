@@ -1,0 +1,19 @@
+{
+  "id": "finish-585506d9-v0.0.0.0",
+  "title": "Finish",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Finish (Title ID: 585506D9, v0.0.0.0).",
+  "title_id": "585506D9",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Finish_585506D9_v0.0.0.0.zip",
+  "size_bytes": 2277574,
+  "sha1": "9875713D37E516BFF6B2F4FBF5626D29BB25FA01",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

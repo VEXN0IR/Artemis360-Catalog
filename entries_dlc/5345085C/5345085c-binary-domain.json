@@ -1,0 +1,15 @@
+{
+  "id": "5345085c-binary-domain",
+  "title": "Binary Domain",
+  "name": "Binary Domain",
+  "title_id": "5345085C",
+  "game_title": "BINARY DOMAIN",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Binary%20Domain_5345085C.zip",
+  "size_bytes": 22168314,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

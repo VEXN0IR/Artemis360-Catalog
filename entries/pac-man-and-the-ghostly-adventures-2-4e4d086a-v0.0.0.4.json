@@ -1,0 +1,19 @@
+{
+  "id": "pac-man-and-the-ghostly-adventures-2-4e4d086a-v0.0.0.4",
+  "title": "Pac-Man and the Ghostly Adventures 2",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.4",
+  "description": "Pac-Man and the Ghostly Adventures 2 (Title ID: 4E4D086A, v0.0.0.4).",
+  "title_id": "4E4D086A",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_6/Pac-Man%20and%20the%20Ghostly%20Adventures%202_4E4D086A_v0.0.0.4.zip",
+  "size_bytes": 4423971110,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "406A8E2C1D43BB728AF2EE58F04A03815001797F",
+  "requires_auth": false
+}

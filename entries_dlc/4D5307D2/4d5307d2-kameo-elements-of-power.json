@@ -1,0 +1,15 @@
+{
+  "id": "4d5307d2-kameo-elements-of-power",
+  "title": "Kameo Elements of Power",
+  "name": "Kameo Elements of Power",
+  "title_id": "4D5307D2",
+  "game_title": "Kameo",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Kameo%20Elements%20of%20Power_4D5307D2.zip",
+  "size_bytes": 89064310,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

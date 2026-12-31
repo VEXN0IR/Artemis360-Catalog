@@ -1,0 +1,19 @@
+{
+  "id": "pan-global-racing-syndicate-58550404-v0.0.0.0",
+  "title": "Pan-Global Racing Syndicate",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Pan-Global Racing Syndicate (Title ID: 58550404, v0.0.0.0).",
+  "title_id": "58550404",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Pan-Global%20Racing%20Syndicate_58550404_v0.0.0.0.zip",
+  "size_bytes": 52682950,
+  "sha1": "4650AD394771ED2D9A905396D5D480AD769E0D7C",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

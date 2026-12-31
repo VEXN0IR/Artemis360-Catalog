@@ -1,0 +1,19 @@
+{
+  "id": "monsters-shoot-n-monsters-585508d4-v0.0.0.0",
+  "title": "Monsters Shoot 'n Monsters",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Monsters Shoot 'n Monsters (Title ID: 585508D4, v0.0.0.0).",
+  "title_id": "585508D4",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Monsters%20Shoot%20%27n%20Monsters_585508D4_v0.0.0.0.zip",
+  "size_bytes": 13353158,
+  "sha1": "5DA840B3C36669ED1BCB0D3CC2392449B90973E9",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

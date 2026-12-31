@@ -1,0 +1,19 @@
+{
+  "id": "hitman-hd-trilogy-5351081c-v0.0.0.3",
+  "title": "Hitman HD Trilogy",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.3",
+  "description": "Hitman HD Trilogy (Title ID: 5351081C, v0.0.0.3).",
+  "title_id": "5351081C",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_5/Hitman%20HD%20Trilogy_5351081C_v0.0.0.3.zip",
+  "size_bytes": 3216601382,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "70CBE4BE298EE7A9553323BDBADC1176D4CDA882",
+  "requires_auth": false
+}

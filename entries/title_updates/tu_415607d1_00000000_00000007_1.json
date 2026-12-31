@@ -1,0 +1,25 @@
+{
+  "id": "tu_415607d1_00000000_00000007_1",
+  "title": "Call of Duty 2 · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "415607D1",
+  "media_id": "00000000",
+  "base_version": "00000007",
+  "package_type": "raw_tu",
+  "tu_file": "TU_10LC1UH_000000S000000.0000000000087",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=23402",
+  "size_bytes": 724992,
+  "added_date": "2013-12-19",
+  "description": "Official title update 1 for the disc with media ID 00000000 (base version 00000007), from XboxUnity.",
+  "_unity": {
+    "tuid": "23402",
+    "xboxunity_media": "134A15E5",
+    "xboxunity_base": "00000007",
+    "xboxunity_hash": "E53C17DC03B4A3886D7C45BEAD782464AF8EBF7E",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

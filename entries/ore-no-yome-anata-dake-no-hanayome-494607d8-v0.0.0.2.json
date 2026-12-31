@@ -1,0 +1,19 @@
+{
+  "id": "ore-no-yome-anata-dake-no-hanayome-494607d8-v0.0.0.2",
+  "title": "Ore no Yome Anata dake no Hanayome",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.2",
+  "description": "Ore no Yome Anata dake no Hanayome (Title ID: 494607D8, v0.0.0.2).",
+  "title_id": "494607D8",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_6/Ore%20no%20Yome%20Anata%20dake%20no%20Hanayome_494607D8_v0.0.0.2.zip",
+  "size_bytes": 1967276230,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "6AE589FFEF3D8F5FC13791ACF2E47465CAC76CED",
+  "requires_auth": false
+}

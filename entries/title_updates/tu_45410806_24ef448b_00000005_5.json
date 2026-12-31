@@ -1,0 +1,25 @@
+{
+  "id": "tu_45410806_24ef448b_00000005_5",
+  "title": "Burnout Paradise · Title Update 5",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU5",
+  "title_id": "45410806",
+  "media_id": "24EF448B",
+  "base_version": "00000005",
+  "package_type": "raw_tu",
+  "tu_file": "TU_12K2206_000000K000000.0000000000185",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=24066",
+  "size_bytes": 1208320,
+  "added_date": "2014-12-18",
+  "description": "Official title update 5 for the disc with media ID 24EF448B (base version 00000005), from XboxUnity.",
+  "_unity": {
+    "tuid": "24066",
+    "xboxunity_media": "24EF448B",
+    "xboxunity_base": "00000005",
+    "xboxunity_hash": "29477AD69454B476C7AC877C90EA07F720CA98D5",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

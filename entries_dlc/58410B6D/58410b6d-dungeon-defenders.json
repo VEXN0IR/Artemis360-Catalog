@@ -1,0 +1,15 @@
+{
+  "id": "58410b6d-dungeon-defenders",
+  "title": "Dungeon Defenders",
+  "name": "Dungeon Defenders",
+  "title_id": "58410B6D",
+  "game_title": "Dungeon Defenders",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Dungeon%20Defenders_58410B6D.zip",
+  "size_bytes": 1528673246,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

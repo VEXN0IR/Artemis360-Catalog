@@ -1,0 +1,19 @@
+{
+  "id": "coastal-defence-58550510-v0.0.0.0",
+  "title": "Coastal Defence",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Coastal Defence (Title ID: 58550510, v0.0.0.0).",
+  "title_id": "58550510",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Coastal%20Defence_58550510_v0.0.0.0.zip",
+  "size_bytes": 73494726,
+  "sha1": "01EA53EE7040975782248927C67C137863050CF2",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

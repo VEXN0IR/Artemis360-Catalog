@@ -1,0 +1,19 @@
+{
+  "id": "bounce-58550766-v0.0.0.0",
+  "title": "Bounce!",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Bounce! (Title ID: 58550766, v0.0.0.0).",
+  "title_id": "58550766",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Bounce%21_58550766_v0.0.0.0.zip",
+  "size_bytes": 7893190,
+  "sha1": "D8B936F61A0C11689502F147FB13C59C7A22494E",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "jade-empire-454109fe-v0.0.0.0-969e65",
+  "title": "Jade Empire",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Jade Empire (Title ID: 454109FE, v0.0.0.0).",
+  "title_id": "454109FE",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbox_original_games/Jade%20Empire_454109FE_v0.0.0.0_DEDFDA6B576EDD361105AA51E4F4E2FE6591B650.zip",
+  "size_bytes": 6589727014,
+  "sha1": "AC330E347942B97741713018A8A17B2976377EA7",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

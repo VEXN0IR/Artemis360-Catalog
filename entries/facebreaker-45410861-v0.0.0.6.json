@@ -1,0 +1,19 @@
+{
+  "id": "facebreaker-45410861-v0.0.0.6",
+  "title": "FaceBreaker",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.6",
+  "description": "FaceBreaker (Title ID: 45410861, v0.0.0.6).",
+  "title_id": "45410861",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_4/FaceBreaker_45410861_v0.0.0.6.zip",
+  "size_bytes": 2841211174,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "33CD0557141994D6F94D41130AB14C9CFB582368",
+  "requires_auth": false
+}

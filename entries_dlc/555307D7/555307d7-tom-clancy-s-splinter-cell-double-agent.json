@@ -1,0 +1,15 @@
+{
+  "id": "555307d7-tom-clancy-s-splinter-cell-double-agent",
+  "title": "Tom Clancy's Splinter Cell Double Agent",
+  "name": "Tom Clancy's Splinter Cell Double Agent",
+  "title_id": "555307D7",
+  "game_title": "TC's SC Double Agent",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Tom%20Clancy%27s%20Splinter%20Cell%20Double%20Agent_555307D7.zip",
+  "size_bytes": 87490812,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

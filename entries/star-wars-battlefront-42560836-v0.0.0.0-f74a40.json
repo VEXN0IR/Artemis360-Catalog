@@ -1,0 +1,19 @@
+{
+  "id": "star-wars-battlefront-42560836-v0.0.0.0-f74a40",
+  "title": "Star Wars Battlefront",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Star Wars Battlefront (Title ID: 42560836, v0.0.0.0).",
+  "title_id": "42560836",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbox_original_games/Star%20Wars%20Battlefront_42560836_v0.0.0.0_83095DB1C473341D74D51D9BBA2DC973DB14C0B0.zip",
+  "size_bytes": 2526748966,
+  "sha1": "3810C886A31EB5FDFC5C236CFB9CA598AA4298BE",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

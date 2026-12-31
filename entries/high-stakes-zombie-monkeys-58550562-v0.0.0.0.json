@@ -1,0 +1,19 @@
+{
+  "id": "high-stakes-zombie-monkeys-58550562-v0.0.0.0",
+  "title": "High Stakes Zombie Monkeys",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "High Stakes Zombie Monkeys (Title ID: 58550562, v0.0.0.0).",
+  "title_id": "58550562",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/High%20Stakes%20Zombie%20Monkeys_58550562_v0.0.0.0.zip",
+  "size_bytes": 21741766,
+  "sha1": "BF286287D061A9EE15295E92C547784DD73864B0",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "avalis-dungeon-3-58550e27-v0.0.0.0",
+  "title": "Avalis Dungeon 3",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Avalis Dungeon 3 (Title ID: 58550E27, v0.0.0.0).",
+  "title_id": "58550E27",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Avalis%20Dungeon%203_58550E27_v0.0.0.0.zip",
+  "size_bytes": 422592710,
+  "sha1": "60BBE3D48DEC53F9A5B47DC08AB7CB6A408E3666",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "blowball-s-adventures-58550c44-v0.0.0.0",
+  "title": "Blowball's Adventures",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Blowball's Adventures (Title ID: 58550C44, v0.0.0.0).",
+  "title_id": "58550C44",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Blowball%27s%20Adventures_58550C44_v0.0.0.0.zip",
+  "size_bytes": 45486278,
+  "sha1": "582A07EDE853E96F53DDCEB3D120053DC9076800",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

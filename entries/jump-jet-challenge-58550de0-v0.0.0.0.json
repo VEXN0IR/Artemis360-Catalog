@@ -1,0 +1,19 @@
+{
+  "id": "jump-jet-challenge-58550de0-v0.0.0.0",
+  "title": "Jump Jet Challenge",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Jump Jet Challenge (Title ID: 58550DE0, v0.0.0.0).",
+  "title_id": "58550DE0",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Jump%20Jet%20Challenge_58550DE0_v0.0.0.0.zip",
+  "size_bytes": 10027206,
+  "sha1": "AB657F13FD005EC01816D7F7339EA716D272E659",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

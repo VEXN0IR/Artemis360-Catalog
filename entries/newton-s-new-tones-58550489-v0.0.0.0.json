@@ -1,0 +1,19 @@
+{
+  "id": "newton-s-new-tones-58550489-v0.0.0.0",
+  "title": "Newton's New Tones",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Newton's New Tones (Title ID: 58550489, v0.0.0.0).",
+  "title_id": "58550489",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Newton%27s%20New%20Tones_58550489_v0.0.0.0.zip",
+  "size_bytes": 1458374,
+  "sha1": "74C5D4C4AABCDE0AB948507E5964997EAF0D2A6D",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

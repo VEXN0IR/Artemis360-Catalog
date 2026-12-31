@@ -1,0 +1,19 @@
+{
+  "id": "exelinya-burst-585504c0-v0.0.0.0",
+  "title": "EXELINYA BURST",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "EXELINYA BURST (Title ID: 585504C0, v0.0.0.0).",
+  "title_id": "585504C0",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/EXELINYA%20BURST_585504C0_v0.0.0.0.zip",
+  "size_bytes": 17375430,
+  "sha1": "CB74CBEC773F4A52A8D0784C17B632FE2DC61BD5",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

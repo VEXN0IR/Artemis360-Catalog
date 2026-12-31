@@ -1,0 +1,25 @@
+{
+  "id": "tu_58410b7f_2a23177c_00000003_1",
+  "title": "Dungeon Fighter LIVE: Fall Of Hendon Myre · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "58410B7F",
+  "media_id": "2A23177C",
+  "base_version": "00000003",
+  "package_type": "raw_tu",
+  "tu_file": "tu00000003_00000000",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=24712",
+  "size_bytes": 827392,
+  "added_date": "2026-12-26",
+  "description": "Official title update 1 for the disc with media ID 2A23177C (base version 00000003), from XboxUnity.",
+  "_unity": {
+    "tuid": "24712",
+    "xboxunity_media": "2A23177C",
+    "xboxunity_base": "00000003",
+    "xboxunity_hash": "D813CCB322426B97CF82D8846AC9CE77A3E00F2B",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

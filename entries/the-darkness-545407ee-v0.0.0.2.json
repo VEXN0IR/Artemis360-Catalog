@@ -1,0 +1,19 @@
+{
+  "id": "the-darkness-545407ee-v0.0.0.2",
+  "title": "The Darkness",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.2",
+  "description": "The Darkness (Title ID: 545407EE, v0.0.0.2).",
+  "title_id": "545407EE",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_7/The%20Darkness_545407EE_v0.0.0.2.zip",
+  "size_bytes": 7274971430,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "9BE0DD06CE2CF8CCDA5545654477B1E1D75C2E44",
+  "requires_auth": false
+}

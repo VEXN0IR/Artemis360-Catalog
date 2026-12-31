@@ -1,0 +1,19 @@
+{
+  "id": "flyby-58550d3e-v0.0.0.0",
+  "title": "Flyby",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Flyby (Title ID: 58550D3E, v0.0.0.0).",
+  "title_id": "58550D3E",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Flyby_58550D3E_v0.0.0.0.zip",
+  "size_bytes": 6439110,
+  "sha1": "EB09DA1F9195F6B7B200D79F2DE72AA72C22F596",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

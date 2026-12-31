@@ -1,0 +1,19 @@
+{
+  "id": "space-invaders-ig-58410a4d-v0.0.1.1",
+  "title": "Space Invaders IG",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.1.1",
+  "description": "Space Invaders IG (Title ID: 58410A4D, v0.0.1.1).",
+  "title_id": "58410A4D",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Space%20Invaders%20IG_58410A4D_v0.0.1.1.zip",
+  "size_bytes": 180797638,
+  "sha1": "3C9AE8C4DE31BC6BA189B49AB737BFC26EEFFBA1",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

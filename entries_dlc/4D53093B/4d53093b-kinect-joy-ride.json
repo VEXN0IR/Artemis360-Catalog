@@ -1,0 +1,15 @@
+{
+  "id": "4d53093b-kinect-joy-ride",
+  "title": "Kinect Joy Ride",
+  "name": "Kinect Joy Ride",
+  "title_id": "4D53093B",
+  "game_title": "Kinect Joy Ride",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Kinect%20Joy%20Ride_4D53093B.zip",
+  "size_bytes": 15246052,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

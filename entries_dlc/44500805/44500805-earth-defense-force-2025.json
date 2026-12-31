@@ -1,0 +1,15 @@
+{
+  "id": "44500805-earth-defense-force-2025",
+  "title": "Earth Defense Force 2025",
+  "name": "Earth Defense Force 2025",
+  "title_id": "44500805",
+  "game_title": "Earth Defense Force 2025",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Earth%20Defense%20Force%202025_44500805.zip",
+  "size_bytes": 49989244,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

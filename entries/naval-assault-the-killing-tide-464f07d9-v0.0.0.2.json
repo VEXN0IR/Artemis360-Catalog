@@ -1,0 +1,19 @@
+{
+  "id": "naval-assault-the-killing-tide-464f07d9-v0.0.0.2",
+  "title": "Naval Assault The Killing Tide",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.2",
+  "description": "Naval Assault The Killing Tide (Title ID: 464F07D9, v0.0.0.2).",
+  "title_id": "464F07D9",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_6/Naval%20Assault%20The%20Killing%20Tide_464F07D9_v0.0.0.2.zip",
+  "size_bytes": 978424006,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "2C3EFCD4B9F0887C10575B0BB5C880A7619E031E",
+  "requires_auth": false
+}

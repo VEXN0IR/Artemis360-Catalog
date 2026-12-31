@@ -1,0 +1,19 @@
+{
+  "id": "hexchess-360-585508fc-v0.0.0.0",
+  "title": "HexChess 360",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "HexChess 360 (Title ID: 585508FC, v0.0.0.0).",
+  "title_id": "585508FC",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/HexChess%20360_585508FC_v0.0.0.0.zip",
+  "size_bytes": 10236102,
+  "sha1": "6ED3CEEF4C5387530F1EE59D40B0D72AD5785878",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

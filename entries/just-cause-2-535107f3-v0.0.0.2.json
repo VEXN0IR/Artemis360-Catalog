@@ -1,0 +1,19 @@
+{
+  "id": "just-cause-2-535107f3-v0.0.0.2",
+  "title": "Just Cause 2",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.2",
+  "description": "Just Cause 2 (Title ID: 535107F3, v0.0.0.2).",
+  "title_id": "535107F3",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_5/Just%20Cause%202_535107F3_v0.0.0.2.zip",
+  "size_bytes": 3985019174,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "2D4CAFF26AE24F238403F51E5800079F33B72953",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "bomber-585506df-v0.0.0.0",
+  "title": "Bomber",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Bomber (Title ID: 585506DF, v0.0.0.0).",
+  "title_id": "585506DF",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Bomber_585506DF_v0.0.0.0.zip",
+  "size_bytes": 73248966,
+  "sha1": "CA58738D156C52E91A10232988077746D1300C74",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

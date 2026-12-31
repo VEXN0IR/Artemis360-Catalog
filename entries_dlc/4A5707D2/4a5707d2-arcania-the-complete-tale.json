@@ -1,0 +1,15 @@
+{
+  "id": "4a5707d2-arcania-the-complete-tale",
+  "title": "Arcania The Complete Tale",
+  "name": "Arcania The Complete Tale",
+  "title_id": "4A5707D2",
+  "game_title": "ArcaniA",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Arcania%20The%20Complete%20Tale_4A5707D2.zip",
+  "size_bytes": 2170728754,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

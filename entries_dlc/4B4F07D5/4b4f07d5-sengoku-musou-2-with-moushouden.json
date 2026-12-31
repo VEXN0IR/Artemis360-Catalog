@@ -1,0 +1,15 @@
+{
+  "id": "4b4f07d5-sengoku-musou-2-with-moushouden",
+  "title": "Sengoku Musou 2 with Moushouden",
+  "name": "Sengoku Musou 2 with Moushouden",
+  "title_id": "4B4F07D5",
+  "game_title": "SAMURAI WARRIORS 2",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Sengoku%20Musou%202%20with%20Moushouden_4B4F07D5.zip",
+  "size_bytes": 5336502094,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

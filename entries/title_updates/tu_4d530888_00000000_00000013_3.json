@@ -1,0 +1,25 @@
+{
+  "id": "tu_4d530888_00000000_00000013_3",
+  "title": "Lips · Title Update 3",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU3",
+  "title_id": "4D530888",
+  "media_id": "00000000",
+  "base_version": "00000013",
+  "package_type": "raw_tu",
+  "tu_file": "TU_16L6248_000002C000000.00000000000OJ",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=21069",
+  "size_bytes": 4243456,
+  "added_date": "2011-06-08",
+  "description": "Official title update 3 for the disc with media ID 00000000 (base version 00000013), from XboxUnity.",
+  "_unity": {
+    "tuid": "21069",
+    "xboxunity_media": "39B3E0CC",
+    "xboxunity_base": "00000013",
+    "xboxunity_hash": "A61EA44871E355AF55ABD8B7EC8C28919C3C5627",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "music-island-58550acb-v0.0.0.0",
+  "title": "Music Island",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Music Island (Title ID: 58550ACB, v0.0.0.0).",
+  "title_id": "58550ACB",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Music%20Island_58550ACB_v0.0.0.0.zip",
+  "size_bytes": 34857158,
+  "sha1": "9E442175B13997317EA6D4727EE20B13F133773D",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

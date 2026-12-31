@@ -1,0 +1,19 @@
+{
+  "id": "breeze-585505fa-v0.0.0.0",
+  "title": "Breeze",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Breeze (Title ID: 585505FA, v0.0.0.0).",
+  "title_id": "585505FA",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Breeze_585505FA_v0.0.0.0.zip",
+  "size_bytes": 48681158,
+  "sha1": "CFF9D5FB58C543F2E2ED5B999C13DFE22C30F774",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

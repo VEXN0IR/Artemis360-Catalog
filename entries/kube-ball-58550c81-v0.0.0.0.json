@@ -1,0 +1,19 @@
+{
+  "id": "kube-ball-58550c81-v0.0.0.0",
+  "title": "Kube Ball",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Kube Ball (Title ID: 58550C81, v0.0.0.0).",
+  "title_id": "58550C81",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Kube%20Ball_58550C81_v0.0.0.0.zip",
+  "size_bytes": 19603654,
+  "sha1": "6D8DE41C926BC24C0F3551EC461EAACBA9C388EC",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

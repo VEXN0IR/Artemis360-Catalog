@@ -1,0 +1,19 @@
+{
+  "id": "gold-miner-58550b06-v0.0.0.0",
+  "title": "Gold Miner",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Gold Miner (Title ID: 58550B06, v0.0.0.0).",
+  "title_id": "58550B06",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Gold%20Miner_58550B06_v0.0.0.0.zip",
+  "size_bytes": 8364230,
+  "sha1": "00D6A2D5183A790C849DB676FA18DDD245C7085D",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "inferno-ball-585504c9-v0.0.0.0",
+  "title": "Inferno Ball",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Inferno Ball (Title ID: 585504C9, v0.0.0.0).",
+  "title_id": "585504C9",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Inferno%20Ball_585504C9_v0.0.0.0.zip",
+  "size_bytes": 12562630,
+  "sha1": "8543C42A7686CFCA918982DB2D1DF598F002DCCB",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

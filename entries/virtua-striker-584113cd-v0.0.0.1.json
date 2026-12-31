@@ -1,0 +1,19 @@
+{
+  "id": "virtua-striker-584113cd-v0.0.0.1",
+  "title": "Virtua Striker",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.1",
+  "description": "Virtua Striker (Title ID: 584113CD, v0.0.0.1).",
+  "title_id": "584113CD",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Virtua%20Striker_584113CD_v0.0.0.1.zip",
+  "size_bytes": 43970758,
+  "sha1": "71E39D4D2F25A96D3F5E3D1B30529A6C54217285",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

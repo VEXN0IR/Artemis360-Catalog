@@ -1,0 +1,19 @@
+{
+  "id": "giant-hunter-58550e01-v0.0.0.0",
+  "title": "Giant Hunter",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Giant Hunter (Title ID: 58550E01, v0.0.0.0).",
+  "title_id": "58550E01",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Giant%20Hunter_58550E01_v0.0.0.0.zip",
+  "size_bytes": 60543174,
+  "sha1": "407DE4C23337A531EB4376C0B0098B4693AF2328",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

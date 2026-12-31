@@ -1,0 +1,19 @@
+{
+  "id": "fish-squid-time-machine-58550631-v0.0.0.0",
+  "title": "Fish Squid Time Machine",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Fish Squid Time Machine (Title ID: 58550631, v0.0.0.0).",
+  "title_id": "58550631",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Fish%20Squid%20Time%20Machine_58550631_v0.0.0.0.zip",
+  "size_bytes": 14352582,
+  "sha1": "0EABDB0337C410A57F49414A0744ED94CD0A54D8",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

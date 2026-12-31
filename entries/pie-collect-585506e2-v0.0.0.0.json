@@ -1,0 +1,19 @@
+{
+  "id": "pie-collect-585506e2-v0.0.0.0",
+  "title": "Pie Collect",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Pie Collect (Title ID: 585506E2, v0.0.0.0).",
+  "title_id": "585506E2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Pie%20Collect_585506E2_v0.0.0.0.zip",
+  "size_bytes": 46833862,
+  "sha1": "358318A1A6B5CC7EA392C85F53002EC0FA446703",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

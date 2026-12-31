@@ -1,0 +1,19 @@
+{
+  "id": "bowling-x-5855018d-v0.0.0.0",
+  "title": "Bowling X",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Bowling X (Title ID: 5855018D, v0.0.0.0).",
+  "title_id": "5855018D",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Bowling%20X_5855018D_v0.0.0.0.zip",
+  "size_bytes": 26673350,
+  "sha1": "765D4B2755580F993B1F383EF8D8BA188F072F71",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

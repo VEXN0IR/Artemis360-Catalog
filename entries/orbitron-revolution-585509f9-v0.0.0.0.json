@@ -1,0 +1,19 @@
+{
+  "id": "orbitron-revolution-585509f9-v0.0.0.0",
+  "title": "Orbitron Revolution",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Orbitron Revolution (Title ID: 585509F9, v0.0.0.0).",
+  "title_id": "585509F9",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Orbitron%20Revolution_585509F9_v0.0.0.0.zip",
+  "size_bytes": 64852166,
+  "sha1": "0B68E8D810FE6584570D7181878FA8A48A8E23D1",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "twin-tiger-shark-584e07d2-v0.0.0.0",
+  "title": "Twin Tiger Shark",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Twin Tiger Shark (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Twin%20Tiger%20Shark_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 24412358,
+  "sha1": "8D513D34030341A8101BBA1D3A5D476DDE2D832A",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "just-dance-4-555308b5-v0.0.0.8",
+  "title": "Just Dance 4",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.8",
+  "description": "Just Dance 4 (Title ID: 555308B5, v0.0.0.8).",
+  "title_id": "555308B5",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_5/Just%20Dance%204_555308B5_v0.0.0.8.zip",
+  "size_bytes": 6682738982,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "DFFC2FD3C718855437BC5F00ACABB5CEF32F161A",
+  "requires_auth": false
+}

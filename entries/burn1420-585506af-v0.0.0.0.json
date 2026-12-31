@@ -1,0 +1,19 @@
+{
+  "id": "burn1420-585506af-v0.0.0.0",
+  "title": "Burn1420",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Burn1420 (Title ID: 585506AF, v0.0.0.0).",
+  "title_id": "585506AF",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Burn1420_585506AF_v0.0.0.0.zip",
+  "size_bytes": 53039302,
+  "sha1": "DE955A5613C1955240F2FB05772C4664FCB7BA74",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

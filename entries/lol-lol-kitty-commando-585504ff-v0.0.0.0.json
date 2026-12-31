@@ -1,0 +1,19 @@
+{
+  "id": "lol-lol-kitty-commando-585504ff-v0.0.0.0",
+  "title": "LOL LOL Kitty Commando",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "LOL LOL Kitty Commando (Title ID: 585504FF, v0.0.0.0).",
+  "title_id": "585504FF",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/LOL%20LOL%20Kitty%20Commando_585504FF_v0.0.0.0.zip",
+  "size_bytes": 58642630,
+  "sha1": "80E03359D514DECCC64635D72E5D1CF575E100BA",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

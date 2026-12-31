@@ -1,0 +1,19 @@
+{
+  "id": "breach-58410a68-v0.0.0.2",
+  "title": "Breach",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Demos",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.2",
+  "description": "Breach (Title ID: 58410A68, v0.0.0.2).",
+  "title_id": "58410A68",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_game_trials/Breach_58410A68_v0.0.0.2.zip",
+  "size_bytes": 1308328134,
+  "sha1": "A466C1748D84E4DCB1F73FE03C4BFE5FC9E8D0E2",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "captain-foraxian-58550c17-v0.0.0.0",
+  "title": "Captain Foraxian",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Captain Foraxian (Title ID: 58550C17, v0.0.0.0).",
+  "title_id": "58550C17",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Captain%20Foraxian_58550C17_v0.0.0.0.zip",
+  "size_bytes": 442566,
+  "sha1": "66573F12DC175524B018A0FB215E4D30902D366B",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

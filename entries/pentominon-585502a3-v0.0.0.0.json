@@ -1,0 +1,19 @@
+{
+  "id": "pentominon-585502a3-v0.0.0.0",
+  "title": "PENTOMINON",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "PENTOMINON (Title ID: 585502A3, v0.0.0.0).",
+  "title_id": "585502A3",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/PENTOMINON_585502A3_v0.0.0.0.zip",
+  "size_bytes": 29028550,
+  "sha1": "63A86F4E3E326AC9E66A460B01CABA4B5E6FF554",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

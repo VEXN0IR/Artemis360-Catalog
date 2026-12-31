@@ -1,0 +1,19 @@
+{
+  "id": "jungle-blocks-58550221-v0.0.0.0",
+  "title": "Jungle Blocks",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Jungle Blocks (Title ID: 58550221, v0.0.0.0).",
+  "title_id": "58550221",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Jungle%20Blocks_58550221_v0.0.0.0.zip",
+  "size_bytes": 12828870,
+  "sha1": "0523AFBEAC6BE7C3B99337EB8E5D79DFEC7C25C9",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

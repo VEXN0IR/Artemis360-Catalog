@@ -1,0 +1,19 @@
+{
+  "id": "a-bomb-s-way-585501d6-v0.0.0.0",
+  "title": "A Bomb's Way",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "A Bomb's Way (Title ID: 585501D6, v0.0.0.0).",
+  "title_id": "585501D6",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/A%20Bomb%27s%20Way_585501D6_v0.0.0.0.zip",
+  "size_bytes": 3244230,
+  "sha1": "D500D501A18556C5B203E64A9A1637B38BDB3CE2",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

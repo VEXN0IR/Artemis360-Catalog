@@ -1,0 +1,25 @@
+{
+  "id": "tu_57520828_37f6291d_00000005_4",
+  "title": "Batman: Arkham Origins · Title Update 4",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU4",
+  "title_id": "57520828",
+  "media_id": "37F6291D",
+  "base_version": "00000005",
+  "package_type": "raw_tu",
+  "tu_file": "tu00000005_00000000",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=23647",
+  "size_bytes": 15884288,
+  "added_date": "2014-04-11",
+  "description": "Official title update 4 for the disc with media ID 37F6291D (base version 00000005), from XboxUnity.",
+  "_unity": {
+    "tuid": "23647",
+    "xboxunity_media": "37F6291D",
+    "xboxunity_base": "00000005",
+    "xboxunity_hash": "E200FDE8841D80A6253D52EED33ADB89DBFC4C10",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

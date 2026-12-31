@@ -1,0 +1,19 @@
+{
+  "id": "rockstar-games-presents-table-tennis-545407df-v0.0.0.5",
+  "title": "Rockstar Games Presents Table Tennis",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.5",
+  "description": "Rockstar Games Presents Table Tennis (Title ID: 545407DF, v0.0.0.5).",
+  "title_id": "545407DF",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_7/Rockstar%20Games%20Presents%20Table%20Tennis_545407DF_v0.0.0.5.zip",
+  "size_bytes": 3522806054,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "F1FAE449456502CEF1F5F4207291F5E80FE8BE2D",
+  "requires_auth": false
+}

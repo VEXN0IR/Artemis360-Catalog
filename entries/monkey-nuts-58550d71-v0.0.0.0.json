@@ -1,0 +1,19 @@
+{
+  "id": "monkey-nuts-58550d71-v0.0.0.0",
+  "title": "Monkey Nuts",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Monkey Nuts (Title ID: 58550D71, v0.0.0.0).",
+  "title_id": "58550D71",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Monkey%20Nuts_58550D71_v0.0.0.0.zip",
+  "size_bytes": 27664582,
+  "sha1": "B5B8A76CE27975E54BDCCCC3687EA8A722B3F99B",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

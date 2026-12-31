@@ -1,0 +1,15 @@
+{
+  "id": "4e4d07dc-beautiful-katamari-damacy",
+  "title": "Beautiful Katamari Damacy",
+  "name": "Beautiful Katamari Damacy",
+  "title_id": "4E4D07DC",
+  "game_title": "Beautiful Katamari",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Beautiful%20Katamari%20Damacy_4E4D07DC.zip",
+  "size_bytes": 5180758,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

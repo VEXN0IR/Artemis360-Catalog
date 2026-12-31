@@ -1,0 +1,15 @@
+{
+  "id": "57520845-lego-batman-3-beyond-gotham",
+  "title": "LEGO Batman 3 Beyond Gotham",
+  "name": "LEGO Batman 3 Beyond Gotham",
+  "title_id": "57520845",
+  "game_title": "BEYOND GOTHAM",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/LEGO%20Batman%203%20Beyond%20Gotham_57520845.zip",
+  "size_bytes": 800036982,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

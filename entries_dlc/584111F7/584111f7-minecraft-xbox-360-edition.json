@@ -1,0 +1,15 @@
+{
+  "id": "584111f7-minecraft-xbox-360-edition",
+  "title": "Minecraft Xbox 360 Edition",
+  "name": "Minecraft Xbox 360 Edition",
+  "title_id": "584111F7",
+  "game_title": "Minecraft: Xbox 360 Edition",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Minecraft%20Xbox%20360%20Edition_584111F7.zip",
+  "size_bytes": 721297112,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

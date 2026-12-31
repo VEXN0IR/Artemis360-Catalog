@@ -1,0 +1,15 @@
+{
+  "id": "584807e9-canalplay",
+  "title": "Canalplay",
+  "name": "Canalplay",
+  "title_id": "584807E9",
+  "game_title": "Canalplay",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Canalplay_584807E9.zip",
+  "size_bytes": 4686042,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

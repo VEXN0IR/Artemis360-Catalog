@@ -1,0 +1,25 @@
+{
+  "id": "tu_545407d8_6b31b637_00000002_1",
+  "title": "BioShock · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "545407D8",
+  "media_id": "6B31B637",
+  "base_version": "00000002",
+  "package_type": "raw_tu",
+  "tu_file": "TU_1A581UO_0000008000000.0000000000082",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=23307",
+  "size_bytes": 1015808,
+  "added_date": "2013-11-16",
+  "description": "Official title update 1 for the disc with media ID 6B31B637 (base version 00000002), from XboxUnity.",
+  "_unity": {
+    "tuid": "23307",
+    "xboxunity_media": "6B31B637",
+    "xboxunity_base": "00000002",
+    "xboxunity_hash": "5B0A20A9C95D480E83737CD59F70BBB906C802A1",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

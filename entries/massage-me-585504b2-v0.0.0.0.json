@@ -1,0 +1,19 @@
+{
+  "id": "massage-me-585504b2-v0.0.0.0",
+  "title": "Massage Me",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Massage Me (Title ID: 585504B2, v0.0.0.0).",
+  "title_id": "585504B2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Massage%20Me_585504B2_v0.0.0.0.zip",
+  "size_bytes": 1908934,
+  "sha1": "CBFA4A426B604DEDEC821D31CCB8871CCA371FAA",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

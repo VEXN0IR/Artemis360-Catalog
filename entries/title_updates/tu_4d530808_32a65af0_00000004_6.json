@@ -1,0 +1,25 @@
+{
+  "id": "tu_4d530808_32a65af0_00000004_6",
+  "title": "Halo Wars · Title Update 6",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU6",
+  "title_id": "4D530808",
+  "media_id": "32A65AF0",
+  "base_version": "00000004",
+  "package_type": "raw_tu",
+  "tu_file": "TU_16L6208_000000G000000.00000000001G4",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=22282",
+  "size_bytes": 2846720,
+  "added_date": "2012-04-11",
+  "description": "Official title update 6 for the disc with media ID 32A65AF0 (base version 00000004), from XboxUnity.",
+  "_unity": {
+    "tuid": "22282",
+    "xboxunity_media": "32A65AF0",
+    "xboxunity_base": "00000004",
+    "xboxunity_hash": "1986A0B40F04E2864B173912A3E2A580CB3D6E83",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

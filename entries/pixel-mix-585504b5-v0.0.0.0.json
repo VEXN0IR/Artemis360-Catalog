@@ -1,0 +1,19 @@
+{
+  "id": "pixel-mix-585504b5-v0.0.0.0",
+  "title": "Pixel Mix",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Pixel Mix (Title ID: 585504B5, v0.0.0.0).",
+  "title_id": "585504B5",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Pixel%20Mix_585504B5_v0.0.0.0.zip",
+  "size_bytes": 16146630,
+  "sha1": "54601283A0F086475CBCA30238174BC4176EBA70",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

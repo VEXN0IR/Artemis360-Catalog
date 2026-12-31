@@ -1,0 +1,19 @@
+{
+  "id": "scrap-metal-58410987-v0.0.1.1",
+  "title": "Scrap Metal",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.1.1",
+  "description": "Scrap Metal (Title ID: 58410987, v0.0.1.1).",
+  "title_id": "58410987",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Scrap%20Metal_58410987_v0.0.1.1.zip",
+  "size_bytes": 136323270,
+  "sha1": "DF68F080CE06F31A37EEC5D35975CF419116ECCF",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,25 @@
+{
+  "id": "tu_58411448_169643a3_00000003_1",
+  "title": "Cobalt · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "58411448",
+  "media_id": "169643A3",
+  "base_version": "00000003",
+  "package_type": "raw_tu",
+  "tu_file": "tu00000003_00000000",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=24463",
+  "size_bytes": 53473280,
+  "added_date": "2016-03-04",
+  "description": "Official title update 1 for the disc with media ID 169643A3 (base version 00000003), from XboxUnity.",
+  "_unity": {
+    "tuid": "24463",
+    "xboxunity_media": "169643A3",
+    "xboxunity_base": "00000003",
+    "xboxunity_hash": "1EAE72E4D7227076F9288F4FCA8D059F860FB311",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

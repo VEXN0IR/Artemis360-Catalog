@@ -1,0 +1,15 @@
+{
+  "id": "5841095a-trials-hd",
+  "title": "Trials HD",
+  "name": "Trials HD",
+  "title_id": "5841095A",
+  "game_title": "Trials HD",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Trials%20HD_5841095A.zip",
+  "size_bytes": 16843216,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

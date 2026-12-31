@@ -1,0 +1,19 @@
+{
+  "id": "alien-breed-2-assault-58410a22-v0.0.1.2",
+  "title": "Alien Breed 2 Assault",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.1.2",
+  "description": "Alien Breed 2 Assault (Title ID: 58410A22, v0.0.1.2).",
+  "title_id": "58410A22",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Alien%20Breed%202%20Assault_58410A22_v0.0.1.2.zip",
+  "size_bytes": 579444934,
+  "sha1": "7E1344CB1E86F6A7F7AEFCB6CCD9E28B68A86070",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

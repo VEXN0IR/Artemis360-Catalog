@@ -1,0 +1,19 @@
+{
+  "id": "cops-n-robbers-58550d32-v0.0.0.0",
+  "title": "Cops N Robbers",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Cops N Robbers (Title ID: 58550D32, v0.0.0.0).",
+  "title_id": "58550D32",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Cops%20N%20Robbers_58550D32_v0.0.0.0.zip",
+  "size_bytes": 31224006,
+  "sha1": "D6A864DE044F1AFC2CD66716775D8A447B041854",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

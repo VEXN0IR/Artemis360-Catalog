@@ -1,0 +1,15 @@
+{
+  "id": "415407d1-zoids-assault",
+  "title": "Zoids Assault",
+  "name": "Zoids Assault",
+  "title_id": "415407D1",
+  "game_title": "Zoids Assault",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Zoids%20Assault_415407D1.zip",
+  "size_bytes": 61702,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

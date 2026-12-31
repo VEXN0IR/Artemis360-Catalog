@@ -1,0 +1,25 @@
+{
+  "id": "tu_4c5307d7_51f81ac0_00000001_1",
+  "title": "SBKX · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "4C5307D7",
+  "media_id": "51F81AC0",
+  "base_version": "00000001",
+  "package_type": "raw_tu",
+  "tu_file": "TU_16561UN_0000004000000.0000000000081",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=21041",
+  "size_bytes": 1310720,
+  "added_date": "2011-06-08",
+  "description": "Official title update 1 for the disc with media ID 51F81AC0 (base version 00000001), from XboxUnity.",
+  "_unity": {
+    "tuid": "21041",
+    "xboxunity_media": "51F81AC0",
+    "xboxunity_base": "00000001",
+    "xboxunity_hash": "F40F8341AD8F5574EA491E18BBF970ECB5581956",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

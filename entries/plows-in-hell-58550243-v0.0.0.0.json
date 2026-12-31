@@ -1,0 +1,19 @@
+{
+  "id": "plows-in-hell-58550243-v0.0.0.0",
+  "title": "Plows in Hell",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Plows in Hell (Title ID: 58550243, v0.0.0.0).",
+  "title_id": "58550243",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Plows%20in%20Hell_58550243_v0.0.0.0.zip",
+  "size_bytes": 71233734,
+  "sha1": "170A8201B1A373EB11EC448A22C2E20104FD32B5",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

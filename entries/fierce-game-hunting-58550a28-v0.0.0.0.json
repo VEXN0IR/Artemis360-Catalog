@@ -1,0 +1,19 @@
+{
+  "id": "fierce-game-hunting-58550a28-v0.0.0.0",
+  "title": "Fierce Game Hunting",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Fierce Game Hunting (Title ID: 58550A28, v0.0.0.0).",
+  "title_id": "58550A28",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Fierce%20Game%20Hunting_58550A28_v0.0.0.0.zip",
+  "size_bytes": 9986246,
+  "sha1": "62D9A2908A64FD250EC1BC171F03C07861AF9F1A",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

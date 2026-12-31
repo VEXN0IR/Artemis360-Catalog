@@ -1,0 +1,19 @@
+{
+  "id": "buku-5841091e-v0.0.1.1",
+  "title": "Buku数字パズル",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Demos",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.1.1",
+  "description": "Buku数字パズル (Title ID: 5841091E, v0.0.1.1).",
+  "title_id": "5841091E",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_game_trials/Buku%E6%95%B0%E5%AD%97%E3%83%91%E3%82%BA%E3%83%AB_5841091E_v0.0.1.1.zip",
+  "size_bytes": 50258118,
+  "sha1": "37BE5521D98D19DD1640A6A63FA8B0253C9CD81F",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

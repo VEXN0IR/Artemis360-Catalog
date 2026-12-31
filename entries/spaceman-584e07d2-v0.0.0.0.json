@@ -1,0 +1,19 @@
+{
+  "id": "spaceman-584e07d2-v0.0.0.0",
+  "title": "Spaceman",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Spaceman (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Spaceman_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 15990982,
+  "sha1": "82CF5133B8E317AAB466F8EEE637B8A64DD0EE57",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "heroes-vs.-zombies-58550931-v0.0.0.0",
+  "title": "Heroes vs. Zombies",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Heroes vs. Zombies (Title ID: 58550931, v0.0.0.0).",
+  "title_id": "58550931",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Heroes%20vs.%20Zombies_58550931_v0.0.0.0.zip",
+  "size_bytes": 18403526,
+  "sha1": "F423A606628F98E7C79DB7D75560E528505C31DF",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

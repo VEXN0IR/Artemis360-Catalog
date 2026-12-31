@@ -1,0 +1,19 @@
+{
+  "id": "cannonbotgo-5855071f-v0.0.0.0",
+  "title": "CannonBotGo",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "CannonBotGo (Title ID: 5855071F, v0.0.0.0).",
+  "title_id": "5855071F",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/CannonBotGo_5855071F_v0.0.0.0.zip",
+  "size_bytes": 27091142,
+  "sha1": "E25E7826B2E93B5BF3DB4CC0EAEA2709DABF9A75",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "little-rocket-girl-58550e10-v0.0.0.0",
+  "title": "Little Rocket Girl",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Little Rocket Girl (Title ID: 58550E10, v0.0.0.0).",
+  "title_id": "58550E10",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Little%20Rocket%20Girl_58550E10_v0.0.0.0.zip",
+  "size_bytes": 127209670,
+  "sha1": "9F3DFF569AC70B8F4BE3DEE7288C9BEEA160C675",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

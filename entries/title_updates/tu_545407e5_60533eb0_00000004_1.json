@@ -1,0 +1,25 @@
+{
+  "id": "tu_545407e5_60533eb0_00000004_1",
+  "title": "Civilization Revolution · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "545407E5",
+  "media_id": "60533EB0",
+  "base_version": "00000004",
+  "package_type": "raw_tu",
+  "tu_file": "TU_1A581V5_000000G000000.0000000000084",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=23555",
+  "size_bytes": 3584000,
+  "added_date": "2014-03-16",
+  "description": "Official title update 1 for the disc with media ID 60533EB0 (base version 00000004), from XboxUnity.",
+  "_unity": {
+    "tuid": "23555",
+    "xboxunity_media": "7DC1293B",
+    "xboxunity_base": "00000004",
+    "xboxunity_hash": "C2661E87B6FAF37A49E00092617494DB7C4BB9CD",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

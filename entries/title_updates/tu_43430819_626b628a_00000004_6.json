@@ -1,0 +1,25 @@
+{
+  "id": "tu_43430819_626b628a_00000004_6",
+  "title": "RESIDENT EVIL 6 · Title Update 6",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU6",
+  "title_id": "43430819",
+  "media_id": "626B628A",
+  "base_version": "00000004",
+  "package_type": "raw_tu",
+  "tu_file": "TU_11K620P_000000G000000.00000000001G4",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=23633",
+  "size_bytes": 3907584,
+  "added_date": "2014-04-03",
+  "description": "Official title update 6 for the disc with media ID 626B628A (base version 00000004), from XboxUnity.",
+  "_unity": {
+    "tuid": "23633",
+    "xboxunity_media": "4EA1CC2E",
+    "xboxunity_base": "00000004",
+    "xboxunity_hash": "4FFE36C0F5A2BB54323062041C4B88C2A296E65E",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

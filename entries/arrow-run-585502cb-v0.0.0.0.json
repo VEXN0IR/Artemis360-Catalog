@@ -1,0 +1,19 @@
+{
+  "id": "arrow-run-585502cb-v0.0.0.0",
+  "title": "Arrow Run",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Arrow Run (Title ID: 585502CB, v0.0.0.0).",
+  "title_id": "585502CB",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Arrow%20Run_585502CB_v0.0.0.0.zip",
+  "size_bytes": 9502918,
+  "sha1": "FC5CB458A4AEED32D8807D623ABF48FA21C11038",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

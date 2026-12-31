@@ -1,0 +1,25 @@
+{
+  "id": "tu_5553087e_5530b135_00000008_1",
+  "title": "Driver San Francisco · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "5553087E",
+  "media_id": "5530B135",
+  "base_version": "00000008",
+  "package_type": "raw_tu",
+  "tu_file": "TU_1AL623U_0000010000000.0000000000088",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=23753",
+  "size_bytes": 2756608,
+  "added_date": "2014-05-31",
+  "description": "Official title update 1 for the disc with media ID 5530B135 (base version 00000008), from XboxUnity.",
+  "_unity": {
+    "tuid": "23753",
+    "xboxunity_media": "5530B135",
+    "xboxunity_base": "00000008",
+    "xboxunity_hash": "0DBEC5B7A2959AD2FB9CBEF7CBE10416A771703A",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

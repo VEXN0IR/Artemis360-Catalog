@@ -1,0 +1,19 @@
+{
+  "id": "rugby-challenge-3-484507db-v0.0.0.12",
+  "title": "Rugby Challenge 3",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.12",
+  "description": "Rugby Challenge 3 (Title ID: 484507DB, v0.0.0.12).",
+  "title_id": "484507DB",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_7/Rugby%20Challenge%203_484507DB_v0.0.0.12.zip",
+  "size_bytes": 2965741862,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "A0F008FA7B0FAEA8F4B09602E65CE8D3414B8474",
+  "requires_auth": false
+}

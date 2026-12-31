@@ -1,0 +1,19 @@
+{
+  "id": "grid-chasers-5855017f-v0.0.0.0",
+  "title": "Grid Chasers",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Grid Chasers (Title ID: 5855017F, v0.0.0.0).",
+  "title_id": "5855017F",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Grid%20Chasers_5855017F_v0.0.0.0.zip",
+  "size_bytes": 4841670,
+  "sha1": "D9B087ECC3206D3F5D7D17207E507B1C96A089E6",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

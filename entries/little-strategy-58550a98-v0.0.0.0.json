@@ -1,0 +1,19 @@
+{
+  "id": "little-strategy-58550a98-v0.0.0.0",
+  "title": "Little Strategy",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Little Strategy (Title ID: 58550A98, v0.0.0.0).",
+  "title_id": "58550A98",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Little%20Strategy_58550A98_v0.0.0.0.zip",
+  "size_bytes": 24301766,
+  "sha1": "A867C7BCDAE0B7F452BCEA8A1304642239D993B3",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

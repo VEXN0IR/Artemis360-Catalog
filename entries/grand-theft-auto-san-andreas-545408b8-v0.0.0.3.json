@@ -1,0 +1,19 @@
+{
+  "id": "grand-theft-auto-san-andreas-545408b8-v0.0.0.3",
+  "title": "Grand Theft Auto San Andreas",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.3",
+  "description": "Grand Theft Auto San Andreas (Title ID: 545408B8, v0.0.0.3).",
+  "title_id": "545408B8",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_4/Grand%20Theft%20Auto%20San%20Andreas_545408B8_v0.0.0.3.zip",
+  "size_bytes": 2205716774,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "1AABF368FFFB6F8DAEEDD8A3EEED9AFDB01B7484",
+  "requires_auth": false
+}

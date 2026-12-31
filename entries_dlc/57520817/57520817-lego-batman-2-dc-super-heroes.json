@@ -1,0 +1,15 @@
+{
+  "id": "57520817-lego-batman-2-dc-super-heroes",
+  "title": "LEGO Batman 2 DC Super Heroes",
+  "name": "LEGO Batman 2 DC Super Heroes",
+  "title_id": "57520817",
+  "game_title": "LEGO Batman 2",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/LEGO%20Batman%202%20DC%20Super%20Heroes_57520817.zip",
+  "size_bytes": 2122162,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

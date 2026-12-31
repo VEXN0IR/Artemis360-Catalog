@@ -1,0 +1,15 @@
+{
+  "id": "425307d5-fallout-3",
+  "title": "Fallout 3",
+  "name": "Fallout 3",
+  "title_id": "425307D5",
+  "game_title": "Fallout 3",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Fallout%203_425307D5.zip",
+  "size_bytes": 14211624226,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "puzzxxi-584e07d2-v0.0.0.0",
+  "title": "PuzzXXI",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "PuzzXXI (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/PuzzXXI_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 39710918,
+  "sha1": "9FE11B220E801E76B5669FC63116D33DA091FC3B",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

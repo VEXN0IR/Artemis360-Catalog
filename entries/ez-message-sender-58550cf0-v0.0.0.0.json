@@ -1,0 +1,19 @@
+{
+  "id": "ez-message-sender-58550cf0-v0.0.0.0",
+  "title": "EZ Message Sender",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "EZ Message Sender (Title ID: 58550CF0, v0.0.0.0).",
+  "title_id": "58550CF0",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/EZ%20Message%20Sender_58550CF0_v0.0.0.0.zip",
+  "size_bytes": 7901382,
+  "sha1": "26190CF5E620F0CA0CEBE4F5093B7F5EE70F9815",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

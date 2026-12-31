@@ -1,0 +1,19 @@
+{
+  "id": "outpost-kaloki-x-584107db-v0.0.0.0",
+  "title": "Outpost Kaloki X",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Outpost Kaloki X (Title ID: 584107DB, v0.0.0.0).",
+  "title_id": "584107DB",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Outpost%20Kaloki%20X_584107DB_v0.0.0.0.zip",
+  "size_bytes": 21557446,
+  "sha1": "69B0CB8E7397D978D224E7C55E4BF8A0B13DF469",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

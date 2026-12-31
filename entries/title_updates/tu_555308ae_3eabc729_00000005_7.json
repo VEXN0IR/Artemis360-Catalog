@@ -1,0 +1,25 @@
+{
+  "id": "tu_555308ae_3eabc729_00000005_7",
+  "title": "Assassin's Creed III · Title Update 7",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU7",
+  "title_id": "555308AE",
+  "media_id": "3EABC729",
+  "base_version": "00000005",
+  "package_type": "raw_tu",
+  "tu_file": "tu00000005_00000000",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=22990",
+  "size_bytes": 10838016,
+  "added_date": "2013-04-23",
+  "description": "Official title update 7 for the disc with media ID 3EABC729 (base version 00000005), from XboxUnity.",
+  "_unity": {
+    "tuid": "22990",
+    "xboxunity_media": "3EABC729",
+    "xboxunity_base": "00000005",
+    "xboxunity_hash": "A639DADA232D9503A14905B8974D921FA97418E8",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

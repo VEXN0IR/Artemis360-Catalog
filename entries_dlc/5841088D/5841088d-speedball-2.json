@@ -1,0 +1,15 @@
+{
+  "id": "5841088d-speedball-2",
+  "title": "Speedball 2",
+  "name": "Speedball 2",
+  "title_id": "5841088D",
+  "game_title": "Speedball 2",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Speedball%202_5841088D.zip",
+  "size_bytes": 172746,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

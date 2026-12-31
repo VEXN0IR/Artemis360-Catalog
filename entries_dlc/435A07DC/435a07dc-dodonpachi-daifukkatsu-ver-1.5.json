@@ -1,0 +1,15 @@
+{
+  "id": "435a07dc-dodonpachi-daifukkatsu-ver-1.5",
+  "title": "DoDonPachi Daifukkatsu Ver 1.5",
+  "name": "DoDonPachi Daifukkatsu Ver 1.5",
+  "title_id": "435A07DC",
+  "game_title": "怒首領蜂 大復活 ver 1.5",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/DoDonPachi%20Daifukkatsu%20Ver%201.5_435A07DC.zip",
+  "size_bytes": 266658300,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

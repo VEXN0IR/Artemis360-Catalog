@@ -1,0 +1,19 @@
+{
+  "id": "sam-max-beyond-time-58410999-v0.0.1.1",
+  "title": "Sam&Max Beyond Time",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.1.1",
+  "description": "Sam&Max Beyond Time (Title ID: 58410999, v0.0.1.1).",
+  "title_id": "58410999",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Sam%26Max%20Beyond%20Time_58410999_v0.0.1.1.zip",
+  "size_bytes": 727699654,
+  "sha1": "9E61A6D5151DB5F777F781FF0BF88353D409FFC5",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

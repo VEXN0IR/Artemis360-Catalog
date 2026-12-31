@@ -1,0 +1,15 @@
+{
+  "id": "425307d7-hunted-the-demon-s-forge",
+  "title": "Hunted The Demon's Forge",
+  "name": "Hunted The Demon's Forge",
+  "title_id": "425307D7",
+  "game_title": "Hunted Demon's Forge",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Hunted%20The%20Demon%27s%20Forge_425307D7.zip",
+  "size_bytes": 230204,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "ducktales-remastered-584113c6-v0.0.0.2",
+  "title": "DuckTales Remastered",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.2",
+  "description": "DuckTales Remastered (Title ID: 584113C6, v0.0.0.2).",
+  "title_id": "584113C6",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/DuckTales%20Remastered_584113C6_v0.0.0.2.zip",
+  "size_bytes": 682578118,
+  "sha1": "2A029D794FFAD599DAF98E150C0E7164878D9FE9",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

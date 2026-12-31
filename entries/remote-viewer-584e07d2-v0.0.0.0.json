@@ -1,0 +1,19 @@
+{
+  "id": "remote-viewer-584e07d2-v0.0.0.0",
+  "title": "Remote Viewer",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Remote Viewer (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Remote%20Viewer_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 42537158,
+  "sha1": "3B080CAAC2980826CD5C0098B692FDE1163ADA6E",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

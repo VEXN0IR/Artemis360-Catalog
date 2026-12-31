@@ -1,0 +1,25 @@
+{
+  "id": "tu_4d5308ab_58122ad6_0000000b_6",
+  "title": "Gears of War 3 · Title Update 6",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU6",
+  "title_id": "4D5308AB",
+  "media_id": "58122AD6",
+  "base_version": "0000000B",
+  "package_type": "raw_tu",
+  "tu_file": "TU_16L625B_000001C000000.00000000001GB",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=22218",
+  "size_bytes": 3399680,
+  "added_date": "2012-03-21",
+  "description": "Official title update 6 for the disc with media ID 58122AD6 (base version 0000000B), from XboxUnity.",
+  "_unity": {
+    "tuid": "22218",
+    "xboxunity_media": "58122AD6",
+    "xboxunity_base": "0000000B",
+    "xboxunity_hash": "0948287FF249F31FC8EBB015578779DB92D43ED4",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

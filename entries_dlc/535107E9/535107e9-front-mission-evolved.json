@@ -1,0 +1,15 @@
+{
+  "id": "535107e9-front-mission-evolved",
+  "title": "Front Mission Evolved",
+  "name": "Front Mission Evolved",
+  "title_id": "535107E9",
+  "game_title": "Front Mission Evolved",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Front%20Mission%20Evolved_535107E9.zip",
+  "size_bytes": 316147366,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

@@ -1,0 +1,25 @@
+{
+  "id": "tu_4541099b_583efe34_00000002_2",
+  "title": "NHL13 · Title Update 2",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU2",
+  "title_id": "4541099B",
+  "media_id": "583EFE34",
+  "base_version": "00000002",
+  "package_type": "raw_tu",
+  "tu_file": "tu00000002_00000000",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=22758",
+  "size_bytes": 10153984,
+  "added_date": "2013-01-05",
+  "description": "Official title update 2 for the disc with media ID 583EFE34 (base version 00000002), from XboxUnity.",
+  "_unity": {
+    "tuid": "22758",
+    "xboxunity_media": "583EFE34",
+    "xboxunity_base": "00000002",
+    "xboxunity_hash": "98EB60763C019FAA67F811A3B202A89B51B90546",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

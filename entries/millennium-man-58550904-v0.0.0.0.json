@@ -1,0 +1,19 @@
+{
+  "id": "millennium-man-58550904-v0.0.0.0",
+  "title": "Millennium Man",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Millennium Man (Title ID: 58550904, v0.0.0.0).",
+  "title_id": "58550904",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Millennium%20Man_58550904_v0.0.0.0.zip",
+  "size_bytes": 19529926,
+  "sha1": "030ADECDF1F766E610DCAE3E7E47EAF54965EF8A",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "avatar-grand-prix-58550615-v0.0.0.0",
+  "title": "Avatar Grand Prix",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Avatar Grand Prix (Title ID: 58550615, v0.0.0.0).",
+  "title_id": "58550615",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Avatar%20Grand%20Prix_58550615_v0.0.0.0.zip",
+  "size_bytes": 30822598,
+  "sha1": "3146C5B9A94D4BF9D06995A603285CF30BEC4E28",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "unstoppable-chopper-584e07d2-v0.0.0.0",
+  "title": "Unstoppable Chopper",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Unstoppable Chopper (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Unstoppable%20Chopper_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 1876166,
+  "sha1": "72921D53B0C7AD7E74435533FB4B18A4565E302F",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

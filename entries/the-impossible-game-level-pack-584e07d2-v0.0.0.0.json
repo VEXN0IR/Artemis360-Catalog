@@ -1,0 +1,19 @@
+{
+  "id": "the-impossible-game-level-pack-584e07d2-v0.0.0.0",
+  "title": "The Impossible Game Level Pack",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "The Impossible Game Level Pack (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/The%20Impossible%20Game%20Level%20Pack_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 15360198,
+  "sha1": "52E56F642E237ACFDF71853FE751FDFB419A12F9",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

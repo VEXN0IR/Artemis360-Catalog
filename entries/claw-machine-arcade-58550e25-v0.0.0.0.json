@@ -1,0 +1,19 @@
+{
+  "id": "claw-machine-arcade-58550e25-v0.0.0.0",
+  "title": "Claw Machine Arcade",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Claw Machine Arcade (Title ID: 58550E25, v0.0.0.0).",
+  "title_id": "58550E25",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Claw%20Machine%20Arcade_58550E25_v0.0.0.0.zip",
+  "size_bytes": 74346694,
+  "sha1": "76AAD6646E79E536C46627192ABDE80FE787DFFA",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

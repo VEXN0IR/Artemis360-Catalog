@@ -1,0 +1,15 @@
+{
+  "id": "58410b8b-mercury-hg",
+  "title": "Mercury Hg",
+  "name": "Mercury Hg",
+  "title_id": "58410B8B",
+  "game_title": "Mercury Hg",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Mercury%20Hg_58410B8B.zip",
+  "size_bytes": 19886340,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

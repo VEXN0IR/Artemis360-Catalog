@@ -1,0 +1,25 @@
+{
+  "id": "tu_475207f9_3035d0d0_00000001_1",
+  "title": "旋光の輪舞 DUO · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "475207F9",
+  "media_id": "3035D0D0",
+  "base_version": "00000001",
+  "package_type": "raw_tu",
+  "tu_file": "TU_13L41VP_0000004000000.0000000000081",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=22015",
+  "size_bytes": 1196032,
+  "added_date": "2011-11-30",
+  "description": "Official title update 1 for the disc with media ID 3035D0D0 (base version 00000001), from XboxUnity.",
+  "_unity": {
+    "tuid": "22015",
+    "xboxunity_media": "3035D0D0",
+    "xboxunity_base": "00000001",
+    "xboxunity_hash": "343B1D625977241D1EADFCFB4B86A3A62901359C",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

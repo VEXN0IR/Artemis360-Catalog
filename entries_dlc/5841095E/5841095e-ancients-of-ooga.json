@@ -1,0 +1,15 @@
+{
+  "id": "5841095e-ancients-of-ooga",
+  "title": "Ancients of Ooga",
+  "name": "Ancients of Ooga",
+  "title_id": "5841095E",
+  "game_title": "Ancients of Ooga",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Ancients%20of%20Ooga_5841095E.zip",
+  "size_bytes": 1261812,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

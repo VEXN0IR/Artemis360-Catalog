@@ -1,0 +1,19 @@
+{
+  "id": "defense-matrix-58550691-v0.0.0.0",
+  "title": "Defense Matrix",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Defense Matrix (Title ID: 58550691, v0.0.0.0).",
+  "title_id": "58550691",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Defense%20Matrix_58550691_v0.0.0.0.zip",
+  "size_bytes": 46817478,
+  "sha1": "0BFA6083BE9E98EE08AD390C3D57E4079FCD55A2",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

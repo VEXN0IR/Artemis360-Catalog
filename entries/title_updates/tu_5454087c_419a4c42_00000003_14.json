@@ -1,0 +1,25 @@
+{
+  "id": "tu_5454087c_419a4c42_00000003_14",
+  "title": "Borderlands 2 · Title Update 14",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU14",
+  "title_id": "5454087C",
+  "media_id": "419A4C42",
+  "base_version": "00000003",
+  "package_type": "raw_tu",
+  "tu_file": "tu00000003_00000000",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=24661",
+  "size_bytes": 7696384,
+  "added_date": "2026-12-12",
+  "description": "Official title update 14 for the disc with media ID 419A4C42 (base version 00000003), from XboxUnity.",
+  "_unity": {
+    "tuid": "24661",
+    "xboxunity_media": "419A4C42",
+    "xboxunity_base": "00000003",
+    "xboxunity_hash": "1893B1F4A61166203C7D9F8C0061DBC5D011159F",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

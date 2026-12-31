@@ -1,0 +1,19 @@
+{
+  "id": "virtua-fighter-2-5841129c-v0.0.0.2",
+  "title": "Virtua Fighter 2",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.2",
+  "description": "Virtua Fighter 2 (Title ID: 5841129C, v0.0.0.2).",
+  "title_id": "5841129C",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Virtua%20Fighter%202_5841129C_v0.0.0.2.zip",
+  "size_bytes": 66928838,
+  "sha1": "970DA42DA9E8B6FB13E63A616C7BDFA630435FA0",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "the-dishwasher-vs-58410a21-v0.0.0.2",
+  "title": "The Dishwasher VS",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.2",
+  "description": "The Dishwasher VS (Title ID: 58410A21, v0.0.0.2).",
+  "title_id": "58410A21",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/The%20Dishwasher%20VS_58410A21_v0.0.0.2.zip",
+  "size_bytes": 159019206,
+  "sha1": "73219ED77F240366AB7177D11441E527FF7349CF",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

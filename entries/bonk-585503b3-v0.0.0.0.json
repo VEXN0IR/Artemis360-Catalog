@@ -1,0 +1,19 @@
+{
+  "id": "bonk-585503b3-v0.0.0.0",
+  "title": "Bonk!",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Bonk! (Title ID: 585503B3, v0.0.0.0).",
+  "title_id": "585503B3",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Bonk%21_585503B3_v0.0.0.0.zip",
+  "size_bytes": 32760006,
+  "sha1": "CEEFF2DE3A1C74CA8EB9EED300C944383A9AA0E1",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

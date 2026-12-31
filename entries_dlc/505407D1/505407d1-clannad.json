@@ -1,0 +1,15 @@
+{
+  "id": "505407d1-clannad",
+  "title": "Clannad",
+  "name": "Clannad",
+  "title_id": "505407D1",
+  "game_title": "Clannad",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Clannad_505407D1.zip",
+  "size_bytes": 580902976,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

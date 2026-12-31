@@ -1,0 +1,19 @@
+{
+  "id": "yar-s-revenge-58410aa1-v0.0.0.1",
+  "title": "Yar's Revenge",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.1",
+  "description": "Yar's Revenge (Title ID: 58410AA1, v0.0.0.1).",
+  "title_id": "58410AA1",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Yar%27s%20Revenge_58410AA1_v0.0.0.1.zip",
+  "size_bytes": 600760518,
+  "sha1": "E7AAC909609ABD7EB27DE3C9825BED860B180BAC",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

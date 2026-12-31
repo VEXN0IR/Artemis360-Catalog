@@ -1,0 +1,25 @@
+{
+  "id": "tu_4d530a95_1a2949f7_00000003_1",
+  "title": "Zoo Tycoon · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "4D530A95",
+  "media_id": "1A2949F7",
+  "base_version": "00000003",
+  "package_type": "raw_tu",
+  "tu_file": "TU_16L62KL_000000C000000.0000000000083",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=23365",
+  "size_bytes": 3690496,
+  "added_date": "2013-12-03",
+  "description": "Official title update 1 for the disc with media ID 1A2949F7 (base version 00000003), from XboxUnity.",
+  "_unity": {
+    "tuid": "23365",
+    "xboxunity_media": "1A2949F7",
+    "xboxunity_base": "00000003",
+    "xboxunity_hash": "A9EB109F9AC8E77C68BAAA54CEA3549495304DE1",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

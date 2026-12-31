@@ -1,0 +1,19 @@
+{
+  "id": "blacklight-tango-down-58410a5b-v0.0.1.7",
+  "title": "Blacklight Tango Down",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.1.7",
+  "description": "Blacklight Tango Down (Title ID: 58410A5B, v0.0.1.7).",
+  "title_id": "58410A5B",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Blacklight%20Tango%20Down_58410A5B_v0.0.1.7.zip",
+  "size_bytes": 737939654,
+  "sha1": "58A10C75E7FA2515E8C6330E075C64B6A4FBFA56",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

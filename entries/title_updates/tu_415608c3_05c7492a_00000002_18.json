@@ -1,0 +1,25 @@
+{
+  "id": "tu_415608c3_05c7492a_00000002_18",
+  "title": "BO2 DLC 5 Maps · Title Update 18",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU18",
+  "title_id": "415608C3",
+  "media_id": "05C7492A",
+  "base_version": "00000002",
+  "package_type": "raw_tu",
+  "tu_file": "tu00000002_00000000",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=23768",
+  "size_bytes": 90140672,
+  "added_date": "2014-06-05",
+  "description": "Official title update 18 for the disc with media ID 05C7492A (base version 00000002), from XboxUnity.",
+  "_unity": {
+    "tuid": "23768",
+    "xboxunity_media": "05C7492A",
+    "xboxunity_base": "00000002",
+    "xboxunity_hash": "82C7ED57A6378C9866AB04BBC677615895BE54D6",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

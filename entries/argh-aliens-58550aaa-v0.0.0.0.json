@@ -1,0 +1,19 @@
+{
+  "id": "argh-aliens-58550aaa-v0.0.0.0",
+  "title": "Argh Aliens",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Argh Aliens (Title ID: 58550AAA, v0.0.0.0).",
+  "title_id": "58550AAA",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Argh%20Aliens_58550AAA_v0.0.0.0.zip",
+  "size_bytes": 10436806,
+  "sha1": "64C3C1778D3B6390ACB7F1ED4A9AA40937779FC4",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

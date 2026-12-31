@@ -1,0 +1,15 @@
+{
+  "id": "584111e0-real-steel",
+  "title": "REAL STEEL",
+  "name": "REAL STEEL",
+  "title_id": "584111E0",
+  "game_title": "REAL STEEL",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/REAL%20STEEL_584111E0.zip",
+  "size_bytes": 57584,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

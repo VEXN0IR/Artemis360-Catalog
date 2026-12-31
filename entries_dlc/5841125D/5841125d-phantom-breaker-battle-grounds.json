@@ -1,0 +1,15 @@
+{
+  "id": "5841125d-phantom-breaker-battle-grounds",
+  "title": "Phantom Breaker Battle Grounds",
+  "name": "Phantom Breaker Battle Grounds",
+  "title_id": "5841125D",
+  "game_title": "Phantom Breaker:Battle Grounds",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Phantom%20Breaker%20Battle%20Grounds_5841125D.zip",
+  "size_bytes": 516837990,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

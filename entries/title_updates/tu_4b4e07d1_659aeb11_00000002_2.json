@@ -1,0 +1,25 @@
+{
+  "id": "tu_4b4e07d1_659aeb11_00000002_2",
+  "title": "Rumble Roses XX · Title Update 2",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU2",
+  "title_id": "4B4E07D1",
+  "media_id": "659AEB11",
+  "base_version": "00000002",
+  "package_type": "raw_tu",
+  "tu_file": "TU_15KS1UH_0000008000000.00000000000G2",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=24109",
+  "size_bytes": 376832,
+  "added_date": "2014-12-27",
+  "description": "Official title update 2 for the disc with media ID 659AEB11 (base version 00000002), from XboxUnity.",
+  "_unity": {
+    "tuid": "24109",
+    "xboxunity_media": "659AEB11",
+    "xboxunity_base": "00000002",
+    "xboxunity_hash": "BC5DAB6EFFE92FB28793323B8D093A2DC65C848E",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

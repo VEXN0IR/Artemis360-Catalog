@@ -1,0 +1,19 @@
+{
+  "id": "disney-pixar-toy-story-3-425607e5-v0.0.0.12",
+  "title": "Disney Pixar Toy Story 3",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.12",
+  "description": "Disney Pixar Toy Story 3 (Title ID: 425607E5, v0.0.0.12).",
+  "title_id": "425607E5",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_3/Disney%20Pixar%20Toy%20Story%203_425607E5_v0.0.0.12.zip",
+  "size_bytes": 4801798438,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "4C3673F8CC42E1A82A6E2ECE2E9BE43AD22D29BD",
+  "requires_auth": false
+}

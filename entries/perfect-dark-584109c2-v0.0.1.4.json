@@ -1,0 +1,19 @@
+{
+  "id": "perfect-dark-584109c2-v0.0.1.4",
+  "title": "Perfect Dark",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.1.4",
+  "description": "Perfect Dark (Title ID: 584109C2, v0.0.1.4).",
+  "title_id": "584109C2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Perfect%20Dark_584109C2_v0.0.1.4.zip",
+  "size_bytes": 250712262,
+  "sha1": "9C03DA042EB4F532B921B4141CEEFCBF19E75F77",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,15 @@
+{
+  "id": "4e4d0864-armored-core-verdict-day",
+  "title": "Armored Core Verdict Day",
+  "name": "Armored Core Verdict Day",
+  "title_id": "4E4D0864",
+  "game_title": "ARMORED CORE: VERDICT DAY",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Armored%20Core%20Verdict%20Day_4E4D0864.zip",
+  "size_bytes": 1097601762,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

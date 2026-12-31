@@ -1,0 +1,19 @@
+{
+  "id": "dungeon-tales-58550686-v0.0.0.0",
+  "title": "Dungeon Tales",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Dungeon Tales (Title ID: 58550686, v0.0.0.0).",
+  "title_id": "58550686",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Dungeon%20Tales_58550686_v0.0.0.0.zip",
+  "size_bytes": 13390022,
+  "sha1": "51AABE0636F252BA33C8CB5067BC44F2DA70D91D",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

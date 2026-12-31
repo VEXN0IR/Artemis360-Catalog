@@ -1,0 +1,25 @@
+{
+  "id": "tu_57520844_1f6a1d13_00000002_3",
+  "title": "LEGO The Hobbit · Title Update 3",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU3",
+  "title_id": "57520844",
+  "media_id": "1F6A1D13",
+  "base_version": "00000002",
+  "package_type": "raw_tu",
+  "tu_file": "tu00000002_00000000",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=24150",
+  "size_bytes": 49393664,
+  "added_date": "2015-01-06",
+  "description": "Official title update 3 for the disc with media ID 1F6A1D13 (base version 00000002), from XboxUnity.",
+  "_unity": {
+    "tuid": "24150",
+    "xboxunity_media": "1F6A1D13",
+    "xboxunity_base": "00000002",
+    "xboxunity_hash": "E0F2982C4A5B627F8E5F83AF2FAAAF7E2787662B",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

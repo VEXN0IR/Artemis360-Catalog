@@ -1,0 +1,19 @@
+{
+  "id": "to-nebula-s-end-584e07d2-v0.0.0.0",
+  "title": "To Nebula's End",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "To Nebula's End (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/To%20Nebula%27s%20End_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 5320902,
+  "sha1": "8E30DF5A10E4C9419F974B268092C45FCE3015D2",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

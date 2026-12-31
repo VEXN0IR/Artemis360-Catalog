@@ -1,0 +1,25 @@
+{
+  "id": "tu_4156081c_17723718_00000008_7",
+  "title": "Call of Duty: WaW · Title Update 7",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU7",
+  "title_id": "4156081C",
+  "media_id": "17723718",
+  "base_version": "00000008",
+  "package_type": "raw_tu",
+  "tu_file": "TU_10LC20S_0000010000000.00000000001O8",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=21783",
+  "size_bytes": 3698688,
+  "added_date": "2011-07-28",
+  "description": "Official title update 7 for the disc with media ID 17723718 (base version 00000008), from XboxUnity.",
+  "_unity": {
+    "tuid": "21783",
+    "xboxunity_media": "17723718",
+    "xboxunity_base": "00000008",
+    "xboxunity_hash": "041CE54ACB8399273AF4A55D9BC3A11080E981A3",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

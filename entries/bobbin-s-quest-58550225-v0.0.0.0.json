@@ -1,0 +1,19 @@
+{
+  "id": "bobbin-s-quest-58550225-v0.0.0.0",
+  "title": "Bobbin's Quest",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Bobbin's Quest (Title ID: 58550225, v0.0.0.0).",
+  "title_id": "58550225",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Bobbin%27s%20Quest_58550225_v0.0.0.0.zip",
+  "size_bytes": 88568006,
+  "sha1": "5526E5E2251E27147DA671F0B22835100C9A36CB",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

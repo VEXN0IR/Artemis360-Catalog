@@ -1,0 +1,19 @@
+{
+  "id": "fable-4d530854-v0.0.0.0-c8e1d3",
+  "title": "Fable",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Fable (Title ID: 4D530854, v0.0.0.0).",
+  "title_id": "4D530854",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbox_original_games/Fable_4D530854_v0.0.0.0_58F4AFDD6CBF6C5E26E537A5BF6AAEF8A31A33A5.zip",
+  "size_bytes": 3435327782,
+  "sha1": "7BBEBF494170C04431CDEC17FD882A31D5E81A50",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

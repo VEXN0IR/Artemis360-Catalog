@@ -1,0 +1,19 @@
+{
+  "id": "monopoly-deal-58411458-v0.0.0.1",
+  "title": "MONOPOLY DEAL",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Demos",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.1",
+  "description": "MONOPOLY DEAL (Title ID: 58411458, v0.0.0.1).",
+  "title_id": "58411458",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_game_trials/MONOPOLY%20DEAL_58411458_v0.0.0.1.zip",
+  "size_bytes": 311431366,
+  "sha1": "4178F41345D8ED4698D0BD9AD021FBFA1641B4CB",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

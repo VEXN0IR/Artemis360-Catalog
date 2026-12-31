@@ -1,0 +1,19 @@
+{
+  "id": "empire-of-towers-58550ba4-v0.0.0.0",
+  "title": "Empire of Towers",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Empire of Towers (Title ID: 58550BA4, v0.0.0.0).",
+  "title_id": "58550BA4",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Empire%20of%20Towers_58550BA4_v0.0.0.0.zip",
+  "size_bytes": 28385478,
+  "sha1": "60068D6F0F337F8C8F7D13A8B62B88B510246F6E",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

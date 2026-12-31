@@ -1,0 +1,25 @@
+{
+  "id": "tu_5752084b_72b1dd2a_00000003_23",
+  "title": "LEGO® Dimensions™ · Title Update 23",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU23",
+  "title_id": "5752084B",
+  "media_id": "72B1DD2A",
+  "base_version": "00000003",
+  "package_type": "raw_tu",
+  "tu_file": "tu00000003_00000000",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=24577",
+  "size_bytes": 2069790720,
+  "added_date": "2026-10-06",
+  "description": "Official title update 23 for the disc with media ID 72B1DD2A (base version 00000003), from XboxUnity.",
+  "_unity": {
+    "tuid": "24577",
+    "xboxunity_media": "72B1DD2A",
+    "xboxunity_base": "00000003",
+    "xboxunity_hash": "4AD504F8513663D7458BCB742B3449BCCC34A806",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "tu_454107ec_00000000_00000003_2",
+  "title": "Need for Speed Carbon · Title Update 2",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU2",
+  "title_id": "454107EC",
+  "media_id": "00000000",
+  "base_version": "00000003",
+  "package_type": "raw_tu",
+  "tu_file": "TU_12K21VC_000000C000000.00000000000G3",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=22157",
+  "size_bytes": 4149248,
+  "added_date": "2012-02-23",
+  "description": "Official title update 2 for the disc with media ID 00000000 (base version 00000003), from XboxUnity.",
+  "_unity": {
+    "tuid": "22157",
+    "xboxunity_media": "45552D17",
+    "xboxunity_base": "00000003",
+    "xboxunity_hash": "B1D297E11684C0CF9C1CB63A1237A661CE21FA0C",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "arena-of-fire-58550b11-v0.0.0.0",
+  "title": "Arena of Fire",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Arena of Fire (Title ID: 58550B11, v0.0.0.0).",
+  "title_id": "58550B11",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Arena%20of%20Fire_58550B11_v0.0.0.0.zip",
+  "size_bytes": 602310,
+  "sha1": "FDECAC3621C9AC12D1D7EEBB9A50CD277456A9B3",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

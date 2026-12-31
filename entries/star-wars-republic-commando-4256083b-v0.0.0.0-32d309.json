@@ -1,0 +1,19 @@
+{
+  "id": "star-wars-republic-commando-4256083b-v0.0.0.0-32d309",
+  "title": "Star Wars Republic Commando",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Star Wars Republic Commando (Title ID: 4256083B, v0.0.0.0).",
+  "title_id": "4256083B",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbox_original_games/Star%20Wars%20Republic%20Commando_4256083B_v0.0.0.0_5162C0D236E090995FEB9752016DB7915371BC9B.zip",
+  "size_bytes": 4092145958,
+  "sha1": "9456EEABE30CEDD211483A7B5F1FA50F34424312",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

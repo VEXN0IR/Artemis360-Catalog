@@ -1,0 +1,19 @@
+{
+  "id": "antigrav-racing-championship-5855035f-v0.0.0.0",
+  "title": "Antigrav Racing Championship",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Antigrav Racing Championship (Title ID: 5855035F, v0.0.0.0).",
+  "title_id": "5855035F",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Antigrav%20Racing%20Championship_5855035F_v0.0.0.0.zip",
+  "size_bytes": 86532294,
+  "sha1": "30046F604042B2D8970B7CC811C62F04CFC274B4",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

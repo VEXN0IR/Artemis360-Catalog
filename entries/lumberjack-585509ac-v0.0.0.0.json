@@ -1,0 +1,19 @@
+{
+  "id": "lumberjack-585509ac-v0.0.0.0",
+  "title": "Lumberjack",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Lumberjack (Title ID: 585509AC, v0.0.0.0).",
+  "title_id": "585509AC",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Lumberjack_585509AC_v0.0.0.0.zip",
+  "size_bytes": 52531398,
+  "sha1": "99C073E6D00FC57DBDDD063544A330107D665C19",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

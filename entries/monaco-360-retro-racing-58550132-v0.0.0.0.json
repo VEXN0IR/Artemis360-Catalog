@@ -1,0 +1,19 @@
+{
+  "id": "monaco-360-retro-racing-58550132-v0.0.0.0",
+  "title": "Monaco 360 - retro racing",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Monaco 360 - retro racing (Title ID: 58550132, v0.0.0.0).",
+  "title_id": "58550132",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Monaco%20360%20-%20retro%20racing_58550132_v0.0.0.0.zip",
+  "size_bytes": 11305158,
+  "sha1": "F5C0E760BA05E6A8FC6943B90053226D0501AE6D",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

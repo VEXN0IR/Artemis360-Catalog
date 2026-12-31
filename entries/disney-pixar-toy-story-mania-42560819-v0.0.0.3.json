@@ -1,0 +1,19 @@
+{
+  "id": "disney-pixar-toy-story-mania-42560819-v0.0.0.3",
+  "title": "Disney Pixar Toy Story Mania!",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.3",
+  "description": "Disney Pixar Toy Story Mania! (Title ID: 42560819, v0.0.0.3).",
+  "title_id": "42560819",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_3/Disney%20Pixar%20Toy%20Story%20Mania%21_42560819_v0.0.0.3.zip",
+  "size_bytes": 2555253030,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "5EB57CF31FC1D97A6404A43C9C5ED71BD03F03A5",
+  "requires_auth": false
+}

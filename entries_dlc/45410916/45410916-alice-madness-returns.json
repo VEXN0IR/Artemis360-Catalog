@@ -1,0 +1,15 @@
+{
+  "id": "45410916-alice-madness-returns",
+  "title": "Alice Madness Returns",
+  "name": "Alice Madness Returns",
+  "title_id": "45410916",
+  "game_title": "Alice: Madness Returns",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Alice%20Madness%20Returns_45410916.zip",
+  "size_bytes": 2017092546,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

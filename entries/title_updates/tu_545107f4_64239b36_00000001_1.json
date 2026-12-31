@@ -1,0 +1,25 @@
+{
+  "id": "tu_545107f4_64239b36_00000001_1",
+  "title": "Stuntman: Ignition · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "545107F4",
+  "media_id": "64239B36",
+  "base_version": "00000001",
+  "package_type": "raw_tu",
+  "tu_file": "TU_1A521VK_0000004000000.0000000000081",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=21199",
+  "size_bytes": 618496,
+  "added_date": "2011-06-08",
+  "description": "Official title update 1 for the disc with media ID 64239B36 (base version 00000001), from XboxUnity.",
+  "_unity": {
+    "tuid": "21199",
+    "xboxunity_media": "64239B36",
+    "xboxunity_base": "00000001",
+    "xboxunity_hash": "3039A34E99046A2E652ED3FDFBAF653716CC131A",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

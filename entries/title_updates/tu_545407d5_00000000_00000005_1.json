@@ -1,0 +1,25 @@
+{
+  "id": "tu_545407d5_00000000_00000005_1",
+  "title": "Top Spin 2 · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "545407D5",
+  "media_id": "00000000",
+  "base_version": "00000005",
+  "package_type": "raw_tu",
+  "tu_file": "TU_1A581UL_000000K000000.0000000000085",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=21118",
+  "size_bytes": 3358720,
+  "added_date": "2011-06-08",
+  "description": "Official title update 1 for the disc with media ID 00000000 (base version 00000005), from XboxUnity.",
+  "_unity": {
+    "tuid": "21118",
+    "xboxunity_media": "1B4249E1",
+    "xboxunity_base": "00000005",
+    "xboxunity_hash": "D8697A875AED6E9AFB14596303413ED29C757204",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

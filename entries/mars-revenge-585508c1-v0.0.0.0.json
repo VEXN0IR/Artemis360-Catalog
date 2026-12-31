@@ -1,0 +1,19 @@
+{
+  "id": "mars-revenge-585508c1-v0.0.0.0",
+  "title": "Mars Revenge",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Mars Revenge (Title ID: 585508C1, v0.0.0.0).",
+  "title_id": "585508C1",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Mars%20Revenge_585508C1_v0.0.0.0.zip",
+  "size_bytes": 53637318,
+  "sha1": "15937E014A4754668C8314A0D0900A357785ED6D",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

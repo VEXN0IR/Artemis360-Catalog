@@ -1,0 +1,19 @@
+{
+  "id": "living-dead-upgraded-58550a94-v0.0.0.0",
+  "title": "Living Dead - Upgraded",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Living Dead - Upgraded (Title ID: 58550A94, v0.0.0.0).",
+  "title_id": "58550A94",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Living%20Dead%20-%20Upgraded_58550A94_v0.0.0.0.zip",
+  "size_bytes": 16076998,
+  "sha1": "6023EF7E2B9F6C5E3B8B64AA983D56560B3E2860",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

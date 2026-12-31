@@ -1,0 +1,19 @@
+{
+  "id": "beware-of-the-penguins-5855091b-v0.0.0.0",
+  "title": "Beware of the Penguins",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Beware of the Penguins (Title ID: 5855091B, v0.0.0.0).",
+  "title_id": "5855091B",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Beware%20of%20the%20Penguins_5855091B_v0.0.0.0.zip",
+  "size_bytes": 19972294,
+  "sha1": "CF04C0002D3595AD93D2B6E0EC38965DFCBF324E",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

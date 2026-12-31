@@ -1,0 +1,19 @@
+{
+  "id": "brothers-584112a5-v0.0.0.5",
+  "title": "Brothers",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.5",
+  "description": "Brothers (Title ID: 584112A5, v0.0.0.5).",
+  "title_id": "584112A5",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Brothers_584112A5_v0.0.0.5.zip",
+  "size_bytes": 694673606,
+  "sha1": "2488C455EE1D08B4D51EAA7A1110EDF71C140348",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

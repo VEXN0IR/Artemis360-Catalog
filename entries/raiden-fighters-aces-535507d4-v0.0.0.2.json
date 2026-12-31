@@ -1,0 +1,19 @@
+{
+  "id": "raiden-fighters-aces-535507d4-v0.0.0.2",
+  "title": "Raiden Fighters Aces",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.2",
+  "description": "Raiden Fighters Aces (Title ID: 535507D4, v0.0.0.2).",
+  "title_id": "535507D4",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_6/Raiden%20Fighters%20Aces_535507D4_v0.0.0.2.zip",
+  "size_bytes": 499888326,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "D268E9E87A42477E13DA1BACF25B2F34A62FF368",
+  "requires_auth": false
+}

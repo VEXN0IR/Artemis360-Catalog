@@ -1,0 +1,19 @@
+{
+  "id": "block-zombies-58550a59-v0.0.0.0",
+  "title": "Block Zombies!",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Block Zombies! (Title ID: 58550A59, v0.0.0.0).",
+  "title_id": "58550A59",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Block%20Zombies%21_58550A59_v0.0.0.0.zip",
+  "size_bytes": 4698310,
+  "sha1": "6EF50689E4E4F155CD2F609B4C23873339F4203B",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,25 @@
+{
+  "id": "tu_55530886_63578916_0000000a_3",
+  "title": "Your Shape Fitness Evolved 2012 · Title Update 3",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU3",
+  "title_id": "55530886",
+  "media_id": "63578916",
+  "base_version": "0000000A",
+  "package_type": "raw_tu",
+  "tu_file": "tu0000000a_00000000",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=22791",
+  "size_bytes": 6729728,
+  "added_date": "2013-01-21",
+  "description": "Official title update 3 for the disc with media ID 63578916 (base version 0000000A), from XboxUnity.",
+  "_unity": {
+    "tuid": "22791",
+    "xboxunity_media": "63578916",
+    "xboxunity_base": "0000000A",
+    "xboxunity_hash": "D5BCF87EC8C1403A9C2183C2DEE16F6B5B17F84D",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

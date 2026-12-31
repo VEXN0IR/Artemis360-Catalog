@@ -1,0 +1,19 @@
+{
+  "id": "flappy-wrecker-58550e2b-v0.0.0.0",
+  "title": "Flappy Wrecker",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Flappy Wrecker (Title ID: 58550E2B, v0.0.0.0).",
+  "title_id": "58550E2B",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Flappy%20Wrecker_58550E2B_v0.0.0.0.zip",
+  "size_bytes": 32669894,
+  "sha1": "70B632B6F1026EC953C40E23DDEC703AD1F3966A",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

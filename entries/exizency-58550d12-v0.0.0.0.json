@@ -1,0 +1,19 @@
+{
+  "id": "exizency-58550d12-v0.0.0.0",
+  "title": "Exizency",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Exizency (Title ID: 58550D12, v0.0.0.0).",
+  "title_id": "58550D12",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Exizency_58550D12_v0.0.0.0.zip",
+  "size_bytes": 87142598,
+  "sha1": "D5ECA1FCC378F77C4F6544023F76F249A1BA6A24",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

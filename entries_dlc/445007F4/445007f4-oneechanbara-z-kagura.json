@@ -1,0 +1,15 @@
+{
+  "id": "445007f4-oneechanbara-z-kagura",
+  "title": "Oneechanbara Z Kagura",
+  "name": "Oneechanbara Z Kagura",
+  "title_id": "445007F4",
+  "game_title": "Onechambara Z Kagura(お姉チャンバラZ ～カグラ～)",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Oneechanbara%20Z%20Kagura_445007F4.zip",
+  "size_bytes": 38166456,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

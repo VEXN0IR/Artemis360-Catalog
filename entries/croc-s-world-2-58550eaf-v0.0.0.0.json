@@ -1,0 +1,19 @@
+{
+  "id": "croc-s-world-2-58550eaf-v0.0.0.0",
+  "title": "Croc's World 2",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Croc's World 2 (Title ID: 58550EAF, v0.0.0.0).",
+  "title_id": "58550EAF",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Croc%27s%20World%202_58550EAF_v0.0.0.0.zip",
+  "size_bytes": 26968262,
+  "sha1": "1341B6091FBC9CCC80B4EBB8159A3052A8BEC1F7",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

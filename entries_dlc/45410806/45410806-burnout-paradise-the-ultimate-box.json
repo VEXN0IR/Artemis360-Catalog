@@ -1,0 +1,15 @@
+{
+  "id": "45410806-burnout-paradise-the-ultimate-box",
+  "title": "Burnout Paradise The Ultimate Box",
+  "name": "Burnout Paradise The Ultimate Box",
+  "title_id": "45410806",
+  "game_title": "Burnout Paradise",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Burnout%20Paradise%20The%20Ultimate%20Box_45410806.zip",
+  "size_bytes": 4908579708,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

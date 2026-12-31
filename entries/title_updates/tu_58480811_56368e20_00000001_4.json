@@ -1,0 +1,25 @@
+{
+  "id": "tu_58480811_56368e20_00000001_4",
+  "title": "Kinect Fun Labs · Title Update 4",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU4",
+  "title_id": "58480811",
+  "media_id": "56368E20",
+  "base_version": "00000001",
+  "package_type": "raw_tu",
+  "tu_file": "TU_1C4G20H_0000004000000.0000000000101",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=22529",
+  "size_bytes": 999424,
+  "added_date": "2012-10-03",
+  "description": "Official title update 4 for the disc with media ID 56368E20 (base version 00000001), from XboxUnity.",
+  "_unity": {
+    "tuid": "22529",
+    "xboxunity_media": "56368E20",
+    "xboxunity_base": "00000001",
+    "xboxunity_hash": "2EA88208246DC5F20A90DE75C7FA14605C220B4C",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

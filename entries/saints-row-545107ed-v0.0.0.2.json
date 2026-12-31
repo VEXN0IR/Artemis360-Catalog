@@ -1,0 +1,19 @@
+{
+  "id": "saints-row-545107ed-v0.0.0.2",
+  "title": "Saints Row",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.2",
+  "description": "Saints Row (Title ID: 545107ED, v0.0.0.2).",
+  "title_id": "545107ED",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_7/Saints%20Row_545107ED_v0.0.0.2.zip",
+  "size_bytes": 7326519590,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "06D75A088E6485C41C819E818875509229C61B1A",
+  "requires_auth": false
+}

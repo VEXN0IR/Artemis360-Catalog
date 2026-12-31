@@ -1,0 +1,19 @@
+{
+  "id": "sqong-584e07d2-v0.0.0.0",
+  "title": "Sqong",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Sqong (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Sqong_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 5402822,
+  "sha1": "3145CB487E7AD62586CFBF87D5BC1AF321472833",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

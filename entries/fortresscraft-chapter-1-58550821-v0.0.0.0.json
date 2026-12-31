@@ -1,0 +1,19 @@
+{
+  "id": "fortresscraft-chapter-1-58550821-v0.0.0.0",
+  "title": "FortressCraft Chapter 1",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "FortressCraft Chapter 1 (Title ID: 58550821, v0.0.0.0).",
+  "title_id": "58550821",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/FortressCraft%20Chapter%201_58550821_v0.0.0.0.zip",
+  "size_bytes": 383922374,
+  "sha1": "220F6AE1EFDA3BEDCD0A7BD810FDD2311D5D5E6D",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

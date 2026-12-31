@@ -1,0 +1,19 @@
+{
+  "id": "mxhd-58550a75-v0.0.0.0",
+  "title": "MXHD",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "MXHD (Title ID: 58550A75, v0.0.0.0).",
+  "title_id": "58550A75",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/MXHD_58550A75_v0.0.0.0.zip",
+  "size_bytes": 83783878,
+  "sha1": "B6223793C75CDB6D16D584385CAA7B35CB54843E",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

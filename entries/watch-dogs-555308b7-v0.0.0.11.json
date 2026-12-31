@@ -1,0 +1,19 @@
+{
+  "id": "watch-dogs-555308b7-v0.0.0.11",
+  "title": "Watch Dogs",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.11",
+  "description": "Watch Dogs (Title ID: 555308B7, v0.0.0.11).",
+  "title_id": "555308B7",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_8/Watch_Dogs_555308B7_v0.0.0.11.zip",
+  "size_bytes": 7874842918,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "2F7692F6081198164AFA011106BFC6A2D0600548",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "how-quick-are-you-58550c67-v0.0.0.0",
+  "title": "How Quick Are You",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "How Quick Are You (Title ID: 58550C67, v0.0.0.0).",
+  "title_id": "58550C67",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/How%20Quick%20Are%20You_58550C67_v0.0.0.0.zip",
+  "size_bytes": 368838,
+  "sha1": "53F2093228567202F4312793540E790F0909931C",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

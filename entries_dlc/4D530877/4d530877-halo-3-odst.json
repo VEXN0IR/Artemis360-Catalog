@@ -1,0 +1,15 @@
+{
+  "id": "4d530877-halo-3-odst",
+  "title": "Halo 3 ODST",
+  "name": "Halo 3 ODST",
+  "title_id": "4D530877",
+  "game_title": "Halo 3: ODST Campaign Edition",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Halo%203%20ODST_4D530877.zip",
+  "size_bytes": 1237423030,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

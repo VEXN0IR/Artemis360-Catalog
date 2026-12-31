@@ -1,0 +1,19 @@
+{
+  "id": "guns-n-noses-58550d27-v0.0.0.0",
+  "title": "Guns N Noses",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Guns N Noses (Title ID: 58550D27, v0.0.0.0).",
+  "title_id": "58550D27",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Guns%20N%20Noses_58550D27_v0.0.0.0.zip",
+  "size_bytes": 11133126,
+  "sha1": "C38A635E64DE002B524FE23DCB25DC596124F4F6",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

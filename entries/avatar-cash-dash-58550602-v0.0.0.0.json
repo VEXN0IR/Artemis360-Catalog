@@ -1,0 +1,19 @@
+{
+  "id": "avatar-cash-dash-58550602-v0.0.0.0",
+  "title": "Avatar Cash Dash",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Avatar Cash Dash (Title ID: 58550602, v0.0.0.0).",
+  "title_id": "58550602",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Avatar%20Cash%20Dash_58550602_v0.0.0.0.zip",
+  "size_bytes": 17522886,
+  "sha1": "D9DD5C14EE08E967CB264E3C27C8FAF2A621E379",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

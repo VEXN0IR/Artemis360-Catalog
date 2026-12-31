@@ -1,0 +1,25 @@
+{
+  "id": "tu_4d530901_052fb3d7_00000003_3",
+  "title": "Game Room · Title Update 3",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU3",
+  "title_id": "4D530901",
+  "media_id": "052FB3D7",
+  "base_version": "00000003",
+  "package_type": "raw_tu",
+  "tu_file": "TU_16L6281_000000C000000.00000000000O3",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=23310",
+  "size_bytes": 3878912,
+  "added_date": "2013-11-16",
+  "description": "Official title update 3 for the disc with media ID 052FB3D7 (base version 00000003), from XboxUnity.",
+  "_unity": {
+    "tuid": "23310",
+    "xboxunity_media": "052FB3D7",
+    "xboxunity_base": "00000003",
+    "xboxunity_hash": "C492B6769B673B6ED94B7ED0859122637EBFCE92",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

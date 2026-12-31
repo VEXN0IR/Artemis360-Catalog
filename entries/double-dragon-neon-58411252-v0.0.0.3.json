@@ -1,0 +1,19 @@
+{
+  "id": "double-dragon-neon-58411252-v0.0.0.3",
+  "title": "Double Dragon Neon",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.3",
+  "description": "Double Dragon Neon (Title ID: 58411252, v0.0.0.3).",
+  "title_id": "58411252",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Double%20Dragon%20Neon_58411252_v0.0.0.3.zip",
+  "size_bytes": 2405151014,
+  "sha1": "B11C8782661E2C9033A360722857A54ADB198110",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "a-world-of-keflings-584109db-v0.0.0.2",
+  "title": "A World of Keflings",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.2",
+  "description": "A World of Keflings (Title ID: 584109DB, v0.0.0.2).",
+  "title_id": "584109DB",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/A%20World%20of%20Keflings_584109DB_v0.0.0.2.zip",
+  "size_bytes": 167952582,
+  "sha1": "21CA1C69277ED239A7FAB4D8F35114931A3A7C9B",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "mmore-goatz-edition-584114ad-v0.0.0.5",
+  "title": "Mmore Goatz Edition",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.5",
+  "description": "Mmore Goatz Edition (Title ID: 584114AD, v0.0.0.5).",
+  "title_id": "584114AD",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Mmore%20Goatz%20Edition_584114AD_v0.0.0.5.zip",
+  "size_bytes": 338120902,
+  "sha1": "6D81E72F5EBC1C8962BAA6ACC07B0B4A2691BCD5",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

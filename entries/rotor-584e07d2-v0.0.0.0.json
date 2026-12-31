@@ -1,0 +1,19 @@
+{
+  "id": "rotor-584e07d2-v0.0.0.0",
+  "title": "Rotor",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Rotor (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Rotor_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 44118214,
+  "sha1": "A3E9E042C61E5B038A05A3983B54C97D6D85895B",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

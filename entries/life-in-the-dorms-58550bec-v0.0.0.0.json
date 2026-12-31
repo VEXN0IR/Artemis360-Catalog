@@ -1,0 +1,19 @@
+{
+  "id": "life-in-the-dorms-58550bec-v0.0.0.0",
+  "title": "Life in the Dorms",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Life in the Dorms (Title ID: 58550BEC, v0.0.0.0).",
+  "title_id": "58550BEC",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Life%20in%20the%20Dorms_58550BEC_v0.0.0.0.zip",
+  "size_bytes": 104943814,
+  "sha1": "C0752A0FC507DD5C727E77DF4927135222CD2DDF",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

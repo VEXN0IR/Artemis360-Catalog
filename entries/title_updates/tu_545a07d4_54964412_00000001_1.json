@@ -1,0 +1,25 @@
+{
+  "id": "tu_545a07d4_54964412_00000001_1",
+  "title": "Under Defeat HD: Deluxe Edition · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "545A07D4",
+  "media_id": "54964412",
+  "base_version": "00000001",
+  "package_type": "raw_tu",
+  "tu_file": "TU_1A5K1UK_0000004000000.0000000000081",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=22614",
+  "size_bytes": 200704,
+  "added_date": "2012-11-12",
+  "description": "Official title update 1 for the disc with media ID 54964412 (base version 00000001), from XboxUnity.",
+  "_unity": {
+    "tuid": "22614",
+    "xboxunity_media": "54964412",
+    "xboxunity_base": "00000001",
+    "xboxunity_hash": "8F5669F9BA1BB8E9131B8368B43204F93A483334",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

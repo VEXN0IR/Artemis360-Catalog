@@ -1,0 +1,19 @@
+{
+  "id": "r.b.i.-baseball-14-5841144e-v0.0.0.3",
+  "title": "R.B.I. Baseball 14",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.3",
+  "description": "R.B.I. Baseball 14 (Title ID: 5841144E, v0.0.0.3).",
+  "title_id": "5841144E",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/R.B.I.%20Baseball%2014_5841144E_v0.0.0.3.zip",
+  "size_bytes": 1022709958,
+  "sha1": "CE5B0FF27CD47B425F7C9B5E5C8950A4E5DCB3F2",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "air-combat-desert-aces-58550953-v0.0.0.0",
+  "title": "Air Combat Desert Aces",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Air Combat Desert Aces (Title ID: 58550953, v0.0.0.0).",
+  "title_id": "58550953",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Air%20Combat%20Desert%20Aces_58550953_v0.0.0.0.zip",
+  "size_bytes": 70951110,
+  "sha1": "EB64C7A78313851B62BBE51ED3DA58DBCEE2FE3E",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

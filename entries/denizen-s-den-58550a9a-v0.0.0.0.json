@@ -1,0 +1,19 @@
+{
+  "id": "denizen-s-den-58550a9a-v0.0.0.0",
+  "title": "Denizen's Den",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Denizen's Den (Title ID: 58550A9A, v0.0.0.0).",
+  "title_id": "58550A9A",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Denizen%27s%20Den_58550A9A_v0.0.0.0.zip",
+  "size_bytes": 154923206,
+  "sha1": "47C62F35CF17EE9A0357271EC4C193ACA066F413",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

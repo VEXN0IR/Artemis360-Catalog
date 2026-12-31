@@ -1,0 +1,19 @@
+{
+  "id": "avatar-galaxy-58550dba-v0.0.0.0",
+  "title": "Avatar Galaxy",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Avatar Galaxy (Title ID: 58550DBA, v0.0.0.0).",
+  "title_id": "58550DBA",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Avatar%20Galaxy_58550DBA_v0.0.0.0.zip",
+  "size_bytes": 20541638,
+  "sha1": "36A88E536DBC4B2F42C23CD90F4C76F4DFF0C25A",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

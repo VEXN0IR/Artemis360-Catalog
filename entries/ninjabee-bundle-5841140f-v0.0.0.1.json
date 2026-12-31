@@ -1,0 +1,19 @@
+{
+  "id": "ninjabee-bundle-5841140f-v0.0.0.1",
+  "title": "NinjaBee Bundle",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.1",
+  "description": "NinjaBee Bundle (Title ID: 5841140F, v0.0.0.1).",
+  "title_id": "5841140F",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/NinjaBee%20Bundle_5841140F_v0.0.0.1.zip",
+  "size_bytes": 10145990,
+  "sha1": "0C35BB3CBF9C061575613BD5B72B3C384743E3B4",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

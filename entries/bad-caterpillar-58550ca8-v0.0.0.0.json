@@ -1,0 +1,19 @@
+{
+  "id": "bad-caterpillar-58550ca8-v0.0.0.0",
+  "title": "Bad Caterpillar",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Bad Caterpillar (Title ID: 58550CA8, v0.0.0.0).",
+  "title_id": "58550CA8",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Bad%20Caterpillar_58550CA8_v0.0.0.0.zip",
+  "size_bytes": 12214470,
+  "sha1": "7B9E15198F462A957F2433D938EFE76EBBC9BA86",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

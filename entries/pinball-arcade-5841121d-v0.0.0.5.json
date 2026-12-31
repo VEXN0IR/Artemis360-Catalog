@@ -1,0 +1,19 @@
+{
+  "id": "pinball-arcade-5841121d-v0.0.0.5",
+  "title": "Pinball Arcade",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.5",
+  "description": "Pinball Arcade (Title ID: 5841121D, v0.0.0.5).",
+  "title_id": "5841121D",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Pinball%20Arcade_5841121D_v0.0.0.5.zip",
+  "size_bytes": 193327302,
+  "sha1": "3A1A899A4A85E66C52A4C33ED5EC353C69C83EC5",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

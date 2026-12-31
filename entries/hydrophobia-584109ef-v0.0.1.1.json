@@ -1,0 +1,19 @@
+{
+  "id": "hydrophobia-584109ef-v0.0.1.1",
+  "title": "Hydrophobia",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.1.1",
+  "description": "Hydrophobia (Title ID: 584109EF, v0.0.1.1).",
+  "title_id": "584109EF",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Hydrophobia_584109EF_v0.0.1.1.zip",
+  "size_bytes": 1195970758,
+  "sha1": "BD0161BFBB956C376414A6FA239A256E65917F16",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

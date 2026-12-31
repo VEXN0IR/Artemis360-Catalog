@@ -1,0 +1,25 @@
+{
+  "id": "tu_4b5607d9_5c14845c_00000003_2",
+  "title": "WARRIORS OROCHI 3 · Title Update 2",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU2",
+  "title_id": "4B5607D9",
+  "media_id": "5C14845C",
+  "base_version": "00000003",
+  "package_type": "raw_tu",
+  "tu_file": "TU_15LC1UP_000000C000000.00000000000G3",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=22337",
+  "size_bytes": 3624960,
+  "added_date": "2012-05-01",
+  "description": "Official title update 2 for the disc with media ID 5C14845C (base version 00000003), from XboxUnity.",
+  "_unity": {
+    "tuid": "22337",
+    "xboxunity_media": "5C14845C",
+    "xboxunity_base": "00000003",
+    "xboxunity_hash": "94E42B08422AC743A1B136F02897F4724D2499F8",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "island-adventure-ii-karma-58550cd5-v0.0.0.0",
+  "title": "Island Adventure II Karma",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Island Adventure II Karma (Title ID: 58550CD5, v0.0.0.0).",
+  "title_id": "58550CD5",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Island%20Adventure%20II%20Karma_58550CD5_v0.0.0.0.zip",
+  "size_bytes": 68534470,
+  "sha1": "6963E3BBC9D082BDB7FC75DA4BB85E034D721788",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

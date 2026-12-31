@@ -1,0 +1,15 @@
+{
+  "id": "565507da-timeshift",
+  "title": "TimeShift",
+  "name": "TimeShift",
+  "title_id": "565507DA",
+  "game_title": "TimeShift",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/TimeShift_565507DA.zip",
+  "size_bytes": 266355198,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

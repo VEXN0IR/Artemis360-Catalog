@@ -1,0 +1,19 @@
+{
+  "id": "a-robots-conundrum-58550206-v0.0.0.0",
+  "title": "A Robots Conundrum",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "A Robots Conundrum (Title ID: 58550206, v0.0.0.0).",
+  "title_id": "58550206",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/A%20Robots%20Conundrum_58550206_v0.0.0.0.zip",
+  "size_bytes": 46301382,
+  "sha1": "DC715BB38722DD37CB70AD5106DFA3E0A0EDE058",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

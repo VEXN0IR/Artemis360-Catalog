@@ -1,0 +1,25 @@
+{
+  "id": "tu_454109eb_61f995ea_00000003_4",
+  "title": "Madden NFL 16 · Title Update 4",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU4",
+  "title_id": "454109EB",
+  "media_id": "61F995EA",
+  "base_version": "00000003",
+  "package_type": "raw_tu",
+  "tu_file": "tu00000003_00000000",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=24431",
+  "size_bytes": 13193216,
+  "added_date": "2015-11-25",
+  "description": "Official title update 4 for the disc with media ID 61F995EA (base version 00000003), from XboxUnity.",
+  "_unity": {
+    "tuid": "24431",
+    "xboxunity_media": "61F995EA",
+    "xboxunity_base": "00000003",
+    "xboxunity_hash": "7188B57EC0D995D2DDFCB7342FCAF3D4C8B9D4F9",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

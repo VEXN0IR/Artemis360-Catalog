@@ -1,0 +1,19 @@
+{
+  "id": "call-of-duty-black-ops-ii-415608c3-v0.0.0.7",
+  "title": "Call of Duty Black Ops II",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.7",
+  "description": "Call of Duty Black Ops II (Title ID: 415608C3, v0.0.0.7).",
+  "title_id": "415608C3",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_2/Call%20of%20Duty%20Black%20Ops%20II_415608C3_v0.0.0.7.zip",
+  "size_bytes": 7930945830,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "B82D2C9C9B4737562D5EBA3ADBB99CE64E9ED745",
+  "requires_auth": false
+}

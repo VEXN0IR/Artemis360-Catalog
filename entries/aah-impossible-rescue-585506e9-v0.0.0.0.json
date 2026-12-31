@@ -1,0 +1,19 @@
+{
+  "id": "aah-impossible-rescue-585506e9-v0.0.0.0",
+  "title": "Aah Impossible Rescue",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Aah Impossible Rescue (Title ID: 585506E9, v0.0.0.0).",
+  "title_id": "585506E9",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Aah%20Impossible%20Rescue_585506E9_v0.0.0.0.zip",
+  "size_bytes": 23900358,
+  "sha1": "59CADD621AABA2695973580F51E76AE554995EE1",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "syberia-58411405-v0.0.0.2",
+  "title": "Syberia",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Demos",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.2",
+  "description": "Syberia (Title ID: 58411405, v0.0.0.2).",
+  "title_id": "58411405",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_game_trials/Syberia_58411405_v0.0.0.2.zip",
+  "size_bytes": 1569718470,
+  "sha1": "5C22D8D3686B99A208153F1BCF83169E51BF2FDD",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

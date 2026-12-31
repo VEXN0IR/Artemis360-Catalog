@@ -1,0 +1,19 @@
+{
+  "id": "samurai-vs-zombie-584e07d2-v0.0.0.0",
+  "title": "Samurai vs Zombie",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Samurai vs Zombie (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Samurai%20vs%20Zombie_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 46952646,
+  "sha1": "D3A41CD049896232E0975320E71499D8BFCE438E",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

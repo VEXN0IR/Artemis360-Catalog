@@ -1,0 +1,25 @@
+{
+  "id": "tu_415607df_3b7cbb2d_00000001_1",
+  "title": "ET: QUAKE Wars · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "415607DF",
+  "media_id": "3B7CBB2D",
+  "base_version": "00000001",
+  "package_type": "raw_tu",
+  "tu_file": "TU_10LC1UV_0000004000000.0000000000081",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=21059",
+  "size_bytes": 1331200,
+  "added_date": "2011-06-08",
+  "description": "Official title update 1 for the disc with media ID 3B7CBB2D (base version 00000001), from XboxUnity.",
+  "_unity": {
+    "tuid": "21059",
+    "xboxunity_media": "3B7CBB2D",
+    "xboxunity_base": "00000001",
+    "xboxunity_hash": "A9A821D597185DB8A3CE9B643188D2D68B76E2C6",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

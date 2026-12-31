@@ -1,0 +1,25 @@
+{
+  "id": "tu_4d53085b_61f099b6_00000003_1",
+  "title": "Halo: Reach · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "4D53085B",
+  "media_id": "61F099B6",
+  "base_version": "00000003",
+  "package_type": "raw_tu",
+  "tu_file": "TU_16L622R_000000C000000.0000000000083",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=24410",
+  "size_bytes": 1441792,
+  "added_date": "2015-10-15",
+  "description": "Official title update 1 for the disc with media ID 61F099B6 (base version 00000003), from XboxUnity.",
+  "_unity": {
+    "tuid": "24410",
+    "xboxunity_media": "61F099B6",
+    "xboxunity_base": "00000003",
+    "xboxunity_hash": "E9A15D068D69868A157A85623C31C203C2C6A17D",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

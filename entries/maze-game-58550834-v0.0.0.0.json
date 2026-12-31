@@ -1,0 +1,19 @@
+{
+  "id": "maze-game-58550834-v0.0.0.0",
+  "title": "Maze Game",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Maze Game (Title ID: 58550834, v0.0.0.0).",
+  "title_id": "58550834",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Maze%20Game_58550834_v0.0.0.0.zip",
+  "size_bytes": 39043270,
+  "sha1": "E4BF16F9BB991CDC1AA0B4C7F8EAA4BF6E56DC87",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

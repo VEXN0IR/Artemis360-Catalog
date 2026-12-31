@@ -1,0 +1,25 @@
+{
+  "id": "tu_45410950_61c746d7_00000005_5",
+  "title": "Battlefield 3 · Title Update 5",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU5",
+  "title_id": "45410950",
+  "media_id": "61C746D7",
+  "base_version": "00000005",
+  "package_type": "raw_tu",
+  "tu_file": "tu00000005_00000000",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=24135",
+  "size_bytes": 210432000,
+  "added_date": "2015-01-05",
+  "description": "Official title update 5 for the disc with media ID 61C746D7 (base version 00000005), from XboxUnity.",
+  "_unity": {
+    "tuid": "24135",
+    "xboxunity_media": "61C746D7",
+    "xboxunity_base": "00000005",
+    "xboxunity_hash": "B57D25F1A5F1348624061ED67A1A94B6B979B86D",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

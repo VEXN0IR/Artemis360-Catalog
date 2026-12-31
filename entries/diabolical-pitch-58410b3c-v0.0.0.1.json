@@ -1,0 +1,19 @@
+{
+  "id": "diabolical-pitch-58410b3c-v0.0.0.1",
+  "title": "Diabolical Pitch",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.1",
+  "description": "Diabolical Pitch (Title ID: 58410B3C, v0.0.0.1).",
+  "title_id": "58410B3C",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Diabolical%20Pitch_58410B3C_v0.0.0.1.zip",
+  "size_bytes": 660078790,
+  "sha1": "BC56197DBDE2CE1500C52CA2278E936C1FB2FFC3",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

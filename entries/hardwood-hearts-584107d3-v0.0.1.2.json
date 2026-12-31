@@ -1,0 +1,19 @@
+{
+  "id": "hardwood-hearts-584107d3-v0.0.1.2",
+  "title": "Hardwood Hearts",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.1.2",
+  "description": "Hardwood Hearts (Title ID: 584107D3, v0.0.1.2).",
+  "title_id": "584107D3",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Hardwood%20Hearts_584107D3_v0.0.1.2.zip",
+  "size_bytes": 23949510,
+  "sha1": "6FFFDE7DB3F875DCE2CA805C35D32D26525C4167",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

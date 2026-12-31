@@ -1,0 +1,15 @@
+{
+  "id": "45410937-madden-nfl-12",
+  "title": "Madden NFL 12",
+  "name": "Madden NFL 12",
+  "title_id": "45410937",
+  "game_title": "Madden NFL 12",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Madden%20NFL%2012_45410937.zip",
+  "size_bytes": 2014382,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

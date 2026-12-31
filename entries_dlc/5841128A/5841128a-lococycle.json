@@ -1,0 +1,15 @@
+{
+  "id": "5841128a-lococycle",
+  "title": "LocoCycle",
+  "name": "LocoCycle",
+  "title_id": "5841128A",
+  "game_title": "LocoCycle",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/LocoCycle_5841128A.zip",
+  "size_bytes": 2125095154,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

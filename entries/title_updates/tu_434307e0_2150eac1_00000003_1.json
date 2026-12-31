@@ -1,0 +1,25 @@
+{
+  "id": "tu_434307e0_2150eac1_00000003_1",
+  "title": "Dark Void · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "434307E0",
+  "media_id": "2150EAC1",
+  "base_version": "00000003",
+  "package_type": "raw_tu",
+  "tu_file": "TU_11K61V0_000000C000000.0000000000083",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=21622",
+  "size_bytes": 2572288,
+  "added_date": "2011-06-08",
+  "description": "Official title update 1 for the disc with media ID 2150EAC1 (base version 00000003), from XboxUnity.",
+  "_unity": {
+    "tuid": "21622",
+    "xboxunity_media": "2150EAC1",
+    "xboxunity_base": "00000003",
+    "xboxunity_hash": "FFDAF85A854C7707DB2990826515A8440C6F85A6",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

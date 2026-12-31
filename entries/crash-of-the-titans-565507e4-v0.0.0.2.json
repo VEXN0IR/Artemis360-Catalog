@@ -1,0 +1,19 @@
+{
+  "id": "crash-of-the-titans-565507e4-v0.0.0.2",
+  "title": "Crash of the Titans",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.2",
+  "description": "Crash of the Titans (Title ID: 565507E4, v0.0.0.2).",
+  "title_id": "565507E4",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_2/Crash%20of%20the%20Titans_565507E4_v0.0.0.2.zip",
+  "size_bytes": 3250917670,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "9E88BE6043472839EA38CF45FE167E5276DE8DE8",
+  "requires_auth": false
+}

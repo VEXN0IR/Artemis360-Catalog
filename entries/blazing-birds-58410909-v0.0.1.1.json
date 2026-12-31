@@ -1,0 +1,19 @@
+{
+  "id": "blazing-birds-58410909-v0.0.1.1",
+  "title": "Blazing Birds",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.1.1",
+  "description": "Blazing Birds (Title ID: 58410909, v0.0.1.1).",
+  "title_id": "58410909",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Blazing%20Birds_58410909_v0.0.1.1.zip",
+  "size_bytes": 144498886,
+  "sha1": "A504BD334D7CA33BFDF883CE271770BBC1115756",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

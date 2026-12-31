@@ -1,0 +1,19 @@
+{
+  "id": "picture-puzzle-58550ac9-v0.0.0.0",
+  "title": "Picture Puzzle",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Picture Puzzle (Title ID: 58550AC9, v0.0.0.0).",
+  "title_id": "58550AC9",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Picture%20Puzzle_58550AC9_v0.0.0.0.zip",
+  "size_bytes": 55124166,
+  "sha1": "2804E9E27F280B7DD43EC3B2E6562864FB780368",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

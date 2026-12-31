@@ -1,0 +1,19 @@
+{
+  "id": "heroes-of-hat-58550b2c-v0.0.0.0",
+  "title": "Heroes of Hat",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Heroes of Hat (Title ID: 58550B2C, v0.0.0.0).",
+  "title_id": "58550B2C",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Heroes%20of%20Hat_58550B2C_v0.0.0.0.zip",
+  "size_bytes": 75841734,
+  "sha1": "2CAA8F24735A8F266ABBF09570F63CF0781D493D",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

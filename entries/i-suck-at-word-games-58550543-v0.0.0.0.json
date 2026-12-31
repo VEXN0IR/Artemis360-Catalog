@@ -1,0 +1,19 @@
+{
+  "id": "i-suck-at-word-games-58550543-v0.0.0.0",
+  "title": "I Suck At Word Games",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "I Suck At Word Games (Title ID: 58550543, v0.0.0.0).",
+  "title_id": "58550543",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/I%20Suck%20At%20Word%20Games_58550543_v0.0.0.0.zip",
+  "size_bytes": 15024326,
+  "sha1": "3EAF7E2174559C2C573CE31CD02D27575517A428",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

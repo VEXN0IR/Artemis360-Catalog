@@ -1,0 +1,25 @@
+{
+  "id": "tu_454108f3_223d4134_00000004_6",
+  "title": "FIFA Soccer 11 · Title Update 6",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU6",
+  "title_id": "454108F3",
+  "media_id": "223D4134",
+  "base_version": "00000004",
+  "package_type": "raw_tu",
+  "tu_file": "tu00000004_00000000",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=21823",
+  "size_bytes": 5292032,
+  "added_date": "2011-08-19",
+  "description": "Official title update 6 for the disc with media ID 223D4134 (base version 00000004), from XboxUnity.",
+  "_unity": {
+    "tuid": "21823",
+    "xboxunity_media": "223D4134",
+    "xboxunity_base": "00000004",
+    "xboxunity_hash": "2D18BA2F39A5BB7A328BC932EFDCD38478A7E7ED",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

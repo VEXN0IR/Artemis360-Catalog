@@ -1,0 +1,19 @@
+{
+  "id": "sonic-cd-584111f1-v0.0.0.1",
+  "title": "Sonic CD",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Demos",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.1",
+  "description": "Sonic CD (Title ID: 584111F1, v0.0.0.1).",
+  "title_id": "584111F1",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_game_trials/Sonic%20CD_584111F1_v0.0.0.1.zip",
+  "size_bytes": 323633350,
+  "sha1": "4B7BDEAB71E0A912446E31D11BD5C608C7B7EBF3",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

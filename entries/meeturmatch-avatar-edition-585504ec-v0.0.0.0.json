@@ -1,0 +1,19 @@
+{
+  "id": "meeturmatch-avatar-edition-585504ec-v0.0.0.0",
+  "title": "MeetURMatch (Avatar Edition)",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "MeetURMatch (Avatar Edition) (Title ID: 585504EC, v0.0.0.0).",
+  "title_id": "585504EC",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/MeetURMatch%20%28Avatar%20Edition%29_585504EC_v0.0.0.0.zip",
+  "size_bytes": 40857798,
+  "sha1": "3C622BA7EA8AEAC7DD29B1EED9AA3658B9539502",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

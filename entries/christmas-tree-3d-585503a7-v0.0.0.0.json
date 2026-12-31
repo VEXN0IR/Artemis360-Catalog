@@ -1,0 +1,19 @@
+{
+  "id": "christmas-tree-3d-585503a7-v0.0.0.0",
+  "title": "Christmas Tree 3D",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Christmas Tree 3D (Title ID: 585503A7, v0.0.0.0).",
+  "title_id": "585503A7",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Christmas%20Tree%203D_585503A7_v0.0.0.0.zip",
+  "size_bytes": 45064390,
+  "sha1": "6B6806F051E0035007E27B92D8E3F1F70913ED53",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "nyan-tech-585507ac-v0.0.0.0",
+  "title": "NYAN-TECH",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "NYAN-TECH (Title ID: 585507AC, v0.0.0.0).",
+  "title_id": "585507AC",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/NYAN-TECH_585507AC_v0.0.0.0.zip",
+  "size_bytes": 15917254,
+  "sha1": "DE76843327CD25991C1E34B1594AF24168775A11",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

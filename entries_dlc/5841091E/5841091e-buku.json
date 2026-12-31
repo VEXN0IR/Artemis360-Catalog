@@ -1,0 +1,15 @@
+{
+  "id": "5841091e-buku",
+  "title": "Buku数字パズル",
+  "name": "Buku数字パズル",
+  "title_id": "5841091E",
+  "game_title": "Buku数字パズル",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Buku%E6%95%B0%E5%AD%97%E3%83%91%E3%82%BA%E3%83%AB_5841091E.zip",
+  "size_bytes": 2296740,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

@@ -1,0 +1,25 @@
+{
+  "id": "tu_415607e1_00000000_00000001_3",
+  "title": "Call of Duty 3 · Title Update 3",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU3",
+  "title_id": "415607E1",
+  "media_id": "00000000",
+  "base_version": "00000001",
+  "package_type": "raw_tu",
+  "tu_file": "TU_10LC1V1_0000004000000.00000000000O1",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=23997",
+  "size_bytes": 864256,
+  "added_date": "2014-11-19",
+  "description": "Official title update 3 for the disc with media ID 00000000 (base version 00000001), from XboxUnity.",
+  "_unity": {
+    "tuid": "23997",
+    "xboxunity_media": "2E07093A",
+    "xboxunity_base": "00000001",
+    "xboxunity_hash": "8B519D7346291BD2C2202C2532E7C68CBD7E2613",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

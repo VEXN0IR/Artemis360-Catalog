@@ -1,0 +1,19 @@
+{
+  "id": "kubrik-3d-5855052e-v0.0.0.0",
+  "title": "Kubrik 3D",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Kubrik 3D (Title ID: 5855052E, v0.0.0.0).",
+  "title_id": "5855052E",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Kubrik%203D_5855052E_v0.0.0.0.zip",
+  "size_bytes": 42184902,
+  "sha1": "9AC8DAD0DA2505086462373C3EDC4911DA8BF890",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

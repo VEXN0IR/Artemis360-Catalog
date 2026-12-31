@@ -1,0 +1,19 @@
+{
+  "id": "date-the-boss-58550e99-v0.0.0.0",
+  "title": "Date The Boss",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Date The Boss (Title ID: 58550E99, v0.0.0.0).",
+  "title_id": "58550E99",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Date%20The%20Boss_58550E99_v0.0.0.0.zip",
+  "size_bytes": 40005830,
+  "sha1": "F5E20B089F3851C3F0E96E10ABA35F3FCEBC8C62",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

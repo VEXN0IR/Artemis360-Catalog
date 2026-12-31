@@ -1,0 +1,19 @@
+{
+  "id": "bouncing-avatars-585507fd-v0.0.0.0",
+  "title": "Bouncing Avatars",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Bouncing Avatars (Title ID: 585507FD, v0.0.0.0).",
+  "title_id": "585507FD",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Bouncing%20Avatars_585507FD_v0.0.0.0.zip",
+  "size_bytes": 11276486,
+  "sha1": "704D46E43F9BAA239679D9F186339FB9642C6065",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

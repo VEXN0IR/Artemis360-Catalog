@@ -1,0 +1,19 @@
+{
+  "id": "nomis-legacy-islands-585504e6-v0.0.0.0",
+  "title": "Nomis Legacy Islands",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Nomis Legacy Islands (Title ID: 585504E6, v0.0.0.0).",
+  "title_id": "585504E6",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Nomis%20Legacy%20Islands_585504E6_v0.0.0.0.zip",
+  "size_bytes": 51142854,
+  "sha1": "CBC2825B867E77A7AE74DD44CB4538872D48B249",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

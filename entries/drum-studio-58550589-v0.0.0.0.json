@@ -1,0 +1,19 @@
+{
+  "id": "drum-studio-58550589-v0.0.0.0",
+  "title": "Drum Studio",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Drum Studio (Title ID: 58550589, v0.0.0.0).",
+  "title_id": "58550589",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Drum%20Studio_58550589_v0.0.0.0.zip",
+  "size_bytes": 52216006,
+  "sha1": "A2539F0453E40FCB490C9BC9148572AB5A3C52E6",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

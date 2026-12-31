@@ -1,0 +1,19 @@
+{
+  "id": "bungee-ferret-tossing-58550bf3-v0.0.0.0",
+  "title": "Bungee Ferret Tossing",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Bungee Ferret Tossing (Title ID: 58550BF3, v0.0.0.0).",
+  "title_id": "58550BF3",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Bungee%20Ferret%20Tossing_58550BF3_v0.0.0.0.zip",
+  "size_bytes": 57471174,
+  "sha1": "D5E515B7C56FD7242A314C5B806561D82D8B7888",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,25 @@
+{
+  "id": "tu_58411213_3dd1da5c_00000001_1",
+  "title": "Magic 2013 · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "58411213",
+  "media_id": "3DD1DA5C",
+  "base_version": "00000001",
+  "package_type": "raw_tu",
+  "tu_file": "TU_1C424GJ_0000004000000.0000000000081",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=23174",
+  "size_bytes": 4055040,
+  "added_date": "2013-08-30",
+  "description": "Official title update 1 for the disc with media ID 3DD1DA5C (base version 00000001), from XboxUnity.",
+  "_unity": {
+    "tuid": "23174",
+    "xboxunity_media": "3DD1DA5C",
+    "xboxunity_base": "00000001",
+    "xboxunity_hash": "63EDE0A61FA697811686FFC52A6FEB9898737BBB",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

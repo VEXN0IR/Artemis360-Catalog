@@ -1,0 +1,19 @@
+{
+  "id": "jeremy-mcgrath-s-offroad-584111da-v0.0.0.4",
+  "title": "Jeremy McGrath's Offroad",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Demos",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.4",
+  "description": "Jeremy McGrath's Offroad (Title ID: 584111DA, v0.0.0.4).",
+  "title_id": "584111DA",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_game_trials/Jeremy%20McGrath%27s%20Offroad_584111DA_v0.0.0.4.zip",
+  "size_bytes": 783487174,
+  "sha1": "78DD11D45F4FDDFD712A8608E6CB48B2F4CBE1E7",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

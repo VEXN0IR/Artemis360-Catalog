@@ -1,0 +1,25 @@
+{
+  "id": "tu_54540882_24f29664_00000002_2",
+  "title": "XCOM: Enemy Unknown · Title Update 2",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU2",
+  "title_id": "54540882",
+  "media_id": "24F29664",
+  "base_version": "00000002",
+  "package_type": "raw_tu",
+  "tu_file": "TU_1A58242_0000008000000.00000000000G2",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=22762",
+  "size_bytes": 4055040,
+  "added_date": "2013-01-08",
+  "description": "Official title update 2 for the disc with media ID 24F29664 (base version 00000002), from XboxUnity.",
+  "_unity": {
+    "tuid": "22762",
+    "xboxunity_media": "24F29664",
+    "xboxunity_base": "00000002",
+    "xboxunity_hash": "B53EB28DFD7001CC0E1677A0E1D8CFE431159116",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "felix-tale-of-the-night-585503cd-v0.0.0.0",
+  "title": "Felix Tale of the Night",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Felix Tale of the Night (Title ID: 585503CD, v0.0.0.0).",
+  "title_id": "585503CD",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Felix%20Tale%20of%20the%20Night_585503CD_v0.0.0.0.zip",
+  "size_bytes": 22216902,
+  "sha1": "E6C1BBBC368AFA46F6F9F1A436EA76683A51CE35",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

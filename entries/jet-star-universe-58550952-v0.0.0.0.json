@@ -1,0 +1,19 @@
+{
+  "id": "jet-star-universe-58550952-v0.0.0.0",
+  "title": "Jet Star Universe",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Jet Star Universe (Title ID: 58550952, v0.0.0.0).",
+  "title_id": "58550952",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Jet%20Star%20Universe_58550952_v0.0.0.0.zip",
+  "size_bytes": 47100102,
+  "sha1": "31A79D937122C4529942FBFE52C24C6BC6A61C9B",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

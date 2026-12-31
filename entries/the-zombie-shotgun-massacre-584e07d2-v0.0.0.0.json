@@ -1,0 +1,19 @@
+{
+  "id": "the-zombie-shotgun-massacre-584e07d2-v0.0.0.0",
+  "title": "THE ZOMBIE SHOTGUN MASSACRE",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "THE ZOMBIE SHOTGUN MASSACRE (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/THE%20ZOMBIE%20SHOTGUN%20MASSACRE_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 39665862,
+  "sha1": "6932A8B01069ACE4684A0B96A34E1E5A761016BE",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

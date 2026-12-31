@@ -1,0 +1,19 @@
+{
+  "id": "avatar-trials-ninja-redemption-58550dc7-v0.0.0.0",
+  "title": "Avatar Trials Ninja Redemption",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Avatar Trials Ninja Redemption (Title ID: 58550DC7, v0.0.0.0).",
+  "title_id": "58550DC7",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Avatar%20Trials%20Ninja%20Redemption_58550DC7_v0.0.0.0.zip",
+  "size_bytes": 151097542,
+  "sha1": "B6855B94263F01958E42E0B774A7E5DCBA2F5032",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "steel-champions-584e07d2-v0.0.0.0",
+  "title": "Steel Champions",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Steel Champions (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Steel%20Champions_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 84631750,
+  "sha1": "C6FAD2973563F36E6A20F320AC5801D84184BE08",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

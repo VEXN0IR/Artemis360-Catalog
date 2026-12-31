@@ -1,0 +1,19 @@
+{
+  "id": "just-dance-2017-555308d5-v0.0.0.5",
+  "title": "Just Dance 2017",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.5",
+  "description": "Just Dance 2017 (Title ID: 555308D5, v0.0.0.5).",
+  "title_id": "555308D5",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_5/Just%20Dance%202017_555308D5_v0.0.0.5.zip",
+  "size_bytes": 7741640998,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "BE32F89D29F878EE411AFE8A7AC2002083EC37CF",
+  "requires_auth": false
+}

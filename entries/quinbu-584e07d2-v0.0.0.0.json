@@ -1,0 +1,19 @@
+{
+  "id": "quinbu-584e07d2-v0.0.0.0",
+  "title": "Quinbu",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Quinbu (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Quinbu_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 68112582,
+  "sha1": "430A6163CD093084CA4F70E27C22A37FD22AFA84",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

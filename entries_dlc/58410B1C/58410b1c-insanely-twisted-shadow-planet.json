@@ -1,0 +1,15 @@
+{
+  "id": "58410b1c-insanely-twisted-shadow-planet",
+  "title": "Insanely Twisted Shadow Planet",
+  "name": "Insanely Twisted Shadow Planet",
+  "title_id": "58410B1C",
+  "game_title": "Insanely Twisted Shadow Planet",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Insanely%20Twisted%20Shadow%20Planet_58410B1C.zip",
+  "size_bytes": 84001006,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

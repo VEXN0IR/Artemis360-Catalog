@@ -1,0 +1,19 @@
+{
+  "id": "whipcrack-584e07d2-v0.0.0.0",
+  "title": "WhipCrack",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "WhipCrack (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/WhipCrack_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 26087622,
+  "sha1": "6252DB883954E928CE9F7526737A152CFF1C8222",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "lego-batman-the-videogame-575207d7-v0.0.0.2",
+  "title": "LEGO Batman The Videogame",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.2",
+  "description": "LEGO Batman The Videogame (Title ID: 575207D7, v0.0.0.2).",
+  "title_id": "575207D7",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_5/LEGO%20Batman%20The%20Videogame_575207D7_v0.0.0.2.zip",
+  "size_bytes": 6395801894,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "5C4CDEECC6CE694EAB99CFC6BD55E0E65DE191EE",
+  "requires_auth": false
+}

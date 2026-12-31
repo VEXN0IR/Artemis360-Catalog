@@ -1,0 +1,19 @@
+{
+  "id": "four-winds-fantasy-585509af-v0.0.0.0",
+  "title": "Four Winds Fantasy",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Four Winds Fantasy (Title ID: 585509AF, v0.0.0.0).",
+  "title_id": "585509AF",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Four%20Winds%20Fantasy_585509AF_v0.0.0.0.zip",
+  "size_bytes": 11980998,
+  "sha1": "8665C5D7F25AFC76F80C4B0744070A0C5834D240",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

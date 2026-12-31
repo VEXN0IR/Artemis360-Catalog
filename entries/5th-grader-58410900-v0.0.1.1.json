@@ -1,0 +1,19 @@
+{
+  "id": "5th-grader-58410900-v0.0.1.1",
+  "title": "5th Grader",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Demos",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.1.1",
+  "description": "5th Grader (Title ID: 58410900, v0.0.1.1).",
+  "title_id": "58410900",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_game_trials/5th%20Grader_58410900_v0.0.1.1.zip",
+  "size_bytes": 101966022,
+  "sha1": "85B163EA349E3A3CC662974C6A0B1DB70375B190",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

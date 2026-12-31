@@ -1,0 +1,25 @@
+{
+  "id": "tu_4b4e0801_09ed311d_00000002_1",
+  "title": "PES 2010 · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "4B4E0801",
+  "media_id": "09ED311D",
+  "base_version": "00000002",
+  "package_type": "raw_tu",
+  "tu_file": "TU_15KS201_0000008000000.0000000000082",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=21282",
+  "size_bytes": 2236416,
+  "added_date": "2011-06-08",
+  "description": "Official title update 1 for the disc with media ID 09ED311D (base version 00000002), from XboxUnity.",
+  "_unity": {
+    "tuid": "21282",
+    "xboxunity_media": "09ED311D",
+    "xboxunity_base": "00000002",
+    "xboxunity_hash": "ED7F031085490D0A9D1875C372C85A29E8A4A13F",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

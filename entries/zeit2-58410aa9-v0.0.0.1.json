@@ -1,0 +1,19 @@
+{
+  "id": "zeit2-58410aa9-v0.0.0.1",
+  "title": "Zeit²",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.1",
+  "description": "Zeit² (Title ID: 58410AA9, v0.0.0.1).",
+  "title_id": "58410AA9",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Zeit%C2%B2_58410AA9_v0.0.0.1.zip",
+  "size_bytes": 241074374,
+  "sha1": "94A1F82DE2C350AFA3CF817E6966E6FA1F44899F",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

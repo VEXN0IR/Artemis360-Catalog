@@ -1,0 +1,19 @@
+{
+  "id": "sam-max-save-the-world-5841097d-v0.0.1.1",
+  "title": "Sam & Max Save the World",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.1.1",
+  "description": "Sam & Max Save the World (Title ID: 5841097D, v0.0.1.1).",
+  "title_id": "5841097D",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Sam%20%26%20Max%20Save%20the%20World_5841097D_v0.0.1.1.zip",
+  "size_bytes": 497778886,
+  "sha1": "DEA6BADB66661DA2F2F6E4F6E7694E7C811C163B",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

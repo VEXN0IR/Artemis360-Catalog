@@ -1,0 +1,25 @@
+{
+  "id": "tu_4b5907df_6306045d_00000004_1",
+  "title": "Port Royale 3 · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "4B5907DF",
+  "media_id": "6306045D",
+  "base_version": "00000004",
+  "package_type": "raw_tu",
+  "tu_file": "TU_15LI1UV_000000G000000.0000000000084",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=23477",
+  "size_bytes": 3633152,
+  "added_date": "2014-02-07",
+  "description": "Official title update 1 for the disc with media ID 6306045D (base version 00000004), from XboxUnity.",
+  "_unity": {
+    "tuid": "23477",
+    "xboxunity_media": "6306045D",
+    "xboxunity_base": "00000004",
+    "xboxunity_hash": "4980EA10E15604D0B666B033CE37D148C998326B",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

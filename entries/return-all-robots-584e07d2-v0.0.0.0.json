@@ -1,0 +1,19 @@
+{
+  "id": "return-all-robots-584e07d2-v0.0.0.0",
+  "title": "Return All Robots",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Return All Robots (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Return%20All%20Robots_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 75129030,
+  "sha1": "4C7D1C169B044EAFB266CC7496E8C9FCF2E7D59A",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

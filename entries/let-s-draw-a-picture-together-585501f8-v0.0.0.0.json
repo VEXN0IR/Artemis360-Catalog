@@ -1,0 +1,19 @@
+{
+  "id": "let-s-draw-a-picture-together-585501f8-v0.0.0.0",
+  "title": "Let's Draw A Picture Together!",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Let's Draw A Picture Together! (Title ID: 585501F8, v0.0.0.0).",
+  "title_id": "585501F8",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Let%27s%20Draw%20A%20Picture%20Together%21_585501F8_v0.0.0.0.zip",
+  "size_bytes": 2359494,
+  "sha1": "D20645E2A1686209760753D8A7C597B2A6D8BE76",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

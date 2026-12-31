@@ -1,0 +1,19 @@
+{
+  "id": "distraction-585505e4-v0.0.0.0",
+  "title": "Distraction",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Distraction (Title ID: 585505E4, v0.0.0.0).",
+  "title_id": "585505E4",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Distraction_585505E4_v0.0.0.0.zip",
+  "size_bytes": 4034758,
+  "sha1": "743C1AA708A958C6B5C6DBD8253525BA41604F5F",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

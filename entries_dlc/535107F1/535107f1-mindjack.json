@@ -1,0 +1,15 @@
+{
+  "id": "535107f1-mindjack",
+  "title": "Mindjack",
+  "name": "Mindjack",
+  "title_id": "535107F1",
+  "game_title": "Mindjack",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Mindjack_535107F1.zip",
+  "size_bytes": 87663272,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

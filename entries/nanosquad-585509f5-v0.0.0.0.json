@@ -1,0 +1,19 @@
+{
+  "id": "nanosquad-585509f5-v0.0.0.0",
+  "title": "NanoSquad",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "NanoSquad (Title ID: 585509F5, v0.0.0.0).",
+  "title_id": "585509F5",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/NanoSquad_585509F5_v0.0.0.0.zip",
+  "size_bytes": 70439110,
+  "sha1": "772C8114AE677A001D573945AE22411EE0D42D68",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

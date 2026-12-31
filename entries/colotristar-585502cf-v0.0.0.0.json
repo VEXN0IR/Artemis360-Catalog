@@ -1,0 +1,19 @@
+{
+  "id": "colotristar-585502cf-v0.0.0.0",
+  "title": "Colotristar",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Colotristar (Title ID: 585502CF, v0.0.0.0).",
+  "title_id": "585502CF",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Colotristar_585502CF_v0.0.0.0.zip",
+  "size_bytes": 7069894,
+  "sha1": "12805C36FFAFE7A94069163388B67821FB77C99B",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

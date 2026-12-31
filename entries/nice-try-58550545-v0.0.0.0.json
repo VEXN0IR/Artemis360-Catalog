@@ -1,0 +1,19 @@
+{
+  "id": "nice-try-58550545-v0.0.0.0",
+  "title": "Nice Try",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Nice Try (Title ID: 58550545, v0.0.0.0).",
+  "title_id": "58550545",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Nice%20Try_58550545_v0.0.0.0.zip",
+  "size_bytes": 40001734,
+  "sha1": "3339B6620AE72DB5707BD92499DD8EBE52E8FE92",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

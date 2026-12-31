@@ -1,0 +1,19 @@
+{
+  "id": "nextwar-the-quest-for-earth-585501d3-v0.0.0.0",
+  "title": "NextWar The Quest for Earth",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "NextWar The Quest for Earth (Title ID: 585501D3, v0.0.0.0).",
+  "title_id": "585501D3",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/NextWar%20The%20Quest%20for%20Earth_585501D3_v0.0.0.0.zip",
+  "size_bytes": 52801734,
+  "sha1": "CD98610C716AD75780A69BFB52705AA02DDFA84C",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

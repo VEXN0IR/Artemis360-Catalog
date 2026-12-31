@@ -1,0 +1,19 @@
+{
+  "id": "dr-li-s-extreme-beam-machine-58550890-v0.0.0.0",
+  "title": "Dr Li's Extreme Beam Machine",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Dr Li's Extreme Beam Machine (Title ID: 58550890, v0.0.0.0).",
+  "title_id": "58550890",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Dr%20Li%27s%20Extreme%20Beam%20Machine_58550890_v0.0.0.0.zip",
+  "size_bytes": 10756294,
+  "sha1": "FCC61270A81E7156E7BD5F039DBA33F3E41601DC",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

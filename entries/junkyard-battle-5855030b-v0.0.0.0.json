@@ -1,0 +1,19 @@
+{
+  "id": "junkyard-battle-5855030b-v0.0.0.0",
+  "title": "Junkyard Battle",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Junkyard Battle (Title ID: 5855030B, v0.0.0.0).",
+  "title_id": "5855030B",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Junkyard%20Battle_5855030B_v0.0.0.0.zip",
+  "size_bytes": 4493510,
+  "sha1": "C657FF83F1FA08F6F23F12381D8C0C304834EC2D",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

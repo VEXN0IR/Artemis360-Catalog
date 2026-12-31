@@ -1,0 +1,25 @@
+{
+  "id": "tu_454109c1_26607375_00000004_4",
+  "title": "Madden NFL 25 · Title Update 4",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU4",
+  "title_id": "454109C1",
+  "media_id": "26607375",
+  "base_version": "00000004",
+  "package_type": "raw_tu",
+  "tu_file": "tu00000004_00000000",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=23409",
+  "size_bytes": 7979008,
+  "added_date": "2013-12-20",
+  "description": "Official title update 4 for the disc with media ID 26607375 (base version 00000004), from XboxUnity.",
+  "_unity": {
+    "tuid": "23409",
+    "xboxunity_media": "26607375",
+    "xboxunity_base": "00000004",
+    "xboxunity_hash": "FCA82438C482D96958CAC28F4486645DB2562DFC",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

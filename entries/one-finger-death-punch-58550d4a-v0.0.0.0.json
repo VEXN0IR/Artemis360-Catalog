@@ -1,0 +1,19 @@
+{
+  "id": "one-finger-death-punch-58550d4a-v0.0.0.0",
+  "title": "One Finger Death Punch",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "One Finger Death Punch (Title ID: 58550D4A, v0.0.0.0).",
+  "title_id": "58550D4A",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/One%20Finger%20Death%20Punch_58550D4A_v0.0.0.0.zip",
+  "size_bytes": 96420038,
+  "sha1": "C3062C8F6DACA123CC0B884AC5BFF70269AAF381",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "airport-anarchy-58550d26-v0.0.0.0",
+  "title": "Airport Anarchy",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Airport Anarchy (Title ID: 58550D26, v0.0.0.0).",
+  "title_id": "58550D26",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Airport%20Anarchy_58550D26_v0.0.0.0.zip",
+  "size_bytes": 27033798,
+  "sha1": "4ECD72CD598659C906051209B5A35FAC985506B2",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "re-get-to-schol-on-time-584e07d2-v0.0.0.0",
+  "title": "RE Get To Schol On Time",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "RE Get To Schol On Time (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/RE%20Get%20To%20Schol%20On%20Time_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 17006790,
+  "sha1": "A0526FDF3360DB63D5B58002994F4BD7A06263FE",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

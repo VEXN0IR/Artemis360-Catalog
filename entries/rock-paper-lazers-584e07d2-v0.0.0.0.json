@@ -1,0 +1,19 @@
+{
+  "id": "rock-paper-lazers-584e07d2-v0.0.0.0",
+  "title": "Rock, Paper, Lazers",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Rock, Paper, Lazers (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Rock%2C%20Paper%2C%20Lazers_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 20500678,
+  "sha1": "109DEC10AF553D6A92FFCBBA431187EB3B59A999",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

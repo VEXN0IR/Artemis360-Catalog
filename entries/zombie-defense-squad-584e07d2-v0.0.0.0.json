@@ -1,0 +1,19 @@
+{
+  "id": "zombie-defense-squad-584e07d2-v0.0.0.0",
+  "title": "Zombie Defense Squad",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Zombie Defense Squad (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Zombie%20Defense%20Squad_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 84259014,
+  "sha1": "5CC2D58418FF0FC5E6FE404AFF49CB1AB43F8F56",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

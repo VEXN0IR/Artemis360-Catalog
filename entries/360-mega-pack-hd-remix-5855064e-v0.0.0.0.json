@@ -1,0 +1,19 @@
+{
+  "id": "360-mega-pack-hd-remix-5855064e-v0.0.0.0",
+  "title": "360 Mega Pack HD Remix",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "360 Mega Pack HD Remix (Title ID: 5855064E, v0.0.0.0).",
+  "title_id": "5855064E",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/360%20Mega%20Pack%20HD%20Remix_5855064E_v0.0.0.0.zip",
+  "size_bytes": 51822790,
+  "sha1": "CACB2ED7DA4AF78D51101D0BB5F46571F0A56180",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

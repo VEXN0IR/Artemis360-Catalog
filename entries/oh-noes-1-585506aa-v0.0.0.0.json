@@ -1,0 +1,19 @@
+{
+  "id": "oh-noes-1-585506aa-v0.0.0.0",
+  "title": "Oh Noes!!1",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Oh Noes!!1 (Title ID: 585506AA, v0.0.0.0).",
+  "title_id": "585506AA",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Oh%20Noes%21%211_585506AA_v0.0.0.0.zip",
+  "size_bytes": 10498246,
+  "sha1": "7B10D8B0AE2C60D4031DF85ECF12F618FEADAA86",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

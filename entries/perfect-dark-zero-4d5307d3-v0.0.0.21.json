@@ -1,0 +1,19 @@
+{
+  "id": "perfect-dark-zero-4d5307d3-v0.0.0.21",
+  "title": "Perfect Dark Zero",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.21",
+  "description": "Perfect Dark Zero (Title ID: 4D5307D3, v0.0.0.21).",
+  "title_id": "4D5307D3",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_6/Perfect%20Dark%20Zero_4D5307D3_v0.0.0.21.zip",
+  "size_bytes": 5288726822,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "42AF240D5231951F7932C6E696C4E72DD76834F8",
+  "requires_auth": false
+}

@@ -1,0 +1,15 @@
+{
+  "id": "58410a95-iron-brigade",
+  "title": "Iron Brigade",
+  "name": "Iron Brigade",
+  "title_id": "58410A95",
+  "game_title": "Iron Brigade",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Iron%20Brigade_58410A95.zip",
+  "size_bytes": 290001144,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

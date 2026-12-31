@@ -1,0 +1,15 @@
+{
+  "id": "544307d5-ninja-gaiden-ii",
+  "title": "Ninja Gaiden II",
+  "name": "Ninja Gaiden II",
+  "title_id": "544307D5",
+  "game_title": "NINJA GAIDEN 2",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Ninja%20Gaiden%20II_544307D5.zip",
+  "size_bytes": 175108960,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

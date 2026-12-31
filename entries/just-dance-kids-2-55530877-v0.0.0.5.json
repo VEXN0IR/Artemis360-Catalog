@@ -1,0 +1,19 @@
+{
+  "id": "just-dance-kids-2-55530877-v0.0.0.5",
+  "title": "Just Dance Kids 2",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.5",
+  "description": "Just Dance Kids 2 (Title ID: 55530877, v0.0.0.5).",
+  "title_id": "55530877",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_5/Just%20Dance%20Kids%202_55530877_v0.0.0.5.zip",
+  "size_bytes": 7021240614,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "F021E11570B2E4775D100645930A27C392795987",
+  "requires_auth": false
+}

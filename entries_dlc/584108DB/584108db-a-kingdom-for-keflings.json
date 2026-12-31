@@ -1,0 +1,15 @@
+{
+  "id": "584108db-a-kingdom-for-keflings",
+  "title": "A Kingdom for Keflings",
+  "name": "A Kingdom for Keflings",
+  "title_id": "584108DB",
+  "game_title": "A Kingdom for Keflings",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/A%20Kingdom%20for%20Keflings_584108DB.zip",
+  "size_bytes": 123314,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

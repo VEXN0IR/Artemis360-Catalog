@@ -1,0 +1,25 @@
+{
+  "id": "tu_415707da_1feefc58_00000004_3",
+  "title": "BLAZBLUE CS · Title Update 3",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU3",
+  "title_id": "415707DA",
+  "media_id": "1FEEFC58",
+  "base_version": "00000004",
+  "package_type": "raw_tu",
+  "tu_file": "TU_10LE1UQ_000000G000000.00000000000O4",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=21665",
+  "size_bytes": 929792,
+  "added_date": "2011-06-08",
+  "description": "Official title update 3 for the disc with media ID 1FEEFC58 (base version 00000004), from XboxUnity.",
+  "_unity": {
+    "tuid": "21665",
+    "xboxunity_media": "1FEEFC58",
+    "xboxunity_base": "00000004",
+    "xboxunity_hash": "2A7DB11BD2A7AC32322B41EE38C5DD07277C72F0",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "4d5307ea-forza-motorsport-2",
+  "title": "Forza Motorsport 2",
+  "name": "Forza Motorsport 2",
+  "title_id": "4D5307EA",
+  "game_title": "Forza Motorsport 2",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Forza%20Motorsport%202_4D5307EA.zip",
+  "size_bytes": 582719170,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

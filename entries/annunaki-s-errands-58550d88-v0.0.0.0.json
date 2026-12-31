@@ -1,0 +1,19 @@
+{
+  "id": "annunaki-s-errands-58550d88-v0.0.0.0",
+  "title": "Annunaki's Errands",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Annunaki's Errands (Title ID: 58550D88, v0.0.0.0).",
+  "title_id": "58550D88",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Annunaki%27s%20Errands_58550D88_v0.0.0.0.zip",
+  "size_bytes": 144974022,
+  "sha1": "D1A84DE4470CA0932B88B7CA5D34B358743245F2",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

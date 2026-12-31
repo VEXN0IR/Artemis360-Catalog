@@ -1,0 +1,19 @@
+{
+  "id": "motion-explosion-4d4a07e6-v0.0.0.6",
+  "title": "Motion Explosion",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.6",
+  "description": "Motion Explosion (Title ID: 4D4A07E6, v0.0.0.6).",
+  "title_id": "4D4A07E6",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_6/Motion%20Explosion_4D4A07E6_v0.0.0.6.zip",
+  "size_bytes": 395133126,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "58D72C281E943ED8E4B3B25798D0F1ED95D4E34D",
+  "requires_auth": false
+}

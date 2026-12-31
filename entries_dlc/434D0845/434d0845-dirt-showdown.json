@@ -1,0 +1,15 @@
+{
+  "id": "434d0845-dirt-showdown",
+  "title": "DiRT Showdown",
+  "name": "DiRT Showdown",
+  "title_id": "434D0845",
+  "game_title": "DiRT Showdown",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/DiRT%20Showdown_434D0845.zip",
+  "size_bytes": 61656,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

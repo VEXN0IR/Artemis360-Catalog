@@ -1,0 +1,19 @@
+{
+  "id": "584e07d2-v0.0.0.0-eaae63",
+  "title": "冒険王 九十九百",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "冒険王 九十九百 (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/%E5%86%92%E9%99%BA%E7%8E%8B%20%E4%B9%9D%E5%8D%81%E4%B9%9D%E7%99%BE_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 12259526,
+  "sha1": "44AF9BAC7EB32013370ED76A4B0914116842032F",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

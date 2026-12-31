@@ -1,0 +1,19 @@
+{
+  "id": "laser-fry-58550cb0-v0.0.0.0",
+  "title": "Laser Fry",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Laser Fry (Title ID: 58550CB0, v0.0.0.0).",
+  "title_id": "58550CB0",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Laser%20Fry_58550CB0_v0.0.0.0.zip",
+  "size_bytes": 4616390,
+  "sha1": "C3BC57955F4EAB714D68E6D4187411103E0C7CB8",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

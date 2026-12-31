@@ -1,0 +1,19 @@
+{
+  "id": "eye-ball-58550255-v0.0.0.0",
+  "title": "Eye-Ball",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Eye-Ball (Title ID: 58550255, v0.0.0.0).",
+  "title_id": "58550255",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Eye-Ball_58550255_v0.0.0.0.zip",
+  "size_bytes": 23433414,
+  "sha1": "7C6905209C8353F4141A30691D48177B07C9E3D5",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

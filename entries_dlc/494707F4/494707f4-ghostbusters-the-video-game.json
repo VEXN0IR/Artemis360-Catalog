@@ -1,0 +1,15 @@
+{
+  "id": "494707f4-ghostbusters-the-video-game",
+  "title": "Ghostbusters The Video Game",
+  "name": "Ghostbusters The Video Game",
+  "title_id": "494707F4",
+  "game_title": "Ghostbusters",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Ghostbusters%20The%20Video%20Game_494707F4.zip",
+  "size_bytes": 230310,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "d.o.t.s-585505c2-v0.0.0.0",
+  "title": "D.O.T.S",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "D.O.T.S (Title ID: 585505C2, v0.0.0.0).",
+  "title_id": "585505C2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/D.O.T.S_585505C2_v0.0.0.0.zip",
+  "size_bytes": 51024070,
+  "sha1": "847513A029164E4CE0E1C252C9E4FBE214C84577",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "blastarock-58550c15-v0.0.0.0",
+  "title": "BlastaRock",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "BlastaRock (Title ID: 58550C15, v0.0.0.0).",
+  "title_id": "58550C15",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/BlastaRock_58550C15_v0.0.0.0.zip",
+  "size_bytes": 55292102,
+  "sha1": "A84F1040348B2AE926DB1C6624127903A6D3735D",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

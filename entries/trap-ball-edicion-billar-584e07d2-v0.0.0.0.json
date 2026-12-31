@@ -1,0 +1,19 @@
+{
+  "id": "trap-ball-edicion-billar-584e07d2-v0.0.0.0",
+  "title": "Trap Ball Edición Billar",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Trap Ball Edición Billar (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Trap%20Ball%20Edici%C3%B3n%20Billar_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 13885638,
+  "sha1": "9F73F3E30D800850CA5219DC9337D5FC41F700A5",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

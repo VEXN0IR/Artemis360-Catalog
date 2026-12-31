@@ -1,0 +1,25 @@
+{
+  "id": "tu_454109f2_4fe23087_00000003_1",
+  "title": "Madden NFL 17 · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "454109F2",
+  "media_id": "4FE23087",
+  "base_version": "00000003",
+  "package_type": "raw_tu",
+  "tu_file": "tu00000003_00000000",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=24509",
+  "size_bytes": 165478400,
+  "added_date": "2016-09-28",
+  "description": "Official title update 1 for the disc with media ID 4FE23087 (base version 00000003), from XboxUnity.",
+  "_unity": {
+    "tuid": "24509",
+    "xboxunity_media": "4FE23087",
+    "xboxunity_base": "00000003",
+    "xboxunity_hash": "1795C7BAF286BC4115C347AB69B557E956826905",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

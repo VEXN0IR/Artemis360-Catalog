@@ -1,0 +1,25 @@
+{
+  "id": "tu_464f07da_628f104e_00000002_2",
+  "title": "BACKBREAKER · Title Update 2",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU2",
+  "title_id": "464F07DA",
+  "media_id": "628F104E",
+  "base_version": "00000002",
+  "package_type": "raw_tu",
+  "tu_file": "TU_134U1UQ_0000008000000.00000000000G2",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=21328",
+  "size_bytes": 4108288,
+  "added_date": "2011-06-08",
+  "description": "Official title update 2 for the disc with media ID 628F104E (base version 00000002), from XboxUnity.",
+  "_unity": {
+    "tuid": "21328",
+    "xboxunity_media": "628F104E",
+    "xboxunity_base": "00000002",
+    "xboxunity_hash": "3C364D906585BC477255A79D5F0444E4100F261C",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

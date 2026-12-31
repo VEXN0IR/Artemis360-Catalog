@@ -1,0 +1,19 @@
+{
+  "id": "night-585506db-v0.0.0.0",
+  "title": "Night",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Night (Title ID: 585506DB, v0.0.0.0).",
+  "title_id": "585506DB",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Night_585506DB_v0.0.0.0.zip",
+  "size_bytes": 32989382,
+  "sha1": "AB4DE8E2BF09DCD6733FEDDA7B7F1003E39AE399",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

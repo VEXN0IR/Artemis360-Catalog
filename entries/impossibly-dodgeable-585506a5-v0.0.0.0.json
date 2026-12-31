@@ -1,0 +1,19 @@
+{
+  "id": "impossibly-dodgeable-585506a5-v0.0.0.0",
+  "title": "Impossibly Dodgeable",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Impossibly Dodgeable (Title ID: 585506A5, v0.0.0.0).",
+  "title_id": "585506A5",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Impossibly%20Dodgeable_585506A5_v0.0.0.0.zip",
+  "size_bytes": 23183558,
+  "sha1": "F2719A7403FB5DF6F519A941CA8AC441C6A51A71",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

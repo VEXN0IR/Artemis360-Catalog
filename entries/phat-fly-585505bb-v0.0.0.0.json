@@ -1,0 +1,19 @@
+{
+  "id": "phat-fly-585505bb-v0.0.0.0",
+  "title": "Phat Fly!",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Phat Fly! (Title ID: 585505BB, v0.0.0.0).",
+  "title_id": "585505BB",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Phat%20Fly%21_585505BB_v0.0.0.0.zip",
+  "size_bytes": 15687878,
+  "sha1": "E4B0F3A3AE92086F3FFE9F5B5E90BD1EBC102B2A",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

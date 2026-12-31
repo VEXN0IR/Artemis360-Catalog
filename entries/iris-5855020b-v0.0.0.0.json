@@ -1,0 +1,19 @@
+{
+  "id": "iris-5855020b-v0.0.0.0",
+  "title": "Iris",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Iris (Title ID: 5855020B, v0.0.0.0).",
+  "title_id": "5855020B",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Iris_5855020B_v0.0.0.0.zip",
+  "size_bytes": 8798406,
+  "sha1": "B4100BE6E036C8DA55BC5DF6D506687E701D28DE",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "ancient-trader-5855058b-v0.0.0.0",
+  "title": "Ancient Trader",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Ancient Trader (Title ID: 5855058B, v0.0.0.0).",
+  "title_id": "5855058B",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Ancient%20Trader_5855058B_v0.0.0.0.zip",
+  "size_bytes": 101085382,
+  "sha1": "9A980A94E9C5C98D3B4D7C6A801123F293C4E764",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "gravarena-58550925-v0.0.0.0",
+  "title": "GravArena",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "GravArena (Title ID: 58550925, v0.0.0.0).",
+  "title_id": "58550925",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/GravArena_58550925_v0.0.0.0.zip",
+  "size_bytes": 9015494,
+  "sha1": "43158C365BB930037C3DD67F03F1623AC30EA6B6",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

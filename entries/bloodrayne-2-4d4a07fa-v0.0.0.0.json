@@ -1,0 +1,19 @@
+{
+  "id": "bloodrayne-2-4d4a07fa-v0.0.0.0",
+  "title": "BloodRayne 2",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "BloodRayne 2 (Title ID: 4D4A07FA, v0.0.0.0).",
+  "title_id": "4D4A07FA",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbox_original_games/BloodRayne%202_4D4A07FA_v0.0.0.0_61B5AAF27070D495F17C54DCFA57E5D959D0FDCC.zip",
+  "size_bytes": 2550214950,
+  "sha1": "59DC2D5A352B689FA4F796A5F395302E4F426A9F",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

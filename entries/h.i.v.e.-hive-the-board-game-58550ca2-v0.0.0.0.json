@@ -1,0 +1,19 @@
+{
+  "id": "h.i.v.e.-hive-the-board-game-58550ca2-v0.0.0.0",
+  "title": "H.i.v.e. (Hive the board game)",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "H.i.v.e. (Hive the board game) (Title ID: 58550CA2, v0.0.0.0).",
+  "title_id": "58550CA2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/H.i.v.e.%20%28Hive%20the%20board%20game%29_58550CA2_v0.0.0.0.zip",
+  "size_bytes": 83239110,
+  "sha1": "93CDD322E6895F4B11865C396D229884E4F63214",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

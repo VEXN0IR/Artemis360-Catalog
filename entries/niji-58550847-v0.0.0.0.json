@@ -1,0 +1,19 @@
+{
+  "id": "niji-58550847-v0.0.0.0",
+  "title": "Niji",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Niji (Title ID: 58550847, v0.0.0.0).",
+  "title_id": "58550847",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Niji_58550847_v0.0.0.0.zip",
+  "size_bytes": 48509126,
+  "sha1": "DC0EBCBE994D66654468886EDA07CA5304C6FAF6",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

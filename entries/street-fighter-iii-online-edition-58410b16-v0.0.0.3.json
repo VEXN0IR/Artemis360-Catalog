@@ -1,0 +1,19 @@
+{
+  "id": "street-fighter-iii-online-edition-58410b16-v0.0.0.3",
+  "title": "Street Fighter III Online Edition",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Demos",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.3",
+  "description": "Street Fighter III Online Edition (Title ID: 58410B16, v0.0.0.3).",
+  "title_id": "58410B16",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_game_trials/Street%20Fighter%20III%20Online%20Edition_58410B16_v0.0.0.3.zip",
+  "size_bytes": 736362694,
+  "sha1": "E0AA01012AAF427360C15BB97DAD8148C87FB9B0",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "ninja-recapture-585509fc-v0.0.0.0",
+  "title": "Ninja Recapture",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Ninja Recapture (Title ID: 585509FC, v0.0.0.0).",
+  "title_id": "585509FC",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Ninja%20Recapture_585509FC_v0.0.0.0.zip",
+  "size_bytes": 61673670,
+  "sha1": "6A2A21F18EFDA953C1F6C879610601DBF9599F96",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

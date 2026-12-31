@@ -1,0 +1,15 @@
+{
+  "id": "5841092b-merv-griffin-s-xwords",
+  "title": "Merv Griffin's Xwords",
+  "name": "Merv Griffin's Xwords",
+  "title_id": "5841092B",
+  "game_title": "Merv Griffin's Xwords",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Merv%20Griffin%27s%20Xwords_5841092B.zip",
+  "size_bytes": 1077488,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

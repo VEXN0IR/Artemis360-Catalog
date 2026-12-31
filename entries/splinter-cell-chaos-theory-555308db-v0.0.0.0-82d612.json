@@ -1,0 +1,19 @@
+{
+  "id": "splinter-cell-chaos-theory-555308db-v0.0.0.0-82d612",
+  "title": "Splinter Cell Chaos Theory",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Splinter Cell Chaos Theory (Title ID: 555308DB, v0.0.0.0).",
+  "title_id": "555308DB",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbox_original_games/Splinter%20Cell%20Chaos%20Theory_555308DB_v0.0.0.0_D4098CADA085E8F14AA9E73AAA3F994067978119.zip",
+  "size_bytes": 3538063654,
+  "sha1": "84CDFE49FEC7D2F210E0D09430FC6650427E4DD3",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

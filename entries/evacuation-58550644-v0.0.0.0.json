@@ -1,0 +1,19 @@
+{
+  "id": "evacuation-58550644-v0.0.0.0",
+  "title": "Evacuation",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Evacuation (Title ID: 58550644, v0.0.0.0).",
+  "title_id": "58550644",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Evacuation_58550644_v0.0.0.0.zip",
+  "size_bytes": 90734790,
+  "sha1": "E7687ADAF8AD1C9A83E48E8B22234DC5F0870FEE",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

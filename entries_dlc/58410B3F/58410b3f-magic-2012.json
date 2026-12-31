@@ -1,0 +1,15 @@
+{
+  "id": "58410b3f-magic-2012",
+  "title": "Magic 2012",
+  "name": "Magic 2012",
+  "title_id": "58410B3F",
+  "game_title": "Magic 2012",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Magic%202012_58410B3F.zip",
+  "size_bytes": 169134046,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

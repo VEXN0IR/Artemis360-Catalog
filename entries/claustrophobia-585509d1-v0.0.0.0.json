@@ -1,0 +1,19 @@
+{
+  "id": "claustrophobia-585509d1-v0.0.0.0",
+  "title": "Claustrophobia",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Claustrophobia (Title ID: 585509D1, v0.0.0.0).",
+  "title_id": "585509D1",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Claustrophobia_585509D1_v0.0.0.0.zip",
+  "size_bytes": 32465094,
+  "sha1": "CC0FDB5DFC6DB69C495C0944F1CA06DBF16F14FD",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

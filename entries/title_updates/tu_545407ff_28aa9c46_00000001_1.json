@@ -1,0 +1,25 @@
+{
+  "id": "tu_545407ff_28aa9c46_00000001_1",
+  "title": "Top Spin 3 · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "545407FF",
+  "media_id": "28AA9C46",
+  "base_version": "00000001",
+  "package_type": "raw_tu",
+  "tu_file": "TU_1A581VV_0000004000000.0000000000081",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=21266",
+  "size_bytes": 2093056,
+  "added_date": "2011-06-08",
+  "description": "Official title update 1 for the disc with media ID 28AA9C46 (base version 00000001), from XboxUnity.",
+  "_unity": {
+    "tuid": "21266",
+    "xboxunity_media": "28AA9C46",
+    "xboxunity_base": "00000001",
+    "xboxunity_hash": "102CF784F33A67019C6704257ADCC9F1DFB76616",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

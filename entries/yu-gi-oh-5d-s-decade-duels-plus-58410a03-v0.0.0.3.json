@@ -1,0 +1,19 @@
+{
+  "id": "yu-gi-oh-5d-s-decade-duels-plus-58410a03-v0.0.0.3",
+  "title": "Yu-Gi-Oh! 5D's Decade Duels Plus",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.3",
+  "description": "Yu-Gi-Oh! 5D's Decade Duels Plus (Title ID: 58410A03, v0.0.0.3).",
+  "title_id": "58410A03",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Yu-Gi-Oh%21%205D%27s%20Decade%20Duels%20Plus_58410A03_v0.0.0.3.zip",
+  "size_bytes": 178864326,
+  "sha1": "34945FBE43C45CE20F4CC85359E3E88C5CE2FA06",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

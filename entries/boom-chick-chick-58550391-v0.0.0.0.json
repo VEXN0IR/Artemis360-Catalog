@@ -1,0 +1,19 @@
+{
+  "id": "boom-chick-chick-58550391-v0.0.0.0",
+  "title": "Boom Chick Chick",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Boom Chick Chick (Title ID: 58550391, v0.0.0.0).",
+  "title_id": "58550391",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Boom%20Chick%20Chick_58550391_v0.0.0.0.zip",
+  "size_bytes": 28590278,
+  "sha1": "DE74128A010D323F01FCFC7271C8F9A3255DDCC9",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

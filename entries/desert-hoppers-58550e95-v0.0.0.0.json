@@ -1,0 +1,19 @@
+{
+  "id": "desert-hoppers-58550e95-v0.0.0.0",
+  "title": "Desert Hoppers",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Desert Hoppers (Title ID: 58550E95, v0.0.0.0).",
+  "title_id": "58550E95",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Desert%20Hoppers_58550E95_v0.0.0.0.zip",
+  "size_bytes": 193757382,
+  "sha1": "26C28B502EAAF167CC554D615434C24B3CE0BC2A",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

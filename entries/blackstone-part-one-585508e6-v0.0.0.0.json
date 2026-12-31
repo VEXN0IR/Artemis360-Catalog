@@ -1,0 +1,19 @@
+{
+  "id": "blackstone-part-one-585508e6-v0.0.0.0",
+  "title": "Blackstone - Part One",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Blackstone - Part One (Title ID: 585508E6, v0.0.0.0).",
+  "title_id": "585508E6",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Blackstone%20-%20Part%20One_585508E6_v0.0.0.0.zip",
+  "size_bytes": 54137030,
+  "sha1": "B5A2316440A218E274D560E30083C969FB048DAE",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

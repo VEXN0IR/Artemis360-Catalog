@@ -1,0 +1,25 @@
+{
+  "id": "tu_434407d6_694477ae_00000001_1",
+  "title": "Divinity II · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "434407D6",
+  "media_id": "694477AE",
+  "base_version": "00000001",
+  "package_type": "raw_tu",
+  "tu_file": "TU_11K81UM_0000004000000.0000000000081",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=21164",
+  "size_bytes": 2052096,
+  "added_date": "2011-06-08",
+  "description": "Official title update 1 for the disc with media ID 694477AE (base version 00000001), from XboxUnity.",
+  "_unity": {
+    "tuid": "21164",
+    "xboxunity_media": "694477AE",
+    "xboxunity_base": "00000001",
+    "xboxunity_hash": "1BD5D1C5C5CB4A11EF303C4BB4D138A26A4070D5",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "bricks-58550af5-v0.0.0.0",
+  "title": "Bricks",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Bricks (Title ID: 58550AF5, v0.0.0.0).",
+  "title_id": "58550AF5",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Bricks_58550AF5_v0.0.0.0.zip",
+  "size_bytes": 44613830,
+  "sha1": "21F4B2CDF7D71F6D39A09211C0F3622673BF1A15",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

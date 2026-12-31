@@ -1,0 +1,19 @@
+{
+  "id": "hakosekai-58550672-v0.0.0.0",
+  "title": "HakoSekai",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "HakoSekai (Title ID: 58550672, v0.0.0.0).",
+  "title_id": "58550672",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/HakoSekai_58550672_v0.0.0.0.zip",
+  "size_bytes": 128880838,
+  "sha1": "FD6D17AD2F69E35D0BF0BD9AF350A1D2A5A4764C",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

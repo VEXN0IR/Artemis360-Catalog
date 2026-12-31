@@ -1,0 +1,19 @@
+{
+  "id": "magnetic-by-nature-58550e44-v0.0.0.0",
+  "title": "Magnetic By Nature",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Magnetic By Nature (Title ID: 58550E44, v0.0.0.0).",
+  "title_id": "58550E44",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Magnetic%20By%20Nature_58550E44_v0.0.0.0.zip",
+  "size_bytes": 38604998,
+  "sha1": "ABE95977F5ACD6B5D8AFE97D880F628FE7446039",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

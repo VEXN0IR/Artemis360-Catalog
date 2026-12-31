@@ -1,0 +1,25 @@
+{
+  "id": "tu_4c5307d4_446bbf29_00000001_1",
+  "title": "SBK09 · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "4C5307D4",
+  "media_id": "446BBF29",
+  "base_version": "00000001",
+  "package_type": "raw_tu",
+  "tu_file": "TU_16561UK_0000004000000.0000000000081",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=21498",
+  "size_bytes": 667648,
+  "added_date": "2011-06-08",
+  "description": "Official title update 1 for the disc with media ID 446BBF29 (base version 00000001), from XboxUnity.",
+  "_unity": {
+    "tuid": "21498",
+    "xboxunity_media": "446BBF29",
+    "xboxunity_base": "00000001",
+    "xboxunity_hash": "1A64BA8C037FE351CFF444F39D5C14B6839179AF",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "tu_4d530a26_250b2c78_00000009_4",
+  "title": "Gears of War: Judgment · Title Update 4",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU4",
+  "title_id": "4D530A26",
+  "media_id": "250B2C78",
+  "base_version": "00000009",
+  "package_type": "raw_tu",
+  "tu_file": "TU_16L62H6_0000014000000.0000000000109",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=23071",
+  "size_bytes": 3264512,
+  "added_date": "2013-06-18",
+  "description": "Official title update 4 for the disc with media ID 250B2C78 (base version 00000009), from XboxUnity.",
+  "_unity": {
+    "tuid": "23071",
+    "xboxunity_media": "250B2C78",
+    "xboxunity_base": "00000009",
+    "xboxunity_hash": "221A1DCAFEAA674C53798E4C83D8A78313221432",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

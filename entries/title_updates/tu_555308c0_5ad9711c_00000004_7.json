@@ -1,0 +1,25 @@
+{
+  "id": "tu_555308c0_5ad9711c_00000004_7",
+  "title": "Rocksmith 2014 Edition · Title Update 7",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU7",
+  "title_id": "555308C0",
+  "media_id": "5AD9711C",
+  "base_version": "00000004",
+  "package_type": "raw_tu",
+  "tu_file": "tu00000004_00000000",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=24536",
+  "size_bytes": 67772416,
+  "added_date": "2016-12-17",
+  "description": "Official title update 7 for the disc with media ID 5AD9711C (base version 00000004), from XboxUnity.",
+  "_unity": {
+    "tuid": "24536",
+    "xboxunity_media": "5AD9711C",
+    "xboxunity_base": "00000004",
+    "xboxunity_hash": "2BE2D14D7883BC52F3C25E71A7F264A94F40CFEA",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

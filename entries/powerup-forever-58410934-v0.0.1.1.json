@@ -1,0 +1,19 @@
+{
+  "id": "powerup-forever-58410934-v0.0.1.1",
+  "title": "PowerUp Forever",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Demos",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.1.1",
+  "description": "PowerUp Forever (Title ID: 58410934, v0.0.1.1).",
+  "title_id": "58410934",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_game_trials/PowerUp%20Forever_58410934_v0.0.1.1.zip",
+  "size_bytes": 139657414,
+  "sha1": "A9C701A77EF9CA9CB8C7A4C04F200FB38625D177",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

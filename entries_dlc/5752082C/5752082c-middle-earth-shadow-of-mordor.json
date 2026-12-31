@@ -1,0 +1,15 @@
+{
+  "id": "5752082c-middle-earth-shadow-of-mordor",
+  "title": "Middle-Earth Shadow of Mordor",
+  "name": "Middle-Earth Shadow of Mordor",
+  "title_id": "5752082C",
+  "game_title": "Shadow of Mordor",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Middle-Earth%20Shadow%20of%20Mordor_5752082C.zip",
+  "size_bytes": 1819756520,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

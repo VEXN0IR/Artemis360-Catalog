@@ -1,0 +1,19 @@
+{
+  "id": "axeh-585505f5-v0.0.0.0",
+  "title": "AXEH エセ",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "AXEH エセ (Title ID: 585505F5, v0.0.0.0).",
+  "title_id": "585505F5",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/AXEH%20%E3%82%A8%E3%82%BB_585505F5_v0.0.0.0.zip",
+  "size_bytes": 36585670,
+  "sha1": "744EC91AA56A35CA057205D3A056B65E15B50167",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

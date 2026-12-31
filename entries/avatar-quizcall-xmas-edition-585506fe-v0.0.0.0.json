@@ -1,0 +1,19 @@
+{
+  "id": "avatar-quizcall-xmas-edition-585506fe-v0.0.0.0",
+  "title": "Avatar QuizCall – Xmas Edition",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Avatar QuizCall – Xmas Edition (Title ID: 585506FE, v0.0.0.0).",
+  "title_id": "585506FE",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Avatar%20QuizCall%20%E2%80%93%20Xmas%20Edition_585506FE_v0.0.0.0.zip",
+  "size_bytes": 60563654,
+  "sha1": "08BAF99B84D4861680FE430D2E054ACA96780FA2",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

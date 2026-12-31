@@ -1,0 +1,19 @@
+{
+  "id": "d-cypher-58550318-v0.0.0.0",
+  "title": "D-Cypher",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "D-Cypher (Title ID: 58550318, v0.0.0.0).",
+  "title_id": "58550318",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/D-Cypher_58550318_v0.0.0.0.zip",
+  "size_bytes": 16658630,
+  "sha1": "1934F24812E7794B753D34A52CE5ECD6C4EE98A6",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

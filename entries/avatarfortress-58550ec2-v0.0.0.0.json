@@ -1,0 +1,19 @@
+{
+  "id": "avatarfortress-58550ec2-v0.0.0.0",
+  "title": "AvatarFortress",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "AvatarFortress (Title ID: 58550EC2, v0.0.0.0).",
+  "title_id": "58550EC2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/AvatarFortress_58550EC2_v0.0.0.0.zip",
+  "size_bytes": 116478150,
+  "sha1": "6580AD7B6ADA5DD5F6C3F5A2CCE049331F3F6D25",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

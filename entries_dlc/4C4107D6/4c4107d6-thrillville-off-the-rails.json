@@ -1,0 +1,15 @@
+{
+  "id": "4c4107d6-thrillville-off-the-rails",
+  "title": "Thrillville Off the Rails",
+  "name": "Thrillville Off the Rails",
+  "title_id": "4C4107D6",
+  "game_title": "Thrillville: OTR",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Thrillville%20Off%20the%20Rails_4C4107D6.zip",
+  "size_bytes": 36806904,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

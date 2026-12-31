@@ -1,0 +1,25 @@
+{
+  "id": "tu_424507d1_4a2d211b_00000002_1",
+  "title": "KUF: Circle of Doom · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "424507D1",
+  "media_id": "4A2D211B",
+  "base_version": "00000002",
+  "package_type": "raw_tu",
+  "tu_file": "TU_114A1UH_0000008000000.0000000000082",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=21448",
+  "size_bytes": 987136,
+  "added_date": "2011-06-08",
+  "description": "Official title update 1 for the disc with media ID 4A2D211B (base version 00000002), from XboxUnity.",
+  "_unity": {
+    "tuid": "21448",
+    "xboxunity_media": "4A2D211B",
+    "xboxunity_base": "00000002",
+    "xboxunity_hash": "FDF1E920417D9C95E53A6F5881A20C7019D531C5",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

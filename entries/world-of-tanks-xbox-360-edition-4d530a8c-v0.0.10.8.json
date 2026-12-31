@@ -1,0 +1,19 @@
+{
+  "id": "world-of-tanks-xbox-360-edition-4d530a8c-v0.0.10.8",
+  "title": "World of Tanks Xbox 360 Edition",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.10.8",
+  "description": "World of Tanks Xbox 360 Edition (Title ID: 4D530A8C, v0.0.10.8).",
+  "title_id": "4D530A8C",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_8/World%20of%20Tanks%20Xbox%20360%20Edition_4D530A8C_v0.0.10.8.zip",
+  "size_bytes": 73547974,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "3E2849F977A56F15967DEACB9696D44FC61DC3FB",
+  "requires_auth": false
+}

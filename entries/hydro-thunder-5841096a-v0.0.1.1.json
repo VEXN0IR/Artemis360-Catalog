@@ -1,0 +1,19 @@
+{
+  "id": "hydro-thunder-5841096a-v0.0.1.1",
+  "title": "Hydro Thunder",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.1.1",
+  "description": "Hydro Thunder (Title ID: 5841096A, v0.0.1.1).",
+  "title_id": "5841096A",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Hydro%20Thunder_5841096A_v0.0.1.1.zip",
+  "size_bytes": 481489094,
+  "sha1": "A9926AEA3CB255AC53E6CF6AB48FEA2F9B7B89F3",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

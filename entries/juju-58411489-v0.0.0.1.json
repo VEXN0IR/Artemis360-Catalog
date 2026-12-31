@@ -1,0 +1,19 @@
+{
+  "id": "juju-58411489-v0.0.0.1",
+  "title": "JUJU",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.1",
+  "description": "JUJU (Title ID: 58411489, v0.0.0.1).",
+  "title_id": "58411489",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/JUJU_58411489_v0.0.0.1.zip",
+  "size_bytes": 1881600198,
+  "sha1": "D9503A201B1850A1706047B2BBD2E522245787EF",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

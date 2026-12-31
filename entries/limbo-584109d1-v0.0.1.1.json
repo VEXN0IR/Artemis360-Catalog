@@ -1,0 +1,19 @@
+{
+  "id": "limbo-584109d1-v0.0.1.1",
+  "title": "LIMBO",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Demos",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.1.1",
+  "description": "LIMBO (Title ID: 584109D1, v0.0.1.1).",
+  "title_id": "584109D1",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_game_trials/LIMBO_584109D1_v0.0.1.1.zip",
+  "size_bytes": 123048134,
+  "sha1": "2BB3B774E3FB23DC4753F2B600E11C2D6A58E819",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

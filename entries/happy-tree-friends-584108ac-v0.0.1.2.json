@@ -1,0 +1,19 @@
+{
+  "id": "happy-tree-friends-584108ac-v0.0.1.2",
+  "title": "Happy Tree Friends",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.1.2",
+  "description": "Happy Tree Friends (Title ID: 584108AC, v0.0.1.2).",
+  "title_id": "584108AC",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Happy%20Tree%20Friends_584108AC_v0.0.1.2.zip",
+  "size_bytes": 156303558,
+  "sha1": "EB6C2746870814FE88DF5DD56A1ADD1FF1D6DB16",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

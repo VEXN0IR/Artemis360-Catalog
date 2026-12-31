@@ -1,0 +1,19 @@
+{
+  "id": "one-man-army-58550a43-v0.0.0.0",
+  "title": "One Man Army",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "One Man Army (Title ID: 58550A43, v0.0.0.0).",
+  "title_id": "58550A43",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/One%20Man%20Army_58550A43_v0.0.0.0.zip",
+  "size_bytes": 19865798,
+  "sha1": "B6D6DABE3200C5CBCAA4A0AA0DA85EC3C00FA51A",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "path-of-king-arthur-58550cee-v0.0.0.0",
+  "title": "Path of King Arthur",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Path of King Arthur (Title ID: 58550CEE, v0.0.0.0).",
+  "title_id": "58550CEE",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Path%20of%20King%20Arthur_58550CEE_v0.0.0.0.zip",
+  "size_bytes": 22008006,
+  "sha1": "1017C50D24A34237D3D37CC8BDC8D6ADD0751305",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

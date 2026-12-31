@@ -1,0 +1,15 @@
+{
+  "id": "475007d4-section-8",
+  "title": "Section 8",
+  "name": "Section 8",
+  "title_id": "475007D4",
+  "game_title": "Section 8",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Section%208_475007D4.zip",
+  "size_bytes": 218624244,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

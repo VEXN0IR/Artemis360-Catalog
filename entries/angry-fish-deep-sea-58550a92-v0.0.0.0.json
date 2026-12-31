@@ -1,0 +1,19 @@
+{
+  "id": "angry-fish-deep-sea-58550a92-v0.0.0.0",
+  "title": "Angry Fish Deep Sea",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Angry Fish Deep Sea (Title ID: 58550A92, v0.0.0.0).",
+  "title_id": "58550A92",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Angry%20Fish%20Deep%20Sea_58550A92_v0.0.0.0.zip",
+  "size_bytes": 65708230,
+  "sha1": "EC4B5D44EFFD03195D8761445A96EEBDFDDC8F3F",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "outrun-online-arcade-58410968-v0.0.1.5",
+  "title": "OutRun™ Online Arcade",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Demos",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.1.5",
+  "description": "OutRun™ Online Arcade (Title ID: 58410968, v0.0.1.5).",
+  "title_id": "58410968",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_game_trials/OutRun%E2%84%A2%20Online%20Arcade_58410968_v0.0.1.5.zip",
+  "size_bytes": 369557702,
+  "sha1": "F8E9EE69AC73D94A6EC52142649F1D96A92211F5",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

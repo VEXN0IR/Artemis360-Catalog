@@ -1,0 +1,15 @@
+{
+  "id": "58411265-dogfight-1942",
+  "title": "Dogfight 1942",
+  "name": "Dogfight 1942",
+  "title_id": "58411265",
+  "game_title": "Dogfight 1942",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Dogfight%201942_58411265.zip",
+  "size_bytes": 1136275954,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

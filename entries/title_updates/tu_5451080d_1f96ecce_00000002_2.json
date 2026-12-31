@@ -1,0 +1,25 @@
+{
+  "id": "tu_5451080d_1f96ecce_00000002_2",
+  "title": "Red Faction: Guerrilla · Title Update 2",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU2",
+  "title_id": "5451080D",
+  "media_id": "1F96ECCE",
+  "base_version": "00000002",
+  "package_type": "raw_tu",
+  "tu_file": "TU_1A5220D_0000008000000.00000000000G2",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=24143",
+  "size_bytes": 2936832,
+  "added_date": "2015-01-05",
+  "description": "Official title update 2 for the disc with media ID 1F96ECCE (base version 00000002), from XboxUnity.",
+  "_unity": {
+    "tuid": "24143",
+    "xboxunity_media": "1F96ECCE",
+    "xboxunity_base": "00000002",
+    "xboxunity_hash": "4AF8A537253FB87799B2946D99F5B31CEDB420DF",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

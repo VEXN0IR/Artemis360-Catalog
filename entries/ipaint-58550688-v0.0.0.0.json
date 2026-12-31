@@ -1,0 +1,19 @@
+{
+  "id": "ipaint-58550688-v0.0.0.0",
+  "title": "iPaint",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "iPaint (Title ID: 58550688, v0.0.0.0).",
+  "title_id": "58550688",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/iPaint_58550688_v0.0.0.0.zip",
+  "size_bytes": 7794886,
+  "sha1": "F0CDAE49D0B6FE032188DDE5E89CB0517D1669D0",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

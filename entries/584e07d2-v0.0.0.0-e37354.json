@@ -1,0 +1,19 @@
+{
+  "id": "584e07d2-v0.0.0.0-e37354",
+  "title": "うらろじのすてねこ",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "うらろじのすてねこ (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/%E3%81%86%E3%82%89%E3%82%8D%E3%81%98%E3%81%AE%E3%81%99%E3%81%A6%E3%81%AD%E3%81%93_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 64626886,
+  "sha1": "22EBABA37775D96532F016D543C49D0F2A4780A9",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "kinect-adventures-4d5308ed-v0.0.0.7",
+  "title": "Kinect Adventures!",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.7",
+  "description": "Kinect Adventures! (Title ID: 4D5308ED, v0.0.0.7).",
+  "title_id": "4D5308ED",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_5/Kinect%20Adventures%21_4D5308ED_v0.0.0.7.zip",
+  "size_bytes": 3236184358,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "082C7383E989DB4B4C1D06F0201E19954E8E0C69",
+  "requires_auth": false
+}

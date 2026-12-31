@@ -1,0 +1,19 @@
+{
+  "id": "full-spectrum-warrior-354807e1-v0.0.0.0",
+  "title": "Full Spectrum Warrior",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Full Spectrum Warrior (Title ID: 354807E1, v0.0.0.0).",
+  "title_id": "354807E1",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbox_original_games/Full%20Spectrum%20Warrior_354807E1_v0.0.0.0_44817FF3B650708FC169ED705BB8D5FAD91D5230.zip",
+  "size_bytes": 2927702310,
+  "sha1": "39715E432F590EEC2D80475A7F68C11A12758479",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

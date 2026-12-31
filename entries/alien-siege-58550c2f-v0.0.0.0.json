@@ -1,0 +1,19 @@
+{
+  "id": "alien-siege-58550c2f-v0.0.0.0",
+  "title": "Alien Siege",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Alien Siege (Title ID: 58550C2F, v0.0.0.0).",
+  "title_id": "58550C2F",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Alien%20Siege_58550C2F_v0.0.0.0.zip",
+  "size_bytes": 14110918,
+  "sha1": "77092F782C2ABD01F36529AF42EFF4058B0A1CC0",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

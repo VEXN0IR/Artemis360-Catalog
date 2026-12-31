@@ -1,0 +1,19 @@
+{
+  "id": "abstacked-58550108-v0.0.0.0",
+  "title": "Abstacked",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Abstacked (Title ID: 58550108, v0.0.0.0).",
+  "title_id": "58550108",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Abstacked_58550108_v0.0.0.0.zip",
+  "size_bytes": 9683142,
+  "sha1": "1A6A556894B9F1BC804676A931598D5D51101B5A",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

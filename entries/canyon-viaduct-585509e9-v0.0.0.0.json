@@ -1,0 +1,19 @@
+{
+  "id": "canyon-viaduct-585509e9-v0.0.0.0",
+  "title": "Canyon Viaduct",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Canyon Viaduct (Title ID: 585509E9, v0.0.0.0).",
+  "title_id": "585509E9",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Canyon%20Viaduct_585509E9_v0.0.0.0.zip",
+  "size_bytes": 53850310,
+  "sha1": "1171E46CB52B823EFD4A56ACC62E39C8B538EC63",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

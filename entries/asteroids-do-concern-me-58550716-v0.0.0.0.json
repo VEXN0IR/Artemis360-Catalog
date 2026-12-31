@@ -1,0 +1,19 @@
+{
+  "id": "asteroids-do-concern-me-58550716-v0.0.0.0",
+  "title": "Asteroids Do Concern Me",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Asteroids Do Concern Me (Title ID: 58550716, v0.0.0.0).",
+  "title_id": "58550716",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Asteroids%20Do%20Concern%20Me_58550716_v0.0.0.0.zip",
+  "size_bytes": 38772934,
+  "sha1": "0588368CE1949D3A8ECE249622030DB622E8A0C8",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

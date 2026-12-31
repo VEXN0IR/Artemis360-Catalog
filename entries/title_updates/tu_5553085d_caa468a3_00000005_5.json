@@ -1,0 +1,25 @@
+{
+  "id": "tu_5553085d_caa468a3_00000005_5",
+  "title": "Assassin's Creed Brotherhood · Title Update 5",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU5",
+  "title_id": "5553085D",
+  "media_id": "CAA468A3",
+  "base_version": "00000005",
+  "package_type": "raw_tu",
+  "tu_file": "tu00000005_00000000",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=21842",
+  "size_bytes": 9117696,
+  "added_date": "2011-09-05",
+  "description": "Official title update 5 for the disc with media ID CAA468A3 (base version 00000005), from XboxUnity.",
+  "_unity": {
+    "tuid": "21842",
+    "xboxunity_media": "CAA468A3",
+    "xboxunity_base": "00000005",
+    "xboxunity_hash": "24062676C3037777522B69E11AD3E3CF0903B75D",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

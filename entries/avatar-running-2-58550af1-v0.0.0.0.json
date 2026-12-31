@@ -1,0 +1,19 @@
+{
+  "id": "avatar-running-2-58550af1-v0.0.0.0",
+  "title": "Avatar Running 2",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Avatar Running 2 (Title ID: 58550AF1, v0.0.0.0).",
+  "title_id": "58550AF1",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Avatar%20Running%202_58550AF1_v0.0.0.0.zip",
+  "size_bytes": 13066438,
+  "sha1": "A03EEC9F87E766F0DA55DA99C510A794CC2C67F1",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,15 @@
+{
+  "id": "4b4e0819-adrenalin-misfits",
+  "title": "Adrenalin Misfits",
+  "name": "Adrenalin Misfits",
+  "title_id": "4B4E0819",
+  "game_title": "ADRENALIN MISFITS",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Adrenalin%20Misfits_4B4E0819.zip",
+  "size_bytes": 86242,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

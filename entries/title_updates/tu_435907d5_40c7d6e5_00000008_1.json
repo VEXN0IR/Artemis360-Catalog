@@ -1,0 +1,25 @@
+{
+  "id": "tu_435907d5_40c7d6e5_00000008_1",
+  "title": "Enemy Front · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "435907D5",
+  "media_id": "40C7D6E5",
+  "base_version": "00000008",
+  "package_type": "raw_tu",
+  "tu_file": "tu00000008_00000000",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=23809",
+  "size_bytes": 5812224,
+  "added_date": "2014-08-19",
+  "description": "Official title update 1 for the disc with media ID 40C7D6E5 (base version 00000008), from XboxUnity.",
+  "_unity": {
+    "tuid": "23809",
+    "xboxunity_media": "40C7D6E5",
+    "xboxunity_base": "00000008",
+    "xboxunity_hash": "686CA52858177AC2318F727C16768DEA340AB66B",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

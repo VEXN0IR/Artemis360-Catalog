@@ -1,0 +1,19 @@
+{
+  "id": "pixel-58550bf5-v0.0.0.0",
+  "title": "Pixel",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Pixel (Title ID: 58550BF5, v0.0.0.0).",
+  "title_id": "58550BF5",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Pixel_58550BF5_v0.0.0.0.zip",
+  "size_bytes": 34218182,
+  "sha1": "01577B71EFDB5E7C8566C421C6031AD1C12CBCB7",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

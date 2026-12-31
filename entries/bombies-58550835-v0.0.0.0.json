@@ -1,0 +1,19 @@
+{
+  "id": "bombies-58550835-v0.0.0.0",
+  "title": "Bombies",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Bombies (Title ID: 58550835, v0.0.0.0).",
+  "title_id": "58550835",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Bombies_58550835_v0.0.0.0.zip",
+  "size_bytes": 6078662,
+  "sha1": "AD7EA9EA62E72DC2BF9DEAEF043C64F91BEA5CD0",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

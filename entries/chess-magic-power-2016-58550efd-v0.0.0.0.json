@@ -1,0 +1,19 @@
+{
+  "id": "chess-magic-power-2016-58550efd-v0.0.0.0",
+  "title": "CHESS MAGIC POWER 2016",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "CHESS MAGIC POWER 2016 (Title ID: 58550EFD, v0.0.0.0).",
+  "title_id": "58550EFD",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/CHESS%20MAGIC%20POWER%202016_58550EFD_v0.0.0.0.zip",
+  "size_bytes": 21590214,
+  "sha1": "F676F21D21DD13E46B1AA071693B66F154EE1B1B",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "battlepaths-58550b3f-v0.0.0.0",
+  "title": "Battlepaths",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Battlepaths (Title ID: 58550B3F, v0.0.0.0).",
+  "title_id": "58550B3F",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Battlepaths_58550B3F_v0.0.0.0.zip",
+  "size_bytes": 61595846,
+  "sha1": "C5D6B81B0622580D6AE50CB29B1563D362901920",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

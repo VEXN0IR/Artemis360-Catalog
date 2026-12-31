@@ -1,0 +1,19 @@
+{
+  "id": "deadly-premonition-4d5607d1-v0.0.0.3",
+  "title": "Deadly Premonition",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.3",
+  "description": "Deadly Premonition (Title ID: 4D5607D1, v0.0.0.3).",
+  "title_id": "4D5607D1",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_3/Deadly%20Premonition_4D5607D1_v0.0.0.3.zip",
+  "size_bytes": 5774381350,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "AE154B0AFC903625FB6349EAFF580E1BFBABA886",
+  "requires_auth": false
+}

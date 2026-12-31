@@ -1,0 +1,15 @@
+{
+  "id": "4541095d-mass-effect-3",
+  "title": "Mass Effect 3",
+  "name": "Mass Effect 3",
+  "title_id": "4541095D",
+  "game_title": "Mass Effect 3",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Mass%20Effect%203_4541095D.zip",
+  "size_bytes": 13946184048,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

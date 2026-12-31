@@ -1,0 +1,15 @@
+{
+  "id": "58410990-exit2",
+  "title": "EXIT2",
+  "name": "EXIT2",
+  "title_id": "58410990",
+  "game_title": "EXIT2",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/EXIT2_58410990.zip",
+  "size_bytes": 798968,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

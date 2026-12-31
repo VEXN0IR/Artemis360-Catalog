@@ -1,0 +1,19 @@
+{
+  "id": "avatar-banker-greed-is-great-585506eb-v0.0.0.0",
+  "title": "Avatar Banker Greed is Great",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Avatar Banker Greed is Great (Title ID: 585506EB, v0.0.0.0).",
+  "title_id": "585506EB",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Avatar%20Banker%20Greed%20is%20Great_585506EB_v0.0.0.0.zip",
+  "size_bytes": 52805830,
+  "sha1": "B680BCD7EA74EE92E26D7658D4102172369AFA29",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

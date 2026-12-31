@@ -1,0 +1,19 @@
+{
+  "id": "flycatcher-58550aa8-v0.0.0.0",
+  "title": "Flycatcher",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Flycatcher (Title ID: 58550AA8, v0.0.0.0).",
+  "title_id": "58550AA8",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Flycatcher_58550AA8_v0.0.0.0.zip",
+  "size_bytes": 83329222,
+  "sha1": "5A1699C684C6C86A22C82E3B2D2DFE3393846451",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

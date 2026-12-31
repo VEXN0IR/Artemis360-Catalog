@@ -1,0 +1,19 @@
+{
+  "id": "easter-bunneh-585501da-v0.0.0.0",
+  "title": "Easter Bunneh",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Easter Bunneh (Title ID: 585501DA, v0.0.0.0).",
+  "title_id": "585501DA",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Easter%20Bunneh_585501DA_v0.0.0.0.zip",
+  "size_bytes": 14299334,
+  "sha1": "AB9BA304B30AC834E013D06C0A6F7796F801AC7E",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,15 @@
+{
+  "id": "58411232-choplifter-hd",
+  "title": "Choplifter HD",
+  "name": "Choplifter HD",
+  "title_id": "58411232",
+  "game_title": "Choplifter HD",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Choplifter%20HD_58411232.zip",
+  "size_bytes": 307565642,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

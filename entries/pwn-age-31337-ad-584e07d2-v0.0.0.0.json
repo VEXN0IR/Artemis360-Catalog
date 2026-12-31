@@ -1,0 +1,19 @@
+{
+  "id": "pwn-age-31337-ad-584e07d2-v0.0.0.0",
+  "title": "Pwn Age 31337 AD",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Pwn Age 31337 AD (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Pwn%20Age%2031337%20AD_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 4657350,
+  "sha1": "4CA216BDC65A635017A6AC4B461D4ECDD23E93C2",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

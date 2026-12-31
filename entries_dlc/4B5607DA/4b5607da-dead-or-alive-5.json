@@ -1,0 +1,15 @@
+{
+  "id": "4b5607da-dead-or-alive-5",
+  "title": "Dead or Alive 5",
+  "name": "Dead or Alive 5",
+  "title_id": "4B5607DA",
+  "game_title": "Dead or Alive 5",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Dead%20or%20Alive%205_4B5607DA.zip",
+  "size_bytes": 1037201214,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

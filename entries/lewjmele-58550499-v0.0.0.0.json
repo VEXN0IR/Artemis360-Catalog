@@ -1,0 +1,19 @@
+{
+  "id": "lewjmele-58550499-v0.0.0.0",
+  "title": "Lewjmele -レウメーレ",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Lewjmele -レウメーレ (Title ID: 58550499, v0.0.0.0).",
+  "title_id": "58550499",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Lewjmele%20-%E3%83%AC%E3%82%A6%E3%83%A1%E3%83%BC%E3%83%AC-_58550499_v0.0.0.0.zip",
+  "size_bytes": 137203910,
+  "sha1": "5A4F84C3AD805DBD25794FC752C97DA0B1E076DA",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

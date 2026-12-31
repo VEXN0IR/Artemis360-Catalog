@@ -1,0 +1,19 @@
+{
+  "id": "pacific-rim-584112c1-v0.0.0.2",
+  "title": "Pacific Rim",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.2",
+  "description": "Pacific Rim (Title ID: 584112C1, v0.0.0.2).",
+  "title_id": "584112C1",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Pacific%20Rim_584112C1_v0.0.0.2.zip",
+  "size_bytes": 291823814,
+  "sha1": "58CC8001575EA00A77175E2B6104ECB44F7D9F8F",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

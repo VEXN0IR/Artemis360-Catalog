@@ -1,0 +1,19 @@
+{
+  "id": "easy-medium-egghead-58550c2d-v0.0.0.0",
+  "title": "Easy, Medium, Egghead",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Easy, Medium, Egghead (Title ID: 58550C2D, v0.0.0.0).",
+  "title_id": "58550C2D",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Easy%2C%20Medium%2C%20Egghead_58550C2D_v0.0.0.0.zip",
+  "size_bytes": 46026950,
+  "sha1": "FCE1743C132D23D6C8A7744339657A15098BE9D7",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,15 @@
+{
+  "id": "58411401-trials-fusiontm",
+  "title": "Trials Fusion™",
+  "name": "Trials Fusion™",
+  "title_id": "58411401",
+  "game_title": "Trials Fusion",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Trials%20Fusion%E2%84%A2_58411401.zip",
+  "size_bytes": 936466048,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

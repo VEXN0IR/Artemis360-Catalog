@@ -1,0 +1,19 @@
+{
+  "id": "a-great-easter-egg-hunt-585501f1-v0.0.0.0",
+  "title": "A Great Easter Egg Hunt",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "A Great Easter Egg Hunt (Title ID: 585501F1, v0.0.0.0).",
+  "title_id": "585501F1",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/A%20Great%20Easter%20Egg%20Hunt_585501F1_v0.0.0.0.zip",
+  "size_bytes": 34717894,
+  "sha1": "6F4F87ED7677912D498F99168085CC1739CE4383",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

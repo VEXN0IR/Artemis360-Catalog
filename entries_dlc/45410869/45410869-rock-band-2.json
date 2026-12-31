@@ -1,0 +1,15 @@
+{
+  "id": "45410869-rock-band-2",
+  "title": "Rock Band 2",
+  "name": "Rock Band 2",
+  "title_id": "45410869",
+  "game_title": "Rock Band 2",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Rock%20Band%202_45410869.zip",
+  "size_bytes": 28238899976,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

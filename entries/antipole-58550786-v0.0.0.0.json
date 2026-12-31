@@ -1,0 +1,19 @@
+{
+  "id": "antipole-58550786-v0.0.0.0",
+  "title": "Antipole",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Antipole (Title ID: 58550786, v0.0.0.0).",
+  "title_id": "58550786",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Antipole_58550786_v0.0.0.0.zip",
+  "size_bytes": 38715590,
+  "sha1": "8F855A501E05A4C4CC0EA3A1147E31EA7F84CDED",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

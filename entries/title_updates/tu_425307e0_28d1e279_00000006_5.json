@@ -1,0 +1,25 @@
+{
+  "id": "tu_425307e0_28d1e279_00000006_5",
+  "title": "Fallout: New Vegas · Title Update 5",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU5",
+  "title_id": "425307E0",
+  "media_id": "28D1E279",
+  "base_version": "00000006",
+  "package_type": "raw_tu",
+  "tu_file": "tu00000006_00000000",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=21769",
+  "size_bytes": 16093184,
+  "added_date": "2011-07-23",
+  "description": "Official title update 5 for the disc with media ID 28D1E279 (base version 00000006), from XboxUnity.",
+  "_unity": {
+    "tuid": "21769",
+    "xboxunity_media": "28D1E279",
+    "xboxunity_base": "00000006",
+    "xboxunity_hash": "18D17D0428FA2251BE8DFB42342759CD32E90F2F",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

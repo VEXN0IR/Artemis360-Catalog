@@ -1,0 +1,15 @@
+{
+  "id": "58411256-spartacus-legends",
+  "title": "Spartacus Legends",
+  "name": "Spartacus Legends",
+  "title_id": "58411256",
+  "game_title": "Spartacus Legends",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Spartacus%20Legends_58411256.zip",
+  "size_bytes": 259731986,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

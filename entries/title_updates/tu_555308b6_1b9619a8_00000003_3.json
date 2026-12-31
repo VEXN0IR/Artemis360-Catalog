@@ -1,0 +1,25 @@
+{
+  "id": "tu_555308b6_1b9619a8_00000003_3",
+  "title": "Tom Clancy's Splinter Cell Blacklist · Title Update 3",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU3",
+  "title_id": "555308B6",
+  "media_id": "1B9619A8",
+  "base_version": "00000003",
+  "package_type": "raw_tu",
+  "tu_file": "tu00000003_00000000",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=23277",
+  "size_bytes": 6590464,
+  "added_date": "2013-10-26",
+  "description": "Official title update 3 for the disc with media ID 1B9619A8 (base version 00000003), from XboxUnity.",
+  "_unity": {
+    "tuid": "23277",
+    "xboxunity_media": "1B9619A8",
+    "xboxunity_base": "00000003",
+    "xboxunity_hash": "9574822EB6C5E9317545B36CBD8185AB1476960B",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

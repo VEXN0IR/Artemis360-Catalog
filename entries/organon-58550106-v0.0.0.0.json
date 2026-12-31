@@ -1,0 +1,19 @@
+{
+  "id": "organon-58550106-v0.0.0.0",
+  "title": "Organon",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Organon (Title ID: 58550106, v0.0.0.0).",
+  "title_id": "58550106",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Organon_58550106_v0.0.0.0.zip",
+  "size_bytes": 12558534,
+  "sha1": "57A9B087D07007874E8878F11620F6D91CC6133B",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

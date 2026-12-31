@@ -1,0 +1,19 @@
+{
+  "id": "jet-set-willy-360-58550bbd-v0.0.0.0",
+  "title": "Jet Set Willy 360",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Jet Set Willy 360 (Title ID: 58550BBD, v0.0.0.0).",
+  "title_id": "58550BBD",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Jet%20Set%20Willy%20360_58550BBD_v0.0.0.0.zip",
+  "size_bytes": 1630406,
+  "sha1": "8AAEE41473FFD87F5ED6A38F01FD7C9C6BC1543B",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

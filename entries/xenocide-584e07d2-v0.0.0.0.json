@@ -1,0 +1,19 @@
+{
+  "id": "xenocide-584e07d2-v0.0.0.0",
+  "title": "Xenocide",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Xenocide (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Xenocide_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 10739910,
+  "sha1": "E4B0FE67DA693D2FDFCBD4384709881F5D9ACFCF",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

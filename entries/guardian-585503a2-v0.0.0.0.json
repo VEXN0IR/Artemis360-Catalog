@@ -1,0 +1,19 @@
+{
+  "id": "guardian-585503a2-v0.0.0.0",
+  "title": "Guardian",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Guardian (Title ID: 585503A2, v0.0.0.0).",
+  "title_id": "585503A2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Guardian_585503A2_v0.0.0.0.zip",
+  "size_bytes": 33288390,
+  "sha1": "325F22EE051FC8E15AC7ACD4B7373B856912E0F8",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,15 @@
+{
+  "id": "4c5307dd-wrc-fia-world-rally-championship",
+  "title": "WRC FIA World Rally Championship",
+  "name": "WRC FIA World Rally Championship",
+  "title_id": "4C5307DD",
+  "game_title": "WRC 2010",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/WRC%20FIA%20World%20Rally%20Championship_4C5307DD.zip",
+  "size_bytes": 14221544,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

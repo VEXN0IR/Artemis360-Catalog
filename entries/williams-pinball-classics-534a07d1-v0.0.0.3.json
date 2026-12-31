@@ -1,0 +1,19 @@
+{
+  "id": "williams-pinball-classics-534a07d1-v0.0.0.3",
+  "title": "Williams Pinball Classics",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.3",
+  "description": "Williams Pinball Classics (Title ID: 534A07D1, v0.0.0.3).",
+  "title_id": "534A07D1",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_8/Williams%20Pinball%20Classics_534A07D1_v0.0.0.3.zip",
+  "size_bytes": 3658182950,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "CA567F70D4AD306C75FB9C1211E7C5117B3F9C30",
+  "requires_auth": false
+}

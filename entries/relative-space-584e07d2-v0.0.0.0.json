@@ -1,0 +1,19 @@
+{
+  "id": "relative-space-584e07d2-v0.0.0.0",
+  "title": "Relative Space",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Relative Space (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Relative%20Space_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 132980934,
+  "sha1": "68993E1E2B0068149960B725444C759F4A19E9BE",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

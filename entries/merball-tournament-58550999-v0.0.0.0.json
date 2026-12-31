@@ -1,0 +1,19 @@
+{
+  "id": "merball-tournament-58550999-v0.0.0.0",
+  "title": "Merball Tournament",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Merball Tournament (Title ID: 58550999, v0.0.0.0).",
+  "title_id": "58550999",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Merball%20Tournament_58550999_v0.0.0.0.zip",
+  "size_bytes": 8200390,
+  "sha1": "7F500108BB07D210D69000C3EE2F97AF4212C45A",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

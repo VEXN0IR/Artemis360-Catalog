@@ -1,0 +1,25 @@
+{
+  "id": "tu_555307d7_3fa11eb0_00000003_3",
+  "title": "TC's SC Double Agent · Title Update 3",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU3",
+  "title_id": "555307D7",
+  "media_id": "3FA11EB0",
+  "base_version": "00000003",
+  "package_type": "raw_tu",
+  "tu_file": "TU_1AL61UN_000000C000000.00000000000O3",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=21208",
+  "size_bytes": 1789952,
+  "added_date": "2011-06-08",
+  "description": "Official title update 3 for the disc with media ID 3FA11EB0 (base version 00000003), from XboxUnity.",
+  "_unity": {
+    "tuid": "21208",
+    "xboxunity_media": "3FA11EB0",
+    "xboxunity_base": "00000003",
+    "xboxunity_hash": "A71F2144BD3A08A4B63B28C0C9466E7D15C63A88",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

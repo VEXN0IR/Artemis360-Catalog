@@ -1,0 +1,19 @@
+{
+  "id": "avatar-massage-online-5855068e-v0.0.0.0",
+  "title": "Avatar Massage ONLINE",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Avatar Massage ONLINE (Title ID: 5855068E, v0.0.0.0).",
+  "title_id": "5855068E",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Avatar%20Massage%20ONLINE_5855068E_v0.0.0.0.zip",
+  "size_bytes": 14086342,
+  "sha1": "E9CF5C1533963EE3E3E7F1DE6D22055981D596D5",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

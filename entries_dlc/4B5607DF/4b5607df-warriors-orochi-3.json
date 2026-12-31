@@ -1,0 +1,15 @@
+{
+  "id": "4b5607df-warriors-orochi-3",
+  "title": "Warriors Orochi 3",
+  "name": "Warriors Orochi 3",
+  "title_id": "4B5607DF",
+  "game_title": "WARRIORS OROCHI 3",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Warriors%20Orochi%203_4B5607DF.zip",
+  "size_bytes": 2252455010,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

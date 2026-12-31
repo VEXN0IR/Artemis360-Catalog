@@ -1,0 +1,25 @@
+{
+  "id": "tu_555308b7_64da003c_0000000b_3",
+  "title": "Watch Dogs · Title Update 3",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU3",
+  "title_id": "555308B7",
+  "media_id": "64DA003C",
+  "base_version": "0000000B",
+  "package_type": "raw_tu",
+  "tu_file": "tu0000000b_00000000",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=23892",
+  "size_bytes": 23191552,
+  "added_date": "2014-10-03",
+  "description": "Official title update 3 for the disc with media ID 64DA003C (base version 0000000B), from XboxUnity.",
+  "_unity": {
+    "tuid": "23892",
+    "xboxunity_media": "33586457",
+    "xboxunity_base": "0000000B",
+    "xboxunity_hash": "CB6FF152AF5CAA1F4F878D92A25D1B36B1987158",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

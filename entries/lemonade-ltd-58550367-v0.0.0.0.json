@@ -1,0 +1,19 @@
+{
+  "id": "lemonade-ltd-58550367-v0.0.0.0",
+  "title": "Lemonade Ltd",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Lemonade Ltd (Title ID: 58550367, v0.0.0.0).",
+  "title_id": "58550367",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Lemonade%20Ltd_58550367_v0.0.0.0.zip",
+  "size_bytes": 4726982,
+  "sha1": "B262D041C41064A6C91A48D93BA5C37EB0B6A580",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

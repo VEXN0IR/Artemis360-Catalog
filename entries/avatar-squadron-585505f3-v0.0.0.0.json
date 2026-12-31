@@ -1,0 +1,19 @@
+{
+  "id": "avatar-squadron-585505f3-v0.0.0.0",
+  "title": "Avatar Squadron",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Avatar Squadron (Title ID: 585505F3, v0.0.0.0).",
+  "title_id": "585505F3",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Avatar%20Squadron_585505F3_v0.0.0.0.zip",
+  "size_bytes": 31326406,
+  "sha1": "FBA10E9B42A7EDEED8BE9E3F492260CBE614265C",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

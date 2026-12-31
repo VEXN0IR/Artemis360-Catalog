@@ -1,0 +1,15 @@
+{
+  "id": "4e4d0801-inversion",
+  "title": "Inversion",
+  "name": "Inversion",
+  "title_id": "4E4D0801",
+  "game_title": "Inversion",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Inversion_4E4D0801.zip",
+  "size_bytes": 115160,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

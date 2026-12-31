@@ -1,0 +1,19 @@
+{
+  "id": "avatarfever-capture-the-spice-585504d9-v0.0.0.0",
+  "title": "AvatarFever Capture the Spice",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "AvatarFever Capture the Spice (Title ID: 585504D9, v0.0.0.0).",
+  "title_id": "585504D9",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/AvatarFever%20Capture%20the%20Spice_585504D9_v0.0.0.0.zip",
+  "size_bytes": 26550470,
+  "sha1": "E9A4D7E1D2DB9DBEB976852BC1B2471B72BEC10A",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "xbox-360-beta-0001f805-v2.0.8478.0",
+  "title": "Xbox 360 Beta",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v2.0.8478.0",
+  "description": "Xbox 360 Beta (Title ID: 0001F805, v2.0.8478.0).",
+  "title_id": "0001F805",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Xbox%20360%20Beta_0001F805_v2.0.8478.0.zip",
+  "size_bytes": 5742790,
+  "sha1": "032BF25469829AD29A30EFC52EAD656E2E09F768",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

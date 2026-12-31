@@ -1,0 +1,15 @@
+{
+  "id": "415407e2-persona-4-arena-ultimax",
+  "title": "Persona 4 Arena Ultimax",
+  "name": "Persona 4 Arena Ultimax",
+  "title_id": "415407E2",
+  "game_title": "P4AU",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Persona%204%20Arena%20Ultimax_415407E2.zip",
+  "size_bytes": 4567053856,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "jungle-friendzy-58550670-v0.0.0.0",
+  "title": "Jungle Friendzy",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Jungle Friendzy (Title ID: 58550670, v0.0.0.0).",
+  "title_id": "58550670",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Jungle%20Friendzy_58550670_v0.0.0.0.zip",
+  "size_bytes": 39678150,
+  "sha1": "C51E3510D17D43F0696E9A6253F38186F3B5E12C",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

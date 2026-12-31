@@ -1,0 +1,19 @@
+{
+  "id": "hack-this-game-3-58550a3c-v0.0.0.0",
+  "title": "Hack This Game 3",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Hack This Game 3 (Title ID: 58550A3C, v0.0.0.0).",
+  "title_id": "58550A3C",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Hack%20This%20Game%203_58550A3C_v0.0.0.0.zip",
+  "size_bytes": 6189254,
+  "sha1": "07CA1FC2DE2D4157D5E3DB131D534000E8878DC5",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

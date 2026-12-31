@@ -1,0 +1,19 @@
+{
+  "id": "sega-vintage-collection-golden-axe-58410b6f-v0.0.0.1",
+  "title": "Sega Vintage Collection Golden Axe",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.1",
+  "description": "Sega Vintage Collection Golden Axe (Title ID: 58410B6F, v0.0.0.1).",
+  "title_id": "58410B6F",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Sega%20Vintage%20Collection%20Golden%20Axe_58410B6F_v0.0.0.1.zip",
+  "size_bytes": 301981894,
+  "sha1": "759F16A53217845A6FA17F67138A0E28762D6779",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

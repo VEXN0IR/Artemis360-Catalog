@@ -1,0 +1,15 @@
+{
+  "id": "4b4f07f4-hokuto-musou",
+  "title": "Hokuto Musou",
+  "name": "Hokuto Musou",
+  "title_id": "4B4F07F4",
+  "game_title": "Hokuto Musou",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Hokuto%20Musou_4B4F07F4.zip",
+  "size_bytes": 127653550,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

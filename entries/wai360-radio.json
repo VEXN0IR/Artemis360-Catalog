@@ -1,0 +1,18 @@
+{
+  "id": "wai360-radio",
+  "title": "WAI360 Radio Patch",
+  "section": "og_xbox",
+  "kind": "patch",
+  "category": "Action",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-27",
+  "description": "Custom soundtracks for original Xbox San Andreas, from WAI360 on the PC.",
+  "title_id": "545400A3",
+  "needs_title_id": "545400A3",
+  "package_type": "zip",
+  "archive_url": "https://github.com/VEXN0IR/Artemis360-Catalog/releases/download/wai360-radio/wai360-radio.zip",
+  "size_bytes": 524288,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

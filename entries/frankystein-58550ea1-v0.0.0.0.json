@@ -1,0 +1,19 @@
+{
+  "id": "frankystein-58550ea1-v0.0.0.0",
+  "title": "Frankystein",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Frankystein (Title ID: 58550EA1, v0.0.0.0).",
+  "title_id": "58550EA1",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Frankystein_58550EA1_v0.0.0.0.zip",
+  "size_bytes": 7368902,
+  "sha1": "71543A4AA251CCFE87F304C7AD59AACCC29ABCF4",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

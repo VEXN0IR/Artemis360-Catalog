@@ -1,0 +1,19 @@
+{
+  "id": "jam-live-music-arcade-58411245-v0.0.0.3",
+  "title": "Jam Live Music Arcade",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.3",
+  "description": "Jam Live Music Arcade (Title ID: 58411245, v0.0.0.3).",
+  "title_id": "58411245",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Jam%20Live%20Music%20Arcade_58411245_v0.0.0.3.zip",
+  "size_bytes": 1172713670,
+  "sha1": "53725CCE65FEF8BA04303C8AE8A286F2C5F0E071",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "defenders-of-the-last-colony-58550be1-v0.0.0.0",
+  "title": "Defenders of the Last Colony",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Defenders of the Last Colony (Title ID: 58550BE1, v0.0.0.0).",
+  "title_id": "58550BE1",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Defenders%20of%20the%20Last%20Colony_58550BE1_v0.0.0.0.zip",
+  "size_bytes": 119632070,
+  "sha1": "5C41D451DD0C15D068290EBF812E55CC41B0A473",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

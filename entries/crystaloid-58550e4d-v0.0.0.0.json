@@ -1,0 +1,19 @@
+{
+  "id": "crystaloid-58550e4d-v0.0.0.0",
+  "title": "CRYSTALOID",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "CRYSTALOID (Title ID: 58550E4D, v0.0.0.0).",
+  "title_id": "58550E4D",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/CRYSTALOID_58550E4D_v0.0.0.0.zip",
+  "size_bytes": 13254854,
+  "sha1": "B925C924997A2B636542F7D213B1C9FCECD387AD",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

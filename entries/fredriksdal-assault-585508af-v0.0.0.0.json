@@ -1,0 +1,19 @@
+{
+  "id": "fredriksdal-assault-585508af-v0.0.0.0",
+  "title": "Fredriksdal Assault",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Fredriksdal Assault (Title ID: 585508AF, v0.0.0.0).",
+  "title_id": "585508AF",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Fredriksdal%20Assault_585508AF_v0.0.0.0.zip",
+  "size_bytes": 18559174,
+  "sha1": "3097A8F2CD95F4377E407C5A33F83A384358242F",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

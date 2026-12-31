@@ -1,0 +1,19 @@
+{
+  "id": "dead-space-3-4541099d-v0.0.0.14",
+  "title": "Dead Space 3",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.14",
+  "description": "Dead Space 3 (Title ID: 4541099D, v0.0.0.14).",
+  "title_id": "4541099D",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_3/Dead%20Space%203_4541099D_v0.0.0.14.zip",
+  "size_bytes": 15025140006,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "CB2874025F6C1CD9AE11E52504B62EB91912780B",
+  "requires_auth": false
+}

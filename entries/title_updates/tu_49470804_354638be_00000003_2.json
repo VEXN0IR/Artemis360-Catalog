@@ -1,0 +1,25 @@
+{
+  "id": "tu_49470804_354638be_00000003_2",
+  "title": "Test Drive Unlimited 2 · Title Update 2",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU2",
+  "title_id": "49470804",
+  "media_id": "354638BE",
+  "base_version": "00000003",
+  "package_type": "raw_tu",
+  "tu_file": "TU_14KE204_000000C000000.00000000000G3",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=21694",
+  "size_bytes": 1368064,
+  "added_date": "2011-06-08",
+  "description": "Official title update 2 for the disc with media ID 354638BE (base version 00000003), from XboxUnity.",
+  "_unity": {
+    "tuid": "21694",
+    "xboxunity_media": "354638BE",
+    "xboxunity_base": "00000003",
+    "xboxunity_hash": "B9C1D07B11A636E40364E60DCFDDDEDA67339168",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "584111ff-quantum-conundrum",
+  "title": "Quantum Conundrum",
+  "name": "Quantum Conundrum",
+  "title_id": "584111FF",
+  "game_title": "Quantum Conundrum",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Quantum%20Conundrum_584111FF.zip",
+  "size_bytes": 269795758,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

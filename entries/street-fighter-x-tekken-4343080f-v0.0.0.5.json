@@ -1,0 +1,19 @@
+{
+  "id": "street-fighter-x-tekken-4343080f-v0.0.0.5",
+  "title": "Street Fighter X Tekken",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.5",
+  "description": "Street Fighter X Tekken (Title ID: 4343080F, v0.0.0.5).",
+  "title_id": "4343080F",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_7/Street%20Fighter%20X%20Tekken_4343080F_v0.0.0.5.zip",
+  "size_bytes": 5988323622,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "EBB9DFCE2EEC3FC90075F638FF06216FB39AEBFA",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "massteroid-58550b6d-v0.0.0.0",
+  "title": "Massteroid",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Massteroid (Title ID: 58550B6D, v0.0.0.0).",
+  "title_id": "58550B6D",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Massteroid_58550B6D_v0.0.0.0.zip",
+  "size_bytes": 62603462,
+  "sha1": "AF99710FEF225F081508B8C9207ED3AA78AF208C",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

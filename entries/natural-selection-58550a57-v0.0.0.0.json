@@ -1,0 +1,19 @@
+{
+  "id": "natural-selection-58550a57-v0.0.0.0",
+  "title": "Natural Selection",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Natural Selection (Title ID: 58550A57, v0.0.0.0).",
+  "title_id": "58550A57",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Natural%20Selection_58550A57_v0.0.0.0.zip",
+  "size_bytes": 42311878,
+  "sha1": "C77F602D540371B87038DADB24A664E7C4CD6B91",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

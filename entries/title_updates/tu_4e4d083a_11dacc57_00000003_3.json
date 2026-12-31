@@ -1,0 +1,25 @@
+{
+  "id": "tu_4e4d083a_11dacc57_00000003_3",
+  "title": "Dark Souls · Title Update 3",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU3",
+  "title_id": "4E4D083A",
+  "media_id": "11DACC57",
+  "base_version": "00000003",
+  "package_type": "raw_tu",
+  "tu_file": "tu00000003_00000000",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=22567",
+  "size_bytes": 16310272,
+  "added_date": "2012-10-25",
+  "description": "Official title update 3 for the disc with media ID 11DACC57 (base version 00000003), from XboxUnity.",
+  "_unity": {
+    "tuid": "22567",
+    "xboxunity_media": "11DACC57",
+    "xboxunity_base": "00000003",
+    "xboxunity_hash": "03065E6F9B77D5DC4711BB671791B1AB7B3BD6DE",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

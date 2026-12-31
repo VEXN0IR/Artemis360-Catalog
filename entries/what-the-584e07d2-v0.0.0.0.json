@@ -1,0 +1,19 @@
+{
+  "id": "what-the-584e07d2-v0.0.0.0",
+  "title": "What The !",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "What The ! (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/What%20The%20%21_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 37531846,
+  "sha1": "C70DF137131C6970051C7F856D5D76C82C93CD60",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

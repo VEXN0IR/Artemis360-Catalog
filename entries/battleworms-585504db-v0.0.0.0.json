@@ -1,0 +1,19 @@
+{
+  "id": "battleworms-585504db-v0.0.0.0",
+  "title": "BattleWorms",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "BattleWorms (Title ID: 585504DB, v0.0.0.0).",
+  "title_id": "585504DB",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/BattleWorms_585504DB_v0.0.0.0.zip",
+  "size_bytes": 2801862,
+  "sha1": "DFB5AB3B062397B467ED550FC5302713DBCBD7EE",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "wrc-4-fia-world-rally-championship-573607dd-v0.0.0.3",
+  "title": "WRC 4 FIA World Rally Championship",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.3",
+  "description": "WRC 4 FIA World Rally Championship (Title ID: 573607DD, v0.0.0.3).",
+  "title_id": "573607DD",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_8/WRC%204%20FIA%20World%20Rally%20Championship_573607DD_v0.0.0.3.zip",
+  "size_bytes": 3782132006,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "EA298D193AC1CA535CA4AC33BF77F0804FE1AA92",
+  "requires_auth": false
+}

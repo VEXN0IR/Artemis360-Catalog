@@ -1,0 +1,19 @@
+{
+  "id": "acid-drift-solar-58550b8e-v0.0.0.0",
+  "title": "Acid Drift Solar",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Acid Drift Solar (Title ID: 58550B8E, v0.0.0.0).",
+  "title_id": "58550B8E",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Acid%20Drift%20Solar_58550B8E_v0.0.0.0.zip",
+  "size_bytes": 51486918,
+  "sha1": "5AE7C029B06ECCF5A1E04DB8DEE8C9B815E03869",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

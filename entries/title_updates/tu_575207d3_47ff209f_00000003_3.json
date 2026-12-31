@@ -1,0 +1,25 @@
+{
+  "id": "tu_575207d3_47ff209f_00000003_3",
+  "title": "F.E.A.R. 2 · Title Update 3",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU3",
+  "title_id": "575207D3",
+  "media_id": "47FF209F",
+  "base_version": "00000003",
+  "package_type": "raw_tu",
+  "tu_file": "TU_1BL41UJ_000000C000000.00000000000O3",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=21217",
+  "size_bytes": 4071424,
+  "added_date": "2011-06-08",
+  "description": "Official title update 3 for the disc with media ID 47FF209F (base version 00000003), from XboxUnity.",
+  "_unity": {
+    "tuid": "21217",
+    "xboxunity_media": "47FF209F",
+    "xboxunity_base": "00000003",
+    "xboxunity_hash": "4C1EAC9DCC9428BA5C1B8DB0C0BF0FF642BB56F9",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

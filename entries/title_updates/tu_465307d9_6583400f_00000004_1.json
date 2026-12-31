@@ -1,0 +1,25 @@
+{
+  "id": "tu_465307d9_6583400f_00000004_1",
+  "title": "NINJA BLADE · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "465307D9",
+  "media_id": "6583400F",
+  "base_version": "00000004",
+  "package_type": "raw_tu",
+  "tu_file": "TU_13561UP_000000G000000.0000000000084",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=21603",
+  "size_bytes": 2015232,
+  "added_date": "2011-06-08",
+  "description": "Official title update 1 for the disc with media ID 6583400F (base version 00000004), from XboxUnity.",
+  "_unity": {
+    "tuid": "21603",
+    "xboxunity_media": "6583400F",
+    "xboxunity_base": "00000004",
+    "xboxunity_hash": "2C8E2B1C1A14976BF70E273E0A0103AEF988674A",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

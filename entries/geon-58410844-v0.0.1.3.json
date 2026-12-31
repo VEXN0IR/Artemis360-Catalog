@@ -1,0 +1,19 @@
+{
+  "id": "geon-58410844-v0.0.1.3",
+  "title": "Geon",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.1.3",
+  "description": "Geon (Title ID: 58410844, v0.0.1.3).",
+  "title_id": "58410844",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Geon_58410844_v0.0.1.3.zip",
+  "size_bytes": 50835654,
+  "sha1": "5002CFE693BB947FA05840E78DC17F9A43DB6F8E",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

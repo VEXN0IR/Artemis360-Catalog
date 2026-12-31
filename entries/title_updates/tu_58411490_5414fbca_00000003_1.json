@@ -1,0 +1,25 @@
+{
+  "id": "tu_58411490_5414fbca_00000003_1",
+  "title": "DW: Battlegrounds · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "58411490",
+  "media_id": "5414FBCA",
+  "base_version": "00000003",
+  "package_type": "raw_tu",
+  "tu_file": "tu00000003_00000000",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=24683",
+  "size_bytes": 69632,
+  "added_date": "2026-12-25",
+  "description": "Official title update 1 for the disc with media ID 5414FBCA (base version 00000003), from XboxUnity.",
+  "_unity": {
+    "tuid": "24683",
+    "xboxunity_media": "5414FBCA",
+    "xboxunity_base": "00000003",
+    "xboxunity_hash": "7F10F7F114B4EE1C5B578360A2FA902FC01307D1",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

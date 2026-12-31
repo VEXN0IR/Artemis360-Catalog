@@ -1,0 +1,19 @@
+{
+  "id": "transgression-584e07d2-v0.0.0.0",
+  "title": "Transgression",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Transgression (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Transgression_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 9781446,
+  "sha1": "870391652FF31A7B6A0DD4C622063E951C24A8E4",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

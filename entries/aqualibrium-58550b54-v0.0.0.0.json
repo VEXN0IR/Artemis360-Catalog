@@ -1,0 +1,19 @@
+{
+  "id": "aqualibrium-58550b54-v0.0.0.0",
+  "title": "Aqualibrium",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Aqualibrium (Title ID: 58550B54, v0.0.0.0).",
+  "title_id": "58550B54",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Aqualibrium_58550B54_v0.0.0.0.zip",
+  "size_bytes": 9781446,
+  "sha1": "A3B2A2733A13F0583FB57E332986E66A11EC5057",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

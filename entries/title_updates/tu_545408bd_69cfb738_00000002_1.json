@@ -1,0 +1,25 @@
+{
+  "id": "tu_545408bd_69cfb738_00000002_1",
+  "title": "NBA 2K17 · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "545408BD",
+  "media_id": "69CFB738",
+  "base_version": "00000002",
+  "package_type": "raw_tu",
+  "tu_file": "tu00000002_00000000",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=24507",
+  "size_bytes": 75304960,
+  "added_date": "2016-09-16",
+  "description": "Official title update 1 for the disc with media ID 69CFB738 (base version 00000002), from XboxUnity.",
+  "_unity": {
+    "tuid": "24507",
+    "xboxunity_media": "69CFB738",
+    "xboxunity_base": "00000002",
+    "xboxunity_hash": "24CABA273FC507AAA0895D24784589A1DC4DC91E",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

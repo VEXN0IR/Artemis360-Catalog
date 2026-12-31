@@ -1,0 +1,25 @@
+{
+  "id": "tu_454108d4_0e79403b_00000003_6",
+  "title": "Left 4 Dead 2 · Title Update 6",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU6",
+  "title_id": "454108D4",
+  "media_id": "0E79403B",
+  "base_version": "00000003",
+  "package_type": "raw_tu",
+  "tu_file": "TU_12K226K_000000C000000.00000000001G3",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=22457",
+  "size_bytes": 5226496,
+  "added_date": "2012-08-03",
+  "description": "Official title update 6 for the disc with media ID 0E79403B (base version 00000003), from XboxUnity.",
+  "_unity": {
+    "tuid": "22457",
+    "xboxunity_media": "0E79403B",
+    "xboxunity_base": "00000003",
+    "xboxunity_hash": "BFDCB6C85F977826A9C462E5B5416311C5E99A78",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "wing-commander-arena-58410868-v0.0.1.2",
+  "title": "Wing Commander™ Arena",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.1.2",
+  "description": "Wing Commander™ Arena (Title ID: 58410868, v0.0.1.2).",
+  "title_id": "58410868",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Wing%20Commander%E2%84%A2%20Arena_58410868_v0.0.1.2.zip",
+  "size_bytes": 44011718,
+  "sha1": "3323BFED269EF88EEE189A3029695B71E94DF2EF",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

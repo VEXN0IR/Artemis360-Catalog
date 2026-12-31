@@ -1,0 +1,15 @@
+{
+  "id": "5454084e-duke-nukem-forever",
+  "title": "Duke Nukem Forever",
+  "name": "Duke Nukem Forever",
+  "title_id": "5454084E",
+  "game_title": "Duke Nukem Forever",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Duke%20Nukem%20Forever_5454084E.zip",
+  "size_bytes": 4006986500,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

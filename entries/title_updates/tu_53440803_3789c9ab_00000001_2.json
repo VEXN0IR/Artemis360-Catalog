@@ -1,0 +1,25 @@
+{
+  "id": "tu_53440803_3789c9ab_00000001_2",
+  "title": "Dead Island · Title Update 2",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU2",
+  "title_id": "53440803",
+  "media_id": "3789C9AB",
+  "base_version": "00000001",
+  "package_type": "raw_tu",
+  "tu_file": "TU_19K8203_0000004000000.00000000000G1",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=23483",
+  "size_bytes": 2662400,
+  "added_date": "2014-02-07",
+  "description": "Official title update 2 for the disc with media ID 3789C9AB (base version 00000001), from XboxUnity.",
+  "_unity": {
+    "tuid": "23483",
+    "xboxunity_media": "3789C9AB",
+    "xboxunity_base": "00000001",
+    "xboxunity_hash": "B04C501879C824AECECE56552BF0EFB66B92163B",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

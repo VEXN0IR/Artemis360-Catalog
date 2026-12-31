@@ -1,0 +1,15 @@
+{
+  "id": "584111db-skullgirls",
+  "title": "Skullgirls",
+  "name": "Skullgirls",
+  "title_id": "584111DB",
+  "game_title": "Skullgirls",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Skullgirls_584111DB.zip",
+  "size_bytes": 1418768872,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

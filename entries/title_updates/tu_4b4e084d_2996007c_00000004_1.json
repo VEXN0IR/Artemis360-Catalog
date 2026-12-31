@@ -1,0 +1,25 @@
+{
+  "id": "tu_4b4e084d_2996007c_00000004_1",
+  "title": "Castlevania: Lords of Shadow 2 · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "4B4E084D",
+  "media_id": "2996007C",
+  "base_version": "00000004",
+  "package_type": "raw_tu",
+  "tu_file": "TU_15KS22D_000000G000000.0000000000084",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=24449",
+  "size_bytes": 1265664,
+  "added_date": "2016-01-04",
+  "description": "Official title update 1 for the disc with media ID 2996007C (base version 00000004), from XboxUnity.",
+  "_unity": {
+    "tuid": "24449",
+    "xboxunity_media": "2996007C",
+    "xboxunity_base": "00000004",
+    "xboxunity_hash": "199A2B5AD8C1BDEEDEDEBBC3EF69A6F76E81A5F5",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

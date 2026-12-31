@@ -1,0 +1,19 @@
+{
+  "id": "screamride-4d530aa6-v0.0.0.3",
+  "title": "ScreamRide",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.3",
+  "description": "ScreamRide (Title ID: 4D530AA6, v0.0.0.3).",
+  "title_id": "4D530AA6",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_7/ScreamRide_4D530AA6_v0.0.0.3.zip",
+  "size_bytes": 1963475142,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "0D999C20B06897F28A8DEA4AFC78C5564CD9DEEE",
+  "requires_auth": false
+}

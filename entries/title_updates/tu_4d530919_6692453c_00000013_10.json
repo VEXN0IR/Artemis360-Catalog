@@ -1,0 +1,25 @@
+{
+  "id": "tu_4d530919_6692453c_00000013_10",
+  "title": "Halo 4 · Title Update 10",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU10",
+  "title_id": "4D530919",
+  "media_id": "6692453C",
+  "base_version": "00000013",
+  "package_type": "raw_tu",
+  "tu_file": "tu00000013_00000000",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=23626",
+  "size_bytes": 307818496,
+  "added_date": "2014-04-01",
+  "description": "Official title update 10 for the disc with media ID 6692453C (base version 00000013), from XboxUnity.",
+  "_unity": {
+    "tuid": "23626",
+    "xboxunity_media": "6692453C",
+    "xboxunity_base": "00000013",
+    "xboxunity_hash": "5D4749AD6E1545EC84E463EE929629FE55AC5143",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

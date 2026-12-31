@@ -1,0 +1,19 @@
+{
+  "id": "ascent-of-kings-58550caf-v0.0.0.0",
+  "title": "Ascent of Kings",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Ascent of Kings (Title ID: 58550CAF, v0.0.0.0).",
+  "title_id": "58550CAF",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Ascent%20of%20Kings_58550CAF_v0.0.0.0.zip",
+  "size_bytes": 6693062,
+  "sha1": "3B88A416112EB6409CF3DFEC3E90E158EEB508DD",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

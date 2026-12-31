@@ -1,0 +1,19 @@
+{
+  "id": "nin2-jump-58410b25-v0.0.0.1",
+  "title": "NIN2-JUMP",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.1",
+  "description": "NIN2-JUMP (Title ID: 58410B25, v0.0.0.1).",
+  "title_id": "58410B25",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/NIN2-JUMP_58410B25_v0.0.0.1.zip",
+  "size_bytes": 84115654,
+  "sha1": "7D270B34480A4AD4E2A10C52DF984C08F5B216CB",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "max-payne-543807d9-v0.0.0.0-48aebf",
+  "title": "Max Payne",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Max Payne (Title ID: 543807D9, v0.0.0.0).",
+  "title_id": "543807D9",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbox_original_games/Max%20Payne_543807D9_v0.0.0.0_B7277BEA46FCDDE30E3867E4BF80BB7A76047CE8.zip",
+  "size_bytes": 1747067078,
+  "sha1": "95C89CC82783A0990B9446418106534E6B621ACE",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

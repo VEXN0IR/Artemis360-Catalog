@@ -1,0 +1,19 @@
+{
+  "id": "grappleboy-5855075d-v0.0.0.0",
+  "title": "GrappleBoy",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "GrappleBoy (Title ID: 5855075D, v0.0.0.0).",
+  "title_id": "5855075D",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/GrappleBoy_5855075D_v0.0.0.0.zip",
+  "size_bytes": 23150790,
+  "sha1": "CF5D2C5C8841EA8FD3C1D47D943C958AE7B8751F",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

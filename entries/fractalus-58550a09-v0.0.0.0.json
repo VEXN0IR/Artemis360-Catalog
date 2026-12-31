@@ -1,0 +1,19 @@
+{
+  "id": "fractalus-58550a09-v0.0.0.0",
+  "title": "Fractalus",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Fractalus (Title ID: 58550A09, v0.0.0.0).",
+  "title_id": "58550A09",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Fractalus_58550A09_v0.0.0.0.zip",
+  "size_bytes": 22302918,
+  "sha1": "9C9D933ADD49766F4C5FA9C84E22E55D816777DD",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

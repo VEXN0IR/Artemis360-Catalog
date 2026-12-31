@@ -1,0 +1,19 @@
+{
+  "id": "pixel-whirled-585503d0-v0.0.0.0",
+  "title": "Pixel Whirled",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Pixel Whirled (Title ID: 585503D0, v0.0.0.0).",
+  "title_id": "585503D0",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Pixel%20Whirled_585503D0_v0.0.0.0.zip",
+  "size_bytes": 15196358,
+  "sha1": "190D6E06AC49400370909F8F7C12B0BA8EC9D375",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

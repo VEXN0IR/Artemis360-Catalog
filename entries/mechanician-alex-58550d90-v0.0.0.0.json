@@ -1,0 +1,19 @@
+{
+  "id": "mechanician-alex-58550d90-v0.0.0.0",
+  "title": "Mechanician Alex",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Mechanician Alex (Title ID: 58550D90, v0.0.0.0).",
+  "title_id": "58550D90",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Mechanician%20Alex_58550D90_v0.0.0.0.zip",
+  "size_bytes": 8224966,
+  "sha1": "339F400FD684DE18557E82EC16D1BF291953D99D",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

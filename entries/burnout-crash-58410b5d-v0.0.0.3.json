@@ -1,0 +1,19 @@
+{
+  "id": "burnout-crash-58410b5d-v0.0.0.3",
+  "title": "Burnout™ Crash!",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.3",
+  "description": "Burnout™ Crash! (Title ID: 58410B5D, v0.0.0.3).",
+  "title_id": "58410B5D",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Burnout%E2%84%A2%20Crash%21_58410B5D_v0.0.0.3.zip",
+  "size_bytes": 1126445254,
+  "sha1": "45C7A61DA30AE6DAD6E4D5F15C229C2C5396D89B",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

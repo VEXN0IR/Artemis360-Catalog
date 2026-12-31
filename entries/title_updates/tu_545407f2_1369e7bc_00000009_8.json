@@ -1,0 +1,25 @@
+{
+  "id": "tu_545407f2_1369e7bc_00000009_8",
+  "title": "GTA IV · Title Update 8",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU8",
+  "title_id": "545407F2",
+  "media_id": "1369E7BC",
+  "base_version": "00000009",
+  "package_type": "raw_tu",
+  "tu_file": "TU_1A581VI_0000014000000.0000000000209",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=24026",
+  "size_bytes": 3780608,
+  "added_date": "2014-12-06",
+  "description": "Official title update 8 for the disc with media ID 1369E7BC (base version 00000009), from XboxUnity.",
+  "_unity": {
+    "tuid": "24026",
+    "xboxunity_media": "1369E7BC",
+    "xboxunity_base": "00000009",
+    "xboxunity_hash": "4BDE52C7B93A339409A9B02E8B5587B7FBA9036C",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

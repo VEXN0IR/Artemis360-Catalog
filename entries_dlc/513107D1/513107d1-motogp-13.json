@@ -1,0 +1,15 @@
+{
+  "id": "513107d1-motogp-13",
+  "title": "MotoGP 13",
+  "name": "MotoGP 13",
+  "title_id": "513107D1",
+  "game_title": "MotoGP13",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/MotoGP%2013_513107D1.zip",
+  "size_bytes": 351609330,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

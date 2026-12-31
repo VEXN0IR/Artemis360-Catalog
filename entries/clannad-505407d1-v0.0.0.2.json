@@ -1,0 +1,19 @@
+{
+  "id": "clannad-505407d1-v0.0.0.2",
+  "title": "Clannad",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.2",
+  "description": "Clannad (Title ID: 505407D1, v0.0.0.2).",
+  "title_id": "505407D1",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_2/Clannad_505407D1_v0.0.0.2.zip",
+  "size_bytes": 7332954406,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "C70F469953C6BAE804744E0554AA2393D7306B84",
+  "requires_auth": false
+}

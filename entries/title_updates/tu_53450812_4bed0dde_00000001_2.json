@@ -1,0 +1,25 @@
+{
+  "id": "tu_53450812_4bed0dde_00000001_2",
+  "title": "SONIC UNLEASHED · Title Update 2",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU2",
+  "title_id": "53450812",
+  "media_id": "4BED0DDE",
+  "base_version": "00000001",
+  "package_type": "raw_tu",
+  "tu_file": "TU_19KA20I_0000004000000.00000000000G1",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=22189",
+  "size_bytes": 3158016,
+  "added_date": "2012-03-07",
+  "description": "Official title update 2 for the disc with media ID 4BED0DDE (base version 00000001), from XboxUnity.",
+  "_unity": {
+    "tuid": "22189",
+    "xboxunity_media": "4BED0DDE",
+    "xboxunity_base": "00000001",
+    "xboxunity_hash": "17E02D3683D9263D032DC3A08812EE0B01140755",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

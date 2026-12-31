@@ -1,0 +1,19 @@
+{
+  "id": "the-bureau-xcom-declassified-545407dd-v0.0.0.4",
+  "title": "The Bureau XCOM Declassified",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.4",
+  "description": "The Bureau XCOM Declassified (Title ID: 545407DD, v0.0.0.4).",
+  "title_id": "545407DD",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_7/The%20Bureau%20XCOM%20Declassified_545407DD_v0.0.0.4.zip",
+  "size_bytes": 6869389606,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "A6A7DE4BB832925D1D3A9F73496DCAE26072C54E",
+  "requires_auth": false
+}

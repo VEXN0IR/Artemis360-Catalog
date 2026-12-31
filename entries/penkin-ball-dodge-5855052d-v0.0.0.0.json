@@ -1,0 +1,19 @@
+{
+  "id": "penkin-ball-dodge-5855052d-v0.0.0.0",
+  "title": "Penkin Ball Dodge",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Penkin Ball Dodge (Title ID: 5855052D, v0.0.0.0).",
+  "title_id": "5855052D",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Penkin%20Ball%20Dodge_5855052D_v0.0.0.0.zip",
+  "size_bytes": 20058310,
+  "sha1": "F9ABF0C3A6F1585930414E1558D254EBAE33AF9A",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

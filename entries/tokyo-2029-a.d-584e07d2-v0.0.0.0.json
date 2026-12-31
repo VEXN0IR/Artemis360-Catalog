@@ -1,0 +1,19 @@
+{
+  "id": "tokyo-2029-a.d-584e07d2-v0.0.0.0",
+  "title": "TOKYO 2029 A.D",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "TOKYO 2029 A.D (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/TOKYO%202029%20A.D_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 56443078,
+  "sha1": "7ADA4C1F7F5E6A05FA41480956F8F40BB7BADCB3",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

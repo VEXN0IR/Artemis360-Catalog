@@ -1,0 +1,25 @@
+{
+  "id": "tu_584113bd_21166b71_00000008_4",
+  "title": "Dustforce · Title Update 4",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU4",
+  "title_id": "584113BD",
+  "media_id": "21166B71",
+  "base_version": "00000008",
+  "package_type": "raw_tu",
+  "tu_file": "tu00000008_00000000",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=24194",
+  "size_bytes": 26697728,
+  "added_date": "2015-02-02",
+  "description": "Official title update 4 for the disc with media ID 21166B71 (base version 00000008), from XboxUnity.",
+  "_unity": {
+    "tuid": "24194",
+    "xboxunity_media": "21166B71",
+    "xboxunity_base": "00000008",
+    "xboxunity_hash": "8D68F4EBC6DEA1906194AC813AE29C5DB051FF4D",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

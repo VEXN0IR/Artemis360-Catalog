@@ -1,0 +1,19 @@
+{
+  "id": "jigsaw-guru-5855078d-v0.0.0.0",
+  "title": "Jigsaw Guru",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Jigsaw Guru (Title ID: 5855078D, v0.0.0.0).",
+  "title_id": "5855078D",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Jigsaw%20Guru_5855078D_v0.0.0.0.zip",
+  "size_bytes": 25333958,
+  "sha1": "EFF18CFB9B71B0E6F84B07D1824DE67DE8BAE9EA",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

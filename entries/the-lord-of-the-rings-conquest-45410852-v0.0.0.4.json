@@ -1,0 +1,19 @@
+{
+  "id": "the-lord-of-the-rings-conquest-45410852-v0.0.0.4",
+  "title": "The Lord of the Rings Conquest",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.4",
+  "description": "The Lord of the Rings Conquest (Title ID: 45410852, v0.0.0.4).",
+  "title_id": "45410852",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_8/The%20Lord%20of%20the%20Rings%20Conquest_45410852_v0.0.0.4.zip",
+  "size_bytes": 5812289830,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "90A9BA3AEAAFFAEF458961D22D19DF7B5C2176BC",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "avatar-survival-games-58550d96-v0.0.0.0",
+  "title": "Avatar Survival Games",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Avatar Survival Games (Title ID: 58550D96, v0.0.0.0).",
+  "title_id": "58550D96",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Avatar%20Survival%20Games_58550D96_v0.0.0.0.zip",
+  "size_bytes": 53293254,
+  "sha1": "D1988C249F60070FDE57EA3C4C16623757E3086C",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

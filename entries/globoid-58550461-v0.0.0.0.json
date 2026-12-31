@@ -1,0 +1,19 @@
+{
+  "id": "globoid-58550461-v0.0.0.0",
+  "title": "Globoid",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Globoid (Title ID: 58550461, v0.0.0.0).",
+  "title_id": "58550461",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Globoid_58550461_v0.0.0.0.zip",
+  "size_bytes": 17277126,
+  "sha1": "410D6F116FB7EBA5E49A54426B856E5B92CF5ECB",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

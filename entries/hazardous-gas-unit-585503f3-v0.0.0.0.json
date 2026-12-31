@@ -1,0 +1,19 @@
+{
+  "id": "hazardous-gas-unit-585503f3-v0.0.0.0",
+  "title": "Hazardous Gas Unit",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Hazardous Gas Unit (Title ID: 585503F3, v0.0.0.0).",
+  "title_id": "585503F3",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Hazardous%20Gas%20Unit_585503F3_v0.0.0.0.zip",
+  "size_bytes": 17854662,
+  "sha1": "30486A5A72FF876B94243E7A1B06F8AD993C0D18",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

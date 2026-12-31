@@ -1,0 +1,19 @@
+{
+  "id": "penny-arcade-s-rain-slick-4-58550d3a-v0.0.0.0",
+  "title": "Penny Arcade's Rain-Slick 4",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Penny Arcade's Rain-Slick 4 (Title ID: 58550D3A, v0.0.0.0).",
+  "title_id": "58550D3A",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Penny%20Arcade%27s%20Rain-Slick%204_58550D3A_v0.0.0.0.zip",
+  "size_bytes": 293572806,
+  "sha1": "F9A76C64912AAD722331E71A72710C37AD1D0EE6",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

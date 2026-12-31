@@ -1,0 +1,19 @@
+{
+  "id": "b-b-fatfree-58550d8e-v0.0.0.0",
+  "title": "B&B Fatfree",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "B&B Fatfree (Title ID: 58550D8E, v0.0.0.0).",
+  "title_id": "58550D8E",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/B%26B%20Fatfree_58550D8E_v0.0.0.0.zip",
+  "size_bytes": 114081990,
+  "sha1": "E17451EA2338293DC6437A636F37874B2433D510",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

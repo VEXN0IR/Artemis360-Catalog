@@ -1,0 +1,19 @@
+{
+  "id": "chester-58550951-v0.0.0.0",
+  "title": "Chester",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Chester (Title ID: 58550951, v0.0.0.0).",
+  "title_id": "58550951",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Chester_58550951_v0.0.0.0.zip",
+  "size_bytes": 104300742,
+  "sha1": "8B68E060584727F8F8807CA73221009967FA653C",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

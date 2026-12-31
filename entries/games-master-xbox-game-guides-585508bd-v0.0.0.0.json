@@ -1,0 +1,19 @@
+{
+  "id": "games-master-xbox-game-guides-585508bd-v0.0.0.0",
+  "title": "Games Master Xbox Game Guides",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Games Master Xbox Game Guides (Title ID: 585508BD, v0.0.0.0).",
+  "title_id": "585508BD",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Games%20Master%20Xbox%20Game%20Guides_585508BD_v0.0.0.0.zip",
+  "size_bytes": 55484614,
+  "sha1": "03924BBE4DFB4A25922CF99A002B3F0A454F1AF1",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

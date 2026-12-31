@@ -1,0 +1,19 @@
+{
+  "id": "gravitas-58550a95-v0.0.0.0",
+  "title": "Gravitas",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Gravitas (Title ID: 58550A95, v0.0.0.0).",
+  "title_id": "58550A95",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Gravitas_58550A95_v0.0.0.0.zip",
+  "size_bytes": 21774534,
+  "sha1": "122D47229629F6ABD7D0540F84595A05CEB2C2D4",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "island-adventure-iii-58550d31-v0.0.0.0",
+  "title": "Island Adventure III",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Island Adventure III (Title ID: 58550D31, v0.0.0.0).",
+  "title_id": "58550D31",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Island%20Adventure%20III_58550D31_v0.0.0.0.zip",
+  "size_bytes": 86356166,
+  "sha1": "064F50B153A70874E9D847AFF6E053E7A36CAE57",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "avatar-showdown-58550452-v0.0.0.0",
+  "title": "Avatar Showdown",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Avatar Showdown (Title ID: 58550452, v0.0.0.0).",
+  "title_id": "58550452",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Avatar%20Showdown_58550452_v0.0.0.0.zip",
+  "size_bytes": 26632390,
+  "sha1": "8CDE2A3F71CC688B9FF9622FB6BA4AFF6033868A",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

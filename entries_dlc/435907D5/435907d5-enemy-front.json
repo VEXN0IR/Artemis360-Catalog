@@ -1,0 +1,15 @@
+{
+  "id": "435907d5-enemy-front",
+  "title": "Enemy Front",
+  "name": "Enemy Front",
+  "title_id": "435907D5",
+  "game_title": "Enemy Front",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Enemy%20Front_435907D5.zip",
+  "size_bytes": 328374358,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

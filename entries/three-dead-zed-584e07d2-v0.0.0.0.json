@@ -1,0 +1,19 @@
+{
+  "id": "three-dead-zed-584e07d2-v0.0.0.0",
+  "title": "Three Dead Zed",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Three Dead Zed (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Three%20Dead%20Zed_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 308515014,
+  "sha1": "B89D3C4A4BC486B3763BE08A6FC4AD41B5E840ED",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

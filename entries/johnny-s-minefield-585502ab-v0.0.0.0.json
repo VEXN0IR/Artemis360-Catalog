@@ -1,0 +1,19 @@
+{
+  "id": "johnny-s-minefield-585502ab-v0.0.0.0",
+  "title": "Johnny's Minefield",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Johnny's Minefield (Title ID: 585502AB, v0.0.0.0).",
+  "title_id": "585502AB",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Johnny%27s%20Minefield_585502AB_v0.0.0.0.zip",
+  "size_bytes": 5869766,
+  "sha1": "CFBFEFD85280856F7E22E088D33319695C4F6EE7",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

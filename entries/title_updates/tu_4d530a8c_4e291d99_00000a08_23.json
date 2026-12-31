@@ -1,0 +1,25 @@
+{
+  "id": "tu_4d530a8c_4e291d99_00000a08_23",
+  "title": "World of Tanks: Xbox 360 Edition · Title Update 23",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU23",
+  "title_id": "4D530A8C",
+  "media_id": "4E291D99",
+  "base_version": "00000A08",
+  "package_type": "raw_tu",
+  "tu_file": "tu00000a08_00000000",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=24118",
+  "size_bytes": 60055552,
+  "added_date": "2014-12-28",
+  "description": "Official title update 23 for the disc with media ID 4E291D99 (base version 00000A08), from XboxUnity.",
+  "_unity": {
+    "tuid": "24118",
+    "xboxunity_media": "4E291D99",
+    "xboxunity_base": "00000A08",
+    "xboxunity_hash": "422929F4E1168BD827D4DCD90B1784EF80448010",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

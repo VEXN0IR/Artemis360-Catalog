@@ -1,0 +1,19 @@
+{
+  "id": "indiana-jones-emperor-s-tomb-4256083c-v0.0.0.0-3ef398",
+  "title": "Indiana Jones & Emperor's Tomb",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Indiana Jones & Emperor's Tomb (Title ID: 4256083C, v0.0.0.0).",
+  "title_id": "4256083C",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbox_original_games/Indiana%20Jones%20%26%20Emperor%27s%20Tomb_4256083C_v0.0.0.0_CB6CDABC260E0C11B463AD838A84AFAD8A84CFE2.zip",
+  "size_bytes": 2727559462,
+  "sha1": "F92106ECBBE0E7025225B13595C49571ACC42D5D",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

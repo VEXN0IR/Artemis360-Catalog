@@ -1,0 +1,19 @@
+{
+  "id": "dark-matter-58550ba7-v0.0.0.0",
+  "title": "Dark Matter",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Dark Matter (Title ID: 58550BA7, v0.0.0.0).",
+  "title_id": "58550BA7",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Dark%20Matter_58550BA7_v0.0.0.0.zip",
+  "size_bytes": 7741638,
+  "sha1": "E073B566D2321520A0CCEBD6896545DDC13B0D0D",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,15 @@
+{
+  "id": "54510846-homefront",
+  "title": "Homefront",
+  "name": "Homefront",
+  "title_id": "54510846",
+  "game_title": "Homefront",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Homefront_54510846.zip",
+  "size_bytes": 462495978,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

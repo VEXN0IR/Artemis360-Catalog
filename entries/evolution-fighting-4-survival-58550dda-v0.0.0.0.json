@@ -1,0 +1,19 @@
+{
+  "id": "evolution-fighting-4-survival-58550dda-v0.0.0.0",
+  "title": "Evolution Fighting 4 Survival",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Evolution Fighting 4 Survival (Title ID: 58550DDA, v0.0.0.0).",
+  "title_id": "58550DDA",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Evolution%20Fighting%204%20Survival_58550DDA_v0.0.0.0.zip",
+  "size_bytes": 59093190,
+  "sha1": "0DA4674205A0B3F4FB8A5CC77EBC5ADB2BFC1B8C",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

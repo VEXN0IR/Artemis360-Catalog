@@ -1,0 +1,19 @@
+{
+  "id": "home-run-challenge-585503c4-v0.0.0.0",
+  "title": "Home Run Challenge",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Home Run Challenge (Title ID: 585503C4, v0.0.0.0).",
+  "title_id": "585503C4",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Home%20Run%20Challenge_585503C4_v0.0.0.0.zip",
+  "size_bytes": 46661830,
+  "sha1": "7C81F655F7CC6317F5297C49D092F649FCB97B8A",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

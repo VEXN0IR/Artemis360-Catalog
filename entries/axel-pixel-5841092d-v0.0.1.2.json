@@ -1,0 +1,19 @@
+{
+  "id": "axel-pixel-5841092d-v0.0.1.2",
+  "title": "Axel & Pixel",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Demos",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.1.2",
+  "description": "Axel & Pixel (Title ID: 5841092D, v0.0.1.2).",
+  "title_id": "5841092D",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_game_trials/Axel%20%26%20Pixel_5841092D_v0.0.1.2.zip",
+  "size_bytes": 242352326,
+  "sha1": "8CF1C9FC192537A77A1FC434C10551427F22F8F4",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

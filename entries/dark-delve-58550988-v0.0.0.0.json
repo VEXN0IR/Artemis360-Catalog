@@ -1,0 +1,19 @@
+{
+  "id": "dark-delve-58550988-v0.0.0.0",
+  "title": "Dark Delve",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Dark Delve (Title ID: 58550988, v0.0.0.0).",
+  "title_id": "58550988",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Dark%20Delve_58550988_v0.0.0.0.zip",
+  "size_bytes": 52232390,
+  "sha1": "237AABBF0C352364B44B9362C720E8C80FF211DC",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

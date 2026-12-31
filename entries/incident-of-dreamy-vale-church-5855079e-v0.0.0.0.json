@@ -1,0 +1,19 @@
+{
+  "id": "incident-of-dreamy-vale-church-5855079e-v0.0.0.0",
+  "title": "Incident of Dreamy Vale Church",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Incident of Dreamy Vale Church (Title ID: 5855079E, v0.0.0.0).",
+  "title_id": "5855079E",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Incident%20of%20Dreamy%20Vale%20Church_5855079E_v0.0.0.0.zip",
+  "size_bytes": 42750150,
+  "sha1": "7FA27814BC0913796BD084E4C1CF7F0F64BBF061",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

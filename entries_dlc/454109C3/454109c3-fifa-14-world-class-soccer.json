@@ -1,0 +1,15 @@
+{
+  "id": "454109c3-fifa-14-world-class-soccer",
+  "title": "FIFA 14 World Class Soccer",
+  "name": "FIFA 14 World Class Soccer",
+  "title_id": "454109C3",
+  "game_title": "FIFA 14",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/FIFA%2014%20World%20Class%20Soccer_454109C3.zip",
+  "size_bytes": 171004130,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

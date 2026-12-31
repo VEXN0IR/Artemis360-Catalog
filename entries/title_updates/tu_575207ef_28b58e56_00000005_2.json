@@ -1,0 +1,25 @@
+{
+  "id": "tu_575207ef_28b58e56_00000005_2",
+  "title": "The Lord of the Rings: War in the North · Title Update 2",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU2",
+  "title_id": "575207EF",
+  "media_id": "28B58E56",
+  "base_version": "00000005",
+  "package_type": "raw_tu",
+  "tu_file": "tu00000005_00000000",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=22073",
+  "size_bytes": 5959680,
+  "added_date": "2011-12-28",
+  "description": "Official title update 2 for the disc with media ID 28B58E56 (base version 00000005), from XboxUnity.",
+  "_unity": {
+    "tuid": "22073",
+    "xboxunity_media": "28B58E56",
+    "xboxunity_base": "00000005",
+    "xboxunity_hash": "89E2B992431B4E3F73EEBEF7B26600FF27AC782A",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "tu_354807d1_0e23bb9a_0000000a_1",
+  "title": "Painkiller Hell & Damnation · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "354807D1",
+  "media_id": "0E23BB9A",
+  "base_version": "0000000A",
+  "package_type": "raw_tu",
+  "tu_file": "tu0000000a_00000000",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=24730",
+  "size_bytes": 1376256,
+  "added_date": "2026-12-26",
+  "description": "Official title update 1 for the disc with media ID 0E23BB9A (base version 0000000A), from XboxUnity.",
+  "_unity": {
+    "tuid": "24730",
+    "xboxunity_media": "0E23BB9A",
+    "xboxunity_base": "0000000A",
+    "xboxunity_hash": "5688F9948B03A2E226BE5E6F6A5B709017380D0B",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

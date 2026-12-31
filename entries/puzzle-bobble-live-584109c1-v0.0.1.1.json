@@ -1,0 +1,19 @@
+{
+  "id": "puzzle-bobble-live-584109c1-v0.0.1.1",
+  "title": "PUZZLE BOBBLE Live!",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.1.1",
+  "description": "PUZZLE BOBBLE Live! (Title ID: 584109C1, v0.0.1.1).",
+  "title_id": "584109C1",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/PUZZLE%20BOBBLE%20Live%21_584109C1_v0.0.1.1.zip",
+  "size_bytes": 63279302,
+  "sha1": "B1C6E769A6EC84060B8B621E38541430E20769AA",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

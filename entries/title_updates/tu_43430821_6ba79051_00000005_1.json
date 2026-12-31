@@ -1,0 +1,25 @@
+{
+  "id": "tu_43430821_6ba79051_00000005_1",
+  "title": "U. MARVEL VS. CAPCOM 3 · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "43430821",
+  "media_id": "6BA79051",
+  "base_version": "00000005",
+  "package_type": "raw_tu",
+  "tu_file": "TU_11K6211_000000K000000.0000000000085",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=24617",
+  "size_bytes": 2654208,
+  "added_date": "2026-12-10",
+  "description": "Official title update 1 for the disc with media ID 6BA79051 (base version 00000005), from XboxUnity.",
+  "_unity": {
+    "tuid": "24617",
+    "xboxunity_media": "6BA79051",
+    "xboxunity_base": "00000005",
+    "xboxunity_hash": "89D18F2431210EAD6F5449EE0FE53B1A5CCFB803",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "jungle-animal-chess-58550662-v0.0.0.0",
+  "title": "Jungle (Animal Chess)",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Jungle (Animal Chess) (Title ID: 58550662, v0.0.0.0).",
+  "title_id": "58550662",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Jungle%20%28Animal%20Chess%29_58550662_v0.0.0.0.zip",
+  "size_bytes": 30900422,
+  "sha1": "DA7C81B6B551405580105C5CA21CB8525BE0116D",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

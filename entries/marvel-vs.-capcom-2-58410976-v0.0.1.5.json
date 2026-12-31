@@ -1,0 +1,19 @@
+{
+  "id": "marvel-vs.-capcom-2-58410976-v0.0.1.5",
+  "title": "Marvel vs. Capcom 2",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Demos",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.1.5",
+  "description": "Marvel vs. Capcom 2 (Title ID: 58410976, v0.0.1.5).",
+  "title_id": "58410976",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_game_trials/Marvel%20vs.%20Capcom%202_58410976_v0.0.1.5.zip",
+  "size_bytes": 206205126,
+  "sha1": "64036E3A160CEC91A5E8ABD79E4CDBCBCB3EE3E7",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

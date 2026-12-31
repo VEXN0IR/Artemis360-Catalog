@@ -1,0 +1,15 @@
+{
+  "id": "434307d4-resident-evil-5-biohazard-5",
+  "title": "Resident Evil 5 ~ Biohazard 5",
+  "name": "Resident Evil 5 ~ Biohazard 5",
+  "title_id": "434307D4",
+  "game_title": "RESIDENT EVIL 5",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Resident%20Evil%205%20~%20Biohazard%205_434307D4.zip",
+  "size_bytes": 5247265876,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

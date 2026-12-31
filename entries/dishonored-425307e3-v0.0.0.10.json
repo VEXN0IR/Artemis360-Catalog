@@ -1,0 +1,19 @@
+{
+  "id": "dishonored-425307e3-v0.0.0.10",
+  "title": "Dishonored",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.10",
+  "description": "Dishonored (Title ID: 425307E3, v0.0.0.10).",
+  "title_id": "425307E3",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_3/Dishonored_425307E3_v0.0.0.10.zip",
+  "size_bytes": 4065157414,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "6E79E31A4A8A683578A56A0F7598A5FB50A4C9EC",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "splinter-cell-pandora-tomorrow-555308dc-v0.0.0.0-a769ae",
+  "title": "Splinter Cell Pandora Tomorrow",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Splinter Cell Pandora Tomorrow (Title ID: 555308DC, v0.0.0.0).",
+  "title_id": "555308DC",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbox_original_games/Splinter%20Cell%20Pandora%20Tomorrow_555308DC_v0.0.0.0_3759870550B4EB8B869AF886545BCD830B12C2D1.zip",
+  "size_bytes": 3291791654,
+  "sha1": "348BB77CB124BBD041AC4C9664378157F56F50EA",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

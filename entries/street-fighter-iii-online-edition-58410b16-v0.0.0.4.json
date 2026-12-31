@@ -1,0 +1,19 @@
+{
+  "id": "street-fighter-iii-online-edition-58410b16-v0.0.0.4",
+  "title": "Street Fighter III Online Edition",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.4",
+  "description": "Street Fighter III Online Edition (Title ID: 58410B16, v0.0.0.4).",
+  "title_id": "58410B16",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Street%20Fighter%20III%20Online%20Edition_58410B16_v0.0.0.4.zip",
+  "size_bytes": 738902214,
+  "sha1": "BF50E93F4CE2E00992BA1EC6368C5097F36A091B",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

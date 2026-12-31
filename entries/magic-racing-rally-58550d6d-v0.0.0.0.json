@@ -1,0 +1,19 @@
+{
+  "id": "magic-racing-rally-58550d6d-v0.0.0.0",
+  "title": "Magic Racing Rally",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Magic Racing Rally (Title ID: 58550D6D, v0.0.0.0).",
+  "title_id": "58550D6D",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Magic%20Racing%20Rally_58550D6D_v0.0.0.0.zip",
+  "size_bytes": 149119174,
+  "sha1": "24B1E375926CEA4D648A0D0BA23534BEAE034A9F",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

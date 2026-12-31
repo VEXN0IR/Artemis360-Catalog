@@ -1,0 +1,19 @@
+{
+  "id": "office-politics-585503e3-v0.0.0.0",
+  "title": "Office Politics",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Office Politics (Title ID: 585503E3, v0.0.0.0).",
+  "title_id": "585503E3",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Office%20Politics_585503E3_v0.0.0.0.zip",
+  "size_bytes": 19550406,
+  "sha1": "2BB7E1D491183DC69AC239DB346EAB3115272ED6",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

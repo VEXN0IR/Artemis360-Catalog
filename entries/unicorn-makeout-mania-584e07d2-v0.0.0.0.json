@@ -1,0 +1,19 @@
+{
+  "id": "unicorn-makeout-mania-584e07d2-v0.0.0.0",
+  "title": "Unicorn Makeout Mania",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Unicorn Makeout Mania (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Unicorn%20Makeout%20Mania_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 97763526,
+  "sha1": "9DEB9C254E49F1BE45B1D66AE13E7205CC1B44EC",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

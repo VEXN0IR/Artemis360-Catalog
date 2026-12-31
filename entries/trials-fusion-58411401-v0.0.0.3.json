@@ -1,0 +1,19 @@
+{
+  "id": "trials-fusion-58411401-v0.0.0.3",
+  "title": "Trials Fusion™",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.3",
+  "description": "Trials Fusion™ (Title ID: 58411401, v0.0.0.3).",
+  "title_id": "58411401",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Trials%20Fusion%E2%84%A2_58411401_v0.0.0.3.zip",
+  "size_bytes": 1632141510,
+  "sha1": "61E9D85BE6FD04A8F3E0FE5C5B0E198A84190AA4",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

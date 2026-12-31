@@ -1,0 +1,19 @@
+{
+  "id": "chromehounds-534507d4-v0.0.0.4",
+  "title": "Chromehounds",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.4",
+  "description": "Chromehounds (Title ID: 534507D4, v0.0.0.4).",
+  "title_id": "534507D4",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_2/Chromehounds_534507D4_v0.0.0.4.zip",
+  "size_bytes": 3788103974,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "F58A0257C8A404CB2FF96B0C31BA8F3DDE25A8E3",
+  "requires_auth": false
+}

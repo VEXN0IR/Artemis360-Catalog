@@ -1,0 +1,19 @@
+{
+  "id": "gravity-dash-2-58550a42-v0.0.0.0",
+  "title": "Gravity Dash 2",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Gravity Dash 2 (Title ID: 58550A42, v0.0.0.0).",
+  "title_id": "58550A42",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Gravity%20Dash%202_58550A42_v0.0.0.0.zip",
+  "size_bytes": 5554374,
+  "sha1": "DFC74876353E510E13122C03290FAA9565EF2EA6",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

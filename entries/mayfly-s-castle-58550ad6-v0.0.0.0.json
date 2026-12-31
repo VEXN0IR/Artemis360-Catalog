@@ -1,0 +1,19 @@
+{
+  "id": "mayfly-s-castle-58550ad6-v0.0.0.0",
+  "title": "Mayfly's Castle",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Mayfly's Castle (Title ID: 58550AD6, v0.0.0.0).",
+  "title_id": "58550AD6",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Mayfly%27s%20Castle_58550AD6_v0.0.0.0.zip",
+  "size_bytes": 4800710,
+  "sha1": "513EE22E85C3C98D0B38622D2050E7E599F154EB",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

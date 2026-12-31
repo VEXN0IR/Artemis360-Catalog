@@ -1,0 +1,25 @@
+{
+  "id": "tu_454109ab_064f997b_0000000c_2",
+  "title": "Army of TWO The Devils Cartel · Title Update 2",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU2",
+  "title_id": "454109AB",
+  "media_id": "064F997B",
+  "base_version": "0000000C",
+  "package_type": "raw_tu",
+  "tu_file": "TU_12K22DB_000001G000000.00000000000GC",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=24598",
+  "size_bytes": 3170304,
+  "added_date": "2026-11-18",
+  "description": "Official title update 2 for the disc with media ID 064F997B (base version 0000000C), from XboxUnity.",
+  "_unity": {
+    "tuid": "24598",
+    "xboxunity_media": "064F997B",
+    "xboxunity_base": "0000000C",
+    "xboxunity_hash": "79B5AEBFC5E925EB7D08D7C7576E38809496C0B0",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

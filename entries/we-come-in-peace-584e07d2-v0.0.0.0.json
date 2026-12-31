@@ -1,0 +1,19 @@
+{
+  "id": "we-come-in-peace-584e07d2-v0.0.0.0",
+  "title": "We Come In Peace",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "We Come In Peace (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/We%20Come%20In%20Peace_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 35717318,
+  "sha1": "BB98443DDBAD05CB75EEB8E0D693CB1FB699015B",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

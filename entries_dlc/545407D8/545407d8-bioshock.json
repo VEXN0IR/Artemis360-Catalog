@@ -1,0 +1,15 @@
+{
+  "id": "545407d8-bioshock",
+  "title": "BioShock",
+  "name": "BioShock",
+  "title_id": "545407D8",
+  "game_title": "BioShock",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/BioShock_545407D8.zip",
+  "size_bytes": 20664588,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

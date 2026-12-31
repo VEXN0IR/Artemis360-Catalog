@@ -1,0 +1,19 @@
+{
+  "id": "alpha-ship-58550c39-v0.0.0.0",
+  "title": "Alpha Ship",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Alpha Ship (Title ID: 58550C39, v0.0.0.0).",
+  "title_id": "58550C39",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Alpha%20Ship_58550C39_v0.0.0.0.zip",
+  "size_bytes": 20062406,
+  "sha1": "675B465D554369D05B23D2167FD60A46296F6543",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

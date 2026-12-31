@@ -1,0 +1,15 @@
+{
+  "id": "58410a4d-space-invaders-ig",
+  "title": "Space Invaders IG",
+  "name": "Space Invaders IG",
+  "title_id": "58410A4D",
+  "game_title": "Space Invaders: IG",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Space%20Invaders%20IG_58410A4D.zip",
+  "size_bytes": 172726,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

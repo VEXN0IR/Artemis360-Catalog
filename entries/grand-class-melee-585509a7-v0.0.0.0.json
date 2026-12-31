@@ -1,0 +1,19 @@
+{
+  "id": "grand-class-melee-585509a7-v0.0.0.0",
+  "title": "Grand Class Melee",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Grand Class Melee (Title ID: 585509A7, v0.0.0.0).",
+  "title_id": "585509A7",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Grand%20Class%20Melee_585509A7_v0.0.0.0.zip",
+  "size_bytes": 34902214,
+  "sha1": "FE1B7E4AA7955F6350D56C163F633694EB9EC484",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "freqency-58550354-v0.0.0.0",
+  "title": "Freqµency",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Freqµency (Title ID: 58550354, v0.0.0.0).",
+  "title_id": "58550354",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Freq%C2%B5ency_58550354_v0.0.0.0.zip",
+  "size_bytes": 53797062,
+  "sha1": "381FD757A69F411039368C3678F98A5EED142041",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

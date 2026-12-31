@@ -1,0 +1,19 @@
+{
+  "id": "being-585500f9-v0.0.0.0",
+  "title": "Being",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Being (Title ID: 585500F9, v0.0.0.0).",
+  "title_id": "585500F9",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Being_585500F9_v0.0.0.0.zip",
+  "size_bytes": 30851270,
+  "sha1": "A0D8D45CC583388E1C371E781A4AC61EE619E3B5",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

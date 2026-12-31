@@ -1,0 +1,19 @@
+{
+  "id": "mlb-bobblehead-battle-58410b7c-v0.0.0.3",
+  "title": "MLB® Bobblehead Battle",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.3",
+  "description": "MLB® Bobblehead Battle (Title ID: 58410B7C, v0.0.0.3).",
+  "title_id": "58410B7C",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/MLB%C2%AE%20Bobblehead%20Battle_58410B7C_v0.0.0.3.zip",
+  "size_bytes": 503972038,
+  "sha1": "0D72814C43C062090E3EBD4D9EDEC619CE57E6D6",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

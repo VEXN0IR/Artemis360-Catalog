@@ -1,0 +1,19 @@
+{
+  "id": "diner-dash-584108b5-v0.0.1.1",
+  "title": "Diner Dash®",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Demos",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.1.1",
+  "description": "Diner Dash® (Title ID: 584108B5, v0.0.1.1).",
+  "title_id": "584108B5",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_game_trials/Diner%20Dash%C2%AE_584108B5_v0.0.1.1.zip",
+  "size_bytes": 64827590,
+  "sha1": "BE3297B886CED5FC788F6C596FFB51029E3153A5",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

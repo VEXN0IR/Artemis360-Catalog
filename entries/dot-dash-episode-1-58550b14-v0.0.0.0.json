@@ -1,0 +1,19 @@
+{
+  "id": "dot-dash-episode-1-58550b14-v0.0.0.0",
+  "title": "Dot Dash episode 1",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Dot Dash episode 1 (Title ID: 58550B14, v0.0.0.0).",
+  "title_id": "58550B14",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Dot%20Dash%20episode%201_58550B14_v0.0.0.0.zip",
+  "size_bytes": 16519366,
+  "sha1": "2F9CF080968A44C5DBB44412140F0677820BEB81",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

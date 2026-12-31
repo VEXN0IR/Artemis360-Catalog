@@ -1,0 +1,19 @@
+{
+  "id": "inertia-585506bb-v0.0.0.0",
+  "title": "Inertia!",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Inertia! (Title ID: 585506BB, v0.0.0.0).",
+  "title_id": "585506BB",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Inertia%21_585506BB_v0.0.0.0.zip",
+  "size_bytes": 78282950,
+  "sha1": "3C699E33EB8359A899E167C8CA25EB3C7DEC45CE",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

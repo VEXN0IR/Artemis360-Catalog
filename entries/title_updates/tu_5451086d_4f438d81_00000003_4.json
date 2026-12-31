@@ -1,0 +1,25 @@
+{
+  "id": "tu_5451086d_4f438d81_00000003_4",
+  "title": "Saints Row: The Third · Title Update 4",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU4",
+  "title_id": "5451086D",
+  "media_id": "4F438D81",
+  "base_version": "00000003",
+  "package_type": "raw_tu",
+  "tu_file": "TU_1A5223D_000000C000000.0000000000103",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=22185",
+  "size_bytes": 3727360,
+  "added_date": "2012-03-07",
+  "description": "Official title update 4 for the disc with media ID 4F438D81 (base version 00000003), from XboxUnity.",
+  "_unity": {
+    "tuid": "22185",
+    "xboxunity_media": "4F438D81",
+    "xboxunity_base": "00000003",
+    "xboxunity_hash": "3470DF7045B3811E959CE7AB2FE8CDDE85F9D219",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

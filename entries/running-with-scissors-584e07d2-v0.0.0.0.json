@@ -1,0 +1,19 @@
+{
+  "id": "running-with-scissors-584e07d2-v0.0.0.0",
+  "title": "Running With Scissors",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Running With Scissors (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Running%20With%20Scissors_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 15704262,
+  "sha1": "205B24B628A3299777A64927E2C01D3BA012F106",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

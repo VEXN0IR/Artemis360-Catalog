@@ -1,0 +1,19 @@
+{
+  "id": "ninja360-585507ba-v0.0.0.0",
+  "title": "Ninja360°",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Ninja360° (Title ID: 585507BA, v0.0.0.0).",
+  "title_id": "585507BA",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Ninja360%C2%B0_585507BA_v0.0.0.0.zip",
+  "size_bytes": 40485062,
+  "sha1": "B4730CB08983C6924C7C89633776D1D9B8D0DF01",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

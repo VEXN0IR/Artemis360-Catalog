@@ -1,0 +1,19 @@
+{
+  "id": "pixel-boarder-585503ff-v0.0.0.0",
+  "title": "Pixel Boarder",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Pixel Boarder (Title ID: 585503FF, v0.0.0.0).",
+  "title_id": "585503FF",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Pixel%20Boarder_585503FF_v0.0.0.0.zip",
+  "size_bytes": 73765062,
+  "sha1": "137353336A48F669E52E2EC3E4EAD6448AE6D8E1",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

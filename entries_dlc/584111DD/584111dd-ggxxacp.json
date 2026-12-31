@@ -1,0 +1,15 @@
+{
+  "id": "584111dd-ggxxacp",
+  "title": "GGXXACP",
+  "name": "GGXXACP",
+  "title_id": "584111DD",
+  "game_title": "Guilty Gear XX A Core Plus",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/GGXXACP_584111DD.zip",
+  "size_bytes": 235921652,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

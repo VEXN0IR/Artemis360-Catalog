@@ -1,0 +1,19 @@
+{
+  "id": "monkey-madness-5855095b-v0.0.0.0",
+  "title": "Monkey Madness",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Monkey Madness (Title ID: 5855095B, v0.0.0.0).",
+  "title_id": "5855095B",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Monkey%20Madness_5855095B_v0.0.0.0.zip",
+  "size_bytes": 11493574,
+  "sha1": "CCADA5225620DE98E2D6900F4EBFB08B5562450A",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

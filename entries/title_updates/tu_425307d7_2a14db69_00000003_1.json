@@ -1,0 +1,25 @@
+{
+  "id": "tu_425307d7_2a14db69_00000003_1",
+  "title": "Hunted Demon's Forge · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "425307D7",
+  "media_id": "2A14DB69",
+  "base_version": "00000003",
+  "package_type": "raw_tu",
+  "tu_file": "TU_11561UN_000000C000000.0000000000083",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=21829",
+  "size_bytes": 1474560,
+  "added_date": "2011-08-25",
+  "description": "Official title update 1 for the disc with media ID 2A14DB69 (base version 00000003), from XboxUnity.",
+  "_unity": {
+    "tuid": "21829",
+    "xboxunity_media": "2A14DB69",
+    "xboxunity_base": "00000003",
+    "xboxunity_hash": "A155999FB8AF6087F585B32C11FB773C58760CAB",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "bulkhead-58550cc2-v0.0.0.0",
+  "title": "Bulkhead",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Bulkhead (Title ID: 58550CC2, v0.0.0.0).",
+  "title_id": "58550CC2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Bulkhead_58550CC2_v0.0.0.0.zip",
+  "size_bytes": 75092166,
+  "sha1": "A9CB65D938CFFC6A7C9B97878856DC3A8F797128",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

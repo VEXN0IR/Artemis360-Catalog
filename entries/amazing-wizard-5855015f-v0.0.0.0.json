@@ -1,0 +1,19 @@
+{
+  "id": "amazing-wizard-5855015f-v0.0.0.0",
+  "title": "Amazing Wizard",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Amazing Wizard (Title ID: 5855015F, v0.0.0.0).",
+  "title_id": "5855015F",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Amazing%20Wizard_5855015F_v0.0.0.0.zip",
+  "size_bytes": 10940614,
+  "sha1": "038004E9543424A00319D0F83CE346CAE55CA22F",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

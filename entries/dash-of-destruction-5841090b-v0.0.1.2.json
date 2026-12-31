@@ -1,0 +1,19 @@
+{
+  "id": "dash-of-destruction-5841090b-v0.0.1.2",
+  "title": "Dash of Destruction",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.1.2",
+  "description": "Dash of Destruction (Title ID: 5841090B, v0.0.1.2).",
+  "title_id": "5841090B",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Dash%20of%20Destruction_5841090B_v0.0.1.2.zip",
+  "size_bytes": 62800070,
+  "sha1": "7AE45310428D07FF540D336073BD1D7DC052E60B",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

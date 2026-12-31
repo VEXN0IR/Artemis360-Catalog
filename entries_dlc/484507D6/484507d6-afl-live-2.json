@@ -1,0 +1,15 @@
+{
+  "id": "484507d6-afl-live-2",
+  "title": "AFL Live 2",
+  "name": "AFL Live 2",
+  "title_id": "484507D6",
+  "game_title": "AFL Live 2",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/AFL%20Live%202_484507D6.zip",
+  "size_bytes": 1789882814,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

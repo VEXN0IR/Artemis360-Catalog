@@ -1,0 +1,19 @@
+{
+  "id": "grey-infection-58550a81-v0.0.0.0",
+  "title": "Grey Infection",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Grey Infection (Title ID: 58550A81, v0.0.0.0).",
+  "title_id": "58550A81",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Grey%20Infection_58550A81_v0.0.0.0.zip",
+  "size_bytes": 45748422,
+  "sha1": "8A97433212391B66650E5502E3DE91DC5969A516",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

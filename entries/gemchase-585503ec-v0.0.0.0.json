@@ -1,0 +1,19 @@
+{
+  "id": "gemchase-585503ec-v0.0.0.0",
+  "title": "GemChase",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "GemChase (Title ID: 585503EC, v0.0.0.0).",
+  "title_id": "585503EC",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/GemChase_585503EC_v0.0.0.0.zip",
+  "size_bytes": 124534982,
+  "sha1": "1821EA68BF0EB97053EEC044B53E376B66C1B41A",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

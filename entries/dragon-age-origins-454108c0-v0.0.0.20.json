@@ -1,0 +1,19 @@
+{
+  "id": "dragon-age-origins-454108c0-v0.0.0.20",
+  "title": "Dragon Age Origins",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.20",
+  "description": "Dragon Age Origins (Title ID: 454108C0, v0.0.0.20).",
+  "title_id": "454108C0",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_3/Dragon%20Age%20Origins_454108C0_v0.0.0.20.zip",
+  "size_bytes": 6562373926,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "26CA5F62606CE985DBCEC0208096A0B0884A2609",
+  "requires_auth": false
+}

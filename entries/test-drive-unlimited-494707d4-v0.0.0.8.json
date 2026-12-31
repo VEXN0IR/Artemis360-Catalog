@@ -1,0 +1,19 @@
+{
+  "id": "test-drive-unlimited-494707d4-v0.0.0.8",
+  "title": "Test Drive Unlimited",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.8",
+  "description": "Test Drive Unlimited (Title ID: 494707D4, v0.0.0.8).",
+  "title_id": "494707D4",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_7/Test%20Drive%20Unlimited_494707D4_v0.0.0.8.zip",
+  "size_bytes": 3561644326,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "218CD1715ABF6387F07EDD12A268509B35250535",
+  "requires_auth": false
+}

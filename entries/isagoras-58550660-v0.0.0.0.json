@@ -1,0 +1,19 @@
+{
+  "id": "isagoras-58550660-v0.0.0.0",
+  "title": "Isagoras",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Isagoras (Title ID: 58550660, v0.0.0.0).",
+  "title_id": "58550660",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Isagoras_58550660_v0.0.0.0.zip",
+  "size_bytes": 70451398,
+  "sha1": "239C94A889535F612B8238F92F1937176A8ACAD7",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

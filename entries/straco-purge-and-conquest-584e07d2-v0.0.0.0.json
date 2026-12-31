@@ -1,0 +1,19 @@
+{
+  "id": "straco-purge-and-conquest-584e07d2-v0.0.0.0",
+  "title": "STRACO Purge and Conquest",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "STRACO Purge and Conquest (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/STRACO%20Purge%20and%20Conquest_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 53878982,
+  "sha1": "D291F2F078AD3AFCCD9C6E7DD2AE572B5999B3BC",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

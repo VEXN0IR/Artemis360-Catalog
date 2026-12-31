@@ -1,0 +1,19 @@
+{
+  "id": "risk-58411460-v0.0.0.3",
+  "title": "RISK",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.3",
+  "description": "RISK (Title ID: 58411460, v0.0.0.3).",
+  "title_id": "58411460",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/RISK_58411460_v0.0.0.3.zip",
+  "size_bytes": 1422598342,
+  "sha1": "9348FE0751AB1B0B4C44B5EE2B93BB2D1368A78F",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "avatar-honor-and-duty-58550d93-v0.0.0.0",
+  "title": "Avatar Honor and Duty",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Avatar Honor and Duty (Title ID: 58550D93, v0.0.0.0).",
+  "title_id": "58550D93",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Avatar%20Honor%20and%20Duty_58550D93_v0.0.0.0.zip",
+  "size_bytes": 68149446,
+  "sha1": "C8C42A23C274EB40C885255C40F56831304C3215",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

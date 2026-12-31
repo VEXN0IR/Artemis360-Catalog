@@ -1,0 +1,19 @@
+{
+  "id": "dragons-vs-spaceships-585509fe-v0.0.0.0",
+  "title": "Dragons vs Spaceships",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Dragons vs Spaceships (Title ID: 585509FE, v0.0.0.0).",
+  "title_id": "585509FE",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Dragons%20vs%20Spaceships_585509FE_v0.0.0.0.zip",
+  "size_bytes": 82215110,
+  "sha1": "65B9D3964D80171B6F6FBE9ADF20BC022679F1C6",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

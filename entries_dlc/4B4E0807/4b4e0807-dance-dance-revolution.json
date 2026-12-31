@@ -1,0 +1,15 @@
+{
+  "id": "4b4e0807-dance-dance-revolution",
+  "title": "Dance Dance Revolution",
+  "name": "Dance Dance Revolution",
+  "title_id": "4B4E0807",
+  "game_title": "DanceDanceRevolution",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Dance%20Dance%20Revolution_4B4E0807.zip",
+  "size_bytes": 175003266,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

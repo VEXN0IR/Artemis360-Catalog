@@ -1,0 +1,19 @@
+{
+  "id": "3d-ultra-minigolf-2-58410a3b-v0.0.0.1",
+  "title": "3D Ultra MiniGolf 2",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Demos",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.1",
+  "description": "3D Ultra MiniGolf 2 (Title ID: 58410A3B, v0.0.0.1).",
+  "title_id": "58410A3B",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_game_trials/3D%20Ultra%20MiniGolf%202_58410A3B_v0.0.0.1.zip",
+  "size_bytes": 98787526,
+  "sha1": "B050DF4AC7C66E5582F84E1C593DB2A3417F6C3F",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

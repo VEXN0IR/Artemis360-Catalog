@@ -1,0 +1,19 @@
+{
+  "id": "avatar-takedown-5855053e-v0.0.0.0",
+  "title": "Avatar Takedown",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Avatar Takedown (Title ID: 5855053E, v0.0.0.0).",
+  "title_id": "5855053E",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Avatar%20Takedown_5855053E_v0.0.0.0.zip",
+  "size_bytes": 13480134,
+  "sha1": "C0D72B1B64DE23E6AA07379F7FE040EAE5BF6FF4",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

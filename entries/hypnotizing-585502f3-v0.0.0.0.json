@@ -1,0 +1,19 @@
+{
+  "id": "hypnotizing-585502f3-v0.0.0.0",
+  "title": "Hypnotizing",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Hypnotizing (Title ID: 585502F3, v0.0.0.0).",
+  "title_id": "585502F3",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Hypnotizing_585502F3_v0.0.0.0.zip",
+  "size_bytes": 39317702,
+  "sha1": "A762867A3E4689AC436FC22029CF84ED1C8D63EE",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

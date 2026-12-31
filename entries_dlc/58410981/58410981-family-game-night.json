@@ -1,0 +1,15 @@
+{
+  "id": "58410981-family-game-night",
+  "title": "Family Game Night",
+  "name": "Family Game Night",
+  "title_id": "58410981",
+  "game_title": "Family Game Night",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Family%20Game%20Night_58410981.zip",
+  "size_bytes": 236673782,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

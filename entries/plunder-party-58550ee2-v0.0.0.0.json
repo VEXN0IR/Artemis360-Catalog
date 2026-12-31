@@ -1,0 +1,19 @@
+{
+  "id": "plunder-party-58550ee2-v0.0.0.0",
+  "title": "Plunder Party",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Plunder Party (Title ID: 58550EE2, v0.0.0.0).",
+  "title_id": "58550EE2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Plunder%20Party_58550EE2_v0.0.0.0.zip",
+  "size_bytes": 85332166,
+  "sha1": "D53BA22315CACB4D76B586385FD4EB5BDF56FC82",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

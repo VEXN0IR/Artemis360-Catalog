@@ -1,0 +1,15 @@
+{
+  "id": "58410b48-dead-block",
+  "title": "Dead Block",
+  "name": "Dead Block",
+  "title_id": "58410B48",
+  "game_title": "Dead Block",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Dead%20Block_58410B48.zip",
+  "size_bytes": 141496556,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

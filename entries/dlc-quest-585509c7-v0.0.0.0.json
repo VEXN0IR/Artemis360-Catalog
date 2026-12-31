@@ -1,0 +1,19 @@
+{
+  "id": "dlc-quest-585509c7-v0.0.0.0",
+  "title": "DLC Quest",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "DLC Quest (Title ID: 585509C7, v0.0.0.0).",
+  "title_id": "585509C7",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/DLC%20Quest_585509C7_v0.0.0.0.zip",
+  "size_bytes": 12525766,
+  "sha1": "10C66BB6966DFB699A0500F9F8B4BAA7E4F7E056",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

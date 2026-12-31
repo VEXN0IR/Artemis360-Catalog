@@ -1,0 +1,19 @@
+{
+  "id": "be-a-hero-bundle-58411419-v0.0.0.1",
+  "title": "Be a Hero Bundle",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.1",
+  "description": "Be a Hero Bundle (Title ID: 58411419, v0.0.0.1).",
+  "title_id": "58411419",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Be%20a%20Hero%20Bundle_58411419_v0.0.0.1.zip",
+  "size_bytes": 10244294,
+  "sha1": "959C3BC785EFD3847B3A38A7B3FE86AA958D5DEB",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

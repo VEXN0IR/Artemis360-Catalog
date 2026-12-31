@@ -1,0 +1,19 @@
+{
+  "id": "goolin-5855096a-v0.0.0.0",
+  "title": "GOOLIN",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "GOOLIN (Title ID: 5855096A, v0.0.0.0).",
+  "title_id": "5855096A",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/GOOLIN_5855096A_v0.0.0.0.zip",
+  "size_bytes": 14733510,
+  "sha1": "8C6BE76BB624E24CADBB676CDB93E1A5D4E57C9C",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

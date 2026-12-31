@@ -1,0 +1,15 @@
+{
+  "id": "425607ed-disney-tron-evolution",
+  "title": "Disney TRON Evolution",
+  "name": "Disney TRON Evolution",
+  "title_id": "425607ED",
+  "game_title": "Tron: Evolution",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Disney%20TRON%20Evolution_425607ED.zip",
+  "size_bytes": 413061730,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

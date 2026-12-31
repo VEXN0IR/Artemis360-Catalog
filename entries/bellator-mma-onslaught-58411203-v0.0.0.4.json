@@ -1,0 +1,19 @@
+{
+  "id": "bellator-mma-onslaught-58411203-v0.0.0.4",
+  "title": "Bellator MMA Onslaught",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.4",
+  "description": "Bellator MMA Onslaught (Title ID: 58411203, v0.0.0.4).",
+  "title_id": "58411203",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Bellator%20MMA%20Onslaught_58411203_v0.0.0.4.zip",
+  "size_bytes": 2053148870,
+  "sha1": "44231BD3E7186C75C1E2C68EDDF4993275529292",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

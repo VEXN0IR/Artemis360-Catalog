@@ -1,0 +1,19 @@
+{
+  "id": "risen-3-titan-lords-4b4d07fd-v0.0.0.5",
+  "title": "Risen 3 Titan Lords",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.5",
+  "description": "Risen 3 Titan Lords (Title ID: 4B4D07FD, v0.0.0.5).",
+  "title_id": "4B4D07FD",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_7/Risen%203%20Titan%20Lords_4B4D07FD_v0.0.0.5.zip",
+  "size_bytes": 4168515878,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "7199E87BEAA940FBEF7AD6CAD03A4FEAD2DA2D7C",
+  "requires_auth": false
+}

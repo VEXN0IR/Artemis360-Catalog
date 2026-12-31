@@ -1,0 +1,19 @@
+{
+  "id": "plants-vs.-zombies-584109ff-v0.0.1.4",
+  "title": "Plants vs. Zombies",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.1.4",
+  "description": "Plants vs. Zombies (Title ID: 584109FF, v0.0.1.4).",
+  "title_id": "584109FF",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Plants%20vs.%20Zombies_584109FF_v0.0.1.4.zip",
+  "size_bytes": 87740614,
+  "sha1": "1041AF8BD417F585F8FDC897B03B3CB8F5683879",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "comic-jumper-58410a20-v0.0.1.1",
+  "title": "Comic Jumper",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.1.1",
+  "description": "Comic Jumper (Title ID: 58410A20, v0.0.1.1).",
+  "title_id": "58410A20",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Comic%20Jumper_58410A20_v0.0.1.1.zip",
+  "size_bytes": 2057826502,
+  "sha1": "70D28811E5873DB2B2BD9C1FCF97EC87FF2756F7",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

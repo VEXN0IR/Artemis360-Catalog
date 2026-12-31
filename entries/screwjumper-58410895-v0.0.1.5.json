@@ -1,0 +1,19 @@
+{
+  "id": "screwjumper-58410895-v0.0.1.5",
+  "title": "Screwjumper!",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Demos",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.1.5",
+  "description": "Screwjumper! (Title ID: 58410895, v0.0.1.5).",
+  "title_id": "58410895",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_game_trials/Screwjumper%21_58410895_v0.0.1.5.zip",
+  "size_bytes": 100131014,
+  "sha1": "49BDB651AF05A2C5AC1E6B7393477641F74518A3",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

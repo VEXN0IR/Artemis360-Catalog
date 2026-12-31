@@ -1,0 +1,19 @@
+{
+  "id": "grabbed-by-the-ghoulies-4d5308be-v0.0.0.0",
+  "title": "Grabbed by the Ghoulies™",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Grabbed by the Ghoulies™ (Title ID: 4D5308BE, v0.0.0.0).",
+  "title_id": "4D5308BE",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbox_original_games/Grabbed%20by%20the%20Ghoulies%E2%84%A2_4D5308BE_v0.0.0.0_087039F684C4F83AD4A161469B721E41DEC9E163.zip",
+  "size_bytes": 2722660646,
+  "sha1": "FF1FDF36162A602F6DBFC1DD475F647B06B7FCB3",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

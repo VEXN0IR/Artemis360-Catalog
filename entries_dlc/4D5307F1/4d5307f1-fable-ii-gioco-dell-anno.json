@@ -1,0 +1,15 @@
+{
+  "id": "4d5307f1-fable-ii-gioco-dell-anno",
+  "title": "Fable II Gioco dell'Anno",
+  "name": "Fable II Gioco dell'Anno",
+  "title_id": "4D5307F1",
+  "game_title": "Fable II",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Fable%20II%20Gioco%20dell%27Anno_4D5307F1.zip",
+  "size_bytes": 33407195552,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

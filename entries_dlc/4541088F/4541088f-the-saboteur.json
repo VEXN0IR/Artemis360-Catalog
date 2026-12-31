@@ -1,0 +1,15 @@
+{
+  "id": "4541088f-the-saboteur",
+  "title": "The Saboteur",
+  "name": "The Saboteur",
+  "title_id": "4541088F",
+  "game_title": "The Saboteur",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/The%20Saboteur_4541088F.zip",
+  "size_bytes": 42922218,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "gladiators-escapade-585507a1-v0.0.0.0",
+  "title": "Gladiators Escapade",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Gladiators Escapade (Title ID: 585507A1, v0.0.0.0).",
+  "title_id": "585507A1",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Gladiators%20Escapade_585507A1_v0.0.0.0.zip",
+  "size_bytes": 19996870,
+  "sha1": "473C4670463B210DF24C0A2950C760F7C7CF6E6A",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "panzer-elite-action-354807e3-v0.0.0.0",
+  "title": "Panzer Elite Action",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Panzer Elite Action (Title ID: 354807E3, v0.0.0.0).",
+  "title_id": "354807E3",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbox_original_games/Panzer%20Elite%20Action_354807E3_v0.0.0.0.zip",
+  "size_bytes": 1708249286,
+  "sha1": "E776389A1EDAB7563A3E7C6DA9EF504241ACF26B",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

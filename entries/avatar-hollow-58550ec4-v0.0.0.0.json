@@ -1,0 +1,19 @@
+{
+  "id": "avatar-hollow-58550ec4-v0.0.0.0",
+  "title": "Avatar Hollow",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Avatar Hollow (Title ID: 58550EC4, v0.0.0.0).",
+  "title_id": "58550EC4",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Avatar%20Hollow_58550EC4_v0.0.0.0.zip",
+  "size_bytes": 46555334,
+  "sha1": "798BEC2F21B181503A14E0BF61123F7075657FF8",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

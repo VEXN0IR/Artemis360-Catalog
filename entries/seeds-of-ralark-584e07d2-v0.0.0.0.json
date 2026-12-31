@@ -1,0 +1,19 @@
+{
+  "id": "seeds-of-ralark-584e07d2-v0.0.0.0",
+  "title": "Seeds of Ralark",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Seeds of Ralark (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Seeds%20of%20Ralark_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 33763526,
+  "sha1": "3632F2AF32E41D29523B5F81665FD8D9E6F376A5",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

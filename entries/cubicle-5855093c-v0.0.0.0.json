@@ -1,0 +1,19 @@
+{
+  "id": "cubicle-5855093c-v0.0.0.0",
+  "title": "Cubicle",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Cubicle (Title ID: 5855093C, v0.0.0.0).",
+  "title_id": "5855093C",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Cubicle_5855093C_v0.0.0.0.zip",
+  "size_bytes": 12624070,
+  "sha1": "36F2DECA8021DF6E62E81D96A5B3AD429291D9F2",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

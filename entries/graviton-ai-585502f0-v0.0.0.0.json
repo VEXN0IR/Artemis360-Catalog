@@ -1,0 +1,19 @@
+{
+  "id": "graviton-ai-585502f0-v0.0.0.0",
+  "title": "Graviton AI",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Graviton AI (Title ID: 585502F0, v0.0.0.0).",
+  "title_id": "585502F0",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Graviton%20AI_585502F0_v0.0.0.0.zip",
+  "size_bytes": 42528966,
+  "sha1": "1594971E5161FEC626082DCDB3117A1CDA6A8D73",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

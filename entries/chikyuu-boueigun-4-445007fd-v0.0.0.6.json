@@ -1,0 +1,19 @@
+{
+  "id": "chikyuu-boueigun-4-445007fd-v0.0.0.6",
+  "title": "Chikyuu Boueigun 4",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.6",
+  "description": "Chikyuu Boueigun 4 (Title ID: 445007FD, v0.0.0.6).",
+  "title_id": "445007FD",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_2/Chikyuu%20Boueigun%204_445007FD_v0.0.0.6.zip",
+  "size_bytes": 4689658150,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "D111AE4A2C483576AE00B2578B59FE7A9DEFAAEF",
+  "requires_auth": false
+}

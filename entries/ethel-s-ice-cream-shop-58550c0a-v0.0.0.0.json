@@ -1,0 +1,19 @@
+{
+  "id": "ethel-s-ice-cream-shop-58550c0a-v0.0.0.0",
+  "title": "Ethel's Ice Cream Shop",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Ethel's Ice Cream Shop (Title ID: 58550C0A, v0.0.0.0).",
+  "title_id": "58550C0A",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Ethel%27s%20Ice%20Cream%20Shop_58550C0A_v0.0.0.0.zip",
+  "size_bytes": 32850118,
+  "sha1": "DC282F73428DEDD09712A0C9F90F696A25514B36",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

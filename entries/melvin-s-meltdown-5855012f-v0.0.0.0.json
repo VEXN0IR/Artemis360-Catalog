@@ -1,0 +1,19 @@
+{
+  "id": "melvin-s-meltdown-5855012f-v0.0.0.0",
+  "title": "Melvin's Meltdown",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Melvin's Meltdown (Title ID: 5855012F, v0.0.0.0).",
+  "title_id": "5855012F",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Melvin%27s%20Meltdown_5855012F_v0.0.0.0.zip",
+  "size_bytes": 35979462,
+  "sha1": "42B4787EA6B115566CDDF33560D060004D289911",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

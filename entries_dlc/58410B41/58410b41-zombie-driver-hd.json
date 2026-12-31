@@ -1,0 +1,15 @@
+{
+  "id": "58410b41-zombie-driver-hd",
+  "title": "Zombie Driver HD",
+  "name": "Zombie Driver HD",
+  "title_id": "58410B41",
+  "game_title": "Zombie Driver HD",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Zombie%20Driver%20HD_58410B41.zip",
+  "size_bytes": 83071862,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

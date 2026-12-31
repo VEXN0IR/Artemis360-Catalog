@@ -1,0 +1,19 @@
+{
+  "id": "jewel-quest-584107ea-v0.0.0.0",
+  "title": "Jewel Quest",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Jewel Quest (Title ID: 584107EA, v0.0.0.0).",
+  "title_id": "584107EA",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Jewel%20Quest_584107EA_v0.0.0.0.zip",
+  "size_bytes": 39051462,
+  "sha1": "2919621FABA190F87BA9C95A6C1ED0861CB05CDD",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

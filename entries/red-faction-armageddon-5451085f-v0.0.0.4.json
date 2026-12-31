@@ -1,0 +1,19 @@
+{
+  "id": "red-faction-armageddon-5451085f-v0.0.0.4",
+  "title": "Red Faction Armageddon",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.4",
+  "description": "Red Faction Armageddon (Title ID: 5451085F, v0.0.0.4).",
+  "title_id": "5451085F",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_6/Red%20Faction%20Armageddon_5451085F_v0.0.0.4.zip",
+  "size_bytes": 6342119718,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "E2B55662BE44E012613A0ECD63C7F219FA65D832",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "hitman-absolution-53510804-v0.0.0.27",
+  "title": "Hitman Absolution",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.27",
+  "description": "Hitman Absolution (Title ID: 53510804, v0.0.0.27).",
+  "title_id": "53510804",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_5/Hitman%20Absolution_53510804_v0.0.0.27.zip",
+  "size_bytes": 7808504102,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "F070CE358137DF6ECA72ACEABCB4AA52CD9F84D6",
+  "requires_auth": false
+}

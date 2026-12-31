@@ -1,0 +1,15 @@
+{
+  "id": "435a07d5-deathsmiles",
+  "title": "Deathsmiles",
+  "name": "Deathsmiles",
+  "title_id": "435A07D5",
+  "game_title": "DEATHSMILES",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Deathsmiles_435A07D5.zip",
+  "size_bytes": 1158263622,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

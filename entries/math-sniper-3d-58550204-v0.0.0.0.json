@@ -1,0 +1,19 @@
+{
+  "id": "math-sniper-3d-58550204-v0.0.0.0",
+  "title": "Math Sniper 3D",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Math Sniper 3D (Title ID: 58550204, v0.0.0.0).",
+  "title_id": "58550204",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Math%20Sniper%203D_58550204_v0.0.0.0.zip",
+  "size_bytes": 1544390,
+  "sha1": "9ABBC605FA46FC1C8080F738BC6ACE03F3AEEDB4",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

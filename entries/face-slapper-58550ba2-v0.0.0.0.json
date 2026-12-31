@@ -1,0 +1,19 @@
+{
+  "id": "face-slapper-58550ba2-v0.0.0.0",
+  "title": "Face Slapper",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Face Slapper (Title ID: 58550BA2, v0.0.0.0).",
+  "title_id": "58550BA2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Face%20Slapper_58550BA2_v0.0.0.0.zip",
+  "size_bytes": 9261254,
+  "sha1": "DFAE33590DFEBA7A6A7BA48C64C3106946EA6043",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

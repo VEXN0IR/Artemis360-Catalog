@@ -1,0 +1,15 @@
+{
+  "id": "4b5607e3-fist-of-the-north-star-ken-s-rage-2",
+  "title": "Fist of the North Star Ken's Rage 2",
+  "name": "Fist of the North Star Ken's Rage 2",
+  "title_id": "4B5607E3",
+  "game_title": "Fist of the North Star: Ken's rage 2",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Fist%20of%20the%20North%20Star%20Ken%27s%20Rage%202_4B5607E3.zip",
+  "size_bytes": 590585786,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

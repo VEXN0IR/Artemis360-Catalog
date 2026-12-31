@@ -1,0 +1,19 @@
+{
+  "id": "culture-585500f3-v0.0.0.0",
+  "title": "Culture",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Culture (Title ID: 585500F3, v0.0.0.0).",
+  "title_id": "585500F3",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Culture_585500F3_v0.0.0.0.zip",
+  "size_bytes": 28209350,
+  "sha1": "07BECD7209120F3B19A498207768AAA2B2401959",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

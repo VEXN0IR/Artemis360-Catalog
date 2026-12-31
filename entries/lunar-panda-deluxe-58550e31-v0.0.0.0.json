@@ -1,0 +1,19 @@
+{
+  "id": "lunar-panda-deluxe-58550e31-v0.0.0.0",
+  "title": "Lunar Panda Deluxe",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Lunar Panda Deluxe (Title ID: 58550E31, v0.0.0.0).",
+  "title_id": "58550E31",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Lunar%20Panda%20Deluxe_58550E31_v0.0.0.0.zip",
+  "size_bytes": 99360966,
+  "sha1": "7CABB2C6050CA93EB850D4C8F4E207C548E87BAB",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

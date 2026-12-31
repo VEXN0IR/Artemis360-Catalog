@@ -1,0 +1,19 @@
+{
+  "id": "onechanbara-bikini-samurai-squad-445007ea-v0.0.0.5",
+  "title": "Onechanbara Bikini Samurai Squad",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.5",
+  "description": "Onechanbara Bikini Samurai Squad (Title ID: 445007EA, v0.0.0.5).",
+  "title_id": "445007EA",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_6/Onechanbara%20Bikini%20Samurai%20Squad_445007EA_v0.0.0.5.zip",
+  "size_bytes": 2849665318,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "46F0CDA26C151B24147DD7E27C719EF5FD4D2B42",
+  "requires_auth": false
+}

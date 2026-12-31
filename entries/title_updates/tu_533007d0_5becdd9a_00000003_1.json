@@ -1,0 +1,25 @@
+{
+  "id": "tu_533007d0_5becdd9a_00000003_1",
+  "title": "Caladrius · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "533007D0",
+  "media_id": "5BECDD9A",
+  "base_version": "00000003",
+  "package_type": "raw_tu",
+  "tu_file": "TU_19J01UG_000000C000000.0000000000083",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=24582",
+  "size_bytes": 1052672,
+  "added_date": "2026-11-15",
+  "description": "Official title update 1 for the disc with media ID 5BECDD9A (base version 00000003), from XboxUnity.",
+  "_unity": {
+    "tuid": "24582",
+    "xboxunity_media": "5BECDD9A",
+    "xboxunity_base": "00000003",
+    "xboxunity_hash": "C902778E3A3E5A205CE875A23D97EACE0E6E6170",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

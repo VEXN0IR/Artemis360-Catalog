@@ -1,0 +1,19 @@
+{
+  "id": "basketball-machine-585505d4-v0.0.0.0",
+  "title": "Basketball Machine",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Basketball Machine (Title ID: 585505D4, v0.0.0.0).",
+  "title_id": "585505D4",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Basketball%20Machine_585505D4_v0.0.0.0.zip",
+  "size_bytes": 5791942,
+  "sha1": "2D681EC15103F2CC07CDF47F7E1F512FE8036828",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

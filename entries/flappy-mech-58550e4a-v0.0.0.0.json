@@ -1,0 +1,19 @@
+{
+  "id": "flappy-mech-58550e4a-v0.0.0.0",
+  "title": "Flappy Mech",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Flappy Mech (Title ID: 58550E4A, v0.0.0.0).",
+  "title_id": "58550E4A",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Flappy%20Mech_58550E4A_v0.0.0.0.zip",
+  "size_bytes": 46604486,
+  "sha1": "2B79B7E554C61B34159B0DACC148BA5BF62F844A",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

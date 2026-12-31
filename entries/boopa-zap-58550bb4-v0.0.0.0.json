@@ -1,0 +1,19 @@
+{
+  "id": "boopa-zap-58550bb4-v0.0.0.0",
+  "title": "Boopa Zap",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Boopa Zap (Title ID: 58550BB4, v0.0.0.0).",
+  "title_id": "58550BB4",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Boopa%20Zap_58550BB4_v0.0.0.0.zip",
+  "size_bytes": 15552710,
+  "sha1": "A1227369900ECC2141C71E5690689AB8D9EDC680",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

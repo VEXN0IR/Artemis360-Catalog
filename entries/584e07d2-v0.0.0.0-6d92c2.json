@@ -1,0 +1,19 @@
+{
+  "id": "584e07d2-v0.0.0.0-6d92c2",
+  "title": "クレッシェンドシンフォニー",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "クレッシェンドシンフォニー (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/%E3%82%AF%E3%83%AC%E3%83%83%E3%82%B7%E3%82%A7%E3%83%B3%E3%83%89%E3%82%B7%E3%83%B3%E3%83%95%E3%82%A9%E3%83%8B%E3%83%BC_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 22008006,
+  "sha1": "511C83EF9ECDC8E5E442B583C9A6260E134FB601",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

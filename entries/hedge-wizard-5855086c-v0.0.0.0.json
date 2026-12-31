@@ -1,0 +1,19 @@
+{
+  "id": "hedge-wizard-5855086c-v0.0.0.0",
+  "title": "Hedge Wizard",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Hedge Wizard (Title ID: 5855086C, v0.0.0.0).",
+  "title_id": "5855086C",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Hedge%20Wizard_5855086C_v0.0.0.0.zip",
+  "size_bytes": 22175942,
+  "sha1": "D12D91E4B4CD34B74F38E685E4FAC6509F0EE826",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

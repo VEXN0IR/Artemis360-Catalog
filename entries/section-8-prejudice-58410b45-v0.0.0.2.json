@@ -1,0 +1,19 @@
+{
+  "id": "section-8-prejudice-58410b45-v0.0.0.2",
+  "title": "Section 8® Prejudice™",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.2",
+  "description": "Section 8® Prejudice™ (Title ID: 58410B45, v0.0.0.2).",
+  "title_id": "58410B45",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Section%208%C2%AE%20Prejudice%E2%84%A2_58410B45_v0.0.0.2.zip",
+  "size_bytes": 1915736262,
+  "sha1": "0D7CF7990684BEDE336E17998B2E47E5E0483ABF",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

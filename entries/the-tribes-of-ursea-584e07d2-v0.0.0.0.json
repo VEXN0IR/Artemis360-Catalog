@@ -1,0 +1,19 @@
+{
+  "id": "the-tribes-of-ursea-584e07d2-v0.0.0.0",
+  "title": "The Tribes of Ursea",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "The Tribes of Ursea (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/The%20Tribes%20of%20Ursea_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 51736774,
+  "sha1": "02B75A0AA45D553D5B1C142FCD006E6970E2C65C",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

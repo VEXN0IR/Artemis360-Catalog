@@ -1,0 +1,19 @@
+{
+  "id": "apex-5855095e-v0.0.0.0",
+  "title": "Apex",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Apex (Title ID: 5855095E, v0.0.0.0).",
+  "title_id": "5855095E",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Apex_5855095E_v0.0.0.0.zip",
+  "size_bytes": 15052998,
+  "sha1": "798C37CB53AB353A73FB8A4EC2FAC7A509AE8FD6",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

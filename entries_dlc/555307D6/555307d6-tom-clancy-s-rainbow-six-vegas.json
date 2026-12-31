@@ -1,0 +1,15 @@
+{
+  "id": "555307d6-tom-clancy-s-rainbow-six-vegas",
+  "title": "Tom Clancy's Rainbow Six Vegas",
+  "name": "Tom Clancy's Rainbow Six Vegas",
+  "title_id": "555307D6",
+  "game_title": "TC's RainbowSix Vegas",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Tom%20Clancy%27s%20Rainbow%20Six%20Vegas_555307D6.zip",
+  "size_bytes": 1458950570,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "footboholics-58550c60-v0.0.0.0",
+  "title": "Footboholics",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Footboholics (Title ID: 58550C60, v0.0.0.0).",
+  "title_id": "58550C60",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Footboholics_58550C60_v0.0.0.0.zip",
+  "size_bytes": 78606534,
+  "sha1": "A64DC9D7BD2372E6EDCE2D36BC9F29CC6EC03B50",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

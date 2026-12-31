@@ -1,0 +1,25 @@
+{
+  "id": "tu_454108ce_6ee5a52f_00000001_2",
+  "title": "Mass Effect 2 · Title Update 2",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU2",
+  "title_id": "454108CE",
+  "media_id": "6EE5A52F",
+  "base_version": "00000001",
+  "package_type": "raw_tu",
+  "tu_file": "TU_12K226E_0000004000000.00000000000G1",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=21569",
+  "size_bytes": 3919872,
+  "added_date": "2011-06-08",
+  "description": "Official title update 2 for the disc with media ID 6EE5A52F (base version 00000001), from XboxUnity.",
+  "_unity": {
+    "tuid": "21569",
+    "xboxunity_media": "6EE5A52F",
+    "xboxunity_base": "00000001",
+    "xboxunity_hash": "9A0C0716204F751B51E15925E6E0F6586C2F5041",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

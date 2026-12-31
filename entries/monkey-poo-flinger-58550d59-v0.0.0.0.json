@@ -1,0 +1,19 @@
+{
+  "id": "monkey-poo-flinger-58550d59-v0.0.0.0",
+  "title": "Monkey Poo Flinger",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Monkey Poo Flinger (Title ID: 58550D59, v0.0.0.0).",
+  "title_id": "58550D59",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Monkey%20Poo%20Flinger_58550D59_v0.0.0.0.zip",
+  "size_bytes": 48763078,
+  "sha1": "A955AE5FFA758813730FB58256D5EE28E47370E9",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

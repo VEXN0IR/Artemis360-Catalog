@@ -1,0 +1,19 @@
+{
+  "id": "two-worlds-ii-5a4507da-v0.0.0.10",
+  "title": "Two Worlds II",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.10",
+  "description": "Two Worlds II (Title ID: 5A4507DA, v0.0.0.10).",
+  "title_id": "5A4507DA",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_8/Two%20Worlds%20II_5A4507DA_v0.0.0.10.zip",
+  "size_bytes": 4858847526,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "2587DFC813EF62C21ADABC3AC3E6A62573BA35B5",
+  "requires_auth": false
+}

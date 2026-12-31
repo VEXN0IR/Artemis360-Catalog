@@ -1,0 +1,19 @@
+{
+  "id": "caterpillar-capers-58550c02-v0.0.0.0",
+  "title": "Caterpillar Capers",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Caterpillar Capers (Title ID: 58550C02, v0.0.0.0).",
+  "title_id": "58550C02",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Caterpillar%20Capers_58550C02_v0.0.0.0.zip",
+  "size_bytes": 1196230,
+  "sha1": "EC5312BFBA9761BBBBC3D77EFA581428979F2961",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

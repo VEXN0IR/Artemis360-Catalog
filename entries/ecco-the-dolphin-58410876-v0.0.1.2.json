@@ -1,0 +1,19 @@
+{
+  "id": "ecco-the-dolphin-58410876-v0.0.1.2",
+  "title": "Ecco the Dolphin",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.1.2",
+  "description": "Ecco the Dolphin (Title ID: 58410876, v0.0.1.2).",
+  "title_id": "58410876",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Ecco%20the%20Dolphin_58410876_v0.0.1.2.zip",
+  "size_bytes": 70389958,
+  "sha1": "F5A973EA351F61629B09FE5DDF2B1BCEA4BDD872",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

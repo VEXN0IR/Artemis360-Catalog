@@ -1,0 +1,19 @@
+{
+  "id": "360-mega-app-pack-hd-5855029b-v0.0.0.0",
+  "title": "360 Mega App Pack HD",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "360 Mega App Pack HD (Title ID: 5855029B, v0.0.0.0).",
+  "title_id": "5855029B",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/360%20Mega%20App%20Pack%20HD_5855029B_v0.0.0.0.zip",
+  "size_bytes": 22454470,
+  "sha1": "05FFCA94B3B284D59CE4418577A0B4038F44877F",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

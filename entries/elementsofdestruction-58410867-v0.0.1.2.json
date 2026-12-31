@@ -1,0 +1,19 @@
+{
+  "id": "elementsofdestruction-58410867-v0.0.1.2",
+  "title": "ElementsOfDestruction",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.1.2",
+  "description": "ElementsOfDestruction (Title ID: 58410867, v0.0.1.2).",
+  "title_id": "58410867",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/ElementsOfDestruction_58410867_v0.0.1.2.zip",
+  "size_bytes": 106442950,
+  "sha1": "DF5913DD39E4E2BA97A0D50AC0F7B1BE69A9C24C",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

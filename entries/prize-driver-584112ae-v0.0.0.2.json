@@ -1,0 +1,19 @@
+{
+  "id": "prize-driver-584112ae-v0.0.0.2",
+  "title": "Prize Driver",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.2",
+  "description": "Prize Driver (Title ID: 584112AE, v0.0.0.2).",
+  "title_id": "584112AE",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Prize%20Driver_584112AE_v0.0.0.2.zip",
+  "size_bytes": 228057286,
+  "sha1": "8235B26FC4509815FCC8FC6B12BA9B5061D6D649",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

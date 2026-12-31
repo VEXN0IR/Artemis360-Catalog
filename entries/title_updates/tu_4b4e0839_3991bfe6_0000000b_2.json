@@ -1,0 +1,25 @@
+{
+  "id": "tu_4b4e0839_3991bfe6_0000000b_2",
+  "title": "Birds of Steel · Title Update 2",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU2",
+  "title_id": "4B4E0839",
+  "media_id": "3991BFE6",
+  "base_version": "0000000B",
+  "package_type": "raw_tu",
+  "tu_file": "TU_15KS21P_000001C000000.00000000000GB",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=22901",
+  "size_bytes": 774144,
+  "added_date": "2013-03-18",
+  "description": "Official title update 2 for the disc with media ID 3991BFE6 (base version 0000000B), from XboxUnity.",
+  "_unity": {
+    "tuid": "22901",
+    "xboxunity_media": "3991BFE6",
+    "xboxunity_base": "0000000B",
+    "xboxunity_hash": "5E07E1251A80A23B7944EE35A1D3DCE63EBBE60E",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

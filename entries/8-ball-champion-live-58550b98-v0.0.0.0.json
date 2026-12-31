@@ -1,0 +1,19 @@
+{
+  "id": "8-ball-champion-live-58550b98-v0.0.0.0",
+  "title": "8 Ball Champion LIVE",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "8 Ball Champion LIVE (Title ID: 58550B98, v0.0.0.0).",
+  "title_id": "58550B98",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/8%20Ball%20Champion%20LIVE_58550B98_v0.0.0.0.zip",
+  "size_bytes": 82821318,
+  "sha1": "6BB9E48A9D08B66261D9ACE65BE55C0F51104D0A",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

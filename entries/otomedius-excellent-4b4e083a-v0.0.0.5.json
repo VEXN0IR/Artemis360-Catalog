@@ -1,0 +1,19 @@
+{
+  "id": "otomedius-excellent-4b4e083a-v0.0.0.5",
+  "title": "Otomedius Excellent",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.5",
+  "description": "Otomedius Excellent (Title ID: 4B4E083A, v0.0.0.5).",
+  "title_id": "4B4E083A",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_6/Otomedius%20Excellent_4B4E083A_v0.0.0.5.zip",
+  "size_bytes": 2411757862,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "68A06767E4A4623996664AFCA766A6F264BC8E7D",
+  "requires_auth": false
+}

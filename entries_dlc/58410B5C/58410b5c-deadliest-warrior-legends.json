@@ -1,0 +1,15 @@
+{
+  "id": "58410b5c-deadliest-warrior-legends",
+  "title": "Deadliest Warrior Legends",
+  "name": "Deadliest Warrior Legends",
+  "title_id": "58410B5C",
+  "game_title": "Deadliest Warrior: Legends",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Deadliest%20Warrior%20Legends_58410B5C.zip",
+  "size_bytes": 4698352,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "christmas-rocks-58550a00-v0.0.0.0",
+  "title": "Christmas Rocks!",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Christmas Rocks! (Title ID: 58550A00, v0.0.0.0).",
+  "title_id": "58550A00",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Christmas%20Rocks%21_58550A00_v0.0.0.0.zip",
+  "size_bytes": 24477894,
+  "sha1": "D9D7E85CEF37A518334902196AF9CDA222C6C922",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,15 @@
+{
+  "id": "454108f1-army-of-two-the-40th-day",
+  "title": "Army of Two The 40th Day",
+  "name": "Army of Two The 40th Day",
+  "title_id": "454108F1",
+  "game_title": "Army of Two The 40th Day",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Army%20of%20Two%20The%2040th%20Day_454108F1.zip",
+  "size_bytes": 592875756,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

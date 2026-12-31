@@ -1,0 +1,19 @@
+{
+  "id": "avatar-s-rock-paper-scissors-58550873-v0.0.0.0",
+  "title": "Avatar's Rock Paper Scissors",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Avatar's Rock Paper Scissors (Title ID: 58550873, v0.0.0.0).",
+  "title_id": "58550873",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Avatar%27s%20Rock%20Paper%20Scissors_58550873_v0.0.0.0.zip",
+  "size_bytes": 15810758,
+  "sha1": "DDFE0953F7A0DAF8F514737DE0022490B0BEA834",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "attack-of-the-zombie-horde-2-58550e0e-v0.0.0.0",
+  "title": "Attack of the Zombie Horde 2",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Attack of the Zombie Horde 2 (Title ID: 58550E0E, v0.0.0.0).",
+  "title_id": "58550E0E",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Attack%20of%20the%20Zombie%20Horde%202_58550E0E_v0.0.0.0.zip",
+  "size_bytes": 84123846,
+  "sha1": "EBB15F93C1AB4E54AC0142FDA945251FE222D28E",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

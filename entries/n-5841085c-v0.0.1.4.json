@@ -1,0 +1,19 @@
+{
+  "id": "n-5841085c-v0.0.1.4",
+  "title": "N+",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.1.4",
+  "description": "N+ (Title ID: 5841085C, v0.0.1.4).",
+  "title_id": "5841085C",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/N%2B_5841085C_v0.0.1.4.zip",
+  "size_bytes": 13607110,
+  "sha1": "93C7505EC483FA64FF0E138C82B1A94799538C50",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

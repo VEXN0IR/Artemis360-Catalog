@@ -1,0 +1,19 @@
+{
+  "id": "lumi-585505a7-v0.0.0.0",
+  "title": "Lumi",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Lumi (Title ID: 585505A7, v0.0.0.0).",
+  "title_id": "585505A7",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Lumi_585505A7_v0.0.0.0.zip",
+  "size_bytes": 162070726,
+  "sha1": "EE2C211259A694A011351375C7B537014234CA76",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

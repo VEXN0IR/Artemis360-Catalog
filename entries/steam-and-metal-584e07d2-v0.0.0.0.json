@@ -1,0 +1,19 @@
+{
+  "id": "steam-and-metal-584e07d2-v0.0.0.0",
+  "title": "Steam and Metal",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Steam and Metal (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Steam%20and%20Metal_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 53502150,
+  "sha1": "D692E7121A780720E45D451BD43B248F66FCBE06",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

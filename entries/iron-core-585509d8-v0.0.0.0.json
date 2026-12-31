@@ -1,0 +1,19 @@
+{
+  "id": "iron-core-585509d8-v0.0.0.0",
+  "title": "Iron Core",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Iron Core (Title ID: 585509D8, v0.0.0.0).",
+  "title_id": "585509D8",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Iron%20Core_585509D8_v0.0.0.0.zip",
+  "size_bytes": 27594950,
+  "sha1": "3F2448B1CDBA4D699F6A2B51C10D22FDF35F0FE9",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

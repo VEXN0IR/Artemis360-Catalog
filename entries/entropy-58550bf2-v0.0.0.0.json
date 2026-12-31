@@ -1,0 +1,19 @@
+{
+  "id": "entropy-58550bf2-v0.0.0.0",
+  "title": "Entropy",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Entropy (Title ID: 58550BF2, v0.0.0.0).",
+  "title_id": "58550BF2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Entropy_58550BF2_v0.0.0.0.zip",
+  "size_bytes": 114917574,
+  "sha1": "8272C35681852C630AC493565CEB8347FD89068E",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

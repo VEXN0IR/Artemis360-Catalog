@@ -1,0 +1,19 @@
+{
+  "id": "tmnt-oots-584113c2-v0.0.0.2",
+  "title": "TMNT OOTS",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.2",
+  "description": "TMNT OOTS (Title ID: 584113C2, v0.0.0.2).",
+  "title_id": "584113C2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/TMNT%20OOTS_584113C2_v0.0.0.2.zip",
+  "size_bytes": 1916158150,
+  "sha1": "084C67D88E42CC741A1BFD6BEB64EEDE864EF051",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

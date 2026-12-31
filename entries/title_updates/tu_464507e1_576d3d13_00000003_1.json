@@ -1,0 +1,25 @@
+{
+  "id": "tu_464507e1_576d3d13_00000003_1",
+  "title": "Farming Simulator 15 · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "464507E1",
+  "media_id": "576D3D13",
+  "base_version": "00000003",
+  "package_type": "raw_tu",
+  "tu_file": "TU_134A1V1_000000C000000.0000000000083",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=24607",
+  "size_bytes": 3100672,
+  "added_date": "2026-12-10",
+  "description": "Official title update 1 for the disc with media ID 576D3D13 (base version 00000003), from XboxUnity.",
+  "_unity": {
+    "tuid": "24607",
+    "xboxunity_media": "576D3D13",
+    "xboxunity_base": "00000003",
+    "xboxunity_hash": "5C581F97B4A6B785F68851E9F50E3EF1A09F219E",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

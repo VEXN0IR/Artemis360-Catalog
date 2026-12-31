@@ -1,0 +1,19 @@
+{
+  "id": "nuage-58550a8d-v0.0.0.0",
+  "title": "Nuage",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Nuage (Title ID: 58550A8D, v0.0.0.0).",
+  "title_id": "58550A8D",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Nuage_58550A8D_v0.0.0.0.zip",
+  "size_bytes": 24821958,
+  "sha1": "241A4BF52530C784FB4C16F14F90661E8126715D",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "war-rapier-43210-584e07d2-v0.0.0.0",
+  "title": "War Rapier 43210",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "War Rapier 43210 (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/War%20Rapier%2043210_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 89628870,
+  "sha1": "B90C0DC14B7EA1A9AF3C7F52676B0B69FDA681AC",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

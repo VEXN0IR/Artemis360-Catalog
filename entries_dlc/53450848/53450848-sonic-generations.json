@@ -1,0 +1,15 @@
+{
+  "id": "53450848-sonic-generations",
+  "title": "Sonic Generations",
+  "name": "Sonic Generations",
+  "title_id": "53450848",
+  "game_title": "Sonic Generations",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Sonic%20Generations_53450848.zip",
+  "size_bytes": 60403952,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

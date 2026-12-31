@@ -1,0 +1,19 @@
+{
+  "id": "get-to-tha-choppa-1-58550508-v0.0.0.0",
+  "title": "GET TO THA CHOPPA!!1",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "GET TO THA CHOPPA!!1 (Title ID: 58550508, v0.0.0.0).",
+  "title_id": "58550508",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/GET%20TO%20THA%20CHOPPA%21%211_58550508_v0.0.0.0.zip",
+  "size_bytes": 15954118,
+  "sha1": "48CB3C917AFF519845E6A600880CEA020A5DA475",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

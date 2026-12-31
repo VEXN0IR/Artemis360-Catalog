@@ -1,0 +1,15 @@
+{
+  "id": "4d5308c9-kinect-sports",
+  "title": "Kinect Sports",
+  "name": "Kinect Sports",
+  "title_id": "4D5308C9",
+  "game_title": "Kinect Sports",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Kinect%20Sports_4D5308C9.zip",
+  "size_bytes": 37831154,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

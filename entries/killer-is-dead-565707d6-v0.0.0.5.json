@@ -1,0 +1,19 @@
+{
+  "id": "killer-is-dead-565707d6-v0.0.0.5",
+  "title": "Killer Is Dead",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.5",
+  "description": "Killer Is Dead (Title ID: 565707D6, v0.0.0.5).",
+  "title_id": "565707D6",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_5/Killer%20Is%20Dead_565707D6_v0.0.0.5.zip",
+  "size_bytes": 4829114662,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "D8A24826824D316268913EBF25599AD2C1A75C45",
+  "requires_auth": false
+}

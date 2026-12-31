@@ -1,0 +1,25 @@
+{
+  "id": "tu_45410961_1e99896f_00000008_1",
+  "title": "Need for Speed Most Wanted · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "45410961",
+  "media_id": "1E99896F",
+  "base_version": "00000008",
+  "package_type": "raw_tu",
+  "tu_file": "TU_12K22B1_0000010000000.0000000000088",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=22597",
+  "size_bytes": 397312,
+  "added_date": "2012-11-06",
+  "description": "Official title update 1 for the disc with media ID 1E99896F (base version 00000008), from XboxUnity.",
+  "_unity": {
+    "tuid": "22597",
+    "xboxunity_media": "1E99896F",
+    "xboxunity_base": "00000008",
+    "xboxunity_hash": "26F4FFE1E1B1D95F6DAF15D24725192C9D91CA29",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

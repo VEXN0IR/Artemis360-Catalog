@@ -1,0 +1,19 @@
+{
+  "id": "fire-up-5855042d-v0.0.0.0",
+  "title": "Fire Up",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Fire Up (Title ID: 5855042D, v0.0.0.0).",
+  "title_id": "5855042D",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Fire%20Up_5855042D_v0.0.0.0.zip",
+  "size_bytes": 39694534,
+  "sha1": "0D246C514C99FAD61C914C8CEA4AF1B1FDA7C316",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

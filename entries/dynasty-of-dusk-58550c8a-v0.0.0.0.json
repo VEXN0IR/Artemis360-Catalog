@@ -1,0 +1,19 @@
+{
+  "id": "dynasty-of-dusk-58550c8a-v0.0.0.0",
+  "title": "Dynasty of Dusk",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Dynasty of Dusk (Title ID: 58550C8A, v0.0.0.0).",
+  "title_id": "58550C8A",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Dynasty%20of%20Dusk_58550C8A_v0.0.0.0.zip",
+  "size_bytes": 20435142,
+  "sha1": "00E72B0DC468F2CEB1AED34EB486B839B91C0DE8",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "cubage-585500f4-v0.0.0.0",
+  "title": "Cubage",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Cubage (Title ID: 585500F4, v0.0.0.0).",
+  "title_id": "585500F4",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Cubage_585500F4_v0.0.0.0.zip",
+  "size_bytes": 8528070,
+  "sha1": "2A3A595DF2B9447C2C7D04EEEDCDD7D8739305B3",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

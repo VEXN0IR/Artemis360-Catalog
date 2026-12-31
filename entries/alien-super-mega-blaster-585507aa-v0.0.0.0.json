@@ -1,0 +1,19 @@
+{
+  "id": "alien-super-mega-blaster-585507aa-v0.0.0.0",
+  "title": "Alien Super Mega Blaster",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Alien Super Mega Blaster (Title ID: 585507AA, v0.0.0.0).",
+  "title_id": "585507AA",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Alien%20Super%20Mega%20Blaster_585507AA_v0.0.0.0.zip",
+  "size_bytes": 13336774,
+  "sha1": "4A2BA6E93B71C9AE24CA9123D137780DB3E7D5E3",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

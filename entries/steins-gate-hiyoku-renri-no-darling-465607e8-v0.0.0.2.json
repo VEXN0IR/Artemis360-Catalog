@@ -1,0 +1,19 @@
+{
+  "id": "steins-gate-hiyoku-renri-no-darling-465607e8-v0.0.0.2",
+  "title": "Steins;Gate Hiyoku Renri no Darling",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.2",
+  "description": "Steins;Gate Hiyoku Renri no Darling (Title ID: 465607E8, v0.0.0.2).",
+  "title_id": "465607E8",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_7/Steins%3BGate%20Hiyoku%20Renri%20no%20Darling_465607E8_v0.0.0.2.zip",
+  "size_bytes": 3926556966,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "07DC4152065C0BB965606F63987342C047C4CEF1",
+  "requires_auth": false
+}

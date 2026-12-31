@@ -1,0 +1,19 @@
+{
+  "id": "city-tuesday-58550bd7-v0.0.0.0",
+  "title": "City Tuesday",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "City Tuesday (Title ID: 58550BD7, v0.0.0.0).",
+  "title_id": "58550BD7",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/City%20Tuesday_58550BD7_v0.0.0.0.zip",
+  "size_bytes": 38564038,
+  "sha1": "014C159D999808F3610D1239A3AEFEB58951DBA2",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

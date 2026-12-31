@@ -1,0 +1,19 @@
+{
+  "id": "twp-spine-of-the-world-584e07d2-v0.0.0.0",
+  "title": "TWP Spine of the World",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "TWP Spine of the World (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/TWP%20Spine%20of%20the%20World_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 104734918,
+  "sha1": "32DFBE654B6B196B569D1778E0078198E6EED58A",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

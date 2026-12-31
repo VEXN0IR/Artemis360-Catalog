@@ -1,0 +1,19 @@
+{
+  "id": "quad-force-584e07d2-v0.0.0.0",
+  "title": "Quad Force",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Quad Force (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Quad%20Force_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 29479110,
+  "sha1": "851C937D31A7BB8F20C3D18AD380C9CC12BE0F96",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "fear-the-dronx-5855069e-v0.0.0.0",
+  "title": "Fear The Dronx",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Fear The Dronx (Title ID: 5855069E, v0.0.0.0).",
+  "title_id": "5855069E",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Fear%20The%20Dronx_5855069E_v0.0.0.0.zip",
+  "size_bytes": 17584326,
+  "sha1": "3757544EFE51C232FF32206038C23CBEF3ACF4EC",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

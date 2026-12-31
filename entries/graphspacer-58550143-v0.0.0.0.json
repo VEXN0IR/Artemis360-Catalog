@@ -1,0 +1,19 @@
+{
+  "id": "graphspacer-58550143-v0.0.0.0",
+  "title": "GraphSpacer",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "GraphSpacer (Title ID: 58550143, v0.0.0.0).",
+  "title_id": "58550143",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/GraphSpacer_58550143_v0.0.0.0.zip",
+  "size_bytes": 39018694,
+  "sha1": "865B2B5979E9CFCFACF59F2F357D24A583B83D77",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

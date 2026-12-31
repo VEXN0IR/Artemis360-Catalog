@@ -1,0 +1,19 @@
+{
+  "id": "galax-e-mail-58550112-v0.0.0.0",
+  "title": "Galax-e-mail",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Galax-e-mail (Title ID: 58550112, v0.0.0.0).",
+  "title_id": "58550112",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Galax-e-mail_58550112_v0.0.0.0.zip",
+  "size_bytes": 8462534,
+  "sha1": "80E1C831AE5746F574647FD7DADE3F87C32858B2",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

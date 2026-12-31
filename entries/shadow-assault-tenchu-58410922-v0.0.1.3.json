@@ -1,0 +1,19 @@
+{
+  "id": "shadow-assault-tenchu-58410922-v0.0.1.3",
+  "title": "Shadow Assault Tenchu",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.1.3",
+  "description": "Shadow Assault Tenchu (Title ID: 58410922, v0.0.1.3).",
+  "title_id": "58410922",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Shadow%20Assault%20Tenchu_58410922_v0.0.1.3.zip",
+  "size_bytes": 98427078,
+  "sha1": "DBCF82B3D5D7DD0A1AD36C5A0570829AF0C2CF43",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

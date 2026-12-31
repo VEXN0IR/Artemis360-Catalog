@@ -1,0 +1,19 @@
+{
+  "id": "who-s-the-daddy-584e07d2-v0.0.0.0",
+  "title": "Who's the Daddy",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Who's the Daddy (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Who%27s%20the%20Daddy_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 54579398,
+  "sha1": "7D576E66CA25D0B54E33EAAF9A6D16A4995106D9",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

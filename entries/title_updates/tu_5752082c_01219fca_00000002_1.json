@@ -1,0 +1,25 @@
+{
+  "id": "tu_5752082c_01219fca_00000002_1",
+  "title": "Shadow of Mordor · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "5752082C",
+  "media_id": "01219FCA",
+  "base_version": "00000002",
+  "package_type": "raw_tu",
+  "tu_file": "TU_1BL421C_0000008000000.0000000000082",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=24004",
+  "size_bytes": 1961984,
+  "added_date": "2014-11-21",
+  "description": "Official title update 1 for the disc with media ID 01219FCA (base version 00000002), from XboxUnity.",
+  "_unity": {
+    "tuid": "24004",
+    "xboxunity_media": "01219FCA",
+    "xboxunity_base": "00000002",
+    "xboxunity_hash": "199E36E35A82D362150C43AC454CD6EFFB3907BF",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

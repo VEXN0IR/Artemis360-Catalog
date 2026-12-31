@@ -1,0 +1,25 @@
+{
+  "id": "tu_584112a1_1a83baab_00000004_1",
+  "title": "Ski Race · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "584112A1",
+  "media_id": "1A83BAAB",
+  "base_version": "00000004",
+  "package_type": "raw_tu",
+  "tu_file": "tu00000004_00000000",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=24737",
+  "size_bytes": 1769472,
+  "added_date": "2026-12-26",
+  "description": "Official title update 1 for the disc with media ID 1A83BAAB (base version 00000004), from XboxUnity.",
+  "_unity": {
+    "tuid": "24737",
+    "xboxunity_media": "1A83BAAB",
+    "xboxunity_base": "00000004",
+    "xboxunity_hash": "08D54A09636FC624D185409A2BC9B0E4A0C7AE00",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

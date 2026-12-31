@@ -1,0 +1,19 @@
+{
+  "id": "bomberman-live-5841083f-v0.0.1.5",
+  "title": "Bomberman LIVE",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.1.5",
+  "description": "Bomberman LIVE (Title ID: 5841083F, v0.0.1.5).",
+  "title_id": "5841083F",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Bomberman%20LIVE_5841083F_v0.0.1.5.zip",
+  "size_bytes": 46616774,
+  "sha1": "9B588386D7606194E0EF8305665FE5DC473B5E1D",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

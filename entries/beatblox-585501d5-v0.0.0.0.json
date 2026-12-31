@@ -1,0 +1,19 @@
+{
+  "id": "beatblox-585501d5-v0.0.0.0",
+  "title": "BeatBlox",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "BeatBlox (Title ID: 585501D5, v0.0.0.0).",
+  "title_id": "585501D5",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/BeatBlox_585501D5_v0.0.0.0.zip",
+  "size_bytes": 35823814,
+  "sha1": "C7254B6A7FBCCDD850DA7C867F0DD64EF3B7AEFD",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

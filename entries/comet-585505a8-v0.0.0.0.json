@@ -1,0 +1,19 @@
+{
+  "id": "comet-585505a8-v0.0.0.0",
+  "title": "Comet!",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Comet! (Title ID: 585505A8, v0.0.0.0).",
+  "title_id": "585505A8",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Comet%21_585505A8_v0.0.0.0.zip",
+  "size_bytes": 45891782,
+  "sha1": "2C4CE57E993E558096166121509815DEB13D1B28",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

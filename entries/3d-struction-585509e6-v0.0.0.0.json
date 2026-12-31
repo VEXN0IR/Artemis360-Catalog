@@ -1,0 +1,19 @@
+{
+  "id": "3d-struction-585509e6-v0.0.0.0",
+  "title": "3D-struction",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "3D-struction (Title ID: 585509E6, v0.0.0.0).",
+  "title_id": "585509E6",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/3D-struction_585509E6_v0.0.0.0.zip",
+  "size_bytes": 25755846,
+  "sha1": "7A8356A61CFE88D63078299472BE43256F5C048B",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

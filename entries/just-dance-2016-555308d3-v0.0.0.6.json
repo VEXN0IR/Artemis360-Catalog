@@ -1,0 +1,19 @@
+{
+  "id": "just-dance-2016-555308d3-v0.0.0.6",
+  "title": "Just Dance 2016",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.6",
+  "description": "Just Dance 2016 (Title ID: 555308D3, v0.0.0.6).",
+  "title_id": "555308D3",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_5/Just%20Dance%202016_555308D3_v0.0.0.6.zip",
+  "size_bytes": 8230449446,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "E2AF0793AC97B17553AD658FAC386254C5D6207C",
+  "requires_auth": false
+}

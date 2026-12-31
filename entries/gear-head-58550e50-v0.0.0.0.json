@@ -1,0 +1,19 @@
+{
+  "id": "gear-head-58550e50-v0.0.0.0",
+  "title": "Gear Head",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Gear Head (Title ID: 58550E50, v0.0.0.0).",
+  "title_id": "58550E50",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Gear%20Head_58550E50_v0.0.0.0.zip",
+  "size_bytes": 49909958,
+  "sha1": "41FC752446F489ECCFCE386A7D9EF0C25E21C86D",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

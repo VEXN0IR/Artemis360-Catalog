@@ -1,0 +1,19 @@
+{
+  "id": "chompy-chomp-chomp-58550b2b-v0.0.0.0",
+  "title": "Chompy Chomp Chomp",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Chompy Chomp Chomp (Title ID: 58550B2B, v0.0.0.0).",
+  "title_id": "58550B2B",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Chompy%20Chomp%20Chomp_58550B2B_v0.0.0.0.zip",
+  "size_bytes": 105930950,
+  "sha1": "F1A4A1BD5A90C42428C0102A27ED8C18FBD35CF1",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

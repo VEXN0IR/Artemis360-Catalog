@@ -1,0 +1,19 @@
+{
+  "id": "exisled-58550122-v0.0.0.0",
+  "title": "Exisled",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Exisled (Title ID: 58550122, v0.0.0.0).",
+  "title_id": "58550122",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Exisled_58550122_v0.0.0.0.zip",
+  "size_bytes": 30904518,
+  "sha1": "AD77D0FC35D63AC5AEE6551D84AD82784A4808DB",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

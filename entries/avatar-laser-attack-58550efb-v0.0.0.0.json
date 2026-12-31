@@ -1,0 +1,19 @@
+{
+  "id": "avatar-laser-attack-58550efb-v0.0.0.0",
+  "title": "Avatar Laser Attack",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Avatar Laser Attack (Title ID: 58550EFB, v0.0.0.0).",
+  "title_id": "58550EFB",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Avatar%20Laser%20Attack_58550EFB_v0.0.0.0.zip",
+  "size_bytes": 84418758,
+  "sha1": "CEFC670E9C5562013CC3EDFF627C6CE11709941C",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

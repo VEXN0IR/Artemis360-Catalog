@@ -1,0 +1,19 @@
+{
+  "id": "avatar-drop-585502da-v0.0.0.0",
+  "title": "Avatar Drop",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Avatar Drop (Title ID: 585502DA, v0.0.0.0).",
+  "title_id": "585502DA",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Avatar%20Drop_585502DA_v0.0.0.0.zip",
+  "size_bytes": 17043654,
+  "sha1": "615BE33D59978988F60AEFFDEF313EB905FA4AB2",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

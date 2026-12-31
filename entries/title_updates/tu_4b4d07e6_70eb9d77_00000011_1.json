@@ -1,0 +1,25 @@
+{
+  "id": "tu_4b4d07e6_70eb9d77_00000011_1",
+  "title": "Risen 2: Dark Waters · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "4B4D07E6",
+  "media_id": "70EB9D77",
+  "base_version": "00000011",
+  "package_type": "raw_tu",
+  "tu_file": "TU_15KQ1V6_0000024000000.000000000008H",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=22482",
+  "size_bytes": 1458176,
+  "added_date": "2012-08-21",
+  "description": "Official title update 1 for the disc with media ID 70EB9D77 (base version 00000011), from XboxUnity.",
+  "_unity": {
+    "tuid": "22482",
+    "xboxunity_media": "70EB9D77",
+    "xboxunity_base": "00000011",
+    "xboxunity_hash": "7F64D2AD724FA23257577B4246F434AFDD8C2555",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

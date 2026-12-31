@@ -1,0 +1,25 @@
+{
+  "id": "tu_5841149f_2b9fd046_00000002_1",
+  "title": "Goosebumps: The Game · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "5841149F",
+  "media_id": "2B9FD046",
+  "base_version": "00000002",
+  "package_type": "raw_tu",
+  "tu_file": "tu00000002_00000000",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=24781",
+  "size_bytes": 31563776,
+  "added_date": "2026-12-26",
+  "description": "Official title update 1 for the disc with media ID 2B9FD046 (base version 00000002), from XboxUnity.",
+  "_unity": {
+    "tuid": "24781",
+    "xboxunity_media": "2B9FD046",
+    "xboxunity_base": "00000002",
+    "xboxunity_hash": "C750317A73D2D7E900A2F9253837A2840D324709",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

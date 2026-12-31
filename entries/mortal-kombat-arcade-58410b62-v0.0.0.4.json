@@ -1,0 +1,19 @@
+{
+  "id": "mortal-kombat-arcade-58410b62-v0.0.0.4",
+  "title": "Mortal Kombat Arcade",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.4",
+  "description": "Mortal Kombat Arcade (Title ID: 58410B62, v0.0.0.4).",
+  "title_id": "58410B62",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Mortal%20Kombat%20Arcade_58410B62_v0.0.0.4.zip",
+  "size_bytes": 247857350,
+  "sha1": "CA95C62AC64E3D975C7D09B801F4B0C8FD91E8A6",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,25 @@
+{
+  "id": "tu_55530873_28a5326d_00000003_4",
+  "title": "Rocksmith · Title Update 4",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU4",
+  "title_id": "55530873",
+  "media_id": "28A5326D",
+  "base_version": "00000003",
+  "package_type": "raw_tu",
+  "tu_file": "tu00000003_00000000",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=22470",
+  "size_bytes": 18276352,
+  "added_date": "2012-08-14",
+  "description": "Official title update 4 for the disc with media ID 28A5326D (base version 00000003), from XboxUnity.",
+  "_unity": {
+    "tuid": "22470",
+    "xboxunity_media": "28A5326D",
+    "xboxunity_base": "00000003",
+    "xboxunity_hash": "AEA617359EB8641C11C361DA91D952ADED862AAB",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

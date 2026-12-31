@@ -1,0 +1,25 @@
+{
+  "id": "tu_545107de_4aa00b03_00000005_1",
+  "title": "MX vs. ATV: Untamed · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "545107DE",
+  "media_id": "4AA00B03",
+  "base_version": "00000005",
+  "package_type": "raw_tu",
+  "tu_file": "TU_1A521UU_000000K000000.0000000000085",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=24621",
+  "size_bytes": 1757184,
+  "added_date": "2026-12-10",
+  "description": "Official title update 1 for the disc with media ID 4AA00B03 (base version 00000005), from XboxUnity.",
+  "_unity": {
+    "tuid": "24621",
+    "xboxunity_media": "4AA00B03",
+    "xboxunity_base": "00000005",
+    "xboxunity_hash": "BA1687D604846B0681511140CDCFB59293F20F84",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

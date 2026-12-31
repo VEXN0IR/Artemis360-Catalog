@@ -1,0 +1,15 @@
+{
+  "id": "5454085d-bioshock-infinite",
+  "title": "BioShock Infinite",
+  "name": "BioShock Infinite",
+  "title_id": "5454085D",
+  "game_title": "BioShock Infinite",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/BioShock%20Infinite_5454085D.zip",
+  "size_bytes": 12392917234,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

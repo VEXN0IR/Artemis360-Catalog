@@ -1,0 +1,19 @@
+{
+  "id": "gallery-world-cities-58550332-v0.0.0.0",
+  "title": "Gallery World Cities",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Gallery World Cities (Title ID: 58550332, v0.0.0.0).",
+  "title_id": "58550332",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Gallery%20World%20Cities_58550332_v0.0.0.0.zip",
+  "size_bytes": 54198470,
+  "sha1": "6C53322D09FC80B9142FDE16864694B04515AF17",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

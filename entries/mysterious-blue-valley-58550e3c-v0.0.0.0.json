@@ -1,0 +1,19 @@
+{
+  "id": "mysterious-blue-valley-58550e3c-v0.0.0.0",
+  "title": "Mysterious Blue Valley",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Mysterious Blue Valley (Title ID: 58550E3C, v0.0.0.0).",
+  "title_id": "58550E3C",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Mysterious%20Blue%20Valley_58550E3C_v0.0.0.0.zip",
+  "size_bytes": 15270086,
+  "sha1": "D7E2CD55A6394BE183545EC53D29AE4F9C282870",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "4.5-trillion-puzzle-58550e84-v0.0.0.0",
+  "title": "4.5 Trillion Puzzle",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "4.5 Trillion Puzzle (Title ID: 58550E84, v0.0.0.0).",
+  "title_id": "58550E84",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/4.5%20Trillion%20Puzzle_58550E84_v0.0.0.0.zip",
+  "size_bytes": 5820614,
+  "sha1": "23CBA971D6C7AF94A648714511D15E11C01BB9F4",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

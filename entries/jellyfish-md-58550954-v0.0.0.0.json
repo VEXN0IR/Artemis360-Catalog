@@ -1,0 +1,19 @@
+{
+  "id": "jellyfish-md-58550954-v0.0.0.0",
+  "title": "Jellyfish MD",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Jellyfish MD (Title ID: 58550954, v0.0.0.0).",
+  "title_id": "58550954",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Jellyfish%20MD_58550954_v0.0.0.0.zip",
+  "size_bytes": 20684998,
+  "sha1": "28B00C602E90D39C154C0EFCA64DE7F1F06AD6F9",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

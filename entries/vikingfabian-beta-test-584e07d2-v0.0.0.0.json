@@ -1,0 +1,19 @@
+{
+  "id": "vikingfabian-beta-test-584e07d2-v0.0.0.0",
+  "title": "vikingfabian beta test",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "vikingfabian beta test (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/vikingfabian%20beta%20test_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 8671430,
+  "sha1": "20A802718666E4B895DD9884FD79A5DAD626B12E",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

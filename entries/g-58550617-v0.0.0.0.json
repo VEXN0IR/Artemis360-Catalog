@@ -1,0 +1,19 @@
+{
+  "id": "g-58550617-v0.0.0.0",
+  "title": "G!",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "G! (Title ID: 58550617, v0.0.0.0).",
+  "title_id": "58550617",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/G%21_58550617_v0.0.0.0.zip",
+  "size_bytes": 14516422,
+  "sha1": "48E6D768792ACD5A272B77E3FA5663418D02A5F8",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

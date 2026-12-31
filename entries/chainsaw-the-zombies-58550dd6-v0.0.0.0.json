@@ -1,0 +1,19 @@
+{
+  "id": "chainsaw-the-zombies-58550dd6-v0.0.0.0",
+  "title": "Chainsaw The Zombies",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Chainsaw The Zombies (Title ID: 58550DD6, v0.0.0.0).",
+  "title_id": "58550DD6",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Chainsaw%20The%20Zombies_58550DD6_v0.0.0.0.zip",
+  "size_bytes": 21934278,
+  "sha1": "DE075F9DE0FFD5BD60C840ABC8295DF377FB97E1",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

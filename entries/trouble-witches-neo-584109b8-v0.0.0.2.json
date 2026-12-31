@@ -1,0 +1,19 @@
+{
+  "id": "trouble-witches-neo-584109b8-v0.0.0.2",
+  "title": "TROUBLE WITCHES NEO",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Demos",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.2",
+  "description": "TROUBLE WITCHES NEO (Title ID: 584109B8, v0.0.0.2).",
+  "title_id": "584109B8",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_game_trials/TROUBLE%20WITCHES%20NEO_584109B8_v0.0.0.2.zip",
+  "size_bytes": 990822598,
+  "sha1": "8E629DE371E4966C0142DD8B304564BA2ACE0581",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "hell-yeah-wrath-of-the-dead-rabbit-58410b92-v0.0.0.2",
+  "title": "HELL YEAH! Wrath of the Dead Rabbit",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.2",
+  "description": "HELL YEAH! Wrath of the Dead Rabbit (Title ID: 58410B92, v0.0.0.2).",
+  "title_id": "58410B92",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/HELL%20YEAH%21%20Wrath%20of%20the%20Dead%20Rabbit_58410B92_v0.0.0.2.zip",
+  "size_bytes": 724746438,
+  "sha1": "C10251D6D5CE83610F2F28C31BFF69C89F712C05",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "lips-music-store-4d5308da-v0.0.1.4",
+  "title": "Lips Music Store",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.1.4",
+  "description": "Lips Music Store (Title ID: 4D5308DA, v0.0.1.4).",
+  "title_id": "4D5308DA",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_5/Lips%20Music%20Store_4D5308DA_v0.0.1.4.zip",
+  "size_bytes": 86843590,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "74D78986E3C41F16B556F83ED98A31302CB60D4C",
+  "requires_auth": false
+}

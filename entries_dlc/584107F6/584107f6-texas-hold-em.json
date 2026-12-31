@@ -1,0 +1,15 @@
+{
+  "id": "584107f6-texas-hold-em",
+  "title": "Texas Hold'em",
+  "name": "Texas Hold'em",
+  "title_id": "584107F6",
+  "game_title": "Texas Hold'em",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Texas%20Hold%27em_584107F6.zip",
+  "size_bytes": 6464200,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

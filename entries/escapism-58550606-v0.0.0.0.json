@@ -1,0 +1,19 @@
+{
+  "id": "escapism-58550606-v0.0.0.0",
+  "title": "Escapism",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Escapism (Title ID: 58550606, v0.0.0.0).",
+  "title_id": "58550606",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Escapism_58550606_v0.0.0.0.zip",
+  "size_bytes": 144429254,
+  "sha1": "65695C7EB3134E4079298E78524CF1729FC5BD64",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

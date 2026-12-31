@@ -1,0 +1,25 @@
+{
+  "id": "tu_465607dd_5d130648_00000001_1",
+  "title": "メモリーズオフ ゆびきりの記憶 · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "465607DD",
+  "media_id": "5D130648",
+  "base_version": "00000001",
+  "package_type": "raw_tu",
+  "tu_file": "TU_135C1UT_0000004000000.0000000000081",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=23422",
+  "size_bytes": 430080,
+  "added_date": "2013-12-27",
+  "description": "Official title update 1 for the disc with media ID 5D130648 (base version 00000001), from XboxUnity.",
+  "_unity": {
+    "tuid": "23422",
+    "xboxunity_media": "5D130648",
+    "xboxunity_base": "00000001",
+    "xboxunity_hash": "3A8336F53D45C8C1E8457C1C3A60E617D18ABCD3",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

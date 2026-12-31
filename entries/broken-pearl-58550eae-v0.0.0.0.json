@@ -1,0 +1,19 @@
+{
+  "id": "broken-pearl-58550eae-v0.0.0.0",
+  "title": "Broken Pearl",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Broken Pearl (Title ID: 58550EAE, v0.0.0.0).",
+  "title_id": "58550EAE",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Broken%20Pearl_58550EAE_v0.0.0.0.zip",
+  "size_bytes": 40423622,
+  "sha1": "9D82060CE5C1B8ACBED96951348EB44D6FC9208D",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "combat-tanks-58550578-v0.0.0.0",
+  "title": "Combat tanks",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Combat tanks (Title ID: 58550578, v0.0.0.0).",
+  "title_id": "58550578",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Combat%20tanks_58550578_v0.0.0.0.zip",
+  "size_bytes": 91898054,
+  "sha1": "2BE32277D85C07F6ABB2B24E40D7A93C54657768",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

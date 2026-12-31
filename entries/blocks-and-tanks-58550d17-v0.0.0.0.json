@@ -1,0 +1,19 @@
+{
+  "id": "blocks-and-tanks-58550d17-v0.0.0.0",
+  "title": "Blocks and Tanks",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Blocks and Tanks (Title ID: 58550D17, v0.0.0.0).",
+  "title_id": "58550D17",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Blocks%20and%20Tanks_58550D17_v0.0.0.0.zip",
+  "size_bytes": 149893318,
+  "sha1": "2916E5AEC65E4625B322639D9C6BF9E3EF92DF27",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

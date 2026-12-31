@@ -1,0 +1,19 @@
+{
+  "id": "brimstone-an-action-rpg-58550bdc-v0.0.0.0",
+  "title": "Brimstone - An Action RPG",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Brimstone - An Action RPG (Title ID: 58550BDC, v0.0.0.0).",
+  "title_id": "58550BDC",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Brimstone%20-%20An%20Action%20RPG_58550BDC_v0.0.0.0.zip",
+  "size_bytes": 47775942,
+  "sha1": "AEB20F37091190F3119B51FEFB97A538244838F1",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

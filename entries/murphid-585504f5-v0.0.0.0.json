@@ -1,0 +1,19 @@
+{
+  "id": "murphid-585504f5-v0.0.0.0",
+  "title": "Murphid",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Murphid (Title ID: 585504F5, v0.0.0.0).",
+  "title_id": "585504F5",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Murphid_585504F5_v0.0.0.0.zip",
+  "size_bytes": 26681542,
+  "sha1": "8D5B7069E301A545E40DEA970A944F1CA9D0F634",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

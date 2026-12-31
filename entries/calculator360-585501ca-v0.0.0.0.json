@@ -1,0 +1,19 @@
+{
+  "id": "calculator360-585501ca-v0.0.0.0",
+  "title": "Calculator360",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Calculator360 (Title ID: 585501CA, v0.0.0.0).",
+  "title_id": "585501CA",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Calculator360_585501CA_v0.0.0.0.zip",
+  "size_bytes": 12206278,
+  "sha1": "7950EB7746986E1DB87F26CFD05FF678917F74E3",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "hop-til-you-drop-58550d2c-v0.0.0.0",
+  "title": "Hop Til You Drop",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Hop Til You Drop (Title ID: 58550D2C, v0.0.0.0).",
+  "title_id": "58550D2C",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Hop%20Til%20You%20Drop_58550D2C_v0.0.0.0.zip",
+  "size_bytes": 13062342,
+  "sha1": "490B7F53E3E5F4D60558710EFF2C0A49295E8281",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

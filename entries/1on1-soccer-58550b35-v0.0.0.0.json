@@ -1,0 +1,19 @@
+{
+  "id": "1on1-soccer-58550b35-v0.0.0.0",
+  "title": "1on1 Soccer",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "1on1 Soccer (Title ID: 58550B35, v0.0.0.0).",
+  "title_id": "58550B35",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/1on1%20Soccer_58550B35_v0.0.0.0.zip",
+  "size_bytes": 4862150,
+  "sha1": "F63331CC7333E76AC96F2C690EAC25D044677D45",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

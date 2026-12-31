@@ -1,0 +1,19 @@
+{
+  "id": "battlestar-galactica-58410861-v0.0.1.2",
+  "title": "Battlestar Galactica",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Demos",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.1.2",
+  "description": "Battlestar Galactica (Title ID: 58410861, v0.0.1.2).",
+  "title_id": "58410861",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_game_trials/Battlestar%20Galactica_58410861_v0.0.1.2.zip",
+  "size_bytes": 64348358,
+  "sha1": "5DAA6C35DB0F16D6550A25DF3F7307CB13D2E1DB",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "lifeguard-58550e39-v0.0.0.0",
+  "title": "Lifeguard",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Lifeguard (Title ID: 58550E39, v0.0.0.0).",
+  "title_id": "58550E39",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Lifeguard_58550E39_v0.0.0.0.zip",
+  "size_bytes": 161009862,
+  "sha1": "5BA76CB18585DD724194AB2754965E0CB89D139E",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

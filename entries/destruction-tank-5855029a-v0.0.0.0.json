@@ -1,0 +1,19 @@
+{
+  "id": "destruction-tank-5855029a-v0.0.0.0",
+  "title": "DESTRUCTION TANK",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "DESTRUCTION TANK (Title ID: 5855029A, v0.0.0.0).",
+  "title_id": "5855029A",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/DESTRUCTION%20TANK_5855029A_v0.0.0.0.zip",
+  "size_bytes": 15052998,
+  "sha1": "743837DC43FCB5FE93587309A9E9A460B526DC89",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

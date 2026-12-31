@@ -1,0 +1,19 @@
+{
+  "id": "the-american-hot-dog-race-584e07d2-v0.0.0.0",
+  "title": "The American Hot Dog Race",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "The American Hot Dog Race (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/The%20American%20Hot%20Dog%20Race_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 27275462,
+  "sha1": "AE7A02E714D0FDDA4FF3AF8A38CEF0DDC042D016",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

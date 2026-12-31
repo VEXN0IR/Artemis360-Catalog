@@ -1,0 +1,19 @@
+{
+  "id": "ghouls-n-gals-58550ec0-v0.0.0.0",
+  "title": "Ghouls N Gals",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Ghouls N Gals (Title ID: 58550EC0, v0.0.0.0).",
+  "title_id": "58550EC0",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Ghouls%20N%20Gals_58550EC0_v0.0.0.0.zip",
+  "size_bytes": 104210630,
+  "sha1": "FA9CC45A6F16265ED2214D00B291485829B4A597",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,25 @@
+{
+  "id": "tu_4b5907e6_12d654c3_00000007_2",
+  "title": "DARK · Title Update 2",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU2",
+  "title_id": "4B5907E6",
+  "media_id": "12D654C3",
+  "base_version": "00000007",
+  "package_type": "raw_tu",
+  "tu_file": "TU_15LI1V6_000000S000000.00000000000G7",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=23478",
+  "size_bytes": 1564672,
+  "added_date": "2014-02-07",
+  "description": "Official title update 2 for the disc with media ID 12D654C3 (base version 00000007), from XboxUnity.",
+  "_unity": {
+    "tuid": "23478",
+    "xboxunity_media": "12D654C3",
+    "xboxunity_base": "00000007",
+    "xboxunity_hash": "443EF3912FD1F68D0CB0DCE44BF5252814774549",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

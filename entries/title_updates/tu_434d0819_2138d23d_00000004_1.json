@@ -1,0 +1,25 @@
+{
+  "id": "tu_434d0819_2138d23d_00000004_1",
+  "title": "DiRT 2 · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "434D0819",
+  "media_id": "2138D23D",
+  "base_version": "00000004",
+  "package_type": "raw_tu",
+  "tu_file": "TU_11KQ20P_000000G000000.0000000000084",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=24063",
+  "size_bytes": 2498560,
+  "added_date": "2014-12-16",
+  "description": "Official title update 1 for the disc with media ID 2138D23D (base version 00000004), from XboxUnity.",
+  "_unity": {
+    "tuid": "24063",
+    "xboxunity_media": "2138D23D",
+    "xboxunity_base": "00000004",
+    "xboxunity_hash": "5CA213CC0DDFFFEA12F6B0982CF8895AA880C856",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

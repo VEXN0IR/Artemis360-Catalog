@@ -1,0 +1,25 @@
+{
+  "id": "tu_4b5907ea_5fd2a433_00000003_2",
+  "title": "Tropico 5 · Title Update 2",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU2",
+  "title_id": "4B5907EA",
+  "media_id": "5FD2A433",
+  "base_version": "00000003",
+  "package_type": "raw_tu",
+  "tu_file": "tu00000003_00000000",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=24339",
+  "size_bytes": 164052992,
+  "added_date": "2015-06-26",
+  "description": "Official title update 2 for the disc with media ID 5FD2A433 (base version 00000003), from XboxUnity.",
+  "_unity": {
+    "tuid": "24339",
+    "xboxunity_media": "5FD2A433",
+    "xboxunity_base": "00000003",
+    "xboxunity_hash": "25A1E2CE09BCE43338041D3F3D3123DBA2611932",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

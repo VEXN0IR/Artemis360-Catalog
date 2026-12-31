@@ -1,0 +1,19 @@
+{
+  "id": "galaga-legions-dx-58410af9-v0.0.0.2",
+  "title": "Galaga Legions DX",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.2",
+  "description": "Galaga Legions DX (Title ID: 58410AF9, v0.0.0.2).",
+  "title_id": "58410AF9",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Galaga%20Legions%20DX_58410AF9_v0.0.0.2.zip",
+  "size_bytes": 132468934,
+  "sha1": "8D4F86071AB934DFDD1C36CF88F515A7D3F0CB51",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "bangai-o-hd-58410af2-v0.0.0.2",
+  "title": "Bangai-O HD",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Demos",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.2",
+  "description": "Bangai-O HD (Title ID: 58410AF2, v0.0.0.2).",
+  "title_id": "58410AF2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_game_trials/Bangai-O%20HD_58410AF2_v0.0.0.2.zip",
+  "size_bytes": 271978694,
+  "sha1": "056DDA029316FAFA19F5511E0C842B7099A09012",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

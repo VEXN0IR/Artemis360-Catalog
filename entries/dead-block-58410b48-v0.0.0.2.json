@@ -1,0 +1,19 @@
+{
+  "id": "dead-block-58410b48-v0.0.0.2",
+  "title": "Dead Block",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.2",
+  "description": "Dead Block (Title ID: 58410B48, v0.0.0.2).",
+  "title_id": "58410B48",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Dead%20Block_58410B48_v0.0.0.2.zip",
+  "size_bytes": 494559430,
+  "sha1": "A03A68FE94DFCB894529B6A41B56C167D8EE4AAD",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

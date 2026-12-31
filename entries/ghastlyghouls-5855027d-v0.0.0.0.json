@@ -1,0 +1,19 @@
+{
+  "id": "ghastlyghouls-5855027d-v0.0.0.0",
+  "title": "GhastlyGhouls",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "GhastlyGhouls (Title ID: 5855027D, v0.0.0.0).",
+  "title_id": "5855027D",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/GhastlyGhouls_5855027D_v0.0.0.0.zip",
+  "size_bytes": 4464838,
+  "sha1": "E174FBA9D3A9DF4CCD92EF403CC8BCDCD9D611D0",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "garden-gnome-carnage-585506c1-v0.0.0.0",
+  "title": "Garden Gnome Carnage",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Garden Gnome Carnage (Title ID: 585506C1, v0.0.0.0).",
+  "title_id": "585506C1",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Garden%20Gnome%20Carnage_585506C1_v0.0.0.0.zip",
+  "size_bytes": 6537414,
+  "sha1": "D11A40F8A6BBE8FF1CA0031E60D610B05EACC1D4",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

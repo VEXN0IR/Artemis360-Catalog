@@ -1,0 +1,19 @@
+{
+  "id": "sega-superstars-tennis-534507f5-v0.0.0.2",
+  "title": "Sega Superstars Tennis",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.2",
+  "description": "Sega Superstars Tennis (Title ID: 534507F5, v0.0.0.2).",
+  "title_id": "534507F5",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_7/Sega%20Superstars%20Tennis_534507F5_v0.0.0.2.zip",
+  "size_bytes": 3591442726,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "F4C0DDFCDFD6D10CBB18FF0A5B8A741CB6B233E8",
+  "requires_auth": false
+}

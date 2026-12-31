@@ -1,0 +1,19 @@
+{
+  "id": "castleminer-z-585509dc-v0.0.0.0",
+  "title": "CastleMiner Z",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "CastleMiner Z (Title ID: 585509DC, v0.0.0.0).",
+  "title_id": "585509DC",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/CastleMiner%20Z_585509DC_v0.0.0.0.zip",
+  "size_bytes": 33288390,
+  "sha1": "29475AE0F30F6E5AFEF141EA2F79293364D7728A",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

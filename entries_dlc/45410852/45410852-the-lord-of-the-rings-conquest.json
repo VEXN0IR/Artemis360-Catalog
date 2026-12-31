@@ -1,0 +1,15 @@
+{
+  "id": "45410852-the-lord-of-the-rings-conquest",
+  "title": "The Lord of the Rings Conquest",
+  "name": "The Lord of the Rings Conquest",
+  "title_id": "45410852",
+  "game_title": "LOTR: Conquest",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/The%20Lord%20of%20the%20Rings%20Conquest_45410852.zip",
+  "size_bytes": 553439682,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

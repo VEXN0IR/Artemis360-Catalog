@@ -1,0 +1,19 @@
+{
+  "id": "octave-bar-clock-5855086b-v0.0.0.0",
+  "title": "Octave Bar Clock",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Octave Bar Clock (Title ID: 5855086B, v0.0.0.0).",
+  "title_id": "5855086B",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Octave%20Bar%20Clock_5855086B_v0.0.0.0.zip",
+  "size_bytes": 1241286,
+  "sha1": "AFAD5C55AE9795AF72E025258D508DD0240F1885",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

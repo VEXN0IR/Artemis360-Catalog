@@ -1,0 +1,19 @@
+{
+  "id": "nebulon-5855025c-v0.0.0.0",
+  "title": "Nebulon",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Nebulon (Title ID: 5855025C, v0.0.0.0).",
+  "title_id": "5855025C",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Nebulon_5855025C_v0.0.0.0.zip",
+  "size_bytes": 52539590,
+  "sha1": "3BD8623F5A4742785425D9EB8FB975EE4A3C9266",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

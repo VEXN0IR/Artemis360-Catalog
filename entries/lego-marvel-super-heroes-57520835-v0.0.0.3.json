@@ -1,0 +1,19 @@
+{
+  "id": "lego-marvel-super-heroes-57520835-v0.0.0.3",
+  "title": "LEGO Marvel Super Heroes",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.3",
+  "description": "LEGO Marvel Super Heroes (Title ID: 57520835, v0.0.0.3).",
+  "title_id": "57520835",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_5/LEGO%20Marvel%20Super%20Heroes_57520835_v0.0.0.3.zip",
+  "size_bytes": 5526216998,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "23AB58382B3B644356413F28E3B274F7543BDB62",
+  "requires_auth": false
+}

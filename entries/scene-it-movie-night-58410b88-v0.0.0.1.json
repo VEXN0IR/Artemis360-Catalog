@@ -1,0 +1,19 @@
+{
+  "id": "scene-it-movie-night-58410b88-v0.0.0.1",
+  "title": "Scene It Movie Night",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.1",
+  "description": "Scene It Movie Night (Title ID: 58410B88, v0.0.0.1).",
+  "title_id": "58410B88",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Scene%20It%20Movie%20Night_58410B88_v0.0.0.1.zip",
+  "size_bytes": 1362100422,
+  "sha1": "5999B806951DF1F5DE957C3DACA3F9F20CC7169E",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

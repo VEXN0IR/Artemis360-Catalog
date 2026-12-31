@@ -1,0 +1,19 @@
+{
+  "id": "fruit-attack-585500f5-v0.0.0.0",
+  "title": "Fruit Attack",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Fruit Attack (Title ID: 585500F5, v0.0.0.0).",
+  "title_id": "585500F5",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Fruit%20Attack_585500F5_v0.0.0.0.zip",
+  "size_bytes": 20115654,
+  "sha1": "CA0B39BBB492ED45DFA15F3D0F0734C4770C6DBF",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

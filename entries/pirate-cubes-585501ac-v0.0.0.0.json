@@ -1,0 +1,19 @@
+{
+  "id": "pirate-cubes-585501ac-v0.0.0.0",
+  "title": "Pirate Cubes",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Pirate Cubes (Title ID: 585501AC, v0.0.0.0).",
+  "title_id": "585501AC",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Pirate%20Cubes_585501AC_v0.0.0.0.zip",
+  "size_bytes": 23269574,
+  "sha1": "5FE588602C2A8C3BCE16C5F6BACB0F608A9C41D3",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

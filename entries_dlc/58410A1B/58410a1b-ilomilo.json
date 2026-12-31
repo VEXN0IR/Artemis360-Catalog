@@ -1,0 +1,15 @@
+{
+  "id": "58410a1b-ilomilo",
+  "title": "ilomilo",
+  "name": "ilomilo",
+  "title_id": "58410A1B",
+  "game_title": "ilomilo",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/ilomilo_58410A1B.zip",
+  "size_bytes": 15823070,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

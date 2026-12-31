@@ -1,0 +1,19 @@
+{
+  "id": "armed-dangerous-4256083d-v0.0.0.0",
+  "title": "Armed & Dangerous",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Armed & Dangerous (Title ID: 4256083D, v0.0.0.0).",
+  "title_id": "4256083D",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbox_original_games/Armed%20%26%20Dangerous_4256083D_v0.0.0.0_094C699A3B9A33DEC26CFF45820720D384FB9BC7.zip",
+  "size_bytes": 5611987238,
+  "sha1": "C6CB3C0A543C892AF83F5C15DFE8A3C3FBCE0AFE",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

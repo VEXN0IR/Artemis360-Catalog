@@ -1,0 +1,15 @@
+{
+  "id": "58410b8f-voltron",
+  "title": "Voltron",
+  "name": "Voltron",
+  "title_id": "58410B8F",
+  "game_title": "Voltron",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Voltron_58410B8F.zip",
+  "size_bytes": 221406,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

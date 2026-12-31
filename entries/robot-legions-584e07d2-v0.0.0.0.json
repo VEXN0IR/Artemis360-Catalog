@@ -1,0 +1,19 @@
+{
+  "id": "robot-legions-584e07d2-v0.0.0.0",
+  "title": "Robot Legions",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Robot Legions (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Robot%20Legions_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 16318662,
+  "sha1": "4B7CCC5D00F754C79E6C10D087A19927341D42BE",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

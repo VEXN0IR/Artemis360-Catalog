@@ -1,0 +1,25 @@
+{
+  "id": "tu_534507f4_7586aa2e_00000001_2",
+  "title": "Beijing 2008 · Title Update 2",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU2",
+  "title_id": "534507F4",
+  "media_id": "7586AA2E",
+  "base_version": "00000001",
+  "package_type": "raw_tu",
+  "tu_file": "TU_19KA1VK_0000004000000.00000000000G1",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=21153",
+  "size_bytes": 3416064,
+  "added_date": "2011-06-08",
+  "description": "Official title update 2 for the disc with media ID 7586AA2E (base version 00000001), from XboxUnity.",
+  "_unity": {
+    "tuid": "21153",
+    "xboxunity_media": "7586AA2E",
+    "xboxunity_base": "00000001",
+    "xboxunity_hash": "B0A50A486F7B7F7197300E39F29958C71D1A64C9",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

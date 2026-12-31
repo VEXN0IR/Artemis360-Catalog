@@ -1,0 +1,19 @@
+{
+  "id": "game-type-58550a27-v0.0.0.0",
+  "title": "Game Type",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Game Type (Title ID: 58550A27, v0.0.0.0).",
+  "title_id": "58550A27",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Game%20Type_58550A27_v0.0.0.0.zip",
+  "size_bytes": 16068806,
+  "sha1": "6453F3AE129234BA1E93695D91E251651E91EB74",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

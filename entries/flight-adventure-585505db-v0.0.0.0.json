@@ -1,0 +1,19 @@
+{
+  "id": "flight-adventure-585505db-v0.0.0.0",
+  "title": "Flight Adventure",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Flight Adventure (Title ID: 585505DB, v0.0.0.0).",
+  "title_id": "585505DB",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Flight%20Adventure_585505DB_v0.0.0.0.zip",
+  "size_bytes": 185417926,
+  "sha1": "0528D2DF772392544E9EBC6B3B3CBC6848152296",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

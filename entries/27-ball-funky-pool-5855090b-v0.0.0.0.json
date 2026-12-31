@@ -1,0 +1,19 @@
+{
+  "id": "27-ball-funky-pool-5855090b-v0.0.0.0",
+  "title": "27 Ball Funky Pool",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "27 Ball Funky Pool (Title ID: 5855090B, v0.0.0.0).",
+  "title_id": "5855090B",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/27%20Ball%20Funky%20Pool_5855090B_v0.0.0.0.zip",
+  "size_bytes": 51429574,
+  "sha1": "F2C61BB9DE1DD177FA680A9CC4CA244057C8B5C1",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

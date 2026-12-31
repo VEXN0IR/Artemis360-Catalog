@@ -1,0 +1,25 @@
+{
+  "id": "tu_4256082c_2e404f88_00000016_4",
+  "title": "Disney Infinity (2.0 Edition) · Title Update 4",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU4",
+  "title_id": "4256082C",
+  "media_id": "2E404F88",
+  "base_version": "00000016",
+  "package_type": "raw_tu",
+  "tu_file": "tu00000016_00000000",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=24667",
+  "size_bytes": 85045248,
+  "added_date": "2026-12-12",
+  "description": "Official title update 4 for the disc with media ID 2E404F88 (base version 00000016), from XboxUnity.",
+  "_unity": {
+    "tuid": "24667",
+    "xboxunity_media": "2E404F88",
+    "xboxunity_base": "00000016",
+    "xboxunity_hash": "9F74A89D3A1FD640BE3471E100DEE328AD0A930D",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "brethren-of-the-coast-5855044b-v0.0.0.0",
+  "title": "Brethren of the Coast",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Brethren of the Coast (Title ID: 5855044B, v0.0.0.0).",
+  "title_id": "5855044B",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Brethren%20of%20the%20Coast_5855044B_v0.0.0.0.zip",
+  "size_bytes": 105427142,
+  "sha1": "6401EF2F978100D467C787FF43DAFAC55134F8F6",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

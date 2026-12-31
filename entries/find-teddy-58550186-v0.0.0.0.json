@@ -1,0 +1,19 @@
+{
+  "id": "find-teddy-58550186-v0.0.0.0",
+  "title": "Find Teddy",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Find Teddy (Title ID: 58550186, v0.0.0.0).",
+  "title_id": "58550186",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Find%20Teddy_58550186_v0.0.0.0.zip",
+  "size_bytes": 40071366,
+  "sha1": "AD917BEBE70749EE58BF852909E5B54809C972A4",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

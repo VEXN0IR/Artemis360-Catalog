@@ -1,0 +1,19 @@
+{
+  "id": "lego-batman-3-beyond-gotham-57520845-v0.0.0.3",
+  "title": "LEGO Batman 3 Beyond Gotham",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.3",
+  "description": "LEGO Batman 3 Beyond Gotham (Title ID: 57520845, v0.0.0.3).",
+  "title_id": "57520845",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_5/LEGO%20Batman%203%20Beyond%20Gotham_57520845_v0.0.0.3.zip",
+  "size_bytes": 7292743974,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "0462C54168FFC9671F99A8EB2CA31F119E260B2C",
+  "requires_auth": false
+}

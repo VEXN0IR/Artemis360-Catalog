@@ -1,0 +1,19 @@
+{
+  "id": "the-simpsons-arcade-game-584111fa-v0.0.0.1",
+  "title": "The Simpsons™ Arcade Game",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.1",
+  "description": "The Simpsons™ Arcade Game (Title ID: 584111FA, v0.0.0.1).",
+  "title_id": "584111FA",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/The%20Simpsons%E2%84%A2%20Arcade%20Game_584111FA_v0.0.0.1.zip",
+  "size_bytes": 18813126,
+  "sha1": "76582E8B3BF36B2B0BD56FE2AE126AF6CE3A9675",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

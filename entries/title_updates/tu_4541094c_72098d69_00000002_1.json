@@ -1,0 +1,25 @@
+{
+  "id": "tu_4541094c_72098d69_00000002_1",
+  "title": "NBA JAM · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "4541094C",
+  "media_id": "72098D69",
+  "base_version": "00000002",
+  "package_type": "raw_tu",
+  "tu_file": "tu00000002_00000000",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=23426",
+  "size_bytes": 6082560,
+  "added_date": "2013-12-27",
+  "description": "Official title update 1 for the disc with media ID 72098D69 (base version 00000002), from XboxUnity.",
+  "_unity": {
+    "tuid": "23426",
+    "xboxunity_media": "72098D69",
+    "xboxunity_base": "00000002",
+    "xboxunity_hash": "8FA91CF53AD95DF5015344DE3486633BBA21255C",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

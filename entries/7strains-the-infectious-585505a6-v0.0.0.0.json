@@ -1,0 +1,19 @@
+{
+  "id": "7strains-the-infectious-585505a6-v0.0.0.0",
+  "title": "7strains The Infectious",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "7strains The Infectious (Title ID: 585505A6, v0.0.0.0).",
+  "title_id": "585505A6",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/7strains%20The%20Infectious_585505A6_v0.0.0.0.zip",
+  "size_bytes": 18084038,
+  "sha1": "9263E5F4DB8C882C260E4DA5EEE590559CDE666A",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

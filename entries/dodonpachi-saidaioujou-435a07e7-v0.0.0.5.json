@@ -1,0 +1,19 @@
+{
+  "id": "dodonpachi-saidaioujou-435a07e7-v0.0.0.5",
+  "title": "DoDonPachi Saidaioujou",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.5",
+  "description": "DoDonPachi Saidaioujou (Title ID: 435A07E7, v0.0.0.5).",
+  "title_id": "435A07E7",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_3/DoDonPachi%20Saidaioujou_435A07E7_v0.0.0.5.zip",
+  "size_bytes": 3311534374,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "B3623E1FCABF9380E912BE11A76D77333C0BF37D",
+  "requires_auth": false
+}

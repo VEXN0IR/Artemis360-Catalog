@@ -1,0 +1,19 @@
+{
+  "id": "trine-2-58410a9b-v0.0.0.4",
+  "title": "Trine 2",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Demos",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.4",
+  "description": "Trine 2 (Title ID: 58410A9B, v0.0.0.4).",
+  "title_id": "58410A9B",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_game_trials/Trine%202_58410A9B_v0.0.0.4.zip",
+  "size_bytes": 1164280006,
+  "sha1": "1DC9BB8E71820E90891EF8E8C7618492FE100649",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

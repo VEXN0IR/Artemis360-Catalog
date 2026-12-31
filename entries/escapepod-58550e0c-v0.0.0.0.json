@@ -1,0 +1,19 @@
+{
+  "id": "escapepod-58550e0c-v0.0.0.0",
+  "title": "EscapePod",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "EscapePod (Title ID: 58550E0C, v0.0.0.0).",
+  "title_id": "58550E0C",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/EscapePod_58550E0C_v0.0.0.0.zip",
+  "size_bytes": 3309766,
+  "sha1": "5DE69A9FC2A942B9E81F47A33999D0E8A7289488",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

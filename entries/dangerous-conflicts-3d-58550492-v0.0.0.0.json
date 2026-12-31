@@ -1,0 +1,19 @@
+{
+  "id": "dangerous-conflicts-3d-58550492-v0.0.0.0",
+  "title": "Dangerous Conflicts 3D",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Dangerous Conflicts 3D (Title ID: 58550492, v0.0.0.0).",
+  "title_id": "58550492",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Dangerous%20Conflicts%203D_58550492_v0.0.0.0.zip",
+  "size_bytes": 9748678,
+  "sha1": "12A014B4473C65C3F2A2BD07A439D8A0A7A1B816",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

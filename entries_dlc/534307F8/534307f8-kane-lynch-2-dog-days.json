@@ -1,0 +1,15 @@
+{
+  "id": "534307f8-kane-lynch-2-dog-days",
+  "title": "Kane & Lynch 2 Dog Days",
+  "name": "Kane & Lynch 2 Dog Days",
+  "title_id": "534307F8",
+  "game_title": "Kane & Lynch 2",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Kane%20%26%20Lynch%202%20Dog%20Days_534307F8.zip",
+  "size_bytes": 810772192,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "star-cross-584e07d2-v0.0.0.0",
+  "title": "Star Cross",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Star Cross (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Star%20Cross_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 44286150,
+  "sha1": "916A7B0B43AE601035CB17A5167782D90F7B3ACA",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

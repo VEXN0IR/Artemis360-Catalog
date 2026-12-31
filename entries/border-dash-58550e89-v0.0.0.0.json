@@ -1,0 +1,19 @@
+{
+  "id": "border-dash-58550e89-v0.0.0.0",
+  "title": "Border Dash",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Border Dash (Title ID: 58550E89, v0.0.0.0).",
+  "title_id": "58550E89",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Border%20Dash_58550E89_v0.0.0.0.zip",
+  "size_bytes": 35242182,
+  "sha1": "6A08D762942754D68639AC049B9C604485D4373B",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

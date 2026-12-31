@@ -1,0 +1,19 @@
+{
+  "id": "flappy-worlds-58550e5a-v0.0.0.0",
+  "title": "Flappy Worlds",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Flappy Worlds (Title ID: 58550E5A, v0.0.0.0).",
+  "title_id": "58550E5A",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Flappy%20Worlds_58550E5A_v0.0.0.0.zip",
+  "size_bytes": 14418118,
+  "sha1": "7707791187B5FFCC09172EA89754BF7336900741",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

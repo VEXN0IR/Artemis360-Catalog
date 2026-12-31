@@ -1,0 +1,25 @@
+{
+  "id": "tu_4541093e_4a182517_00000004_1",
+  "title": "Kingdoms of Amalur: Reckoning · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "4541093E",
+  "media_id": "4A182517",
+  "base_version": "00000004",
+  "package_type": "raw_tu",
+  "tu_file": "TU_12K229U_000000G000000.0000000000084",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=22186",
+  "size_bytes": 1249280,
+  "added_date": "2012-03-07",
+  "description": "Official title update 1 for the disc with media ID 4A182517 (base version 00000004), from XboxUnity.",
+  "_unity": {
+    "tuid": "22186",
+    "xboxunity_media": "4A182517",
+    "xboxunity_base": "00000004",
+    "xboxunity_hash": "1E63B81D3EEDAF8D6C3F14000DD6BA22AE781EB4",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "star-crisis-584e07d2-v0.0.0.0",
+  "title": "Star Crisis",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Star Crisis (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Star%20Crisis_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 4538566,
+  "sha1": "B02AA9AA60DB9EC6F230E456608BD4779544E854",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,15 @@
+{
+  "id": "534507f1-the-incredible-hulk",
+  "title": "The Incredible Hulk",
+  "name": "The Incredible Hulk",
+  "title_id": "534507F1",
+  "game_title": "The Incredible Hulk",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/The%20Incredible%20Hulk_534507F1.zip",
+  "size_bytes": 1081156066,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

@@ -1,0 +1,25 @@
+{
+  "id": "tu_454108fc_324dbad4_00000002_2",
+  "title": "EA SPORTS MMA · Title Update 2",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU2",
+  "title_id": "454108FC",
+  "media_id": "324DBAD4",
+  "base_version": "00000002",
+  "package_type": "raw_tu",
+  "tu_file": "TU_12K227S_0000008000000.00000000000G2",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=21599",
+  "size_bytes": 1859584,
+  "added_date": "2011-06-08",
+  "description": "Official title update 2 for the disc with media ID 324DBAD4 (base version 00000002), from XboxUnity.",
+  "_unity": {
+    "tuid": "21599",
+    "xboxunity_media": "324DBAD4",
+    "xboxunity_base": "00000002",
+    "xboxunity_hash": "81B6065F8FE655C2AF27AB78E3669150E8B6CDDE",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

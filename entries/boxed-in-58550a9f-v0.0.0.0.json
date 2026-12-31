@@ -1,0 +1,19 @@
+{
+  "id": "boxed-in-58550a9f-v0.0.0.0",
+  "title": "Boxed In",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Boxed In (Title ID: 58550A9F, v0.0.0.0).",
+  "title_id": "58550A9F",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Boxed%20In_58550A9F_v0.0.0.0.zip",
+  "size_bytes": 54608070,
+  "sha1": "AD9C4E201C0EB93EE7AE7DF7EA928D99FEC51B30",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

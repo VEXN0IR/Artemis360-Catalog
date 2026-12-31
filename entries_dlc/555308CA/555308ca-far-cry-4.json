@@ -1,0 +1,15 @@
+{
+  "id": "555308ca-far-cry-4",
+  "title": "Far Cry 4",
+  "name": "Far Cry 4",
+  "title_id": "555308CA",
+  "game_title": "Far Cry® 4",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Far%20Cry%204_555308CA.zip",
+  "size_bytes": 1468314786,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

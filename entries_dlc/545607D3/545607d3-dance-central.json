@@ -1,0 +1,15 @@
+{
+  "id": "545607d3-dance-central",
+  "title": "Dance Central",
+  "name": "Dance Central",
+  "title_id": "545607D3",
+  "game_title": "Dance Central",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Dance%20Central_545607D3.zip",
+  "size_bytes": 424316360,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

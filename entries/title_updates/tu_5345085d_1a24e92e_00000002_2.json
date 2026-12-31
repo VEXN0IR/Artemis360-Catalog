@@ -1,0 +1,25 @@
+{
+  "id": "tu_5345085d_1a24e92e_00000002_2",
+  "title": "Sonic & All-Stars Racing Transformed · Title Update 2",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU2",
+  "title_id": "5345085D",
+  "media_id": "1A24E92E",
+  "base_version": "00000002",
+  "package_type": "raw_tu",
+  "tu_file": "tu00000002_00000000",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=22956",
+  "size_bytes": 19152896,
+  "added_date": "2013-04-11",
+  "description": "Official title update 2 for the disc with media ID 1A24E92E (base version 00000002), from XboxUnity.",
+  "_unity": {
+    "tuid": "22956",
+    "xboxunity_media": "1A24E92E",
+    "xboxunity_base": "00000002",
+    "xboxunity_hash": "EB4B0CA2C85F9A0CC03E17D296CFFB2EAF141E6E",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "merge-a-monster-58550e45-v0.0.0.0",
+  "title": "Merge-A-Monster",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Merge-A-Monster (Title ID: 58550E45, v0.0.0.0).",
+  "title_id": "58550E45",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Merge-A-Monster_58550E45_v0.0.0.0.zip",
+  "size_bytes": 8712390,
+  "sha1": "3C4DB7270B2611435435E27A8FBB0E650DE7E1FC",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

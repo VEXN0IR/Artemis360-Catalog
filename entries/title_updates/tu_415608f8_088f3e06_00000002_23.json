@@ -1,0 +1,25 @@
+{
+  "id": "tu_415608f8_088f3e06_00000002_23",
+  "title": "Destiny · Title Update 23",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU23",
+  "title_id": "415608F8",
+  "media_id": "088F3E06",
+  "base_version": "00000002",
+  "package_type": "raw_tu",
+  "tu_file": "tu00000002_00000000",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=24674",
+  "size_bytes": 181317632,
+  "added_date": "2026-12-13",
+  "description": "Official title update 23 for the disc with media ID 088F3E06 (base version 00000002), from XboxUnity.",
+  "_unity": {
+    "tuid": "24674",
+    "xboxunity_media": "088F3E06",
+    "xboxunity_base": "00000002",
+    "xboxunity_hash": "36EB0408646D875F8894E7004BC142D7ADB49113",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

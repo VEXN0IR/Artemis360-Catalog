@@ -1,0 +1,25 @@
+{
+  "id": "tu_55530810_6a16f74e_00000002_1",
+  "title": "Far Cry 2 · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "55530810",
+  "media_id": "6A16F74E",
+  "base_version": "00000002",
+  "package_type": "raw_tu",
+  "tu_file": "TU_1AL620G_0000008000000.0000000000082",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=23423",
+  "size_bytes": 2985984,
+  "added_date": "2013-12-27",
+  "description": "Official title update 1 for the disc with media ID 6A16F74E (base version 00000002), from XboxUnity.",
+  "_unity": {
+    "tuid": "23423",
+    "xboxunity_media": "6A16F74E",
+    "xboxunity_base": "00000002",
+    "xboxunity_hash": "238048393A5E0F90DE69C2DF7AE00B0B9AD355EE",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

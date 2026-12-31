@@ -1,0 +1,25 @@
+{
+  "id": "tu_534307f8_382685df_00000004_1",
+  "title": "Kane & Lynch 2 · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "534307F8",
+  "media_id": "382685DF",
+  "base_version": "00000004",
+  "package_type": "raw_tu",
+  "tu_file": "TU_19K61VO_000000G000000.0000000000084",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=24611",
+  "size_bytes": 1036288,
+  "added_date": "2026-12-10",
+  "description": "Official title update 1 for the disc with media ID 382685DF (base version 00000004), from XboxUnity.",
+  "_unity": {
+    "tuid": "24611",
+    "xboxunity_media": "382685DF",
+    "xboxunity_base": "00000004",
+    "xboxunity_hash": "5896C92BEA5B5D31881CA38C3B5C5D10F34E6FCD",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "584108a7-exit",
+  "title": "EXIT",
+  "name": "EXIT",
+  "title_id": "584108A7",
+  "game_title": "EXIT",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/EXIT_584108A7.zip",
+  "size_bytes": 258518,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

@@ -1,0 +1,25 @@
+{
+  "id": "tu_453907d2_06f58fff_00000005_3",
+  "title": "P4A · Title Update 3",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU3",
+  "title_id": "453907D2",
+  "media_id": "06F58FFF",
+  "base_version": "00000005",
+  "package_type": "raw_tu",
+  "tu_file": "TU_12JI1UI_000000K000000.00000000000o5",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=23133",
+  "size_bytes": 901120,
+  "added_date": "2013-08-11",
+  "description": "Official title update 3 for the disc with media ID 06F58FFF (base version 00000005), from XboxUnity.",
+  "_unity": {
+    "tuid": "23133",
+    "xboxunity_media": "06F58FFF",
+    "xboxunity_base": "00000005",
+    "xboxunity_hash": "9A809153E808675F95D18A43473AD6054E6AD4AA",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "iris-2.0-visualizer-studio-5855043b-v0.0.0.0",
+  "title": "iRiS 2.0 - Visualizer Studio",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "iRiS 2.0 - Visualizer Studio (Title ID: 5855043B, v0.0.0.0).",
+  "title_id": "5855043B",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/iRiS%202.0%20-%20Visualizer%20Studio_5855043B_v0.0.0.0.zip",
+  "size_bytes": 43909318,
+  "sha1": "4D54A6B24F2E5581319D367CECEF9250D8E929D7",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

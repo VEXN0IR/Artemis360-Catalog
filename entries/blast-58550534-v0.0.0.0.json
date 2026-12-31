@@ -1,0 +1,19 @@
+{
+  "id": "blast-58550534-v0.0.0.0",
+  "title": "Blast",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Blast (Title ID: 58550534, v0.0.0.0).",
+  "title_id": "58550534",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Blast_58550534_v0.0.0.0.zip",
+  "size_bytes": 29532358,
+  "sha1": "4FFD4ECF0F1BD64C5C1FD51FA6A85DDB2CB38257",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

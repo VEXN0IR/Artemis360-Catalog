@@ -1,0 +1,25 @@
+{
+  "id": "tu_4d5307d2_00000000_00000000_2",
+  "title": "Kameo · Title Update 2",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU2",
+  "title_id": "4D5307D2",
+  "media_id": "00000000",
+  "base_version": "00000000",
+  "package_type": "raw_tu",
+  "tu_file": "TU_16L61UI_0000000000000.00000000000G2",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=23209",
+  "size_bytes": 1634304,
+  "added_date": "2013-09-21",
+  "description": "Official title update 2 for the disc with media ID 00000000 (base version 00000000), from XboxUnity.",
+  "_unity": {
+    "tuid": "23209",
+    "xboxunity_media": "02C9C02F",
+    "xboxunity_base": "00000000",
+    "xboxunity_hash": "64D8C2D7FBCB550E2E360ADD0612E32A8FBAB0C1",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "avatar-boogie-2-5855071a-v0.0.0.0",
+  "title": "Avatar Boogie 2",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Avatar Boogie 2 (Title ID: 5855071A, v0.0.0.0).",
+  "title_id": "5855071A",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Avatar%20Boogie%202_5855071A_v0.0.0.0.zip",
+  "size_bytes": 35172550,
+  "sha1": "2032A609AB443164482850871439CAD9A2582338",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

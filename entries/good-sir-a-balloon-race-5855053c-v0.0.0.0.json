@@ -1,0 +1,19 @@
+{
+  "id": "good-sir-a-balloon-race-5855053c-v0.0.0.0",
+  "title": "Good Sir, A Balloon Race!",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Good Sir, A Balloon Race! (Title ID: 5855053C, v0.0.0.0).",
+  "title_id": "5855053C",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Good%20Sir%2C%20A%20Balloon%20Race%21_5855053C_v0.0.0.0.zip",
+  "size_bytes": 26706118,
+  "sha1": "FC31833E4F4E61B05CA869777A9C54BAA562A9C6",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

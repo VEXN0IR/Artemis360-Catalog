@@ -1,0 +1,19 @@
+{
+  "id": "terranon-worlds-584e07d2-v0.0.0.0",
+  "title": "Terranon Worlds",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Terranon Worlds (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Terranon%20Worlds_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 132501702,
+  "sha1": "EAAA4E6DD40B628A67446F8D9D252CE5AA225768",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

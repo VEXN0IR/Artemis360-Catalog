@@ -1,0 +1,19 @@
+{
+  "id": "avatar-s-rock-585506e6-v0.0.0.0",
+  "title": "Avatar's Rock",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Avatar's Rock (Title ID: 585506E6, v0.0.0.0).",
+  "title_id": "585506E6",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Avatar%27s%20Rock_585506E6_v0.0.0.0.zip",
+  "size_bytes": 150565062,
+  "sha1": "E627DF3D0A162E0E35125530AB92987BDC7266D8",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

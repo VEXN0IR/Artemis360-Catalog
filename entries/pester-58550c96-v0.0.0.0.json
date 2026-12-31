@@ -1,0 +1,19 @@
+{
+  "id": "pester-58550c96-v0.0.0.0",
+  "title": "Pester",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Pester (Title ID: 58550C96, v0.0.0.0).",
+  "title_id": "58550C96",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Pester_58550C96_v0.0.0.0.zip",
+  "size_bytes": 39534790,
+  "sha1": "FD50AB231F7863B802A19DB183A9C2816BA21DFB",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

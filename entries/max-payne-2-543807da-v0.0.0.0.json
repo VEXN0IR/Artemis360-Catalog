@@ -1,0 +1,19 @@
+{
+  "id": "max-payne-2-543807da-v0.0.0.0",
+  "title": "Max Payne 2",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Max Payne 2 (Title ID: 543807DA, v0.0.0.0).",
+  "title_id": "543807DA",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbox_original_games/Max%20Payne%202_543807DA_v0.0.0.0_258621938F6DC17D5B3A7676069703B2338FE966.zip",
+  "size_bytes": 4795175206,
+  "sha1": "D0058AA18EB9D83C39E79CF8E0B9E427D395EF8F",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

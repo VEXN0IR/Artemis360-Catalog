@@ -1,0 +1,19 @@
+{
+  "id": "a-perfect-massage-58550219-v0.0.0.0",
+  "title": "A Perfect Massage",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "A Perfect Massage (Title ID: 58550219, v0.0.0.0).",
+  "title_id": "58550219",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/A%20Perfect%20Massage_58550219_v0.0.0.0.zip",
+  "size_bytes": 3096774,
+  "sha1": "B594B45F100159DC0A5A8B33083C86CE57A31EF6",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

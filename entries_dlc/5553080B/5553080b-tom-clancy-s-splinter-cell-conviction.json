@@ -1,0 +1,15 @@
+{
+  "id": "5553080b-tom-clancy-s-splinter-cell-conviction",
+  "title": "Tom Clancy's Splinter Cell Conviction",
+  "name": "Tom Clancy's Splinter Cell Conviction",
+  "title_id": "5553080B",
+  "game_title": "SplinterCellConviction",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Tom%20Clancy%27s%20Splinter%20Cell%20Conviction_5553080B.zip",
+  "size_bytes": 1675403734,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

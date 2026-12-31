@@ -1,0 +1,19 @@
+{
+  "id": "flight-adventure-2-58550993-v0.0.0.0",
+  "title": "Flight Adventure 2",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Flight Adventure 2 (Title ID: 58550993, v0.0.0.0).",
+  "title_id": "58550993",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Flight%20Adventure%202_58550993_v0.0.0.0.zip",
+  "size_bytes": 245104838,
+  "sha1": "B797F60AD1A6D8498E7F23065C2D4D3E93F2FF53",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

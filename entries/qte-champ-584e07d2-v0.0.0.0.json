@@ -1,0 +1,19 @@
+{
+  "id": "qte-champ-584e07d2-v0.0.0.0",
+  "title": "QTE Champ",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "QTE Champ (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/QTE%20Champ_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 6238406,
+  "sha1": "13D7B60A1F8C77405DB5D04CEC48E131253B25D5",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

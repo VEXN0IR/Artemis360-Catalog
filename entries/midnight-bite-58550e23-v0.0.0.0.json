@@ -1,0 +1,19 @@
+{
+  "id": "midnight-bite-58550e23-v0.0.0.0",
+  "title": "Midnight Bite",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Midnight Bite (Title ID: 58550E23, v0.0.0.0).",
+  "title_id": "58550E23",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Midnight%20Bite_58550E23_v0.0.0.0.zip",
+  "size_bytes": 49987782,
+  "sha1": "DFF88F7C0281C37C4C8FFEE79FCA5189956125C1",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

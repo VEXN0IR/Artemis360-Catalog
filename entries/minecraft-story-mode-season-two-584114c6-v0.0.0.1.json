@@ -1,0 +1,19 @@
+{
+  "id": "minecraft-story-mode-season-two-584114c6-v0.0.0.1",
+  "title": "Minecraft Story Mode - Season Two",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Demos",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.1",
+  "description": "Minecraft Story Mode - Season Two (Title ID: 584114C6, v0.0.0.1).",
+  "title_id": "584114C6",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_game_trials/Minecraft%20Story%20Mode%20-%20Season%20Two_584114C6_v0.0.0.1.zip",
+  "size_bytes": 794697926,
+  "sha1": "D737ADEB354A1C2FDBDC4F15F425ECE9A8149B86",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "text-zedventure-584e07d2-v0.0.0.0",
+  "title": "Text Zedventure",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Text Zedventure (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Text%20Zedventure_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 48271558,
+  "sha1": "AE8639C240BEA52E92A45C18373FF5324B27BEED",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

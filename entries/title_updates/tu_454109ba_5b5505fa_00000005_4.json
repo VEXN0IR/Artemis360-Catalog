@@ -1,0 +1,25 @@
+{
+  "id": "tu_454109ba_5b5505fa_00000005_4",
+  "title": "Battlefield 4 · Title Update 4",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU4",
+  "title_id": "454109BA",
+  "media_id": "5B5505FA",
+  "base_version": "00000005",
+  "package_type": "raw_tu",
+  "tu_file": "tu00000005_00000000",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=24201",
+  "size_bytes": 8413184,
+  "added_date": "2015-02-10",
+  "description": "Official title update 4 for the disc with media ID 5B5505FA (base version 00000005), from XboxUnity.",
+  "_unity": {
+    "tuid": "24201",
+    "xboxunity_media": "5B5505FA",
+    "xboxunity_base": "00000005",
+    "xboxunity_hash": "59972FF5C24D84D5962C064C78C54293B42FD090",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

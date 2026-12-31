@@ -1,0 +1,19 @@
+{
+  "id": "kinect-joy-ride-4d53093b-v0.0.0.2",
+  "title": "Kinect Joy Ride",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.2",
+  "description": "Kinect Joy Ride (Title ID: 4D53093B, v0.0.0.2).",
+  "title_id": "4D53093B",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_5/Kinect%20Joy%20Ride_4D53093B_v0.0.0.2.zip",
+  "size_bytes": 1538236614,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "3D7A61DE7D2F502BAE3F3EEF5B8E2B051EA14AA2",
+  "requires_auth": false
+}

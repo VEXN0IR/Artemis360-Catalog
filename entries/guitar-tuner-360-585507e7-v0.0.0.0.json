@@ -1,0 +1,19 @@
+{
+  "id": "guitar-tuner-360-585507e7-v0.0.0.0",
+  "title": "Guitar Tuner 360",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Guitar Tuner 360 (Title ID: 585507E7, v0.0.0.0).",
+  "title_id": "585507E7",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Guitar%20Tuner%20360_585507E7_v0.0.0.0.zip",
+  "size_bytes": 5017798,
+  "sha1": "644A9F1523DD0D1F2437E985E6ADABB1D2B89D0F",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

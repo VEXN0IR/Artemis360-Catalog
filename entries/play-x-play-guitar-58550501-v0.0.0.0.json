@@ -1,0 +1,19 @@
+{
+  "id": "play-x-play-guitar-58550501-v0.0.0.0",
+  "title": "Play x Play ! Guitar",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Play x Play ! Guitar (Title ID: 58550501, v0.0.0.0).",
+  "title_id": "58550501",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Play%20x%20Play%20%21%20Guitar_58550501_v0.0.0.0.zip",
+  "size_bytes": 28573894,
+  "sha1": "AB48ABCAEF6B9E7314314468BD026943A50247CC",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

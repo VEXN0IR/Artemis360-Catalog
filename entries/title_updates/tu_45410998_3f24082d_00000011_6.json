@@ -1,0 +1,25 @@
+{
+  "id": "tu_45410998_3f24082d_00000011_6",
+  "title": "FIFA Soccer 13 · Title Update 6",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU6",
+  "title_id": "45410998",
+  "media_id": "3F24082D",
+  "base_version": "00000011",
+  "package_type": "raw_tu",
+  "tu_file": "tu00000011_00000000",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=22700",
+  "size_bytes": 25997312,
+  "added_date": "2012-12-17",
+  "description": "Official title update 6 for the disc with media ID 3F24082D (base version 00000011), from XboxUnity.",
+  "_unity": {
+    "tuid": "22700",
+    "xboxunity_media": "3F24082D",
+    "xboxunity_base": "00000011",
+    "xboxunity_hash": "32E4A168DB3F709EF1BF89522B25DC2832884F51",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

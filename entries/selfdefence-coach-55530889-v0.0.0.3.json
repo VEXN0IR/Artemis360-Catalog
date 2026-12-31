@@ -1,0 +1,19 @@
+{
+  "id": "selfdefence-coach-55530889-v0.0.0.3",
+  "title": "My SelfDefence Coach",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.3",
+  "description": "My SelfDefence Coach (Title ID: 55530889, v0.0.0.3).",
+  "title_id": "55530889",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_6/My%20SelfDefence%20Coach_55530889_v0.0.0.3.zip",
+  "size_bytes": 3473522982,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "4D2B2D40E1C850A64DA81860E26D9A3592879171",
+  "requires_auth": false
+}

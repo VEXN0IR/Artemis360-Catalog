@@ -1,0 +1,19 @@
+{
+  "id": "ninja-gaiden-3-razor-s-edge-4b5607e4-v0.0.0.4",
+  "title": "Ninja Gaiden 3 Razor's Edge",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.4",
+  "description": "Ninja Gaiden 3 Razor's Edge (Title ID: 4B5607E4, v0.0.0.4).",
+  "title_id": "4B5607E4",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_6/Ninja%20Gaiden%203%20Razor%27s%20Edge_4B5607E4_v0.0.0.4.zip",
+  "size_bytes": 4640452902,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "4B4EE05510C0DD0A122C5C75E0E64667B2358967",
+  "requires_auth": false
+}

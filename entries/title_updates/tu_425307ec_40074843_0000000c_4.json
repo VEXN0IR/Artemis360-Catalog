@@ -1,0 +1,25 @@
+{
+  "id": "tu_425307ec_40074843_0000000c_4",
+  "title": "RAGE · Title Update 4",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU4",
+  "title_id": "425307EC",
+  "media_id": "40074843",
+  "base_version": "0000000C",
+  "package_type": "raw_tu",
+  "tu_file": "tu0000000c_00000000",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=22707",
+  "size_bytes": 18374656,
+  "added_date": "2012-12-19",
+  "description": "Official title update 4 for the disc with media ID 40074843 (base version 0000000C), from XboxUnity.",
+  "_unity": {
+    "tuid": "22707",
+    "xboxunity_media": "40074843",
+    "xboxunity_base": "0000000C",
+    "xboxunity_hash": "21FB4D422E14A546F95E4EBBDD918B7D51C2183F",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

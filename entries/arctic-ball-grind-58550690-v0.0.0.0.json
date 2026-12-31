@@ -1,0 +1,19 @@
+{
+  "id": "arctic-ball-grind-58550690-v0.0.0.0",
+  "title": "Arctic Ball Grind",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Arctic Ball Grind (Title ID: 58550690, v0.0.0.0).",
+  "title_id": "58550690",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Arctic%20Ball%20Grind_58550690_v0.0.0.0.zip",
+  "size_bytes": 31887558,
+  "sha1": "E82E7C814AF0DCE7F9F5206872154AEF07EC2CF3",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "snail-shot-torpedo-584e07d2-v0.0.0.0",
+  "title": "Snail Shot Torpedo",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Snail Shot Torpedo (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Snail%20Shot%20Torpedo_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 75919558,
+  "sha1": "F4D3C0B2E7696094888A2D04E925770462E1EB79",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

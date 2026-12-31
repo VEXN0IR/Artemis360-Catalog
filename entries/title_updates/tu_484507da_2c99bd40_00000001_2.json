@@ -1,0 +1,25 @@
+{
+  "id": "tu_484507da_2c99bd40_00000001_2",
+  "title": "Rugby League Live 3 · Title Update 2",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU2",
+  "title_id": "484507DA",
+  "media_id": "2C99BD40",
+  "base_version": "00000001",
+  "package_type": "raw_tu",
+  "tu_file": "tu00000001_00000000",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=24490",
+  "size_bytes": 60620800,
+  "added_date": "2016-07-29",
+  "description": "Official title update 2 for the disc with media ID 2C99BD40 (base version 00000001), from XboxUnity.",
+  "_unity": {
+    "tuid": "24490",
+    "xboxunity_media": "2C99BD40",
+    "xboxunity_base": "00000001",
+    "xboxunity_hash": "70C9A896783C29BE7745422C3D0003009579FD2C",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

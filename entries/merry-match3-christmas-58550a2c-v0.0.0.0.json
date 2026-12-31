@@ -1,0 +1,19 @@
+{
+  "id": "merry-match3-christmas-58550a2c-v0.0.0.0",
+  "title": "Merry Match3 Christmas",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Merry Match3 Christmas (Title ID: 58550A2C, v0.0.0.0).",
+  "title_id": "58550A2C",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Merry%20Match3%20Christmas_58550A2C_v0.0.0.0.zip",
+  "size_bytes": 11485382,
+  "sha1": "1365B3F52E241FF824945204609BCFCC2E047F1E",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

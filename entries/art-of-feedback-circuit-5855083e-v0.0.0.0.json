@@ -1,0 +1,19 @@
+{
+  "id": "art-of-feedback-circuit-5855083e-v0.0.0.0",
+  "title": "Art of Feedback Circuit",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Art of Feedback Circuit (Title ID: 5855083E, v0.0.0.0).",
+  "title_id": "5855083E",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Art%20of%20Feedback%20Circuit_5855083E_v0.0.0.0.zip",
+  "size_bytes": 3211462,
+  "sha1": "FA9D1917050A8174206D799066B4C36EDFFFDDC0",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

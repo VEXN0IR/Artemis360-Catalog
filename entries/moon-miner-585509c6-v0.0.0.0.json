@@ -1,0 +1,19 @@
+{
+  "id": "moon-miner-585509c6-v0.0.0.0",
+  "title": "Moon Miner",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Moon Miner (Title ID: 585509C6, v0.0.0.0).",
+  "title_id": "585509C6",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Moon%20Miner_585509C6_v0.0.0.0.zip",
+  "size_bytes": 10936518,
+  "sha1": "FFA4D91182E0591A578ECD860F857B0881793568",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

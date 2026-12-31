@@ -1,0 +1,19 @@
+{
+  "id": "pew-pew-pod-58550493-v0.0.0.0",
+  "title": "Pew Pew Pod",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Pew Pew Pod (Title ID: 58550493, v0.0.0.0).",
+  "title_id": "58550493",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Pew%20Pew%20Pod_58550493_v0.0.0.0.zip",
+  "size_bytes": 29167814,
+  "sha1": "CEEA1268C13165667BA65DE1EF8371A9E480EFA1",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "doom-destiny-5855093e-v0.0.0.0",
+  "title": "Doom & Destiny",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Doom & Destiny (Title ID: 5855093E, v0.0.0.0).",
+  "title_id": "5855093E",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Doom%20%26%20Destiny_5855093E_v0.0.0.0.zip",
+  "size_bytes": 87699654,
+  "sha1": "C14AF331C76123A927F4981089A4084EC3BDA012",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

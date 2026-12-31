@@ -1,0 +1,19 @@
+{
+  "id": "zombie-football-carnage-584e07d2-v0.0.0.0",
+  "title": "Zombie Football Carnage",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Zombie Football Carnage (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Zombie%20Football%20Carnage_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 23232710,
+  "sha1": "544D682D84516B4E63DA700F097A5BCE85947189",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

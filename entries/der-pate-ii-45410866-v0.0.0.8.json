@@ -1,0 +1,19 @@
+{
+  "id": "der-pate-ii-45410866-v0.0.0.8",
+  "title": "Der Pate II",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.8",
+  "description": "Der Pate II (Title ID: 45410866, v0.0.0.8).",
+  "title_id": "45410866",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_3/Der%20Pate%20II_45410866_v0.0.0.8.zip",
+  "size_bytes": 6876619046,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "EE16A84117F03FF4A2DE04EF6F92E71DD82C4722",
+  "requires_auth": false
+}

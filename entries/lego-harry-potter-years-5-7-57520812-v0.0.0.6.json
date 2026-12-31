@@ -1,0 +1,19 @@
+{
+  "id": "lego-harry-potter-years-5-7-57520812-v0.0.0.6",
+  "title": "LEGO Harry Potter Years 5-7",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.6",
+  "description": "LEGO Harry Potter Years 5-7 (Title ID: 57520812, v0.0.0.6).",
+  "title_id": "57520812",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_5/LEGO%20Harry%20Potter%20Years%205-7_57520812_v0.0.0.6.zip",
+  "size_bytes": 8169722150,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "CA3177A87696B333DBCABEF187378E3A1E13E4EF",
+  "requires_auth": false
+}

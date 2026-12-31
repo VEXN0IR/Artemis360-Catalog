@@ -1,0 +1,19 @@
+{
+  "id": "abaddon-585503fe-v0.0.0.0",
+  "title": "Abaddon",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Abaddon (Title ID: 585503FE, v0.0.0.0).",
+  "title_id": "585503FE",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Abaddon_585503FE_v0.0.0.0.zip",
+  "size_bytes": 36106438,
+  "sha1": "45E527400398A5209B43E1FDA57ECF42823EF6BC",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

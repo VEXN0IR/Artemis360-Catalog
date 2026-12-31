@@ -1,0 +1,19 @@
+{
+  "id": "fireplace-5855014c-v0.0.0.0",
+  "title": "Fireplace",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Fireplace (Title ID: 5855014C, v0.0.0.0).",
+  "title_id": "5855014C",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Fireplace_5855014C_v0.0.0.0.zip",
+  "size_bytes": 8798406,
+  "sha1": "58B4A62C30AE6FC1FB03F43CC134CE1A897AC072",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,25 @@
+{
+  "id": "tu_4541081f_3fa47e34_00000003_2",
+  "title": "FIFA 08 · Title Update 2",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU2",
+  "title_id": "4541081F",
+  "media_id": "3FA47E34",
+  "base_version": "00000003",
+  "package_type": "raw_tu",
+  "tu_file": "TU_12K220V_000000C000000.00000000000G3",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=21364",
+  "size_bytes": 1798144,
+  "added_date": "2011-06-08",
+  "description": "Official title update 2 for the disc with media ID 3FA47E34 (base version 00000003), from XboxUnity.",
+  "_unity": {
+    "tuid": "21364",
+    "xboxunity_media": "3FA47E34",
+    "xboxunity_base": "00000003",
+    "xboxunity_hash": "42595381A38E3F428401DC5D058CE7D0DDA1AE0B",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

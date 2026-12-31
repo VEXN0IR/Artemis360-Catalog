@@ -1,0 +1,19 @@
+{
+  "id": "lego-pirates-of-the-caribbean-the-video-game-42560802-v0.0.0",
+  "title": "LEGO Pirates of the Caribbean The Video Game",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.5",
+  "description": "LEGO Pirates of the Caribbean The Video Game (Title ID: 42560802, v0.0.0.5).",
+  "title_id": "42560802",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_5/LEGO%20Pirates%20of%20the%20Caribbean%20The%20Video%20Game_42560802_v0.0.0.5.zip",
+  "size_bytes": 6770794790,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "26FDBEBFBF1E1553AA962F71CD244ED836EDDC3D",
+  "requires_auth": false
+}

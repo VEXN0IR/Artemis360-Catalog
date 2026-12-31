@@ -1,0 +1,19 @@
+{
+  "id": "old-spice-fresh-card-game-585504a7-v0.0.0.0",
+  "title": "Old Spice Fresh Card Game",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Old Spice Fresh Card Game (Title ID: 585504A7, v0.0.0.0).",
+  "title_id": "585504A7",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Old%20Spice%20Fresh%20Card%20Game_585504A7_v0.0.0.0.zip",
+  "size_bytes": 115626182,
+  "sha1": "BDCDC340057BEBE5696FF87F7313ECE28AD26CA8",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

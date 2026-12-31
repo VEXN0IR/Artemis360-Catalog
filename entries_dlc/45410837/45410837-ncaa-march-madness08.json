@@ -1,0 +1,15 @@
+{
+  "id": "45410837-ncaa-march-madness08",
+  "title": "NCAA® March Madness®08",
+  "name": "NCAA® March Madness®08",
+  "title_id": "45410837",
+  "game_title": "NCAA March Madness08",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/NCAA%C2%AE%20March%20Madness%C2%AE08_45410837.zip",
+  "size_bytes": 169664790,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

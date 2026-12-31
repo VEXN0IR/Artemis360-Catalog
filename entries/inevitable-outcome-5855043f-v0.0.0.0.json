@@ -1,0 +1,19 @@
+{
+  "id": "inevitable-outcome-5855043f-v0.0.0.0",
+  "title": "Inevitable Outcome",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Inevitable Outcome (Title ID: 5855043F, v0.0.0.0).",
+  "title_id": "5855043F",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Inevitable%20Outcome_5855043F_v0.0.0.0.zip",
+  "size_bytes": 51589318,
+  "sha1": "262F98BA364F8CDEB9A599C23D7068EB09F0D219",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "asylum-58550446-v0.0.0.0",
+  "title": "Asylum",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Asylum (Title ID: 58550446, v0.0.0.0).",
+  "title_id": "58550446",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Asylum_58550446_v0.0.0.0.zip",
+  "size_bytes": 25071814,
+  "sha1": "C45AAB29DD96A2F82A16BBE2E7215A95E4DAB3CE",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

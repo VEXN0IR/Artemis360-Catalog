@@ -1,0 +1,19 @@
+{
+  "id": "voice-changer-360-584e07d2-v0.0.0.0",
+  "title": "Voice Changer 360",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Voice Changer 360 (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Voice%20Changer%20360_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 4149446,
+  "sha1": "0DEE62DA73ABE3783922F795193C8AF10D7E5D37",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

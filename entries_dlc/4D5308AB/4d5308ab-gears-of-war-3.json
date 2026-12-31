@@ -1,0 +1,15 @@
+{
+  "id": "4d5308ab-gears-of-war-3",
+  "title": "Gears of War 3",
+  "name": "Gears of War 3",
+  "title_id": "4D5308AB",
+  "game_title": "Gears of War 3",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Gears%20of%20War%203_4D5308AB.zip",
+  "size_bytes": 3064899332,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

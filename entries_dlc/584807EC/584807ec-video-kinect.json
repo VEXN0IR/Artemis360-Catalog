@@ -1,0 +1,15 @@
+{
+  "id": "584807ec-video-kinect",
+  "title": "Video Kinect",
+  "name": "Video Kinect",
+  "title_id": "584807EC",
+  "game_title": "Video Kinect",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Video%20Kinect_584807EC.zip",
+  "size_bytes": 53506272,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

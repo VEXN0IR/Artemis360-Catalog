@@ -1,0 +1,15 @@
+{
+  "id": "4d53084d-forza-motorsport-3",
+  "title": "Forza Motorsport 3",
+  "name": "Forza Motorsport 3",
+  "title_id": "4D53084D",
+  "game_title": "Forza Motorsport 3",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Forza%20Motorsport%203_4D53084D.zip",
+  "size_bytes": 1578855018,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

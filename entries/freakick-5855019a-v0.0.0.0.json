@@ -1,0 +1,19 @@
+{
+  "id": "freakick-5855019a-v0.0.0.0",
+  "title": "FreaKick",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "FreaKick (Title ID: 5855019A, v0.0.0.0).",
+  "title_id": "5855019A",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/FreaKick_5855019A_v0.0.0.0.zip",
+  "size_bytes": 21016774,
+  "sha1": "F205A12837F8DC8ED02A15FF03B9BE20C62C5E90",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

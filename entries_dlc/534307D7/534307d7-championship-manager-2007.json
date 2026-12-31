@@ -1,0 +1,15 @@
+{
+  "id": "534307d7-championship-manager-2007",
+  "title": "Championship Manager 2007",
+  "name": "Championship Manager 2007",
+  "title_id": "534307D7",
+  "game_title": "CM 2007",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Championship%20Manager%202007_534307D7.zip",
+  "size_bytes": 65798,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

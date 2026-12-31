@@ -1,0 +1,19 @@
+{
+  "id": "castle-of-illusion-584112c7-v0.0.0.2",
+  "title": "Castle of Illusion",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.2",
+  "description": "Castle of Illusion (Title ID: 584112C7, v0.0.0.2).",
+  "title_id": "584112C7",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Castle%20of%20Illusion_584112C7_v0.0.0.2.zip",
+  "size_bytes": 399634630,
+  "sha1": "643D7DAC77CA2F2AE95842E1E92C275045A85C71",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

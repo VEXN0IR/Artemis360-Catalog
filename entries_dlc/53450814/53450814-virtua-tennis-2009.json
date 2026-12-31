@@ -1,0 +1,15 @@
+{
+  "id": "53450814-virtua-tennis-2009",
+  "title": "Virtua Tennis 2009",
+  "name": "Virtua Tennis 2009",
+  "title_id": "53450814",
+  "game_title": "Virtua Tennis 2009",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Virtua%20Tennis%202009_53450814.zip",
+  "size_bytes": 4419856,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

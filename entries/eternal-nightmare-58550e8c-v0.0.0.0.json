@@ -1,0 +1,19 @@
+{
+  "id": "eternal-nightmare-58550e8c-v0.0.0.0",
+  "title": "Eternal Nightmare",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Eternal Nightmare (Title ID: 58550E8C, v0.0.0.0).",
+  "title_id": "58550E8C",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Eternal%20Nightmare_58550E8C_v0.0.0.0.zip",
+  "size_bytes": 18993350,
+  "sha1": "137A8E789BDE903A4BFF0AD3E2B18A8BC961A9E0",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

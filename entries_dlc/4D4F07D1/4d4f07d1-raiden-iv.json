@@ -1,0 +1,15 @@
+{
+  "id": "4d4f07d1-raiden-iv",
+  "title": "Raiden IV",
+  "name": "Raiden IV",
+  "title_id": "4D4F07D1",
+  "game_title": "Raiden IV",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Raiden%20IV_4D4F07D1.zip",
+  "size_bytes": 303680,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

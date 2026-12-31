@@ -1,0 +1,19 @@
+{
+  "id": "monaco-what-s-yours-is-mine-58411297-v0.0.0.2",
+  "title": "Monaco What's Yours is Mine",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.2",
+  "description": "Monaco What's Yours is Mine (Title ID: 58411297, v0.0.0.2).",
+  "title_id": "58411297",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Monaco%20What%27s%20Yours%20is%20Mine_58411297_v0.0.0.2.zip",
+  "size_bytes": 413761734,
+  "sha1": "89F9DF319774853C28EFD57FABD03FD151FFBEFC",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

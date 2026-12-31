@@ -1,0 +1,19 @@
+{
+  "id": "8bitsretrozsurvivals-58550c62-v0.0.0.0",
+  "title": "8BitsRetroZSurvivals",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "8BitsRetroZSurvivals (Title ID: 58550C62, v0.0.0.0).",
+  "title_id": "58550C62",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/8BitsRetroZSurvivals_58550C62_v0.0.0.0.zip",
+  "size_bytes": 96506054,
+  "sha1": "A2A89A874B213116FDE0396A6C22534B9BFAE25A",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

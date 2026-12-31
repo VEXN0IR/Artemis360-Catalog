@@ -1,0 +1,19 @@
+{
+  "id": "puddle-584111d9-v0.0.0.3",
+  "title": "Puddle",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Demos",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.3",
+  "description": "Puddle (Title ID: 584111D9, v0.0.0.3).",
+  "title_id": "584111D9",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_game_trials/Puddle_584111D9_v0.0.0.3.zip",
+  "size_bytes": 902361286,
+  "sha1": "78DA13CCC485CEC205F44432416CFBD1327C6B5E",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

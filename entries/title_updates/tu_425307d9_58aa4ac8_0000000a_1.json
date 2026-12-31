@@ -1,0 +1,25 @@
+{
+  "id": "tu_425307d9_58aa4ac8_0000000a_1",
+  "title": "Brink · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "425307D9",
+  "media_id": "58AA4AC8",
+  "base_version": "0000000A",
+  "package_type": "raw_tu",
+  "tu_file": "tu0000000a_00000000",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=24759",
+  "size_bytes": 4300800,
+  "added_date": "2026-12-26",
+  "description": "Official title update 1 for the disc with media ID 58AA4AC8 (base version 0000000A), from XboxUnity.",
+  "_unity": {
+    "tuid": "24759",
+    "xboxunity_media": "58AA4AC8",
+    "xboxunity_base": "0000000A",
+    "xboxunity_hash": "36F4C2A4BA349F9E064535F9E7DEE72B2E0F2331",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

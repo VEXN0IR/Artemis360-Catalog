@@ -1,0 +1,19 @@
+{
+  "id": "beach-bubbles-5855077e-v0.0.0.0",
+  "title": "Beach Bubbles",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Beach Bubbles (Title ID: 5855077E, v0.0.0.0).",
+  "title_id": "5855077E",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Beach%20Bubbles_5855077E_v0.0.0.0.zip",
+  "size_bytes": 24277190,
+  "sha1": "8ABA1A5A0C60717F25DF5DC055697B9EB52D4530",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

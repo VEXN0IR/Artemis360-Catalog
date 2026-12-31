@@ -1,0 +1,25 @@
+{
+  "id": "tu_58411458_0727da49_00000001_1",
+  "title": "MONOPOLY DEAL · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "58411458",
+  "media_id": "0727DA49",
+  "base_version": "00000001",
+  "package_type": "raw_tu",
+  "tu_file": "tu00000001_00000000",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=24578",
+  "size_bytes": 128794624,
+  "added_date": "2026-10-15",
+  "description": "Official title update 1 for the disc with media ID 0727DA49 (base version 00000001), from XboxUnity.",
+  "_unity": {
+    "tuid": "24578",
+    "xboxunity_media": "0727DA49",
+    "xboxunity_base": "00000001",
+    "xboxunity_hash": "C4FC7DF90B09887E8B483BB9357DA277CD6E3D8B",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

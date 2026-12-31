@@ -1,0 +1,19 @@
+{
+  "id": "bug-ball-58550a73-v0.0.0.0",
+  "title": "Bug Ball",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Bug Ball (Title ID: 58550A73, v0.0.0.0).",
+  "title_id": "58550A73",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Bug%20Ball_58550A73_v0.0.0.0.zip",
+  "size_bytes": 117067974,
+  "sha1": "331CE55AF7FFC7B842703FB87C11C283AE9218CA",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

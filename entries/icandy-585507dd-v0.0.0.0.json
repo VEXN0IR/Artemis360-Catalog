@@ -1,0 +1,19 @@
+{
+  "id": "icandy-585507dd-v0.0.0.0",
+  "title": "iCandy",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "iCandy (Title ID: 585507DD, v0.0.0.0).",
+  "title_id": "585507DD",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/iCandy_585507DD_v0.0.0.0.zip",
+  "size_bytes": 44105926,
+  "sha1": "4C25638244F78CF40CEDCC27F22CBE9FCC9BE54C",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

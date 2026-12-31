@@ -1,0 +1,19 @@
+{
+  "id": "curse-of-shadows-58550b0c-v0.0.0.0",
+  "title": "Curse Of Shadows",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Curse Of Shadows (Title ID: 58550B0C, v0.0.0.0).",
+  "title_id": "58550B0C",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Curse%20Of%20Shadows_58550B0C_v0.0.0.0.zip",
+  "size_bytes": 149467334,
+  "sha1": "C85051F8036F96D06EFB730C58E7F2752DABE183",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

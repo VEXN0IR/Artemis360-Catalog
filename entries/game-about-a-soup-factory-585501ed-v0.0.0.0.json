@@ -1,0 +1,19 @@
+{
+  "id": "game-about-a-soup-factory-585501ed-v0.0.0.0",
+  "title": "Game about a soup factory",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Game about a soup factory (Title ID: 585501ED, v0.0.0.0).",
+  "title_id": "585501ED",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Game%20about%20a%20soup%20factory_585501ED_v0.0.0.0.zip",
+  "size_bytes": 4772038,
+  "sha1": "3F06EEBD871CE59D4113C96EDDCB8F7A0517C6B7",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

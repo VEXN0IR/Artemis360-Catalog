@@ -1,0 +1,19 @@
+{
+  "id": "invader-585504bc-v0.0.0.0",
+  "title": "Invader",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Invader (Title ID: 585504BC, v0.0.0.0).",
+  "title_id": "585504BC",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Invader_585504BC_v0.0.0.0.zip",
+  "size_bytes": 47108294,
+  "sha1": "DF72074F5646FFFF049B801F109A8595FC33AFE1",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

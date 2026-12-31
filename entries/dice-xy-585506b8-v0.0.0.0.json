@@ -1,0 +1,19 @@
+{
+  "id": "dice-xy-585506b8-v0.0.0.0",
+  "title": "Dice XY",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Dice XY (Title ID: 585506B8, v0.0.0.0).",
+  "title_id": "585506B8",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Dice%20XY_585506B8_v0.0.0.0.zip",
+  "size_bytes": 8913094,
+  "sha1": "B5CBB2F1B5400F746433D09DFF03B61C5D8A6B20",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

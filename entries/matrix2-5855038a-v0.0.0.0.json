@@ -1,0 +1,19 @@
+{
+  "id": "matrix2-5855038a-v0.0.0.0",
+  "title": "Matrix2",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Matrix2 (Title ID: 5855038A, v0.0.0.0).",
+  "title_id": "5855038A",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Matrix2_5855038A_v0.0.0.0.zip",
+  "size_bytes": 30032070,
+  "sha1": "96C706DE6F22F0E40BCB148C9CD6551BDEB6B109",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

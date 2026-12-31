@@ -1,0 +1,19 @@
+{
+  "id": "pixel-blocked-585508ff-v0.0.0.0",
+  "title": "Pixel Blocked!",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Pixel Blocked! (Title ID: 585508FF, v0.0.0.0).",
+  "title_id": "585508FF",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Pixel%20Blocked%21_585508FF_v0.0.0.0.zip",
+  "size_bytes": 33304774,
+  "sha1": "4D453CA962452964C6F1C58FDD826E2846B29C15",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

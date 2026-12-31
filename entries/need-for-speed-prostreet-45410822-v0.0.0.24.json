@@ -1,0 +1,19 @@
+{
+  "id": "need-for-speed-prostreet-45410822-v0.0.0.24",
+  "title": "Need for Speed ProStreet",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.24",
+  "description": "Need for Speed ProStreet (Title ID: 45410822, v0.0.0.24).",
+  "title_id": "45410822",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_6/Need%20for%20Speed%20ProStreet_45410822_v0.0.0.24.zip",
+  "size_bytes": 5502189862,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "E26181069D092CEB3A6DE22B81FA46C9E0E67EB6",
+  "requires_auth": false
+}

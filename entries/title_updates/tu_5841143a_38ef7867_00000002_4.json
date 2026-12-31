@@ -1,0 +1,25 @@
+{
+  "id": "tu_5841143a_38ef7867_00000002_4",
+  "title": "Tales from the Borderlands · Title Update 4",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU4",
+  "title_id": "5841143A",
+  "media_id": "38EF7867",
+  "base_version": "00000002",
+  "package_type": "raw_tu",
+  "tu_file": "tu00000002_00000000",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=24464",
+  "size_bytes": 102772736,
+  "added_date": "2016-03-10",
+  "description": "Official title update 4 for the disc with media ID 38EF7867 (base version 00000002), from XboxUnity.",
+  "_unity": {
+    "tuid": "24464",
+    "xboxunity_media": "38EF7867",
+    "xboxunity_base": "00000002",
+    "xboxunity_hash": "483BF699366458AA8212545DCA9C14665A0F44E0",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

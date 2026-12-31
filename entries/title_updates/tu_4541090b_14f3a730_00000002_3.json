@@ -1,0 +1,25 @@
+{
+  "id": "tu_4541090b_14f3a730_00000002_3",
+  "title": "Dragon Age 2 · Title Update 3",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU3",
+  "title_id": "4541090B",
+  "media_id": "14F3A730",
+  "base_version": "00000002",
+  "package_type": "raw_tu",
+  "tu_file": "tu00000002_00000000",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=22368",
+  "size_bytes": 12230656,
+  "added_date": "2012-05-30",
+  "description": "Official title update 3 for the disc with media ID 14F3A730 (base version 00000002), from XboxUnity.",
+  "_unity": {
+    "tuid": "22368",
+    "xboxunity_media": "14F3A730",
+    "xboxunity_base": "00000002",
+    "xboxunity_hash": "9252D81081B93D0F39922A605E5EBA6004F891C3",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

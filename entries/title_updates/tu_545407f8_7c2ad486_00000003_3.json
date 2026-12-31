@@ -1,0 +1,25 @@
+{
+  "id": "tu_545407f8_7c2ad486_00000003_3",
+  "title": "Midnight Club: LA · Title Update 3",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU3",
+  "title_id": "545407F8",
+  "media_id": "7C2AD486",
+  "base_version": "00000003",
+  "package_type": "raw_tu",
+  "tu_file": "TU_1A581VO_000000C000000.00000000000O3",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=20960",
+  "size_bytes": 3084288,
+  "added_date": "2011-06-08",
+  "description": "Official title update 3 for the disc with media ID 7C2AD486 (base version 00000003), from XboxUnity.",
+  "_unity": {
+    "tuid": "20960",
+    "xboxunity_media": "7C2AD486",
+    "xboxunity_base": "00000003",
+    "xboxunity_hash": "AB885730A2672B8D7B80E55DA251DE1808F7D569",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

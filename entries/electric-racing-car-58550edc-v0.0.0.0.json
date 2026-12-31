@@ -1,0 +1,19 @@
+{
+  "id": "electric-racing-car-58550edc-v0.0.0.0",
+  "title": "Electric Racing Car",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Electric Racing Car (Title ID: 58550EDC, v0.0.0.0).",
+  "title_id": "58550EDC",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Electric%20Racing%20Car_58550EDC_v0.0.0.0.zip",
+  "size_bytes": 24035526,
+  "sha1": "90FD362B19093D40ACC2FE854E03CB97D36E425B",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

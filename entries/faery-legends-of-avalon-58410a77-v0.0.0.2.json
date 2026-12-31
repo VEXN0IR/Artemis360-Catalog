@@ -1,0 +1,19 @@
+{
+  "id": "faery-legends-of-avalon-58410a77-v0.0.0.2",
+  "title": "Faery Legends of Avalon",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.2",
+  "description": "Faery Legends of Avalon (Title ID: 58410A77, v0.0.0.2).",
+  "title_id": "58410A77",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Faery%20Legends%20of%20Avalon_58410A77_v0.0.0.2.zip",
+  "size_bytes": 576700614,
+  "sha1": "DD2AF5BB8D40A2091BA1BB396E3958F22731CC98",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

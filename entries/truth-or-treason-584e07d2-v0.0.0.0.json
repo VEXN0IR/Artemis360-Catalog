@@ -1,0 +1,19 @@
+{
+  "id": "truth-or-treason-584e07d2-v0.0.0.0",
+  "title": "Truth or Treason",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Truth or Treason (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Truth%20or%20Treason_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 2552006,
+  "sha1": "5889D8BBFD6C91730BCC1B4BEAE051B954218E91",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

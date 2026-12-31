@@ -1,0 +1,19 @@
+{
+  "id": "notebook-adventures-58550823-v0.0.0.0",
+  "title": "Notebook Adventures",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Notebook Adventures (Title ID: 58550823, v0.0.0.0).",
+  "title_id": "58550823",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Notebook%20Adventures_58550823_v0.0.0.0.zip",
+  "size_bytes": 145617094,
+  "sha1": "14CD972E01D8162D1A185FA68EDAEF485E9013C3",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

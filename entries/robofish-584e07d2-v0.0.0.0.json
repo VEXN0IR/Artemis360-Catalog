@@ -1,0 +1,19 @@
+{
+  "id": "robofish-584e07d2-v0.0.0.0",
+  "title": "Robofish",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Robofish (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Robofish_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 156250310,
+  "sha1": "3DE1327CEBEE9F9806DB2A67AD3FB77A2D9DEACD",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

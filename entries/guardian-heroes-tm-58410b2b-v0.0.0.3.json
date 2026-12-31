@@ -1,0 +1,19 @@
+{
+  "id": "guardian-heroes-tm-58410b2b-v0.0.0.3",
+  "title": "GUARDIAN HEROES (TM)",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.3",
+  "description": "GUARDIAN HEROES (TM) (Title ID: 58410B2B, v0.0.0.3).",
+  "title_id": "58410B2B",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/GUARDIAN%20HEROES%20%28TM%29_58410B2B_v0.0.0.3.zip",
+  "size_bytes": 967536838,
+  "sha1": "EB0D53DE4F6AE9278F7BFFD0B2FE6CFCC71B89B2",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "divine-justice-zero-585508fe-v0.0.0.0",
+  "title": "Divine Justice Zero",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Divine Justice Zero (Title ID: 585508FE, v0.0.0.0).",
+  "title_id": "585508FE",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Divine%20Justice%20Zero_585508FE_v0.0.0.0.zip",
+  "size_bytes": 129765574,
+  "sha1": "A544D235134594F8D4FD429DD6E326AC261F8B01",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

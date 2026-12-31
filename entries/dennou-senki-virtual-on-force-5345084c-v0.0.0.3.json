@@ -1,0 +1,19 @@
+{
+  "id": "dennou-senki-virtual-on-force-5345084c-v0.0.0.3",
+  "title": "Dennou Senki Virtual-On Force",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.3",
+  "description": "Dennou Senki Virtual-On Force (Title ID: 5345084C, v0.0.0.3).",
+  "title_id": "5345084C",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_3/Dennou%20Senki%20Virtual-On%20Force_5345084C_v0.0.0.3.zip",
+  "size_bytes": 854421702,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "FA4F784B0B518E99E4ADDB053E2EE4E71946ACD8",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "biology-battle-58550115-v0.0.0.0",
+  "title": "BIOLOGY BATTLE",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "BIOLOGY BATTLE (Title ID: 58550115, v0.0.0.0).",
+  "title_id": "58550115",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/BIOLOGY%20BATTLE_58550115_v0.0.0.0.zip",
+  "size_bytes": 54751430,
+  "sha1": "B00194A08BB28EA7F84197D03EBB7E885BDE7445",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

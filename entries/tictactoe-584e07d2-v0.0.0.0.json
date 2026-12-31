@@ -1,0 +1,19 @@
+{
+  "id": "tictactoe-584e07d2-v0.0.0.0",
+  "title": "TicTacToe",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "TicTacToe (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/TicTacToe_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 15290566,
+  "sha1": "B4D79B75625D4AA4DAB27C463A6D8B4E3CD06705",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

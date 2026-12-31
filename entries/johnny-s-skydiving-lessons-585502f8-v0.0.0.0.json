@@ -1,0 +1,19 @@
+{
+  "id": "johnny-s-skydiving-lessons-585502f8-v0.0.0.0",
+  "title": "Johnny's Skydiving Lessons",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Johnny's Skydiving Lessons (Title ID: 585502F8, v0.0.0.0).",
+  "title_id": "585502F8",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Johnny%27s%20Skydiving%20Lessons_585502F8_v0.0.0.0.zip",
+  "size_bytes": 13983942,
+  "sha1": "481D96BE904127630F0FB3912414A0711A526145",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

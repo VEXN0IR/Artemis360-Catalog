@@ -1,0 +1,19 @@
+{
+  "id": "ghost-mine-dig-for-survival-585509a8-v0.0.0.0",
+  "title": "Ghost Mine Dig for Survival",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Ghost Mine Dig for Survival (Title ID: 585509A8, v0.0.0.0).",
+  "title_id": "585509A8",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Ghost%20Mine%20Dig%20for%20Survival_585509A8_v0.0.0.0.zip",
+  "size_bytes": 53153990,
+  "sha1": "14951E7BECCD46BC1A93995CB6916A0B1F1B400B",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,15 @@
+{
+  "id": "4b4d07df-dead-island",
+  "title": "Dead Island",
+  "name": "Dead Island",
+  "title_id": "4B4D07DF",
+  "game_title": "Dead Island",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Dead%20Island_4B4D07DF.zip",
+  "size_bytes": 1850303330,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

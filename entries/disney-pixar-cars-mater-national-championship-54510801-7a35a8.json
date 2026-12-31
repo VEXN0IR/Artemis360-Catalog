@@ -1,0 +1,19 @@
+{
+  "id": "disney-pixar-cars-mater-national-championship-54510801-7a35a8",
+  "title": "Disney Pixar Cars Mater-National Championship",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.8",
+  "description": "Disney Pixar Cars Mater-National Championship (Title ID: 54510801, v0.0.0.8).",
+  "title_id": "54510801",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_3/Disney%20Pixar%20Cars%20Mater-National%20Championship_54510801_v0.0.0.8.zip",
+  "size_bytes": 3188461862,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "585BBDEE69B491EC0AA056F0D96304D196DC7202",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "elfsquad7-585509f7-v0.0.0.0",
+  "title": "Elfsquad7",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Elfsquad7 (Title ID: 585509F7, v0.0.0.0).",
+  "title_id": "585509F7",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Elfsquad7_585509F7_v0.0.0.0.zip",
+  "size_bytes": 28180678,
+  "sha1": "F2C8E8CE1DDC20E94DF0D2910E863A31B460EA8D",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

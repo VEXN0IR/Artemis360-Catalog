@@ -1,0 +1,19 @@
+{
+  "id": "fez-584109c0-v0.0.0.2",
+  "title": "Fez",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.2",
+  "description": "Fez (Title ID: 584109C0, v0.0.0.2).",
+  "title_id": "584109C0",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Fez_584109C0_v0.0.0.2.zip",
+  "size_bytes": 286687430,
+  "sha1": "AE0F2E3F26E66AACFCE4023CCC1FA718CE77526E",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

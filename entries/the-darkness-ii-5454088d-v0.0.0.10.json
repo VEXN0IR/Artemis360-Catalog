@@ -1,0 +1,19 @@
+{
+  "id": "the-darkness-ii-5454088d-v0.0.0.10",
+  "title": "The Darkness II",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.10",
+  "description": "The Darkness II (Title ID: 5454088D, v0.0.0.10).",
+  "title_id": "5454088D",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_7/The%20Darkness%20II_5454088D_v0.0.0.10.zip",
+  "size_bytes": 6275731750,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "F7795B6EE1DAF0E410B24B6E9387755BE927B3C6",
+  "requires_auth": false
+}

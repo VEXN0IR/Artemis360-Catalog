@@ -1,0 +1,25 @@
+{
+  "id": "tu_454109ee_39376ed6_00000005_3",
+  "title": "EA SPORTS™ FIFA 16 · Title Update 3",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU3",
+  "title_id": "454109EE",
+  "media_id": "39376ED6",
+  "base_version": "00000005",
+  "package_type": "raw_tu",
+  "tu_file": "tu00000005_00000000",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=24486",
+  "size_bytes": 51830784,
+  "added_date": "2016-06-19",
+  "description": "Official title update 3 for the disc with media ID 39376ED6 (base version 00000005), from XboxUnity.",
+  "_unity": {
+    "tuid": "24486",
+    "xboxunity_media": "39376ED6",
+    "xboxunity_base": "00000005",
+    "xboxunity_hash": "428011C586023CE6D0A6B2B5760BD6B00E3086D7",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

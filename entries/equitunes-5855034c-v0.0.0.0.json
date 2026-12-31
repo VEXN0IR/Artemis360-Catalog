@@ -1,0 +1,19 @@
+{
+  "id": "equitunes-5855034c-v0.0.0.0",
+  "title": "Equitunes",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Equitunes (Title ID: 5855034C, v0.0.0.0).",
+  "title_id": "5855034C",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Equitunes_5855034C_v0.0.0.0.zip",
+  "size_bytes": 34463942,
+  "sha1": "5B8D4FB9828672F5BE5294D56D0B445B82E198E2",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

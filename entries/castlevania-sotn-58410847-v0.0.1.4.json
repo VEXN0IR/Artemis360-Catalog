@@ -1,0 +1,19 @@
+{
+  "id": "castlevania-sotn-58410847-v0.0.1.4",
+  "title": "Castlevania SOTN",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.1.4",
+  "description": "Castlevania SOTN (Title ID: 58410847, v0.0.1.4).",
+  "title_id": "58410847",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Castlevania%20SOTN_58410847_v0.0.1.4.zip",
+  "size_bytes": 99901638,
+  "sha1": "9ECAA6A81D402E00D00E7B488AE59EFDCF58AB38",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

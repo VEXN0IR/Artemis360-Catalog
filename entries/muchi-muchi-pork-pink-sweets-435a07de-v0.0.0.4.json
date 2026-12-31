@@ -1,0 +1,19 @@
+{
+  "id": "muchi-muchi-pork-pink-sweets-435a07de-v0.0.0.4",
+  "title": "Muchi Muchi Pork! & Pink Sweets",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.4",
+  "description": "Muchi Muchi Pork! & Pink Sweets (Title ID: 435A07DE, v0.0.0.4).",
+  "title_id": "435A07DE",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_6/Muchi%20Muchi%20Pork%21%20%26%20Pink%20Sweets_435A07DE_v0.0.0.4.zip",
+  "size_bytes": 375898310,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "AE55EED6CFAC636C26A29565FF424A5C9E299D1B",
+  "requires_auth": false
+}

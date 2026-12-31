@@ -1,0 +1,19 @@
+{
+  "id": "jet-set-radio-58411247-v0.0.0.1",
+  "title": "Jet Set Radio",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Demos",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.1",
+  "description": "Jet Set Radio (Title ID: 58411247, v0.0.0.1).",
+  "title_id": "58411247",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_game_trials/Jet%20Set%20Radio_58411247_v0.0.0.1.zip",
+  "size_bytes": 1037725894,
+  "sha1": "E958F53ACB3A45DBD380B5206BFE70A89A5DC417",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

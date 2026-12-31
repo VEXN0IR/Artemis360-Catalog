@@ -1,0 +1,19 @@
+{
+  "id": "cylinder-58550afc-v0.0.0.0",
+  "title": "Cylinder",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Cylinder (Title ID: 58550AFC, v0.0.0.0).",
+  "title_id": "58550AFC",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Cylinder_58550AFC_v0.0.0.0.zip",
+  "size_bytes": 23564486,
+  "sha1": "3848C8797EC73B4F4D4359FEF7BA0E9C373F64E5",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

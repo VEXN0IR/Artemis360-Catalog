@@ -1,0 +1,19 @@
+{
+  "id": "worms-revolution-58411290-v0.0.0.3",
+  "title": "Worms™ Revolution",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.3",
+  "description": "Worms™ Revolution (Title ID: 58411290, v0.0.0.3).",
+  "title_id": "58411290",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Worms%E2%84%A2%20Revolution_58411290_v0.0.0.3.zip",
+  "size_bytes": 500719814,
+  "sha1": "31DB959FCC48CAE130AE12B2CA9EBAD833415B93",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

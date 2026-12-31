@@ -1,0 +1,19 @@
+{
+  "id": "moon-diver-58410a2d-v0.0.0.3",
+  "title": "MOON DIVER",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.3",
+  "description": "MOON DIVER (Title ID: 58410A2D, v0.0.0.3).",
+  "title_id": "58410A2D",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/MOON%20DIVER_58410A2D_v0.0.0.3.zip",
+  "size_bytes": 347717830,
+  "sha1": "8BED32A414478C31728301E5BA037A8047C2EF4D",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

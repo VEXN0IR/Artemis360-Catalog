@@ -1,0 +1,19 @@
+{
+  "id": "minigolf-mania-58550333-v0.0.0.0",
+  "title": "Minigolf Mania",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Minigolf Mania (Title ID: 58550333, v0.0.0.0).",
+  "title_id": "58550333",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Minigolf%20Mania_58550333_v0.0.0.0.zip",
+  "size_bytes": 43929798,
+  "sha1": "D87EFC7A9F3AA3CE51DF05F5AE4D5F08B4AA745E",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

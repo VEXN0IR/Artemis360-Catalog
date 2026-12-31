@@ -1,0 +1,19 @@
+{
+  "id": "merry-inc-5855041a-v0.0.0.0",
+  "title": "Merry Inc",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Merry Inc (Title ID: 5855041A, v0.0.0.0).",
+  "title_id": "5855041A",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Merry%20Inc_5855041A_v0.0.0.0.zip",
+  "size_bytes": 54341830,
+  "sha1": "2AD951A0A8CFAC8FB3C1839C43F7ACEB4D1CF48F",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,15 @@
+{
+  "id": "58410a7a-castlevania-hd",
+  "title": "Castlevania HD",
+  "name": "Castlevania HD",
+  "title_id": "58410A7A",
+  "game_title": "Castlevania: Harmony of Despair",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Castlevania%20HD_58410A7A.zip",
+  "size_bytes": 164133684,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

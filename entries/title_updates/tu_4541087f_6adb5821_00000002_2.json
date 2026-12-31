@@ -1,0 +1,25 @@
+{
+  "id": "tu_4541087f_6adb5821_00000002_2",
+  "title": "Skate 2 · Title Update 2",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU2",
+  "title_id": "4541087F",
+  "media_id": "6ADB5821",
+  "base_version": "00000002",
+  "package_type": "raw_tu",
+  "tu_file": "TU_12K223V_0000008000000.00000000000G2",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=21158",
+  "size_bytes": 1478656,
+  "added_date": "2011-06-08",
+  "description": "Official title update 2 for the disc with media ID 6ADB5821 (base version 00000002), from XboxUnity.",
+  "_unity": {
+    "tuid": "21158",
+    "xboxunity_media": "6ADB5821",
+    "xboxunity_base": "00000002",
+    "xboxunity_hash": "62298CDDB71492654C27933B1E0EEE26E0F61492",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

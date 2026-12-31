@@ -1,0 +1,19 @@
+{
+  "id": "bingo-58550cb1-v0.0.0.0",
+  "title": "Bingo",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Bingo (Title ID: 58550CB1, v0.0.0.0).",
+  "title_id": "58550CB1",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Bingo_58550CB1_v0.0.0.0.zip",
+  "size_bytes": 61022406,
+  "sha1": "1C9DBF3923419840EC0441AA23A60998975C2867",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "dust-an-elysian-tail-58410a67-v0.0.0.2",
+  "title": "Dust An Elysian Tail™",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.2",
+  "description": "Dust An Elysian Tail™ (Title ID: 58410A67, v0.0.0.2).",
+  "title_id": "58410A67",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Dust%20An%20Elysian%20Tail%E2%84%A2_58410A67_v0.0.0.2.zip",
+  "size_bytes": 621420742,
+  "sha1": "F7F2E3F8EB883BC6043213DBF427A8F141A4DCC5",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

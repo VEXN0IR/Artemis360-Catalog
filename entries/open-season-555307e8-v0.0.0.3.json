@@ -1,0 +1,19 @@
+{
+  "id": "open-season-555307e8-v0.0.0.3",
+  "title": "Open Season",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.3",
+  "description": "Open Season (Title ID: 555307E8, v0.0.0.3).",
+  "title_id": "555307E8",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_6/Open%20Season_555307E8_v0.0.0.3.zip",
+  "size_bytes": 4192272678,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "56F8AC34B308F6C9E73104E4C49CA3586C170AA4",
+  "requires_auth": false
+}

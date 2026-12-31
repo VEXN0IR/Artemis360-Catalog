@@ -1,0 +1,19 @@
+{
+  "id": "an-elfy-winter-58550a5d-v0.0.0.0",
+  "title": "An Elfy Winter",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "An Elfy Winter (Title ID: 58550A5D, v0.0.0.0).",
+  "title_id": "58550A5D",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/An%20Elfy%20Winter_58550A5D_v0.0.0.0.zip",
+  "size_bytes": 18890950,
+  "sha1": "31CB7CA6C74DFF4335FDD3AAA2952AAEE9A1C4C3",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

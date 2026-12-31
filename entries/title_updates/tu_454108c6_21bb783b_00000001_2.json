@@ -1,0 +1,25 @@
+{
+  "id": "tu_454108c6_21bb783b_00000001_2",
+  "title": "Madden NFL 10 · Title Update 2",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU2",
+  "title_id": "454108C6",
+  "media_id": "21BB783B",
+  "base_version": "00000001",
+  "package_type": "raw_tu",
+  "tu_file": "TU_12K2266_0000004000000.00000000000G1",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=21012",
+  "size_bytes": 2301952,
+  "added_date": "2011-06-08",
+  "description": "Official title update 2 for the disc with media ID 21BB783B (base version 00000001), from XboxUnity.",
+  "_unity": {
+    "tuid": "21012",
+    "xboxunity_media": "21BB783B",
+    "xboxunity_base": "00000001",
+    "xboxunity_hash": "F1822FA845A852E5E62831984392CD17E8F8F236",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

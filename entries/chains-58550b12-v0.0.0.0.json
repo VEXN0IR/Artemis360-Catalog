@@ -1,0 +1,19 @@
+{
+  "id": "chains-58550b12-v0.0.0.0",
+  "title": "Chains",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Chains (Title ID: 58550B12, v0.0.0.0).",
+  "title_id": "58550B12",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Chains_58550B12_v0.0.0.0.zip",
+  "size_bytes": 36225222,
+  "sha1": "8E30664DC39E3E941D474CF3174AC89719D36D33",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

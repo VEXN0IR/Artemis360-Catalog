@@ -1,0 +1,19 @@
+{
+  "id": "48-chambers-58550aea-v0.0.0.0",
+  "title": "48 Chambers",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "48 Chambers (Title ID: 58550AEA, v0.0.0.0).",
+  "title_id": "58550AEA",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/48%20Chambers_58550AEA_v0.0.0.0.zip",
+  "size_bytes": 15569094,
+  "sha1": "41F9C52E0D952EDC3993CF6BC1261B9F18C5F729",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "hey-aliens-ill-mash-you-up-58550bdf-v0.0.0.0",
+  "title": "Hey Aliens Ill Mash You Up!",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Hey Aliens Ill Mash You Up! (Title ID: 58550BDF, v0.0.0.0).",
+  "title_id": "58550BDF",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Hey%20Aliens%20Ill%20Mash%20You%20Up%21_58550BDF_v0.0.0.0.zip",
+  "size_bytes": 26849478,
+  "sha1": "2443DCF4FA689F303669C07C615BCC8297EA8964",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

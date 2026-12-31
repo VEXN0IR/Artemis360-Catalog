@@ -1,0 +1,19 @@
+{
+  "id": "glow-arcade-racer-5855099b-v0.0.0.0",
+  "title": "Glow Arcade Racer",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Glow Arcade Racer (Title ID: 5855099B, v0.0.0.0).",
+  "title_id": "5855099B",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Glow%20Arcade%20Racer_5855099B_v0.0.0.0.zip",
+  "size_bytes": 53399750,
+  "sha1": "7B9D86C3423344D9342956E59CA925520467A09A",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

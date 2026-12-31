@@ -1,0 +1,19 @@
+{
+  "id": "altered-beast-584109a2-v0.0.1.2",
+  "title": "Altered Beast",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.1.2",
+  "description": "Altered Beast (Title ID: 584109A2, v0.0.1.2).",
+  "title_id": "584109A2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Altered%20Beast_584109A2_v0.0.1.2.zip",
+  "size_bytes": 16867526,
+  "sha1": "6072F87012B410F5C2825635B9C2045645E893C9",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "fallout-3-425307d5-v0.0.0.39",
+  "title": "Fallout 3",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.39",
+  "description": "Fallout 3 (Title ID: 425307D5, v0.0.0.39).",
+  "title_id": "425307D5",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_4/Fallout%203_425307D5_v0.0.0.39.zip",
+  "size_bytes": 6205628710,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "4E5A5FE8B0B4B5E47A4B60BFCEA26502E5F8560B",
+  "requires_auth": false
+}

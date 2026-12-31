@@ -1,0 +1,15 @@
+{
+  "id": "58410b7c-mlb-bobblehead-battle",
+  "title": "MLB® Bobblehead Battle",
+  "name": "MLB® Bobblehead Battle",
+  "title_id": "58410B7C",
+  "game_title": "MLB Bobblehead Battle",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/MLB%C2%AE%20Bobblehead%20Battle_58410B7C.zip",
+  "size_bytes": 540914,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

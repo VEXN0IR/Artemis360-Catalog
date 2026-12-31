@@ -1,0 +1,15 @@
+{
+  "id": "58410991-arkanoid-live",
+  "title": "ARKANOID Live!",
+  "name": "ARKANOID Live!",
+  "title_id": "58410991",
+  "game_title": "ARKANOID Live!",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/ARKANOID%20Live%21_58410991.zip",
+  "size_bytes": 7229962,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

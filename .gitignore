@@ -1,0 +1,23 @@
+# Artemis360-Catalog: the release files go in GitHub Releases, not in the repository
+releases/
+.sync_backup/
+.sync_cache.json
+*.part
+# local caches of build.bat / pull_tus.bat (made again when missing)
+.unity_cache.json
+.art_cache.json
+raw_art/titles/
+
+# the Internet Archive builder's cache (build_ia.bat also writes ia/.gitignore)
+ia/.ia_meta_cache/
+
+# add-on packages: they go to the GitHub release "dlc", not into the repository (0.5.4)
+dlc_staging/
+
+# your own add-on links (import_dlc.py): they stay on your PC
+user_dlc_sources.json
+user_dlc_sources.json.bak
+
+# build_dlc_catalog.py's inspection cache (made again when missing)
+dlc_inspect_cache.json
+art_pack.zip

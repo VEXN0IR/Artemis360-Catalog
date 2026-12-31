@@ -1,0 +1,19 @@
+{
+  "id": "crysis-45410968-v0.0.0.3",
+  "title": "Crysis",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.3",
+  "description": "Crysis (Title ID: 45410968, v0.0.0.3).",
+  "title_id": "45410968",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_2/Crysis_45410968_v0.0.0.3.zip",
+  "size_bytes": 4391989542,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "3356B0382F68DB7D19D5B7D1CC3FFE7EAAE327E7",
+  "requires_auth": false
+}

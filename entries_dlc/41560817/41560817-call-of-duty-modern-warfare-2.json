@@ -1,0 +1,15 @@
+{
+  "id": "41560817-call-of-duty-modern-warfare-2",
+  "title": "Call of Duty Modern Warfare 2",
+  "name": "Call of Duty Modern Warfare 2",
+  "title_id": "41560817",
+  "game_title": "Modern Warfare 2",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Call%20of%20Duty%20Modern%20Warfare%202_41560817.zip",
+  "size_bytes": 721842658,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

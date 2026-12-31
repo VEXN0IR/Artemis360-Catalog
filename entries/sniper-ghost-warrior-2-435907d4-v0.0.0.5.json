@@ -1,0 +1,19 @@
+{
+  "id": "sniper-ghost-warrior-2-435907d4-v0.0.0.5",
+  "title": "Sniper Ghost Warrior 2",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.5",
+  "description": "Sniper Ghost Warrior 2 (Title ID: 435907D4, v0.0.0.5).",
+  "title_id": "435907D4",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_7/Sniper%20Ghost%20Warrior%202_435907D4_v0.0.0.5.zip",
+  "size_bytes": 4046811430,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "91C1FEF577D7C29E8480C942D2289C4FCB7EACCE",
+  "requires_auth": false
+}

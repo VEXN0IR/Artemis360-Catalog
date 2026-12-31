@@ -1,0 +1,19 @@
+{
+  "id": "gem-chaser-58550cd8-v0.0.0.0",
+  "title": "Gem Chaser",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Gem Chaser (Title ID: 58550CD8, v0.0.0.0).",
+  "title_id": "58550CD8",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Gem%20Chaser_58550CD8_v0.0.0.0.zip",
+  "size_bytes": 8003782,
+  "sha1": "9A30676DA341D388B9608C4AED4D91E7C8129454",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

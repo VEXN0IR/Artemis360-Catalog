@@ -1,0 +1,19 @@
+{
+  "id": "truth-or-dare-584e07d2-v0.0.0.0",
+  "title": "Truth or Dare",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Truth or Dare (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Truth%20or%20Dare_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 1282246,
+  "sha1": "2776B11A333D759A05CEBCF8AB75F9F60B162FD1",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

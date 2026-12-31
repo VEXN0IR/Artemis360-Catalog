@@ -1,0 +1,19 @@
+{
+  "id": "shinobi-584109a4-v0.0.1.2",
+  "title": "Shinobi",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.1.2",
+  "description": "Shinobi (Title ID: 584109A4, v0.0.1.2).",
+  "title_id": "584109A4",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Shinobi_584109A4_v0.0.1.2.zip",
+  "size_bytes": 15339718,
+  "sha1": "86BA89ED281ADDE2E2ED01C467E64F5B2266550D",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,15 @@
+{
+  "id": "584107de-worms",
+  "title": "Worms",
+  "name": "Worms",
+  "title_id": "584107DE",
+  "game_title": "Worms",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Worms_584107DE.zip",
+  "size_bytes": 48588272,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "magnet-man-58550e96-v0.0.0.0",
+  "title": "Magnet Man",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Magnet Man (Title ID: 58550E96, v0.0.0.0).",
+  "title_id": "58550E96",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Magnet%20Man_58550E96_v0.0.0.0.zip",
+  "size_bytes": 3592390,
+  "sha1": "BFDF332F53194440D2E3E75801284F4D7D2DED8D",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

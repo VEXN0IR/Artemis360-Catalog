@@ -1,0 +1,19 @@
+{
+  "id": "ms.-splosion-man-58410b19-v0.0.0.4",
+  "title": "Ms. Splosion Man™",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.4",
+  "description": "Ms. Splosion Man™ (Title ID: 58410B19, v0.0.0.4).",
+  "title_id": "58410B19",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Ms.%20Splosion%20Man%E2%84%A2_58410B19_v0.0.0.4.zip",
+  "size_bytes": 2079518918,
+  "sha1": "0F4A4EA3D8F2ACEEC7BD1BD8354878D95B6BFB0B",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

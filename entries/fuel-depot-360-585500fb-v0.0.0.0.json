@@ -1,0 +1,19 @@
+{
+  "id": "fuel-depot-360-585500fb-v0.0.0.0",
+  "title": "Fuel Depot 360",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Fuel Depot 360 (Title ID: 585500FB, v0.0.0.0).",
+  "title_id": "585500FB",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Fuel%20Depot%20360_585500FB_v0.0.0.0.zip",
+  "size_bytes": 16376006,
+  "sha1": "AF6EA28462BA1C91DAA940DABE694FB516ADD48A",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

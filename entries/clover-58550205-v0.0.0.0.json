@@ -1,0 +1,19 @@
+{
+  "id": "clover-58550205-v0.0.0.0",
+  "title": "Clover",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Clover (Title ID: 58550205, v0.0.0.0).",
+  "title_id": "58550205",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Clover_58550205_v0.0.0.0.zip",
+  "size_bytes": 156074182,
+  "sha1": "65C09B9337DC0811B694605F6691C8EA6807DBE6",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

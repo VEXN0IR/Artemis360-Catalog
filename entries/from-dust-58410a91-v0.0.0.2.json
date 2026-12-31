@@ -1,0 +1,19 @@
+{
+  "id": "from-dust-58410a91-v0.0.0.2",
+  "title": "From Dust™",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.2",
+  "description": "From Dust™ (Title ID: 58410A91, v0.0.0.2).",
+  "title_id": "58410A91",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/From%20Dust%E2%84%A2_58410A91_v0.0.0.2.zip",
+  "size_bytes": 1231941830,
+  "sha1": "9DE80DDA076E186FCBDF7AF1AE47A3F2411B50E2",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

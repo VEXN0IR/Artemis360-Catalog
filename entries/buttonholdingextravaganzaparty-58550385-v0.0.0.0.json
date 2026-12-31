@@ -1,0 +1,19 @@
+{
+  "id": "buttonholdingextravaganzaparty-58550385-v0.0.0.0",
+  "title": "ButtonHoldingExtravaganzaParty",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "ButtonHoldingExtravaganzaParty (Title ID: 58550385, v0.0.0.0).",
+  "title_id": "58550385",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/ButtonHoldingExtravaganzaParty_58550385_v0.0.0.0.zip",
+  "size_bytes": 1233094,
+  "sha1": "E21F20A58F2F826759CC5B5E590D652BC0D0ED72",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

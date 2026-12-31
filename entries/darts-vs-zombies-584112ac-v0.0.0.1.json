@@ -1,0 +1,19 @@
+{
+  "id": "darts-vs-zombies-584112ac-v0.0.0.1",
+  "title": "Darts Vs Zombies",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.1",
+  "description": "Darts Vs Zombies (Title ID: 584112AC, v0.0.0.1).",
+  "title_id": "584112AC",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Darts%20Vs%20Zombies_584112AC_v0.0.0.1.zip",
+  "size_bytes": 158122182,
+  "sha1": "A814C4D4C530478A5F0EBA1EECB5F2FF1FF2A11A",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

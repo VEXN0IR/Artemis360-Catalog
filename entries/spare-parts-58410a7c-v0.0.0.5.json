@@ -1,0 +1,19 @@
+{
+  "id": "spare-parts-58410a7c-v0.0.0.5",
+  "title": "Spare Parts™",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.5",
+  "description": "Spare Parts™ (Title ID: 58410A7C, v0.0.0.5).",
+  "title_id": "58410A7C",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Spare%20Parts%E2%84%A2_58410A7C_v0.0.0.5.zip",
+  "size_bytes": 1036394694,
+  "sha1": "3289C3207CB58412C0D4154D55B9DF35C4B5A0B5",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "avatar-hangman-585504f7-v0.0.0.0",
+  "title": "Avatar Hangman",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Avatar Hangman (Title ID: 585504F7, v0.0.0.0).",
+  "title_id": "585504F7",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Avatar%20Hangman_585504F7_v0.0.0.0.zip",
+  "size_bytes": 2040006,
+  "sha1": "0C5C28D26132EF26E196F63EEDFB5EDB758FCAF5",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

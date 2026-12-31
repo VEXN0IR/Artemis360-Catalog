@@ -1,0 +1,25 @@
+{
+  "id": "tu_45410993_0da226e4_00000010_3",
+  "title": "Medal of Honor Warfighter · Title Update 3",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU3",
+  "title_id": "45410993",
+  "media_id": "0DA226E4",
+  "base_version": "00000010",
+  "package_type": "raw_tu",
+  "tu_file": "tu00000010_00000000",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=22796",
+  "size_bytes": 61308928,
+  "added_date": "2013-01-21",
+  "description": "Official title update 3 for the disc with media ID 0DA226E4 (base version 00000010), from XboxUnity.",
+  "_unity": {
+    "tuid": "22796",
+    "xboxunity_media": "0DA226E4",
+    "xboxunity_base": "00000010",
+    "xboxunity_hash": "4BB7E3DDA7F887D92492008736C6B5C402A88AF2",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

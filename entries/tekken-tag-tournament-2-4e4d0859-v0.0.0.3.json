@@ -1,0 +1,19 @@
+{
+  "id": "tekken-tag-tournament-2-4e4d0859-v0.0.0.3",
+  "title": "Tekken Tag Tournament 2",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.3",
+  "description": "Tekken Tag Tournament 2 (Title ID: 4E4D0859, v0.0.0.3).",
+  "title_id": "4E4D0859",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_7/Tekken%20Tag%20Tournament%202_4E4D0859_v0.0.0.3.zip",
+  "size_bytes": 8343937318,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "6756BA40174A38E8C0619113129B97675F5B4853",
+  "requires_auth": false
+}

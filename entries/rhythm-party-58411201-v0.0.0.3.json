@@ -1,0 +1,19 @@
+{
+  "id": "rhythm-party-58411201-v0.0.0.3",
+  "title": "Rhythm Party",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.3",
+  "description": "Rhythm Party (Title ID: 58411201, v0.0.0.3).",
+  "title_id": "58411201",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Rhythm%20Party_58411201_v0.0.0.3.zip",
+  "size_bytes": 855679174,
+  "sha1": "B777B4892222A36F2036B86BA261D0A13506F0A1",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "pioneerz-58550802-v0.0.0.0",
+  "title": "Pioneerz",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Pioneerz (Title ID: 58550802, v0.0.0.0).",
+  "title_id": "58550802",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Pioneerz_58550802_v0.0.0.0.zip",
+  "size_bytes": 16482502,
+  "sha1": "26F32D6366DA2355BD4E5169EE5455D32209B081",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

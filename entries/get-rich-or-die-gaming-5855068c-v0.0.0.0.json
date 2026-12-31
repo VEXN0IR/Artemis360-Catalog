@@ -1,0 +1,19 @@
+{
+  "id": "get-rich-or-die-gaming-5855068c-v0.0.0.0",
+  "title": "Get Rich or Die Gaming",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Get Rich or Die Gaming (Title ID: 5855068C, v0.0.0.0).",
+  "title_id": "5855068C",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Get%20Rich%20or%20Die%20Gaming_5855068C_v0.0.0.0.zip",
+  "size_bytes": 14028998,
+  "sha1": "C6DB09A5043C48DB5864CDE5B06D30F2CF1EA8DB",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

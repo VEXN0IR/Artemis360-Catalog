@@ -1,0 +1,19 @@
+{
+  "id": "gears-of-war-judgment-4d530a26-v0.0.0.4",
+  "title": "Gears of War Judgment",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.4",
+  "description": "Gears of War Judgment (Title ID: 4D530A26, v0.0.0.4).",
+  "title_id": "4D530A26",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_4/Gears%20of%20War%20Judgment_4D530A26_v0.0.0.4.zip",
+  "size_bytes": 7558349094,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "0BBDACBA727C1C2E0BDFE70C1D47B9B98574CBBD",
+  "requires_auth": false
+}

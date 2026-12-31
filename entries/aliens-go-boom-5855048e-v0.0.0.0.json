@@ -1,0 +1,19 @@
+{
+  "id": "aliens-go-boom-5855048e-v0.0.0.0",
+  "title": "Aliens Go Boom",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Aliens Go Boom (Title ID: 5855048E, v0.0.0.0).",
+  "title_id": "5855048E",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Aliens%20Go%20Boom_5855048E_v0.0.0.0.zip",
+  "size_bytes": 4825286,
+  "sha1": "97C97ACD3FB718BC398CE86924C7E8CB287CBFC2",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "deep-58550e52-v0.0.0.0",
+  "title": "DEEP",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "DEEP (Title ID: 58550E52, v0.0.0.0).",
+  "title_id": "58550E52",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/DEEP_58550E52_v0.0.0.0.zip",
+  "size_bytes": 465322182,
+  "sha1": "9CB5BA99A108CE2058E1DD21F1D5A3002389EC83",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

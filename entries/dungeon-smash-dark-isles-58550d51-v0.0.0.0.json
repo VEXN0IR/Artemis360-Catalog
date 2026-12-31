@@ -1,0 +1,19 @@
+{
+  "id": "dungeon-smash-dark-isles-58550d51-v0.0.0.0",
+  "title": "Dungeon Smash ~ Dark Isles",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Dungeon Smash ~ Dark Isles (Title ID: 58550D51, v0.0.0.0).",
+  "title_id": "58550D51",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Dungeon%20Smash%20~%20Dark%20Isles_58550D51_v0.0.0.0.zip",
+  "size_bytes": 110076102,
+  "sha1": "A62A9B90AE779C631F6A1CAD90B0916873DC95C1",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

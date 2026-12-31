@@ -1,0 +1,19 @@
+{
+  "id": "call-of-duty-4-modern-warfare-415607e6-v0.0.0.9",
+  "title": "Call of Duty 4 Modern Warfare",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.9",
+  "description": "Call of Duty 4 Modern Warfare (Title ID: 415607E6, v0.0.0.9).",
+  "title_id": "415607E6",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_2/Call%20of%20Duty%204%20Modern%20Warfare_415607E6_v0.0.0.9.zip",
+  "size_bytes": 6982623526,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "B4000843882C244FEF1E7519E12B86757C8531D1",
+  "requires_auth": false
+}

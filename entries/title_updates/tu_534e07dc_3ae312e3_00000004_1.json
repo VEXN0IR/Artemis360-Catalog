@@ -1,0 +1,25 @@
+{
+  "id": "tu_534e07dc_3ae312e3_00000004_1",
+  "title": "THE KING OF FIGHTERS XIII · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "534E07DC",
+  "media_id": "3AE312E3",
+  "base_version": "00000004",
+  "package_type": "raw_tu",
+  "tu_file": "TU_19KS1US_000000G000000.0000000000084",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=22154",
+  "size_bytes": 3342336,
+  "added_date": "2012-02-22",
+  "description": "Official title update 1 for the disc with media ID 3AE312E3 (base version 00000004), from XboxUnity.",
+  "_unity": {
+    "tuid": "22154",
+    "xboxunity_media": "3AE312E3",
+    "xboxunity_base": "00000004",
+    "xboxunity_hash": "BF6D786DA41AE7265AEE614B14865A80625BE731",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

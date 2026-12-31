@@ -1,0 +1,15 @@
+{
+  "id": "5841089c-poker-smash",
+  "title": "Poker Smash",
+  "name": "Poker Smash",
+  "title_id": "5841089C",
+  "game_title": "Poker Smash",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Poker%20Smash_5841089C.zip",
+  "size_bytes": 30163670,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

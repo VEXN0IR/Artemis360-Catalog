@@ -1,0 +1,19 @@
+{
+  "id": "mafia-ii-5454087d-v0.0.0.4",
+  "title": "Mafia II",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.4",
+  "description": "Mafia II (Title ID: 5454087D, v0.0.0.4).",
+  "title_id": "5454087D",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_5/Mafia%20II_5454087D_v0.0.0.4.zip",
+  "size_bytes": 6813024550,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "FC068D3A36CC6F3067F96CAB2F297FC798DC5918",
+  "requires_auth": false
+}

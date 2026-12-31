@@ -1,0 +1,19 @@
+{
+  "id": "lil-demons-splatter-58550808-v0.0.0.0",
+  "title": "Lil' Demons Splatter",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Lil' Demons Splatter (Title ID: 58550808, v0.0.0.0).",
+  "title_id": "58550808",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Lil%27%20Demons%20Splatter_58550808_v0.0.0.0.zip",
+  "size_bytes": 24740038,
+  "sha1": "2D088C590703065D740FAF55ACC2ECBF5350B75B",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

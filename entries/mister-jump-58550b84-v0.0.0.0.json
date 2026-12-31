@@ -1,0 +1,19 @@
+{
+  "id": "mister-jump-58550b84-v0.0.0.0",
+  "title": "Mister Jump",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Mister Jump (Title ID: 58550B84, v0.0.0.0).",
+  "title_id": "58550B84",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Mister%20Jump_58550B84_v0.0.0.0.zip",
+  "size_bytes": 10924230,
+  "sha1": "5C5AEC01A5F0C869B930704507CE5A789FB3F53A",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

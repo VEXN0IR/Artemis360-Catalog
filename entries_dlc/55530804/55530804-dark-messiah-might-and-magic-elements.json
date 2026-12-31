@@ -1,0 +1,15 @@
+{
+  "id": "55530804-dark-messiah-might-and-magic-elements",
+  "title": "Dark Messiah Might and Magic Elements",
+  "name": "Dark Messiah Might and Magic Elements",
+  "title_id": "55530804",
+  "game_title": "DMMM:Elements",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Dark%20Messiah%20Might%20and%20Magic%20Elements_55530804.zip",
+  "size_bytes": 158429448,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

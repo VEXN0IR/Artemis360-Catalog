@@ -1,0 +1,19 @@
+{
+  "id": "middle-earth-shadow-of-mordor-5752082c-v0.0.0.15",
+  "title": "Middle-Earth Shadow of Mordor",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.15",
+  "description": "Middle-Earth Shadow of Mordor (Title ID: 5752082C, v0.0.0.15).",
+  "title_id": "5752082C",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_6/Middle-Earth%20Shadow%20of%20Mordor_5752082C_v0.0.0.15.zip",
+  "size_bytes": 8176611622,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "86AD90D0888B1D902FCE246F1FFA6BA98A84EBF5",
+  "requires_auth": false
+}

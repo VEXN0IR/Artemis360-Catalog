@@ -1,0 +1,19 @@
+{
+  "id": "blinx-the-time-sweeper-4d530ad5-v0.0.0.0-3a99e8",
+  "title": "Blinx The Time Sweeper",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Blinx The Time Sweeper (Title ID: 4D530AD5, v0.0.0.0).",
+  "title_id": "4D530AD5",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbox_original_games/Blinx%20The%20Time%20Sweeper_4D530AD5_v0.0.0.0_D62739B5F79285DB19449274228A3C66362C0E4C.zip",
+  "size_bytes": 1719783622,
+  "sha1": "932782DB06F20001E759867CEA10A9243E1A2139",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

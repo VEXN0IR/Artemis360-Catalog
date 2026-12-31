@@ -1,0 +1,19 @@
+{
+  "id": "mr.-gravity-58550862-v0.0.0.0",
+  "title": "Mr. Gravity",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Mr. Gravity (Title ID: 58550862, v0.0.0.0).",
+  "title_id": "58550862",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Mr.%20Gravity_58550862_v0.0.0.0.zip",
+  "size_bytes": 38928582,
+  "sha1": "4DB5B4F57037D81CDBD28120C1A3D5BC92DB3DE7",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

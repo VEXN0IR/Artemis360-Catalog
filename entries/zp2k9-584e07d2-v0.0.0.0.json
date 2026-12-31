@@ -1,0 +1,19 @@
+{
+  "id": "zp2k9-584e07d2-v0.0.0.0",
+  "title": "ZP2K9",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "ZP2K9 (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/ZP2K9_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 20340934,
+  "sha1": "1FA28B6D739E1BD8AD2BE76A96B5263BA477537A",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

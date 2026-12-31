@@ -1,0 +1,19 @@
+{
+  "id": "fright-light-58550e9e-v0.0.0.0",
+  "title": "Fright Light",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Fright Light (Title ID: 58550E9E, v0.0.0.0).",
+  "title_id": "58550E9E",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Fright%20Light_58550E9E_v0.0.0.0.zip",
+  "size_bytes": 154771654,
+  "sha1": "749F000731FD826062985A4ACDD01904A231E26A",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "gateways-58550d44-v0.0.0.0",
+  "title": "Gateways",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Gateways (Title ID: 58550D44, v0.0.0.0).",
+  "title_id": "58550D44",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Gateways_58550D44_v0.0.0.0.zip",
+  "size_bytes": 45342918,
+  "sha1": "8A2A3A732448543EF83510E0AF103A7EBC4746C7",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

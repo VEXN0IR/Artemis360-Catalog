@@ -1,0 +1,19 @@
+{
+  "id": "lethal-judgment-58550425-v0.0.0.0",
+  "title": "Lethal Judgment",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Lethal Judgment (Title ID: 58550425, v0.0.0.0).",
+  "title_id": "58550425",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Lethal%20Judgment_58550425_v0.0.0.0.zip",
+  "size_bytes": 84250822,
+  "sha1": "8555E505C42E5413B8CB74D8834AD393C7A78672",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

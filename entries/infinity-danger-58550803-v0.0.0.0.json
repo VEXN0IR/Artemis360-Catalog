@@ -1,0 +1,19 @@
+{
+  "id": "infinity-danger-58550803-v0.0.0.0",
+  "title": "Infinity Danger",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Infinity Danger (Title ID: 58550803, v0.0.0.0).",
+  "title_id": "58550803",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Infinity%20Danger_58550803_v0.0.0.0.zip",
+  "size_bytes": 22810822,
+  "sha1": "9413FE2CE9CFA3B25E1B0A2BEB13F266AA8C6041",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

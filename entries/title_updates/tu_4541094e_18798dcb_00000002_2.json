@@ -1,0 +1,25 @@
+{
+  "id": "tu_4541094e_18798dcb_00000002_2",
+  "title": "NCAA Football 12 · Title Update 2",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU2",
+  "title_id": "4541094E",
+  "media_id": "18798DCB",
+  "base_version": "00000002",
+  "package_type": "raw_tu",
+  "tu_file": "tu00000002_00000000",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=21848",
+  "size_bytes": 8187904,
+  "added_date": "2011-09-09",
+  "description": "Official title update 2 for the disc with media ID 18798DCB (base version 00000002), from XboxUnity.",
+  "_unity": {
+    "tuid": "21848",
+    "xboxunity_media": "18798DCB",
+    "xboxunity_base": "00000002",
+    "xboxunity_hash": "C50614F7868E01E33EF3531E9529200C69F80FB2",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

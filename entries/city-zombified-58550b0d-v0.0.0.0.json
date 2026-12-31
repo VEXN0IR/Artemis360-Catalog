@@ -1,0 +1,19 @@
+{
+  "id": "city-zombified-58550b0d-v0.0.0.0",
+  "title": "City Zombified",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "City Zombified (Title ID: 58550B0D, v0.0.0.0).",
+  "title_id": "58550B0D",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/City%20Zombified_58550B0D_v0.0.0.0.zip",
+  "size_bytes": 46022854,
+  "sha1": "3608962D18DC2E980711327F543B6019742EBFD9",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

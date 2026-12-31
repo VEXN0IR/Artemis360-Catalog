@@ -1,0 +1,19 @@
+{
+  "id": "guncraft-blocked-and-loaded-5841143e-v0.0.0.9",
+  "title": "Guncraft Blocked and Loaded",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.9",
+  "description": "Guncraft Blocked and Loaded (Title ID: 5841143E, v0.0.0.9).",
+  "title_id": "5841143E",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Guncraft%20Blocked%20and%20Loaded_5841143E_v0.0.0.9.zip",
+  "size_bytes": 126206150,
+  "sha1": "0D2F3C6C17BC575A10009A9065E4541F8C945E18",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

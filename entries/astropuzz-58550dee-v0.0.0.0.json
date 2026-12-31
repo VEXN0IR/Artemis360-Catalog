@@ -1,0 +1,19 @@
+{
+  "id": "astropuzz-58550dee-v0.0.0.0",
+  "title": "AstroPuzz",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "AstroPuzz (Title ID: 58550DEE, v0.0.0.0).",
+  "title_id": "58550DEE",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/AstroPuzz_58550DEE_v0.0.0.0.zip",
+  "size_bytes": 7606470,
+  "sha1": "ABE807C7BA052B059961475864645846226C3E15",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

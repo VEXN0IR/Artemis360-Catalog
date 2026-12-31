@@ -1,0 +1,19 @@
+{
+  "id": "brain-jump-3-58550b2e-v0.0.0.0",
+  "title": "Brain Jump 3",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Brain Jump 3 (Title ID: 58550B2E, v0.0.0.0).",
+  "title_id": "58550B2E",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Brain%20Jump%203_58550B2E_v0.0.0.0.zip",
+  "size_bytes": 42492102,
+  "sha1": "9BC041F8A08AFBACA20F2EC7A3C3C38D4D781882",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

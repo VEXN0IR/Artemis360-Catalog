@@ -1,0 +1,19 @@
+{
+  "id": "survival-games-season-1-584e07d2-v0.0.0.0",
+  "title": "Survival Games Season 1",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Survival Games Season 1 (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Survival%20Games%20Season%201_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 80769222,
+  "sha1": "C9CE137211EE62EB5E46350F3DF7649FA73235A0",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "halo-wars-4d530808-v0.0.0.20",
+  "title": "Halo Wars",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.20",
+  "description": "Halo Wars (Title ID: 4D530808, v0.0.0.20).",
+  "title_id": "4D530808",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_4/Halo%20Wars_4D530808_v0.0.0.20.zip",
+  "size_bytes": 6116213030,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "74F5817C9CEF20A333FDA9AB86202F7C50E4CAB9",
+  "requires_auth": false
+}

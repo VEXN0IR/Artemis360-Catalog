@@ -1,0 +1,19 @@
+{
+  "id": "duke-nukem-forever-5454084e-v0.0.0.5",
+  "title": "Duke Nukem Forever",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.5",
+  "description": "Duke Nukem Forever (Title ID: 5454084E, v0.0.0.5).",
+  "title_id": "5454084E",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_3/Duke%20Nukem%20Forever_5454084E_v0.0.0.5.zip",
+  "size_bytes": 6174826790,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "A02366BE879EA7C0420F076C8E58E7F59DF83EF7",
+  "requires_auth": false
+}

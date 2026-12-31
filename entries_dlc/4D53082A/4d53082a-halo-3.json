@@ -1,0 +1,15 @@
+{
+  "id": "4d53082a-halo-3",
+  "title": "Halo 3",
+  "name": "Halo 3",
+  "title_id": "4D53082A",
+  "game_title": "Halo 3",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Halo%203_4D53082A.zip",
+  "size_bytes": 57590,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

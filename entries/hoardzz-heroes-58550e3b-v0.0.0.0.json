@@ -1,0 +1,19 @@
+{
+  "id": "hoardzz-heroes-58550e3b-v0.0.0.0",
+  "title": "Hoardzz Heroes",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Hoardzz Heroes (Title ID: 58550E3B, v0.0.0.0).",
+  "title_id": "58550E3B",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Hoardzz%20Heroes_58550E3B_v0.0.0.0.zip",
+  "size_bytes": 321904838,
+  "sha1": "E3FD67A96D7A57B7DB51092D4ADC554D36E9583A",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "cocktail-paradise-585501fa-v0.0.0.0",
+  "title": "Cocktail Paradise",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Cocktail Paradise (Title ID: 585501FA, v0.0.0.0).",
+  "title_id": "585501FA",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Cocktail%20Paradise_585501FA_v0.0.0.0.zip",
+  "size_bytes": 33272006,
+  "sha1": "6BC4CCE12FC256BDAD7604C590C0FBB6709FED7A",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

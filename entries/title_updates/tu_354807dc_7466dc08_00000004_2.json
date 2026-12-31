@@ -1,0 +1,25 @@
+{
+  "id": "tu_354807dc_7466dc08_00000004_2",
+  "title": "MX VS ATV Supercross · Title Update 2",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU2",
+  "title_id": "354807DC",
+  "media_id": "7466DC08",
+  "base_version": "00000004",
+  "package_type": "raw_tu",
+  "tu_file": "tu00000004_00000000",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=24156",
+  "size_bytes": 101429248,
+  "added_date": "2015-01-07",
+  "description": "Official title update 2 for the disc with media ID 7466DC08 (base version 00000004), from XboxUnity.",
+  "_unity": {
+    "tuid": "24156",
+    "xboxunity_media": "7466DC08",
+    "xboxunity_base": "00000004",
+    "xboxunity_hash": "C9F36B1126F49357E9B1577682560498C5157A67",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

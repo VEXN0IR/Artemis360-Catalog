@@ -1,0 +1,25 @@
+{
+  "id": "tu_425307d5_04a0608e_0000000c_2",
+  "title": "Fallout 3 · Title Update 2",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU2",
+  "title_id": "425307D5",
+  "media_id": "04A0608E",
+  "base_version": "0000000C",
+  "package_type": "raw_tu",
+  "tu_file": "TU_11561UL_000001G000000.00000000000GC",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=21521",
+  "size_bytes": 2101248,
+  "added_date": "2011-06-08",
+  "description": "Official title update 2 for the disc with media ID 04A0608E (base version 0000000C), from XboxUnity.",
+  "_unity": {
+    "tuid": "21521",
+    "xboxunity_media": "04A0608E",
+    "xboxunity_base": "0000000C",
+    "xboxunity_hash": "03FB481C0C1E9EFAA1642B74514840E05712EA60",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

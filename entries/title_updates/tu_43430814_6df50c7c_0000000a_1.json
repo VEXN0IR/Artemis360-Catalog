@@ -1,0 +1,25 @@
+{
+  "id": "tu_43430814_6df50c7c_0000000a_1",
+  "title": "DD: Dark Arisen · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "43430814",
+  "media_id": "6DF50C7C",
+  "base_version": "0000000A",
+  "package_type": "raw_tu",
+  "tu_file": "TU_11K620K_0000018000000.000000000008A",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=24601",
+  "size_bytes": 1597440,
+  "added_date": "2026-12-10",
+  "description": "Official title update 1 for the disc with media ID 6DF50C7C (base version 0000000A), from XboxUnity.",
+  "_unity": {
+    "tuid": "24601",
+    "xboxunity_media": "6DF50C7C",
+    "xboxunity_base": "0000000A",
+    "xboxunity_hash": "9F944E85F56FC5253B65289458AD034D47D44B7A",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

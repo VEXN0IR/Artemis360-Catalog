@@ -1,0 +1,19 @@
+{
+  "id": "10-frame-bowling-584112af-v0.0.0.1",
+  "title": "10 Frame Bowling",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.1",
+  "description": "10 Frame Bowling (Title ID: 584112AF, v0.0.0.1).",
+  "title_id": "584112AF",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/10%20Frame%20Bowling_584112AF_v0.0.0.1.zip",
+  "size_bytes": 303132870,
+  "sha1": "5CC95D319CB4D1EF5F2F97612A3463DC705C7F9D",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

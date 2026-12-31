@@ -1,0 +1,19 @@
+{
+  "id": "avatar-meet-up-live-58550439-v0.0.0.0",
+  "title": "Avatar Meet Up Live!",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Avatar Meet Up Live! (Title ID: 58550439, v0.0.0.0).",
+  "title_id": "58550439",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Avatar%20Meet%20Up%20Live%21_58550439_v0.0.0.0.zip",
+  "size_bytes": 3907782,
+  "sha1": "12D4BD60DF52FD99A1F338573E8C952014EE1B5B",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

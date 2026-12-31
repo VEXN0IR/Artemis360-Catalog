@@ -1,0 +1,25 @@
+{
+  "id": "tu_4e4d07d8_53b10c8d_00000001_1",
+  "title": "AFRO SAMURAI · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "4E4D07D8",
+  "media_id": "53B10C8D",
+  "base_version": "00000001",
+  "package_type": "raw_tu",
+  "tu_file": "TU_174Q1UO_0000004000000.0000000000081",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=24085",
+  "size_bytes": 811008,
+  "added_date": "2014-12-20",
+  "description": "Official title update 1 for the disc with media ID 53B10C8D (base version 00000001), from XboxUnity.",
+  "_unity": {
+    "tuid": "24085",
+    "xboxunity_media": "53B10C8D",
+    "xboxunity_base": "00000001",
+    "xboxunity_hash": "BB2807723F8DAEA77F80879344BA690E9E5396CA",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

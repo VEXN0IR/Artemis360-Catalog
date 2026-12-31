@@ -1,0 +1,19 @@
+{
+  "id": "poker-date-584e07d2-v0.0.0.0",
+  "title": "Poker Date",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Poker Date (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Poker%20Date_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 98119878,
+  "sha1": "4249C7510D45DC9F136A35B8D6E8838850CC8A32",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,25 @@
+{
+  "id": "tu_454108bc_67718c69_00000004_3",
+  "title": "FIFA 10 · Title Update 3",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU3",
+  "title_id": "454108BC",
+  "media_id": "67718C69",
+  "base_version": "00000004",
+  "package_type": "raw_tu",
+  "tu_file": "TU_12K225S_000000G000000.00000000000O4",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=21593",
+  "size_bytes": 2437120,
+  "added_date": "2011-06-08",
+  "description": "Official title update 3 for the disc with media ID 67718C69 (base version 00000004), from XboxUnity.",
+  "_unity": {
+    "tuid": "21593",
+    "xboxunity_media": "67718C69",
+    "xboxunity_base": "00000004",
+    "xboxunity_hash": "3E147E4CAA8143787B40B07DD57EEA95DD689381",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

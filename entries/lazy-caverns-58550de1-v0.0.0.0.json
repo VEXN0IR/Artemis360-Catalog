@@ -1,0 +1,19 @@
+{
+  "id": "lazy-caverns-58550de1-v0.0.0.0",
+  "title": "Lazy Caverns",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Lazy Caverns (Title ID: 58550DE1, v0.0.0.0).",
+  "title_id": "58550DE1",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Lazy%20Caverns_58550DE1_v0.0.0.0.zip",
+  "size_bytes": 6504646,
+  "sha1": "ED3CF3FDE720FBEF91F7A91AB0C1F5B6A215467E",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

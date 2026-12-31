@@ -1,0 +1,19 @@
+{
+  "id": "gumzoobo-585505d7-v0.0.0.0",
+  "title": "Gumzoobo!",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Gumzoobo! (Title ID: 585505D7, v0.0.0.0).",
+  "title_id": "585505D7",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Gumzoobo%21_585505D7_v0.0.0.0.zip",
+  "size_bytes": 50147526,
+  "sha1": "68998148561F2155F695EA0C1EEAB47EE2E1923D",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "mass-effect-4d5307e8-v0.0.0.13",
+  "title": "Mass Effect",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.13",
+  "description": "Mass Effect (Title ID: 4D5307E8, v0.0.0.13).",
+  "title_id": "4D5307E8",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_5/Mass%20Effect_4D5307E8_v0.0.0.13.zip",
+  "size_bytes": 7334527270,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "D8BB98C01F16E36E5C395DAEF2EBE72DD70A6FE7",
+  "requires_auth": false
+}

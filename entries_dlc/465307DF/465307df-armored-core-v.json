@@ -1,0 +1,15 @@
+{
+  "id": "465307df-armored-core-v",
+  "title": "Armored Core V",
+  "name": "Armored Core V",
+  "title_id": "465307DF",
+  "game_title": "Armored Core V",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Armored%20Core%20V_465307DF.zip",
+  "size_bytes": 2617575074,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "mlb-stickball-584108b4-v0.0.1.2",
+  "title": "MLB® Stickball",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Demos",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.1.2",
+  "description": "MLB® Stickball (Title ID: 584108B4, v0.0.1.2).",
+  "title_id": "584108B4",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_game_trials/MLB%C2%AE%20Stickball_584108B4_v0.0.1.2.zip",
+  "size_bytes": 131911878,
+  "sha1": "3A626E5171C31F6833980D6FB5A0416D35DA1FF6",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

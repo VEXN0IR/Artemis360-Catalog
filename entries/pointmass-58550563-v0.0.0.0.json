@@ -1,0 +1,19 @@
+{
+  "id": "pointmass-58550563-v0.0.0.0",
+  "title": "PointMass",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "PointMass (Title ID: 58550563, v0.0.0.0).",
+  "title_id": "58550563",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/PointMass_58550563_v0.0.0.0.zip",
+  "size_bytes": 4001990,
+  "sha1": "8E34AC7E06499247F2D4056D787F8934E73B4D9B",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

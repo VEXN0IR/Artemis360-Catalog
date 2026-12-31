@@ -1,0 +1,19 @@
+{
+  "id": "r.u.s.e-555307f6-v0.0.0.5",
+  "title": "R.U.S.E",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.5",
+  "description": "R.U.S.E (Title ID: 555307F6, v0.0.0.5).",
+  "title_id": "555307F6",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_6/R.U.S.E_555307F6_v0.0.0.5.zip",
+  "size_bytes": 4345831718,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "75844B8BB62848DAC68DC845F1C3A840C5B72ECF",
+  "requires_auth": false
+}

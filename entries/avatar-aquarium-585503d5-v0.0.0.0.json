@@ -1,0 +1,19 @@
+{
+  "id": "avatar-aquarium-585503d5-v0.0.0.0",
+  "title": "Avatar Aquarium",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Avatar Aquarium (Title ID: 585503D5, v0.0.0.0).",
+  "title_id": "585503D5",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Avatar%20Aquarium_585503D5_v0.0.0.0.zip",
+  "size_bytes": 26022086,
+  "sha1": "7C3DB6C155E20854EFFB1DF2FAF6B875BBB52215",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

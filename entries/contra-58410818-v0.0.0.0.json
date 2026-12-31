@@ -1,0 +1,19 @@
+{
+  "id": "contra-58410818-v0.0.0.0",
+  "title": "Contra",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Contra (Title ID: 58410818, v0.0.0.0).",
+  "title_id": "58410818",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Contra_58410818_v0.0.0.0.zip",
+  "size_bytes": 33992902,
+  "sha1": "AC409DD778E783B9D4613D96B50FAE2BBEFB0C8F",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "dysnomia-5855047d-v0.0.0.0",
+  "title": "Dysnomia",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Dysnomia (Title ID: 5855047D, v0.0.0.0).",
+  "title_id": "5855047D",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Dysnomia_5855047D_v0.0.0.0.zip",
+  "size_bytes": 102514886,
+  "sha1": "04ECFEEEC1692260DF8A571B20CC8007E48B50F2",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

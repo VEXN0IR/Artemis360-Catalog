@@ -1,0 +1,19 @@
+{
+  "id": "geometry-wars-evolved-584107ed-v0.0.0.0",
+  "title": "Geometry Wars Evolved",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Geometry Wars Evolved (Title ID: 584107ED, v0.0.0.0).",
+  "title_id": "584107ED",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Geometry%20Wars%20Evolved_584107ED_v0.0.0.0.zip",
+  "size_bytes": 15532230,
+  "sha1": "0B03B0600526DF15028C88A4A86A4B280E0DC58F",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

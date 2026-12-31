@@ -1,0 +1,19 @@
+{
+  "id": "you-will-die-584e07d2-v0.0.0.0",
+  "title": "You Will Die",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "You Will Die (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/You%20Will%20Die_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 15118534,
+  "sha1": "D40B978DFA9BC6B97150F4C2E799A16872C9D8C2",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

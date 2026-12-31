@@ -1,0 +1,19 @@
+{
+  "id": "medieval-zombies-58550eb8-v0.0.0.0",
+  "title": "Medieval Zombies",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Medieval Zombies (Title ID: 58550EB8, v0.0.0.0).",
+  "title_id": "58550EB8",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Medieval%20Zombies_58550EB8_v0.0.0.0.zip",
+  "size_bytes": 23560390,
+  "sha1": "3E23E10B85AC69C782997D4EDA404919BCE58A56",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

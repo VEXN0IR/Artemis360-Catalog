@@ -1,0 +1,19 @@
+{
+  "id": "lego-harry-potter-years-1-4-575207e6-v0.0.0.4",
+  "title": "LEGO Harry Potter Years 1-4",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.4",
+  "description": "LEGO Harry Potter Years 1-4 (Title ID: 575207E6, v0.0.0.4).",
+  "title_id": "575207E6",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_5/LEGO%20Harry%20Potter%20Years%201-4_575207E6_v0.0.0.4.zip",
+  "size_bytes": 6801740070,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "A18FD8C66393DE9FB19C2359F2354E32BD22A6CE",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "star-ocean-the-last-hope-535107dd-v0.0.0.13",
+  "title": "Star Ocean The Last Hope",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.13",
+  "description": "Star Ocean The Last Hope (Title ID: 535107DD, v0.0.0.13).",
+  "title_id": "535107DD",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_7/Star%20Ocean%20The%20Last%20Hope_535107DD_v0.0.0.13.zip",
+  "size_bytes": 17921466662,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "9B5526C05B38E4DCE812380E36C7B16EFB3400C2",
+  "requires_auth": false
+}

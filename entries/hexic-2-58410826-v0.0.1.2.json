@@ -1,0 +1,19 @@
+{
+  "id": "hexic-2-58410826-v0.0.1.2",
+  "title": "Hexic 2",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.1.2",
+  "description": "Hexic 2 (Title ID: 58410826, v0.0.1.2).",
+  "title_id": "58410826",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Hexic%202_58410826_v0.0.1.2.zip",
+  "size_bytes": 59187398,
+  "sha1": "6AC0021B4DF3720B3ABB926860F852171C72D1C9",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

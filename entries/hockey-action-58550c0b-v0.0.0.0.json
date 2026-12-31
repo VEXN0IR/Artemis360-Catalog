@@ -1,0 +1,19 @@
+{
+  "id": "hockey-action-58550c0b-v0.0.0.0",
+  "title": "Hockey Action",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Hockey Action (Title ID: 58550C0B, v0.0.0.0).",
+  "title_id": "58550C0B",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Hockey%20Action_58550C0B_v0.0.0.0.zip",
+  "size_bytes": 67006662,
+  "sha1": "0A121EB0670AB9FE1E099DFC28742E881500D6F8",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

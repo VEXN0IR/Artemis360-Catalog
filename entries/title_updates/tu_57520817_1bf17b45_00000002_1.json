@@ -1,0 +1,25 @@
+{
+  "id": "tu_57520817_1bf17b45_00000002_1",
+  "title": "LEGO Batman 2 · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "57520817",
+  "media_id": "1BF17B45",
+  "base_version": "00000002",
+  "package_type": "raw_tu",
+  "tu_file": "TU_1BL420N_0000008000000.0000000000082",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=22665",
+  "size_bytes": 3039232,
+  "added_date": "2012-12-02",
+  "description": "Official title update 1 for the disc with media ID 1BF17B45 (base version 00000002), from XboxUnity.",
+  "_unity": {
+    "tuid": "22665",
+    "xboxunity_media": "1BF17B45",
+    "xboxunity_base": "00000002",
+    "xboxunity_hash": "53833331C38764466A1CEEE332432DF243BEE556",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

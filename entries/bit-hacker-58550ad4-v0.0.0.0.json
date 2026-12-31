@@ -1,0 +1,19 @@
+{
+  "id": "bit-hacker-58550ad4-v0.0.0.0",
+  "title": "Bit-Hacker",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Bit-Hacker (Title ID: 58550AD4, v0.0.0.0).",
+  "title_id": "58550AD4",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Bit-Hacker_58550AD4_v0.0.0.0.zip",
+  "size_bytes": 16347334,
+  "sha1": "641AEDA81E454D986FF579E0C595253C6DF7DFE9",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

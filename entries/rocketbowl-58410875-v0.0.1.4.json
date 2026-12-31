@@ -1,0 +1,19 @@
+{
+  "id": "rocketbowl-58410875-v0.0.1.4",
+  "title": "RocketBowl",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.1.4",
+  "description": "RocketBowl (Title ID: 58410875, v0.0.1.4).",
+  "title_id": "58410875",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/RocketBowl_58410875_v0.0.1.4.zip",
+  "size_bytes": 138662086,
+  "sha1": "F09CEB27C21FBF2098A4487D925C237741731F6C",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

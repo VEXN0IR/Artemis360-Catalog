@@ -1,0 +1,19 @@
+{
+  "id": "beer-pong-5855078e-v0.0.0.0",
+  "title": "Beer Pong",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Beer Pong (Title ID: 5855078E, v0.0.0.0).",
+  "title_id": "5855078E",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Beer%20Pong_5855078E_v0.0.0.0.zip",
+  "size_bytes": 50634950,
+  "sha1": "69A10941EE1C8863E5364E1BC1F632206974729E",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

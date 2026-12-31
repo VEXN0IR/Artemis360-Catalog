@@ -1,0 +1,15 @@
+{
+  "id": "4d530a8b-world-of-tanks-public-test",
+  "title": "World of Tanks Public Test",
+  "name": "World of Tanks Public Test",
+  "title_id": "4D530A8B",
+  "game_title": "World of Tanks Xbox 360 Edition Public Test",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/World%20of%20Tanks%20Public%20Test_4D530A8B.zip",
+  "size_bytes": 115158,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

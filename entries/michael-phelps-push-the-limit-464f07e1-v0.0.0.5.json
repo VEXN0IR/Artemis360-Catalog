@@ -1,0 +1,19 @@
+{
+  "id": "michael-phelps-push-the-limit-464f07e1-v0.0.0.5",
+  "title": "Michael Phelps Push the Limit",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.5",
+  "description": "Michael Phelps Push the Limit (Title ID: 464F07E1, v0.0.0.5).",
+  "title_id": "464F07E1",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_6/Michael%20Phelps%20Push%20the%20Limit_464F07E1_v0.0.0.5.zip",
+  "size_bytes": 843522246,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "8040661757C6CA0A7AB03EAAB7299D9C21AC7A70",
+  "requires_auth": false
+}

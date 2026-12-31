@@ -1,0 +1,19 @@
+{
+  "id": "junior-street-ninja-585505da-v0.0.0.0",
+  "title": "Junior Street Ninja",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Junior Street Ninja (Title ID: 585505DA, v0.0.0.0).",
+  "title_id": "585505DA",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Junior%20Street%20Ninja_585505DA_v0.0.0.0.zip",
+  "size_bytes": 67219654,
+  "sha1": "07BF7B3B5C22A93C2F34BAFF39B1C5EFA310F362",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

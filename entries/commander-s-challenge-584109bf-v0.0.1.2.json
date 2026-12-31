@@ -1,0 +1,19 @@
+{
+  "id": "commander-s-challenge-584109bf-v0.0.1.2",
+  "title": "Commander's Challenge",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.1.2",
+  "description": "Commander's Challenge (Title ID: 584109BF, v0.0.1.2).",
+  "title_id": "584109BF",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Commander%27s%20Challenge_584109BF_v0.0.1.2.zip",
+  "size_bytes": 2251690278,
+  "sha1": "5F9B2570F339513AFBA0F874AD61701570061299",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

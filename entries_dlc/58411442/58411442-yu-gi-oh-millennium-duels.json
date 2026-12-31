@@ -1,0 +1,15 @@
+{
+  "id": "58411442-yu-gi-oh-millennium-duels",
+  "title": "Yu-Gi-Oh! Millennium Duels",
+  "name": "Yu-Gi-Oh! Millennium Duels",
+  "title_id": "58411442",
+  "game_title": "Yu-Gi-Oh! Millennium Duels",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Yu-Gi-Oh%21%20Millennium%20Duels_58411442.zip",
+  "size_bytes": 2280436,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

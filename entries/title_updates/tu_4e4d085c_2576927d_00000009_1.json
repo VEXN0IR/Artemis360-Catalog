@@ -1,0 +1,25 @@
+{
+  "id": "tu_4e4d085c_2576927d_00000009_1",
+  "title": "NARUTO STORM 3 · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "4E4D085C",
+  "media_id": "2576927D",
+  "base_version": "00000009",
+  "package_type": "raw_tu",
+  "tu_file": "TU_174Q22S_0000014000000.0000000000089",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=23771",
+  "size_bytes": 974848,
+  "added_date": "2014-06-09",
+  "description": "Official title update 1 for the disc with media ID 2576927D (base version 00000009), from XboxUnity.",
+  "_unity": {
+    "tuid": "23771",
+    "xboxunity_media": "2576927D",
+    "xboxunity_base": "00000009",
+    "xboxunity_hash": "8C2745D568D962EDD6A9915AE6C5D75BDAB20DEA",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

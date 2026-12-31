@@ -1,0 +1,19 @@
+{
+  "id": "bloody-death-58550593-v0.0.0.0",
+  "title": "Bloody Death",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Bloody Death (Title ID: 58550593, v0.0.0.0).",
+  "title_id": "58550593",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Bloody%20Death_58550593_v0.0.0.0.zip",
+  "size_bytes": 120979654,
+  "sha1": "73A56D15568BEDF9E684DBDBA4C16903E8EBD3C1",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

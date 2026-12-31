@@ -1,0 +1,19 @@
+{
+  "id": "fastball-2-58550986-v0.0.0.0",
+  "title": "FastBall 2",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "FastBall 2 (Title ID: 58550986, v0.0.0.0).",
+  "title_id": "58550986",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/FastBall%202_58550986_v0.0.0.0.zip",
+  "size_bytes": 20410566,
+  "sha1": "3BDA586D991A7E79C4A23DBF897E836BB2995E4A",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

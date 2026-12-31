@@ -1,0 +1,19 @@
+{
+  "id": "galactic-fortress-58550cbc-v0.0.0.0",
+  "title": "Galactic Fortress",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Galactic Fortress (Title ID: 58550CBC, v0.0.0.0).",
+  "title_id": "58550CBC",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Galactic%20Fortress_58550CBC_v0.0.0.0.zip",
+  "size_bytes": 13320390,
+  "sha1": "29FA04D7C57BB149BFFE85C1AE273E849D854528",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

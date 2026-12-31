@@ -1,0 +1,19 @@
+{
+  "id": "sleeping-dogs-53510818-v0.0.0.4",
+  "title": "Sleeping Dogs",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.4",
+  "description": "Sleeping Dogs (Title ID: 53510818, v0.0.0.4).",
+  "title_id": "53510818",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_7/Sleeping%20Dogs_53510818_v0.0.0.4.zip",
+  "size_bytes": 6492213542,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "DB23B0FC1F86BA0D436D039661DE95A34D0A9F7F",
+  "requires_auth": false
+}

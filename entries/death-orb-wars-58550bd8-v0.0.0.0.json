@@ -1,0 +1,19 @@
+{
+  "id": "death-orb-wars-58550bd8-v0.0.0.0",
+  "title": "Death Orb Wars",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Death Orb Wars (Title ID: 58550BD8, v0.0.0.0).",
+  "title_id": "58550BD8",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Death%20Orb%20Wars_58550BD8_v0.0.0.0.zip",
+  "size_bytes": 10588358,
+  "sha1": "EBE255858036129E4E470EE853E96946B81A31BA",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

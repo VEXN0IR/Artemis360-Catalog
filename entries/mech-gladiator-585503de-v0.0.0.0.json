@@ -1,0 +1,19 @@
+{
+  "id": "mech-gladiator-585503de-v0.0.0.0",
+  "title": "Mech Gladiator",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Mech Gladiator (Title ID: 585503DE, v0.0.0.0).",
+  "title_id": "585503DE",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Mech%20Gladiator_585503DE_v0.0.0.0.zip",
+  "size_bytes": 18878662,
+  "sha1": "A022DF525DB9C8ACA7A2DF037D55F8F8B4BD729D",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

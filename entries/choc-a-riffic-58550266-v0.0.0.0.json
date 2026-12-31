@@ -1,0 +1,19 @@
+{
+  "id": "choc-a-riffic-58550266-v0.0.0.0",
+  "title": "Choc-a-riffic",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Choc-a-riffic (Title ID: 58550266, v0.0.0.0).",
+  "title_id": "58550266",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Choc-a-riffic_58550266_v0.0.0.0.zip",
+  "size_bytes": 34586822,
+  "sha1": "1E827E9764AEE12CDB805E8FF6091B52DC9E11D7",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

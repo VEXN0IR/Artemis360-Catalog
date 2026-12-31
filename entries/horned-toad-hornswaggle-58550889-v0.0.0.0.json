@@ -1,0 +1,19 @@
+{
+  "id": "horned-toad-hornswaggle-58550889-v0.0.0.0",
+  "title": "Horned Toad Hornswaggle",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Horned Toad Hornswaggle (Title ID: 58550889, v0.0.0.0).",
+  "title_id": "58550889",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Horned%20Toad%20Hornswaggle_58550889_v0.0.0.0.zip",
+  "size_bytes": 48259270,
+  "sha1": "EA598976D65A4A481CD4B1E1D69A3D8FD2DEB958",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

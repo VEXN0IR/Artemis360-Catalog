@@ -1,0 +1,15 @@
+{
+  "id": "58480818-battle-stuff",
+  "title": "Battle Stuff",
+  "name": "Battle Stuff",
+  "title_id": "58480818",
+  "game_title": "Battle Stuff",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Battle%20Stuff_58480818.zip",
+  "size_bytes": 220029152,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "avatar-run-585503ed-v0.0.0.0",
+  "title": "Avatar Run",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Avatar Run (Title ID: 585503ED, v0.0.0.0).",
+  "title_id": "585503ED",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Avatar%20Run_585503ED_v0.0.0.0.zip",
+  "size_bytes": 11964614,
+  "sha1": "2965B276EF80C79F162F81B0195DBCFFC8939F20",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

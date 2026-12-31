@@ -1,0 +1,25 @@
+{
+  "id": "tu_41560914_2ef85f37_00000010_17",
+  "title": "Call of Duty: Advanced Warfare · Title Update 17",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU17",
+  "title_id": "41560914",
+  "media_id": "2EF85F37",
+  "base_version": "00000010",
+  "package_type": "raw_tu",
+  "tu_file": "tu00000010_00000000",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=24371",
+  "size_bytes": 119660544,
+  "added_date": "2015-08-21",
+  "description": "Official title update 17 for the disc with media ID 2EF85F37 (base version 00000010), from XboxUnity.",
+  "_unity": {
+    "tuid": "24371",
+    "xboxunity_media": "2EF85F37",
+    "xboxunity_base": "00000010",
+    "xboxunity_hash": "076CCA0FC5832FB22452BDB0757632E49E7F71C6",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

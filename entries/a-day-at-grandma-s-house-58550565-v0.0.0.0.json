@@ -1,0 +1,19 @@
+{
+  "id": "a-day-at-grandma-s-house-58550565-v0.0.0.0",
+  "title": "A Day at Grandma's House",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "A Day at Grandma's House (Title ID: 58550565, v0.0.0.0).",
+  "title_id": "58550565",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/A%20Day%20at%20Grandma%27s%20House_58550565_v0.0.0.0.zip",
+  "size_bytes": 21541062,
+  "sha1": "51CB5A3668F9CF9EC1946B0356F9CF7F4062330E",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

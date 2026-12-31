@@ -1,0 +1,19 @@
+{
+  "id": "storm-584113f2-v0.0.0.3",
+  "title": "STORM",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.3",
+  "description": "STORM (Title ID: 584113F2, v0.0.0.3).",
+  "title_id": "584113F2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/STORM_584113F2_v0.0.0.3.zip",
+  "size_bytes": 241656006,
+  "sha1": "DA5FB5F4E352E0F93081A20888F56D6D47B8C4D0",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

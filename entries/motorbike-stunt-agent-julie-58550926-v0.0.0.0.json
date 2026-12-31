@@ -1,0 +1,19 @@
+{
+  "id": "motorbike-stunt-agent-julie-58550926-v0.0.0.0",
+  "title": "Motorbike Stunt Agent Julie",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Motorbike Stunt Agent Julie (Title ID: 58550926, v0.0.0.0).",
+  "title_id": "58550926",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Motorbike%20Stunt%20Agent%20Julie_58550926_v0.0.0.0.zip",
+  "size_bytes": 54448326,
+  "sha1": "369EA68821665ECE3CFC96F1F0C49C64521377FE",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

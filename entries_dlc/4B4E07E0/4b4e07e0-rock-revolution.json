@@ -1,0 +1,15 @@
+{
+  "id": "4b4e07e0-rock-revolution",
+  "title": "Rock Revolution",
+  "name": "Rock Revolution",
+  "title_id": "4B4E07E0",
+  "game_title": "Rock Revolution",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Rock%20Revolution_4B4E07E0.zip",
+  "size_bytes": 810462196,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "4b4e080d-world-soccer-winning-eleven-2010",
+  "title": "World Soccer Winning Eleven 2010",
+  "name": "World Soccer Winning Eleven 2010",
+  "title_id": "4B4E080D",
+  "game_title": "Winning Eleven 2010",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/World%20Soccer%20Winning%20Eleven%202010_4B4E080D.zip",
+  "size_bytes": 166347874,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

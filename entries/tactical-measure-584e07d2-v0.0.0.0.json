@@ -1,0 +1,19 @@
+{
+  "id": "tactical-measure-584e07d2-v0.0.0.0",
+  "title": "Tactical Measure",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Tactical Measure (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Tactical%20Measure_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 115335366,
+  "sha1": "243A66C99457050E3201D800A1C49B10D75178D1",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

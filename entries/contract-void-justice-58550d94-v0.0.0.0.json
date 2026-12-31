@@ -1,0 +1,19 @@
+{
+  "id": "contract-void-justice-58550d94-v0.0.0.0",
+  "title": "Contract Void Justice",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Contract Void Justice (Title ID: 58550D94, v0.0.0.0).",
+  "title_id": "58550D94",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Contract%20Void%20Justice_58550D94_v0.0.0.0.zip",
+  "size_bytes": 164712646,
+  "sha1": "4ED80D07E5FF2C3E460F8A3E50BB43C2051C9C99",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

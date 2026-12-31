@@ -1,0 +1,25 @@
+{
+  "id": "tu_494607d6_4acfa15a_00000001_1",
+  "title": "Agarest Senki - Rapier Lance · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "494607D6",
+  "media_id": "4ACFA15A",
+  "base_version": "00000001",
+  "package_type": "raw_tu",
+  "tu_file": "TU_14KC1UM_0000004000000.0000000000081",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=24596",
+  "size_bytes": 225280,
+  "added_date": "2026-11-18",
+  "description": "Official title update 1 for the disc with media ID 4ACFA15A (base version 00000001), from XboxUnity.",
+  "_unity": {
+    "tuid": "24596",
+    "xboxunity_media": "4ACFA15A",
+    "xboxunity_base": "00000001",
+    "xboxunity_hash": "C5FD6107D4B6A091144BB5C5195B751F57383617",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

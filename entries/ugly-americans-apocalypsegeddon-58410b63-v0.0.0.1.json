@@ -1,0 +1,19 @@
+{
+  "id": "ugly-americans-apocalypsegeddon-58410b63-v0.0.0.1",
+  "title": "Ugly Americans Apocalypsegeddon",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.1",
+  "description": "Ugly Americans Apocalypsegeddon (Title ID: 58410B63, v0.0.0.1).",
+  "title_id": "58410B63",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Ugly%20Americans%20Apocalypsegeddon_58410B63_v0.0.0.1.zip",
+  "size_bytes": 917164230,
+  "sha1": "35D9F997EF62FA5823CA53F7C600C53F0A500AE0",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,25 @@
+{
+  "id": "tu_434d0852_0fdfa7d6_00000009_1",
+  "title": "F1 2014 · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "434D0852",
+  "media_id": "0FDFA7D6",
+  "base_version": "00000009",
+  "package_type": "raw_tu",
+  "tu_file": "TU_11KQ22I_0000014000000.0000000000089",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=23921",
+  "size_bytes": 2641920,
+  "added_date": "2014-10-22",
+  "description": "Official title update 1 for the disc with media ID 0FDFA7D6 (base version 00000009), from XboxUnity.",
+  "_unity": {
+    "tuid": "23921",
+    "xboxunity_media": "0FDFA7D6",
+    "xboxunity_base": "00000009",
+    "xboxunity_hash": "E9B70A1924A559B83B5F0C4DF5A904CE9F5048EF",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

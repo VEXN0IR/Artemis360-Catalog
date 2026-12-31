@@ -1,0 +1,19 @@
+{
+  "id": "metal-gear-solid-v-ground-zeroes-4b4e085c-v0.0.0.16",
+  "title": "Metal Gear Solid V Ground Zeroes",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.16",
+  "description": "Metal Gear Solid V Ground Zeroes (Title ID: 4B4E085C, v0.0.0.16).",
+  "title_id": "4B4E085C",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_5/Metal%20Gear%20Solid%20V%20Ground%20Zeroes_4B4E085C_v0.0.0.16.zip",
+  "size_bytes": 1643778246,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "15293123B4714E1A545D612F3FB66E0CF19DF88A",
+  "requires_auth": false
+}

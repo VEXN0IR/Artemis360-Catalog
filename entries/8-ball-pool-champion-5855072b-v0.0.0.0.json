@@ -1,0 +1,19 @@
+{
+  "id": "8-ball-pool-champion-5855072b-v0.0.0.0",
+  "title": "8 Ball Pool Champion",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "8 Ball Pool Champion (Title ID: 5855072B, v0.0.0.0).",
+  "title_id": "5855072B",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/8%20Ball%20Pool%20Champion_5855072B_v0.0.0.0.zip",
+  "size_bytes": 44728518,
+  "sha1": "C7BC3C9953D1BA7C24CEAA46B7C55D7FA2CB0274",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "king-s-cup-5855095d-v0.0.0.0",
+  "title": "King's Cup",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "King's Cup (Title ID: 5855095D, v0.0.0.0).",
+  "title_id": "5855095D",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/King%27s%20Cup_5855095D_v0.0.0.0.zip",
+  "size_bytes": 21717190,
+  "sha1": "2975D601C2D2929C12DA3952664FD4392E12962D",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

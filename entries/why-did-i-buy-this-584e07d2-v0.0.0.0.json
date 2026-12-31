@@ -1,0 +1,19 @@
+{
+  "id": "why-did-i-buy-this-584e07d2-v0.0.0.0",
+  "title": "Why Did I Buy This",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Why Did I Buy This (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Why%20Did%20I%20Buy%20This_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 30306502,
+  "sha1": "D5660B336BB8805F844110286AE13B165F1EC504",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

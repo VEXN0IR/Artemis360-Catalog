@@ -1,0 +1,19 @@
+{
+  "id": "crimson-blues-585503ac-v0.0.0.0",
+  "title": "Crimson Blues",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Crimson Blues (Title ID: 585503AC, v0.0.0.0).",
+  "title_id": "585503AC",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Crimson%20Blues_585503AC_v0.0.0.0.zip",
+  "size_bytes": 54509766,
+  "sha1": "D57CDB39F42CB21A532B0368418EE1EFEDAF88BF",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,15 @@
+{
+  "id": "425307f4-the-evil-within",
+  "title": "The Evil Within",
+  "name": "The Evil Within",
+  "title_id": "425307F4",
+  "game_title": "The Evil Within",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/The%20Evil%20Within_425307F4.zip",
+  "size_bytes": 4175373264,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

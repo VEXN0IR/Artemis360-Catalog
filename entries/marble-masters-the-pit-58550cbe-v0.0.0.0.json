@@ -1,0 +1,19 @@
+{
+  "id": "marble-masters-the-pit-58550cbe-v0.0.0.0",
+  "title": "Marble Masters The Pit",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Marble Masters The Pit (Title ID: 58550CBE, v0.0.0.0).",
+  "title_id": "58550CBE",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Marble%20Masters%20The%20Pit_58550CBE_v0.0.0.0.zip",
+  "size_bytes": 19325126,
+  "sha1": "0350CBB73F73111D996C9E96923E451A5AB55A71",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

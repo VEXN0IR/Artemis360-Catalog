@@ -1,0 +1,19 @@
+{
+  "id": "quizocalypse-584e07d2-v0.0.0.0",
+  "title": "Quizocalypse",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Quizocalypse (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Quizocalypse_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 64991430,
+  "sha1": "9F1803C2E9A3CF5789352CDB1E09DFCEB465D2D1",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "clock-24-7-585501cc-v0.0.0.0",
+  "title": "Clock 24-7",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Clock 24-7 (Title ID: 585501CC, v0.0.0.0).",
+  "title_id": "585501CC",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Clock%2024-7_585501CC_v0.0.0.0.zip",
+  "size_bytes": 16543942,
+  "sha1": "E83943F6AF8500CC3B533DEF23126D964FFBA723",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

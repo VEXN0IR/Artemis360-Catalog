@@ -1,0 +1,19 @@
+{
+  "id": "ultimate-dodgeball-584e07d2-v0.0.0.0",
+  "title": "Ultimate Dodgeball",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Ultimate Dodgeball (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Ultimate%20Dodgeball_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 39334086,
+  "sha1": "031C6F4A7FFB6249FC1F5CB83355DE96FEEA1AD4",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

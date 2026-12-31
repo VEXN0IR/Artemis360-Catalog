@@ -1,0 +1,19 @@
+{
+  "id": "4-tet-music-maker-585509bf-v0.0.0.0",
+  "title": "4-tet Music Maker",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "4-tet Music Maker (Title ID: 585509BF, v0.0.0.0).",
+  "title_id": "585509BF",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/4-tet%20Music%20Maker_585509BF_v0.0.0.0.zip",
+  "size_bytes": 4210886,
+  "sha1": "602257D8FB2AB040FBEC4504ABB4C14BEAFBA94B",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

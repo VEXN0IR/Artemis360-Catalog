@@ -1,0 +1,19 @@
+{
+  "id": "space-wars-rts-584e07d2-v0.0.0.0",
+  "title": "Space Wars RTS",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Space Wars RTS (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Space%20Wars%20RTS_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 50245830,
+  "sha1": "A575FC73EF5A6F41009F824018EA5506F6193C9D",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

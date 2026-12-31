@@ -1,0 +1,19 @@
+{
+  "id": "honor-in-vengeance-5855076f-v0.0.0.0",
+  "title": "Honor in Vengeance",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Honor in Vengeance (Title ID: 5855076F, v0.0.0.0).",
+  "title_id": "5855076F",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Honor%20in%20Vengeance_5855076F_v0.0.0.0.zip",
+  "size_bytes": 96170182,
+  "sha1": "FF6763A2CA5D0BE73873A1586DEA505222739BCD",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

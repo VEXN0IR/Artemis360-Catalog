@@ -1,0 +1,25 @@
+{
+  "id": "tu_45410850_2ab88af7_00000008_1",
+  "title": "Mirror's Edge · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "45410850",
+  "media_id": "2AB88AF7",
+  "base_version": "00000008",
+  "package_type": "raw_tu",
+  "tu_file": "TU_12K222G_0000010000000.0000000000088",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=24608",
+  "size_bytes": 2658304,
+  "added_date": "2026-12-10",
+  "description": "Official title update 1 for the disc with media ID 2AB88AF7 (base version 00000008), from XboxUnity.",
+  "_unity": {
+    "tuid": "24608",
+    "xboxunity_media": "2AB88AF7",
+    "xboxunity_base": "00000008",
+    "xboxunity_hash": "30BD87DFE80ED33FBF50C27E2806DC5F90B06ED1",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

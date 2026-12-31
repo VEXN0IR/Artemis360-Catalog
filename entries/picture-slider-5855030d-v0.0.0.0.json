@@ -1,0 +1,19 @@
+{
+  "id": "picture-slider-5855030d-v0.0.0.0",
+  "title": "Picture Slider",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Picture Slider (Title ID: 5855030D, v0.0.0.0).",
+  "title_id": "5855030D",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Picture%20Slider_5855030D_v0.0.0.0.zip",
+  "size_bytes": 34250950,
+  "sha1": "5A98DFA4F663E30FAB876FC93ED1D43C1D4CE815",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "gravity-bounce-58550248-v0.0.0.0",
+  "title": "Gravity Bounce",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Gravity Bounce (Title ID: 58550248, v0.0.0.0).",
+  "title_id": "58550248",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Gravity%20Bounce_58550248_v0.0.0.0.zip",
+  "size_bytes": 6418630,
+  "sha1": "D9CAC16FEB16A6E84340ADC5D30E101297E02223",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

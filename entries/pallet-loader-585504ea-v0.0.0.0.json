@@ -1,0 +1,19 @@
+{
+  "id": "pallet-loader-585504ea-v0.0.0.0",
+  "title": "Pallet Loader",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Pallet Loader (Title ID: 585504EA, v0.0.0.0).",
+  "title_id": "585504EA",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Pallet%20Loader_585504EA_v0.0.0.0.zip",
+  "size_bytes": 38527174,
+  "sha1": "D0DDE6963A8D29A210EB2E9F54B54A0D641BFE7B",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,15 @@
+{
+  "id": "4541087a-nba-live-09",
+  "title": "NBA Live 09",
+  "name": "NBA Live 09",
+  "title_id": "4541087A",
+  "game_title": "NBA LIVE 09",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/NBA%20Live%2009_4541087A.zip",
+  "size_bytes": 31343258,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

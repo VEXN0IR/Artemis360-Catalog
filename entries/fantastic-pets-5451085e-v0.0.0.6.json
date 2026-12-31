@@ -1,0 +1,19 @@
+{
+  "id": "fantastic-pets-5451085e-v0.0.0.6",
+  "title": "Fantastic Pets",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.6",
+  "description": "Fantastic Pets (Title ID: 5451085E, v0.0.0.6).",
+  "title_id": "5451085E",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_4/Fantastic%20Pets_5451085E_v0.0.0.6.zip",
+  "size_bytes": 1620660422,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "0A8FDE52BCDBFBCD7A69AC821AD333091820AEFE",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "kozu-5855072a-v0.0.0.0",
+  "title": "Kozu",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Kozu (Title ID: 5855072A, v0.0.0.0).",
+  "title_id": "5855072A",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Kozu_5855072A_v0.0.0.0.zip",
+  "size_bytes": 30064838,
+  "sha1": "F90FC2194CEE6F4CE7B736DB3871E96CC44BCCDE",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

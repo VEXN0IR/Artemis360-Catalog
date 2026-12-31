@@ -1,0 +1,19 @@
+{
+  "id": "bigger-and-or-better-5855061c-v0.0.0.0",
+  "title": "Bigger And Or Better",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Bigger And Or Better (Title ID: 5855061C, v0.0.0.0).",
+  "title_id": "5855061C",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Bigger%20And%20Or%20Better_5855061C_v0.0.0.0.zip",
+  "size_bytes": 14401734,
+  "sha1": "5F9F304F2962ECC852E5680B6329C09B738324EE",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

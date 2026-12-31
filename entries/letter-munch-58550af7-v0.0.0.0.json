@@ -1,0 +1,19 @@
+{
+  "id": "letter-munch-58550af7-v0.0.0.0",
+  "title": "Letter Munch",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Letter Munch (Title ID: 58550AF7, v0.0.0.0).",
+  "title_id": "58550AF7",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Letter%20Munch_58550AF7_v0.0.0.0.zip",
+  "size_bytes": 11714758,
+  "sha1": "2886D009E44341516ACB81CEAD826C10EA951FF0",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

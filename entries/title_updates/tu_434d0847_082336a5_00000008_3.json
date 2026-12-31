@@ -1,0 +1,25 @@
+{
+  "id": "tu_434d0847_082336a5_00000008_3",
+  "title": "F1 2012 · Title Update 3",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU3",
+  "title_id": "434D0847",
+  "media_id": "082336A5",
+  "base_version": "00000008",
+  "package_type": "raw_tu",
+  "tu_file": "tu00000008_00000000",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=22772",
+  "size_bytes": 5287936,
+  "added_date": "2013-01-18",
+  "description": "Official title update 3 for the disc with media ID 082336A5 (base version 00000008), from XboxUnity.",
+  "_unity": {
+    "tuid": "22772",
+    "xboxunity_media": "082336A5",
+    "xboxunity_base": "00000008",
+    "xboxunity_hash": "10ED9747553CEBEAFBE9756608D1A3FB5A19FB44",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

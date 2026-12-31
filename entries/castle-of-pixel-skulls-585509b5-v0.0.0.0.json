@@ -1,0 +1,19 @@
+{
+  "id": "castle-of-pixel-skulls-585509b5-v0.0.0.0",
+  "title": "Castle Of Pixel Skulls",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Castle Of Pixel Skulls (Title ID: 585509B5, v0.0.0.0).",
+  "title_id": "585509B5",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Castle%20Of%20Pixel%20Skulls_585509B5_v0.0.0.0.zip",
+  "size_bytes": 2384070,
+  "sha1": "03E1698BCE7BFABD460318B2FDAFE6628ED3531A",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

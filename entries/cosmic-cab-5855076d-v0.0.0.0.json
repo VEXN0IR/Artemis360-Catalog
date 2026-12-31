@@ -1,0 +1,19 @@
+{
+  "id": "cosmic-cab-5855076d-v0.0.0.0",
+  "title": "Cosmic Cab",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Cosmic Cab (Title ID: 5855076D, v0.0.0.0).",
+  "title_id": "5855076D",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Cosmic%20Cab_5855076D_v0.0.0.0.zip",
+  "size_bytes": 90927302,
+  "sha1": "A8FD438FC9F60478C3335B00A1314C9C1C19F9E2",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

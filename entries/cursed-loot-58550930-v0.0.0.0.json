@@ -1,0 +1,19 @@
+{
+  "id": "cursed-loot-58550930-v0.0.0.0",
+  "title": "Cursed Loot",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Cursed Loot (Title ID: 58550930, v0.0.0.0).",
+  "title_id": "58550930",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Cursed%20Loot_58550930_v0.0.0.0.zip",
+  "size_bytes": 13738182,
+  "sha1": "BB0B4E8F2C3B2502D682308B85388564FE7DE0EF",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

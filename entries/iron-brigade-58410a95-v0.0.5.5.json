@@ -1,0 +1,19 @@
+{
+  "id": "iron-brigade-58410a95-v0.0.5.5",
+  "title": "Iron Brigade",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.5.5",
+  "description": "Iron Brigade (Title ID: 58410A95, v0.0.5.5).",
+  "title_id": "58410A95",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Iron%20Brigade_58410A95_v0.0.5.5.zip",
+  "size_bytes": 1534251206,
+  "sha1": "96BCD33ADFF32715BC75732941F5EAA919B1E98F",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,25 @@
+{
+  "id": "tu_454107e9_7b3df34d_00000004_1",
+  "title": "The Godfather · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "454107E9",
+  "media_id": "7B3DF34D",
+  "base_version": "00000004",
+  "package_type": "raw_tu",
+  "tu_file": "TU_12K21V9_000000G000000.0000000000084",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=24494",
+  "size_bytes": 1470464,
+  "added_date": "2016-08-22",
+  "description": "Official title update 1 for the disc with media ID 7B3DF34D (base version 00000004), from XboxUnity.",
+  "_unity": {
+    "tuid": "24494",
+    "xboxunity_media": "7B3DF34D",
+    "xboxunity_base": "00000004",
+    "xboxunity_hash": "6AEC762EB12C27EDFA569E05FC89FF02D25C5680",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

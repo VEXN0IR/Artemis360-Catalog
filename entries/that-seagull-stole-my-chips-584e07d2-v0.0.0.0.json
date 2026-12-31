@@ -1,0 +1,19 @@
+{
+  "id": "that-seagull-stole-my-chips-584e07d2-v0.0.0.0",
+  "title": "That Seagull Stole My Chips",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "That Seagull Stole My Chips (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/That%20Seagull%20Stole%20My%20Chips_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 5677254,
+  "sha1": "A933C2D319F6B31BE82E3B88458CAED4CDB93193",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

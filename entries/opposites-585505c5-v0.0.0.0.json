@@ -1,0 +1,19 @@
+{
+  "id": "opposites-585505c5-v0.0.0.0",
+  "title": "Opposites",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Opposites (Title ID: 585505C5, v0.0.0.0).",
+  "title_id": "585505C5",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Opposites_585505C5_v0.0.0.0.zip",
+  "size_bytes": 487622,
+  "sha1": "516A25685AEBBA52C6294EA1F3DCE1C5BF2D7F4D",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

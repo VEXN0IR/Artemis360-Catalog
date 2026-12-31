@@ -1,0 +1,19 @@
+{
+  "id": "block-king-2-58550ee8-v0.0.0.0",
+  "title": "Block King 2",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Block King 2 (Title ID: 58550EE8, v0.0.0.0).",
+  "title_id": "58550EE8",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Block%20King%202_58550EE8_v0.0.0.0.zip",
+  "size_bytes": 17227974,
+  "sha1": "76385D74E142E39F45AE96099A2BE6907E07A881",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

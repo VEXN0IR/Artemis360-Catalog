@@ -1,0 +1,25 @@
+{
+  "id": "tu_434307e1_682d11b5_00000002_2",
+  "title": "STREET FIGHTER IV · Title Update 2",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU2",
+  "title_id": "434307E1",
+  "media_id": "682D11B5",
+  "base_version": "00000002",
+  "package_type": "raw_tu",
+  "tu_file": "TU_11K61V1_0000008000000.00000000000G2",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=21050",
+  "size_bytes": 1257472,
+  "added_date": "2011-06-08",
+  "description": "Official title update 2 for the disc with media ID 682D11B5 (base version 00000002), from XboxUnity.",
+  "_unity": {
+    "tuid": "21050",
+    "xboxunity_media": "682D11B5",
+    "xboxunity_base": "00000002",
+    "xboxunity_hash": "CA7230720C10262AD6EA09D300B0AEA57B729F4D",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

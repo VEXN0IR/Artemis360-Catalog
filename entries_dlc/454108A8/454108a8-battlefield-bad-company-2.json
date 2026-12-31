@@ -1,0 +1,15 @@
+{
+  "id": "454108a8-battlefield-bad-company-2",
+  "title": "Battlefield Bad Company 2",
+  "name": "Battlefield Bad Company 2",
+  "title_id": "454108A8",
+  "game_title": "Battlefield: Bad Co. 2",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Battlefield%20Bad%20Company%202_454108A8.zip",
+  "size_bytes": 2552491716,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

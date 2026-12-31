@@ -1,0 +1,19 @@
+{
+  "id": "tetris-splash-5841083b-v0.0.1.3",
+  "title": "Tetris Splash",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Demos",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.1.3",
+  "description": "Tetris Splash (Title ID: 5841083B, v0.0.1.3).",
+  "title_id": "5841083B",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_game_trials/Tetris%20Splash_5841083B_v0.0.1.3.zip",
+  "size_bytes": 24187078,
+  "sha1": "4B5FC4504B271CF6D4EB52967660DFFD48A96649",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

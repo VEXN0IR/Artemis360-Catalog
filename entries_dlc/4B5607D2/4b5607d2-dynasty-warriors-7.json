@@ -1,0 +1,15 @@
+{
+  "id": "4b5607d2-dynasty-warriors-7",
+  "title": "Dynasty Warriors 7",
+  "name": "Dynasty Warriors 7",
+  "title_id": "4B5607D2",
+  "game_title": "Dynasty Warriors 7",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Dynasty%20Warriors%207_4B5607D2.zip",
+  "size_bytes": 4808146530,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

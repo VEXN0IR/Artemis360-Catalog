@@ -1,0 +1,15 @@
+{
+  "id": "5841092a-mega-man-9",
+  "title": "MEGA MAN 9",
+  "name": "MEGA MAN 9",
+  "title_id": "5841092A",
+  "game_title": "MEGA MAN 9",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/MEGA%20MAN%209_5841092A.zip",
+  "size_bytes": 287866,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

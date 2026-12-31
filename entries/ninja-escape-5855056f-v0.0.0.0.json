@@ -1,0 +1,19 @@
+{
+  "id": "ninja-escape-5855056f-v0.0.0.0",
+  "title": "Ninja Escape",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Ninja Escape (Title ID: 5855056F, v0.0.0.0).",
+  "title_id": "5855056F",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Ninja%20Escape_5855056F_v0.0.0.0.zip",
+  "size_bytes": 5660870,
+  "sha1": "34C4A57CD415B41CEAAEBBA5CD83740605A992AF",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

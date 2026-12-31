@@ -1,0 +1,19 @@
+{
+  "id": "gallows-58550bef-v0.0.0.0",
+  "title": "Gallows",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Gallows (Title ID: 58550BEF, v0.0.0.0).",
+  "title_id": "58550BEF",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Gallows_58550BEF_v0.0.0.0.zip",
+  "size_bytes": 5288134,
+  "sha1": "85CC3909946C6067E65804D07DA7A4D962FADB12",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

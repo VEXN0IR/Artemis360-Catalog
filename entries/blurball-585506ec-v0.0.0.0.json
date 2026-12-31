@@ -1,0 +1,19 @@
+{
+  "id": "blurball-585506ec-v0.0.0.0",
+  "title": "BlurBall",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "BlurBall (Title ID: 585506EC, v0.0.0.0).",
+  "title_id": "585506EC",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/BlurBall_585506EC_v0.0.0.0.zip",
+  "size_bytes": 18329798,
+  "sha1": "F81C67C91976EAFC0BDC93377BAB6D1F710AD8E6",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

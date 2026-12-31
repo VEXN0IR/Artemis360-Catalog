@@ -1,0 +1,19 @@
+{
+  "id": "metro-last-light-4b4d07f5-v0.0.0.4",
+  "title": "Metro Last Light",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.4",
+  "description": "Metro Last Light (Title ID: 4B4D07F5, v0.0.0.4).",
+  "title_id": "4B4D07F5",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_6/Metro%20Last%20Light_4B4D07F5_v0.0.0.4.zip",
+  "size_bytes": 6401224998,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "FD2B55A363A38E4EDB8D7F8AB8D426E11463BE9F",
+  "requires_auth": false
+}

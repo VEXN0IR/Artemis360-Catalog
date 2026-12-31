@@ -1,0 +1,19 @@
+{
+  "id": "aqua-584109c5-v0.0.1.1",
+  "title": "Aqua",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.1.1",
+  "description": "Aqua (Title ID: 584109C5, v0.0.1.1).",
+  "title_id": "584109C5",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Aqua_584109C5_v0.0.1.1.zip",
+  "size_bytes": 396267718,
+  "sha1": "056F2029DC7A6527ED1B4B7FFA8B4ADF7DD3DA4B",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

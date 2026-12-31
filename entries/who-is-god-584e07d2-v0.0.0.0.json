@@ -1,0 +1,19 @@
+{
+  "id": "who-is-god-584e07d2-v0.0.0.0",
+  "title": "Who is God",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Who is God (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Who%20is%20God_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 12538054,
+  "sha1": "6CC65098A4262DE6C0D3B74E4C9B9931F4585B04",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

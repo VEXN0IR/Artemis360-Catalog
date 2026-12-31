@@ -1,0 +1,19 @@
+{
+  "id": "blaster-and-amethyst-58550507-v0.0.0.0",
+  "title": "BLASTER AND AMETHYST",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "BLASTER AND AMETHYST (Title ID: 58550507, v0.0.0.0).",
+  "title_id": "58550507",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/BLASTER%20AND%20AMETHYST_58550507_v0.0.0.0.zip",
+  "size_bytes": 9740486,
+  "sha1": "568158B37D6665E797F7C09AF80148F38C0E8BB8",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "monster-hunter-frontier-online-434307fd-v0.0.0.12",
+  "title": "Monster Hunter Frontier Online",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.12",
+  "description": "Monster Hunter Frontier Online (Title ID: 434307FD, v0.0.0.12).",
+  "title_id": "434307FD",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_6/Monster%20Hunter%20Frontier%20Online_434307FD_v0.0.0.12.zip",
+  "size_bytes": 1982480582,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "D39BFE68E5970635ED8ED3CF5B1DFDD75012EA9F",
+  "requires_auth": false
+}

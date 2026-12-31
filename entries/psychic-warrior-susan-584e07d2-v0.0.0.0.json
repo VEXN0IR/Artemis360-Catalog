@@ -1,0 +1,19 @@
+{
+  "id": "psychic-warrior-susan-584e07d2-v0.0.0.0",
+  "title": "Psychic Warrior Susan",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Psychic Warrior Susan (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Psychic%20Warrior%20Susan_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 46686406,
+  "sha1": "AA67A58D1DB60151AC5A980E9779C087C6852A39",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

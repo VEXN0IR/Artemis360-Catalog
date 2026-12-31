@@ -1,0 +1,19 @@
+{
+  "id": "dirt-2-434d0819-v0.0.0.3",
+  "title": "DiRT 2",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.3",
+  "description": "DiRT 2 (Title ID: 434D0819, v0.0.0.3).",
+  "title_id": "434D0819",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_3/DiRT%202_434D0819_v0.0.0.3.zip",
+  "size_bytes": 6460932390,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "8807011DDD2F725CDF24DFB3EE4D17DA884FE62A",
+  "requires_auth": false
+}

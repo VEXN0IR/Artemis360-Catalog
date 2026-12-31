@@ -1,0 +1,25 @@
+{
+  "id": "tu_58411488_3fcf9efd_00000002_8",
+  "title": "Game of Thrones · Title Update 8",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU8",
+  "title_id": "58411488",
+  "media_id": "3FCF9EFD",
+  "base_version": "00000002",
+  "package_type": "raw_tu",
+  "tu_file": "tu00000002_00000000",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=24427",
+  "size_bytes": 121790464,
+  "added_date": "2015-11-17",
+  "description": "Official title update 8 for the disc with media ID 3FCF9EFD (base version 00000002), from XboxUnity.",
+  "_unity": {
+    "tuid": "24427",
+    "xboxunity_media": "3FCF9EFD",
+    "xboxunity_base": "00000002",
+    "xboxunity_hash": "B7248848A0666E96AF2155C7D95A41D6336129D1",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

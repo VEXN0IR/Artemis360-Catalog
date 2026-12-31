@@ -1,0 +1,19 @@
+{
+  "id": "panzer-dragoon-orta-5345086c-v0.0.0.0",
+  "title": "Panzer Dragoon Orta",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Panzer Dragoon Orta (Title ID: 5345086C, v0.0.0.0).",
+  "title_id": "5345086C",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbox_original_games/Panzer%20Dragoon%20Orta_5345086C_v0.0.0.0_29AF27D78960A45E136BD241E3DC90E607D3F40D.zip",
+  "size_bytes": 3265208614,
+  "sha1": "66C69326E634EA498760BDCFC46EC47B8793E9A6",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

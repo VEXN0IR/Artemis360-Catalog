@@ -1,0 +1,19 @@
+{
+  "id": "aceball-58550156-v0.0.0.0",
+  "title": "Aceball",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Aceball (Title ID: 58550156, v0.0.0.0).",
+  "title_id": "58550156",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Aceball_58550156_v0.0.0.0.zip",
+  "size_bytes": 27857094,
+  "sha1": "422082EC89229752ED57ED66F1967B06CD09432F",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

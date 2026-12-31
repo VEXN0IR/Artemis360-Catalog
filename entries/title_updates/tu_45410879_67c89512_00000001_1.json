@@ -1,0 +1,25 @@
+{
+  "id": "tu_45410879_67c89512_00000001_1",
+  "title": "NASCAR 09 EU · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "45410879",
+  "media_id": "67C89512",
+  "base_version": "00000001",
+  "package_type": "raw_tu",
+  "tu_file": "TU_12K223P_0000004000000.0000000000081",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=21816",
+  "size_bytes": 626688,
+  "added_date": "2011-08-19",
+  "description": "Official title update 1 for the disc with media ID 67C89512 (base version 00000001), from XboxUnity.",
+  "_unity": {
+    "tuid": "21816",
+    "xboxunity_media": "67C89512",
+    "xboxunity_base": "00000001",
+    "xboxunity_hash": "88FF892E156FC8BEF3C1F5D98449AE2B83C63044",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

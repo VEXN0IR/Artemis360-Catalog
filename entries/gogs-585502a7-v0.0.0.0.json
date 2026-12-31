@@ -1,0 +1,19 @@
+{
+  "id": "gogs-585502a7-v0.0.0.0",
+  "title": "Gogs",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Gogs (Title ID: 585502A7, v0.0.0.0).",
+  "title_id": "585502A7",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Gogs_585502A7_v0.0.0.0.zip",
+  "size_bytes": 4219078,
+  "sha1": "A88431A5023E87F19183674BC7B0D8C2F0FE41A0",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

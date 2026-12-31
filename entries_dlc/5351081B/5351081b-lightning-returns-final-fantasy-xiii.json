@@ -1,0 +1,15 @@
+{
+  "id": "5351081b-lightning-returns-final-fantasy-xiii",
+  "title": "Lightning Returns Final Fantasy XIII",
+  "name": "Lightning Returns Final Fantasy XIII",
+  "title_id": "5351081B",
+  "game_title": "LIGHTNING RETURNS FFXIII",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Lightning%20Returns%20Final%20Fantasy%20XIII_5351081B.zip",
+  "size_bytes": 4341175752,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "crazy-balloon-lite-58550914-v0.0.0.0",
+  "title": "Crazy Balloon Lite",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Crazy Balloon Lite (Title ID: 58550914, v0.0.0.0).",
+  "title_id": "58550914",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Crazy%20Balloon%20Lite_58550914_v0.0.0.0.zip",
+  "size_bytes": 10899654,
+  "sha1": "F0D7B8192A86274E2CE8F7BF6AE6E9B28D4250F6",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

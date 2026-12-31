@@ -1,0 +1,19 @@
+{
+  "id": "licky-licky-lizards-58550583-v0.0.0.0",
+  "title": "Licky Licky Lizards",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Licky Licky Lizards (Title ID: 58550583, v0.0.0.0).",
+  "title_id": "58550583",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Licky%20Licky%20Lizards_58550583_v0.0.0.0.zip",
+  "size_bytes": 1761478,
+  "sha1": "43307CB8099ACA4F0CD92B6BFA48E937CF910AC7",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

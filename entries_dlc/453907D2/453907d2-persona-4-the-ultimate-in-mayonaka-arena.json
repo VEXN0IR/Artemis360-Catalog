@@ -1,0 +1,15 @@
+{
+  "id": "453907d2-persona-4-the-ultimate-in-mayonaka-arena",
+  "title": "Persona 4 The Ultimate in Mayonaka Arena",
+  "name": "Persona 4 The Ultimate in Mayonaka Arena",
+  "title_id": "453907D2",
+  "game_title": "P4A",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Persona%204%20The%20Ultimate%20in%20Mayonaka%20Arena_453907D2.zip",
+  "size_bytes": 1957494,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

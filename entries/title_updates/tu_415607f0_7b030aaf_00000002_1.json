@@ -1,0 +1,25 @@
+{
+  "id": "tu_415607f0_7b030aaf_00000002_1",
+  "title": "TH Proving Ground · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "415607F0",
+  "media_id": "7B030AAF",
+  "base_version": "00000002",
+  "package_type": "raw_tu",
+  "tu_file": "TU_10LC1VG_0000008000000.0000000000082",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=21559",
+  "size_bytes": 880640,
+  "added_date": "2011-06-08",
+  "description": "Official title update 1 for the disc with media ID 7B030AAF (base version 00000002), from XboxUnity.",
+  "_unity": {
+    "tuid": "21559",
+    "xboxunity_media": "7B030AAF",
+    "xboxunity_base": "00000002",
+    "xboxunity_hash": "0A48877E1BB384197871E7A5C18782C61F919D9C",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

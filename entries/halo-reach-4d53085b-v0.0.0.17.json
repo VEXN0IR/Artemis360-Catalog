@@ -1,0 +1,19 @@
+{
+  "id": "halo-reach-4d53085b-v0.0.0.17",
+  "title": "Halo Reach",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.17",
+  "description": "Halo Reach (Title ID: 4D53085B, v0.0.0.17).",
+  "title_id": "4D53085B",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_4/Halo%20Reach_4D53085B_v0.0.0.17.zip",
+  "size_bytes": 7031832870,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "DF02C645A85988F062A69A037BA00D601FCFD5D9",
+  "requires_auth": false
+}

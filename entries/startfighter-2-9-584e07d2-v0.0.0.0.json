@@ -1,0 +1,19 @@
+{
+  "id": "startfighter-2-9-584e07d2-v0.0.0.0",
+  "title": "Startfighter 2-9",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Startfighter 2-9 (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Startfighter%202-9_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 16015558,
+  "sha1": "30C524293A6DA80195D345A657360FD0A5233490",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

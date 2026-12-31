@@ -1,0 +1,19 @@
+{
+  "id": "kodu-game-lab-5855024c-v0.0.0.0",
+  "title": "Kodu Game Lab",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Kodu Game Lab (Title ID: 5855024C, v0.0.0.0).",
+  "title_id": "5855024C",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Kodu%20Game%20Lab_5855024C_v0.0.0.0.zip",
+  "size_bytes": 155492550,
+  "sha1": "AE939E0E35D75CA5210FC93DC9841138E1543FEB",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

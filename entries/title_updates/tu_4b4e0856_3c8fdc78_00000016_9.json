@@ -1,0 +1,25 @@
+{
+  "id": "tu_4b4e0856_3c8fdc78_00000016_9",
+  "title": "PES 2014 · Title Update 9",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU9",
+  "title_id": "4B4E0856",
+  "media_id": "3C8FDC78",
+  "base_version": "00000016",
+  "package_type": "raw_tu",
+  "tu_file": "TU_15KS22M_000002O000000.000000000028M",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=23641",
+  "size_bytes": 4292608,
+  "added_date": "2014-04-08",
+  "description": "Official title update 9 for the disc with media ID 3C8FDC78 (base version 00000016), from XboxUnity.",
+  "_unity": {
+    "tuid": "23641",
+    "xboxunity_media": "3C8FDC78",
+    "xboxunity_base": "00000016",
+    "xboxunity_hash": "C76BAF725831DA532C3364F074EBE4B9C94F3AFB",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

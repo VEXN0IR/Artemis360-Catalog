@@ -1,0 +1,19 @@
+{
+  "id": "corrupted-58550789-v0.0.0.0",
+  "title": "Corrupted",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Corrupted (Title ID: 58550789, v0.0.0.0).",
+  "title_id": "58550789",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Corrupted_58550789_v0.0.0.0.zip",
+  "size_bytes": 125079750,
+  "sha1": "909EE11F1A64759F52370FD13D70A94F85297ECE",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

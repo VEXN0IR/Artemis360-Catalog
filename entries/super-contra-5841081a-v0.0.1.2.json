@@ -1,0 +1,19 @@
+{
+  "id": "super-contra-5841081a-v0.0.1.2",
+  "title": "Super Contra",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.1.2",
+  "description": "Super Contra (Title ID: 5841081A, v0.0.1.2).",
+  "title_id": "5841081A",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Super%20Contra_5841081A_v0.0.1.2.zip",
+  "size_bytes": 45260998,
+  "sha1": "19D515108DA18DA32433847C236CD91A51EBDF90",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

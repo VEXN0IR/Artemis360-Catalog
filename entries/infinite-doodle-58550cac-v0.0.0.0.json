@@ -1,0 +1,19 @@
+{
+  "id": "infinite-doodle-58550cac-v0.0.0.0",
+  "title": "Infinite Doodle",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Infinite Doodle (Title ID: 58550CAC, v0.0.0.0).",
+  "title_id": "58550CAC",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Infinite%20Doodle_58550CAC_v0.0.0.0.zip",
+  "size_bytes": 12746950,
+  "sha1": "51008AAA91784F23EA93821AA356CA5BEF4A4532",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

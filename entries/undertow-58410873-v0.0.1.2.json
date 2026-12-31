@@ -1,0 +1,19 @@
+{
+  "id": "undertow-58410873-v0.0.1.2",
+  "title": "Undertow",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.1.2",
+  "description": "Undertow (Title ID: 58410873, v0.0.1.2).",
+  "title_id": "58410873",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Undertow_58410873_v0.0.1.2.zip",
+  "size_bytes": 51032262,
+  "sha1": "4B3F133070AD5F90E4548D2475D1D1F3088387E1",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

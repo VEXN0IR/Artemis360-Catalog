@@ -1,0 +1,25 @@
+{
+  "id": "tu_454108e6_5c087c2c_00000003_4",
+  "title": "Skate 3 · Title Update 4",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU4",
+  "title_id": "454108E6",
+  "media_id": "5C087C2C",
+  "base_version": "00000003",
+  "package_type": "raw_tu",
+  "tu_file": "TU_12K2276_000000C000000.0000000000103",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=24541",
+  "size_bytes": 1859584,
+  "added_date": "2025-10-02",
+  "description": "Official title update 4 for the disc with media ID 5C087C2C (base version 00000003), from XboxUnity.",
+  "_unity": {
+    "tuid": "24541",
+    "xboxunity_media": "5C087C2C",
+    "xboxunity_base": "00000003",
+    "xboxunity_hash": "501F36A01A869D9C1ACEE1FC0D67E5D874E8D5F5",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

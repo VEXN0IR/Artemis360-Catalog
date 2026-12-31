@@ -1,0 +1,19 @@
+{
+  "id": "funky-balls-58550be2-v0.0.0.0",
+  "title": "Funky Balls",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Funky Balls (Title ID: 58550BE2, v0.0.0.0).",
+  "title_id": "58550BE2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Funky%20Balls_58550BE2_v0.0.0.0.zip",
+  "size_bytes": 158658758,
+  "sha1": "220525C798257B298369599C96A18A6ACCC1D7F4",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

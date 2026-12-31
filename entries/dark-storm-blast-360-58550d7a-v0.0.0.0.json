@@ -1,0 +1,19 @@
+{
+  "id": "dark-storm-blast-360-58550d7a-v0.0.0.0",
+  "title": "Dark Storm Blast 360",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Dark Storm Blast 360 (Title ID: 58550D7A, v0.0.0.0).",
+  "title_id": "58550D7A",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Dark%20Storm%20Blast%20360_58550D7A_v0.0.0.0.zip",
+  "size_bytes": 22257862,
+  "sha1": "9F46339AA259FEC74338DEB0DF68726AF1437540",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,25 @@
+{
+  "id": "tu_58410a5d_04f7a921_00000004_1",
+  "title": "Destination: Arcade · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "58410A5D",
+  "media_id": "04F7A921",
+  "base_version": "00000004",
+  "package_type": "raw_tu",
+  "tu_file": "tu00000004_00000000",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=24714",
+  "size_bytes": 835584,
+  "added_date": "2026-12-26",
+  "description": "Official title update 1 for the disc with media ID 04F7A921 (base version 00000004), from XboxUnity.",
+  "_unity": {
+    "tuid": "24714",
+    "xboxunity_media": "04F7A921",
+    "xboxunity_base": "00000004",
+    "xboxunity_hash": "275925D379211E4D46AE504E5FAEBED39FF9C29A",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

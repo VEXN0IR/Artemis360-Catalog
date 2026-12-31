@@ -1,0 +1,15 @@
+{
+  "id": "58410a2d-moon-diver",
+  "title": "MOON DIVER",
+  "name": "MOON DIVER",
+  "title_id": "58410A2D",
+  "game_title": "MOON DIVER",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/MOON%20DIVER_58410A2D.zip",
+  "size_bytes": 172678,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

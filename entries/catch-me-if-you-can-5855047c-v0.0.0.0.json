@@ -1,0 +1,19 @@
+{
+  "id": "catch-me-if-you-can-5855047c-v0.0.0.0",
+  "title": "Catch Me If You Can",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Catch Me If You Can (Title ID: 5855047C, v0.0.0.0).",
+  "title_id": "5855047C",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Catch%20Me%20If%20You%20Can_5855047C_v0.0.0.0.zip",
+  "size_bytes": 17645766,
+  "sha1": "C01076C88D3603455806E50DA1C25F2FE79E2F9C",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "supreme-commander-2-535107e3-v0.0.0.5",
+  "title": "Supreme Commander 2",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.5",
+  "description": "Supreme Commander 2 (Title ID: 535107E3, v0.0.0.5).",
+  "title_id": "535107E3",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_7/Supreme%20Commander%202_535107E3_v0.0.0.5.zip",
+  "size_bytes": 2158371110,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "E2F2A2660387BE1413F9797EE113CF3FD232CA61",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "skate-2-4541087f-v0.0.0.5",
+  "title": "Skate 2",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.5",
+  "description": "Skate 2 (Title ID: 4541087F, v0.0.0.5).",
+  "title_id": "4541087F",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_7/Skate%202_4541087F_v0.0.0.5.zip",
+  "size_bytes": 7127949606,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "C5CBE431274F19D0CC433692AC0FF2A1C8B0826C",
+  "requires_auth": false
+}

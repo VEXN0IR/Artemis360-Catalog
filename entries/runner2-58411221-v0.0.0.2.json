@@ -1,0 +1,19 @@
+{
+  "id": "runner2-58411221-v0.0.0.2",
+  "title": "Runner2",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Demos",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.2",
+  "description": "Runner2 (Title ID: 58411221, v0.0.0.2).",
+  "title_id": "58411221",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_game_trials/Runner2_58411221_v0.0.0.2.zip",
+  "size_bytes": 864395462,
+  "sha1": "A000C69B3F398A54F885F8BC0581602DE709B2D8",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

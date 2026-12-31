@@ -1,0 +1,19 @@
+{
+  "id": "dead-space-2-454108df-v0.0.0.10",
+  "title": "Dead Space 2",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.10",
+  "description": "Dead Space 2 (Title ID: 454108DF, v0.0.0.10).",
+  "title_id": "454108DF",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_3/Dead%20Space%202_454108DF_v0.0.0.10.zip",
+  "size_bytes": 13543547174,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "368A885F8D02DD3B8BDEA928773DF90D929A6635",
+  "requires_auth": false
+}

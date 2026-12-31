@@ -1,0 +1,19 @@
+{
+  "id": "vertigo-584e07d2-v0.0.0.0",
+  "title": "Vertigo",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Vertigo (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Vertigo_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 60080326,
+  "sha1": "96F76865B9DC7410732FF00D0D4263567D9DC5ED",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

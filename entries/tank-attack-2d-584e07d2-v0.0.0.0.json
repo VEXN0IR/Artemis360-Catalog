@@ -1,0 +1,19 @@
+{
+  "id": "tank-attack-2d-584e07d2-v0.0.0.0",
+  "title": "Tank Attack 2D",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Tank Attack 2D (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Tank%20Attack%202D_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 7942342,
+  "sha1": "31E559755E87847B09CB3773C995AB274B85988A",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

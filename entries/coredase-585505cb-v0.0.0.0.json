@@ -1,0 +1,19 @@
+{
+  "id": "coredase-585505cb-v0.0.0.0",
+  "title": "CoreDase",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "CoreDase (Title ID: 585505CB, v0.0.0.0).",
+  "title_id": "585505CB",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/CoreDase_585505CB_v0.0.0.0.zip",
+  "size_bytes": 6971590,
+  "sha1": "343606287E8E29F40A0A1D34629B7F32872507B8",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

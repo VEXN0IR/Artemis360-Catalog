@@ -1,0 +1,19 @@
+{
+  "id": "anomaly-warzone-earth-58411219-v0.0.0.2",
+  "title": "Anomaly Warzone Earth",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.2",
+  "description": "Anomaly Warzone Earth (Title ID: 58411219, v0.0.0.2).",
+  "title_id": "58411219",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Anomaly%20Warzone%20Earth_58411219_v0.0.0.2.zip",
+  "size_bytes": 409325766,
+  "sha1": "B79EB1886E4FCAE956C69E77ED6B494C0D764B96",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

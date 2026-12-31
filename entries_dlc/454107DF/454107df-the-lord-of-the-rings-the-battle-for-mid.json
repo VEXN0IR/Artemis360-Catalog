@@ -1,0 +1,15 @@
+{
+  "id": "454107df-the-lord-of-the-rings-the-battle-for-mid",
+  "title": "The Lord of the Rings The Battle for Middle-Earth II",
+  "name": "The Lord of the Rings The Battle for Middle-Earth II",
+  "title_id": "454107DF",
+  "game_title": "LOTR, BFME II",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/The%20Lord%20of%20the%20Rings%20The%20Battle%20for%20Middle-Earth%20II_454107DF.zip",
+  "size_bytes": 18776566,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

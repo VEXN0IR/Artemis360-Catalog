@@ -1,0 +1,19 @@
+{
+  "id": "mass-effect-3-4541095d-v0.0.0.63",
+  "title": "Mass Effect 3",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.63",
+  "description": "Mass Effect 3 (Title ID: 4541095D, v0.0.0.63).",
+  "title_id": "4541095D",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_5/Mass%20Effect%203_4541095D_v0.0.0.63.zip",
+  "size_bytes": 11492245798,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "0B758B6855910AD9CC4807FC9AC37D5778B06F1B",
+  "requires_auth": false
+}

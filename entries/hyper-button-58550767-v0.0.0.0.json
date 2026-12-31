@@ -1,0 +1,19 @@
+{
+  "id": "hyper-button-58550767-v0.0.0.0",
+  "title": "Hyper Button",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Hyper Button (Title ID: 58550767, v0.0.0.0).",
+  "title_id": "58550767",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Hyper%20Button_58550767_v0.0.0.0.zip",
+  "size_bytes": 6611142,
+  "sha1": "1ECC434F766FB4749A3ABFCED17C7614919A5529",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,25 @@
+{
+  "id": "tu_425307e6_34f5b6c3_00000002_10",
+  "title": "Skyrim · Title Update 10",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU10",
+  "title_id": "425307E6",
+  "media_id": "34F5B6C3",
+  "base_version": "00000002",
+  "package_type": "raw_tu",
+  "tu_file": "tu00000002_00000000",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=22944",
+  "size_bytes": 26759168,
+  "added_date": "2013-04-08",
+  "description": "Official title update 10 for the disc with media ID 34F5B6C3 (base version 00000002), from XboxUnity.",
+  "_unity": {
+    "tuid": "22944",
+    "xboxunity_media": "34F5B6C3",
+    "xboxunity_base": "00000002",
+    "xboxunity_hash": "17690F4DD9890DD317AB8E41288E3F2B04756A18",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

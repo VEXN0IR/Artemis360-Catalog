@@ -1,0 +1,25 @@
+{
+  "id": "tu_4c5307d3_750dea34_00000001_1",
+  "title": "Superstars V8 Racing · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "4C5307D3",
+  "media_id": "750DEA34",
+  "base_version": "00000001",
+  "package_type": "raw_tu",
+  "tu_file": "TU_16561UJ_0000004000000.0000000000081",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=21265",
+  "size_bytes": 700416,
+  "added_date": "2011-06-08",
+  "description": "Official title update 1 for the disc with media ID 750DEA34 (base version 00000001), from XboxUnity.",
+  "_unity": {
+    "tuid": "21265",
+    "xboxunity_media": "750DEA34",
+    "xboxunity_base": "00000001",
+    "xboxunity_hash": "8309145FECFD935B3757D4BAC65B2641E78A7ACB",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

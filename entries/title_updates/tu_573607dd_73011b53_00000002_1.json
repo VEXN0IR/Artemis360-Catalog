@@ -1,0 +1,25 @@
+{
+  "id": "tu_573607dd_73011b53_00000002_1",
+  "title": "WRC 4 · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "573607DD",
+  "media_id": "73011B53",
+  "base_version": "00000002",
+  "package_type": "raw_tu",
+  "tu_file": "TU_1BJC1UT_0000008000000.0000000000082",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=23466",
+  "size_bytes": 1957888,
+  "added_date": "2014-02-04",
+  "description": "Official title update 1 for the disc with media ID 73011B53 (base version 00000002), from XboxUnity.",
+  "_unity": {
+    "tuid": "23466",
+    "xboxunity_media": "73011B53",
+    "xboxunity_base": "00000002",
+    "xboxunity_hash": "7FF8DDD9E569674E0B74AD39C4F9353F86E7973A",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

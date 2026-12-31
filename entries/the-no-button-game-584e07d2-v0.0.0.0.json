@@ -1,0 +1,19 @@
+{
+  "id": "the-no-button-game-584e07d2-v0.0.0.0",
+  "title": "The No Button Game",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "The No Button Game (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/The%20No%20Button%20Game_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 20930758,
+  "sha1": "54FC8E5C3027FFFF69D98E34A7463B3E26C52FC5",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

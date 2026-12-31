@@ -1,0 +1,25 @@
+{
+  "id": "tu_4d5309b1_00394009_00000067_2",
+  "title": "Halo: Combat Evolved Anniversary · Title Update 2",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU2",
+  "title_id": "4D5309B1",
+  "media_id": "00394009",
+  "base_version": "00000067",
+  "package_type": "raw_tu",
+  "tu_file": "tu00000067_00000000",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=21997",
+  "size_bytes": 9334784,
+  "added_date": "2011-11-24",
+  "description": "Official title update 2 for the disc with media ID 00394009 (base version 00000067), from XboxUnity.",
+  "_unity": {
+    "tuid": "21997",
+    "xboxunity_media": "00394009",
+    "xboxunity_base": "00000067",
+    "xboxunity_hash": "A614FFAEFB32A86CA040438C39C4DC1BA742BE56",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

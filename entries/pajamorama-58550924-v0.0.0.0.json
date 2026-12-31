@@ -1,0 +1,19 @@
+{
+  "id": "pajamorama-58550924-v0.0.0.0",
+  "title": "Pajamorama",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Pajamorama (Title ID: 58550924, v0.0.0.0).",
+  "title_id": "58550924",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Pajamorama_58550924_v0.0.0.0.zip",
+  "size_bytes": 17993926,
+  "sha1": "71526614856D40A946923630E6EE29BFCAABEA90",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

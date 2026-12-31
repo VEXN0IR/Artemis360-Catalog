@@ -1,0 +1,15 @@
+{
+  "id": "555308c2-assassin-s-creed-iv-black-flag",
+  "title": "Assassin's Creed IV Black Flag",
+  "name": "Assassin's Creed IV Black Flag",
+  "title_id": "555308C2",
+  "game_title": "Assassin's Creed IV Black Flag",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Assassin%27s%20Creed%20IV%20Black%20Flag_555308C2.zip",
+  "size_bytes": 4201983378,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "43430830-lost-planet-3",
+  "title": "Lost Planet 3",
+  "name": "Lost Planet 3",
+  "title_id": "43430830",
+  "game_title": "Lost Planet 3",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Lost%20Planet%203_43430830.zip",
+  "size_bytes": 1453655744,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

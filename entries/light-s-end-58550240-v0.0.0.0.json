@@ -1,0 +1,19 @@
+{
+  "id": "light-s-end-58550240-v0.0.0.0",
+  "title": "Light's End",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Light's End (Title ID: 58550240, v0.0.0.0).",
+  "title_id": "58550240",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Light%27s%20End_58550240_v0.0.0.0.zip",
+  "size_bytes": 53768390,
+  "sha1": "069C15C2CD9705CC2B52FBD9384FB1B860CAFEEB",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "avatar-karting-2-58550c75-v0.0.0.0",
+  "title": "Avatar Karting 2",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Avatar Karting 2 (Title ID: 58550C75, v0.0.0.0).",
+  "title_id": "58550C75",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Avatar%20Karting%202_58550C75_v0.0.0.0.zip",
+  "size_bytes": 63615174,
+  "sha1": "550DD440E652E263220D8D79873C7D30A106D12B",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

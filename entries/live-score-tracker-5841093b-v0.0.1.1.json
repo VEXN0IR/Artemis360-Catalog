@@ -1,0 +1,19 @@
+{
+  "id": "live-score-tracker-5841093b-v0.0.1.1",
+  "title": "Live Score Tracker",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Demos",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.1.1",
+  "description": "Live Score Tracker (Title ID: 5841093B, v0.0.1.1).",
+  "title_id": "5841093B",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_game_trials/Live%20Score%20Tracker_5841093B_v0.0.1.1.zip",
+  "size_bytes": 92045510,
+  "sha1": "BD1522F99708F227E10C33E1A36B9739DF59427A",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

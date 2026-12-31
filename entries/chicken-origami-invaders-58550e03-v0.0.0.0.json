@@ -1,0 +1,19 @@
+{
+  "id": "chicken-origami-invaders-58550e03-v0.0.0.0",
+  "title": "Chicken Origami Invaders",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Chicken Origami Invaders (Title ID: 58550E03, v0.0.0.0).",
+  "title_id": "58550E03",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Chicken%20Origami%20Invaders_58550E03_v0.0.0.0.zip",
+  "size_bytes": 48521414,
+  "sha1": "78D9CD959F350BBF65B2BCB12A8EF550CF92D25F",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "zombies-stole-my-liquor-584e07d2-v0.0.0.0",
+  "title": "ZOMBIES Stole My Liquor!",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "ZOMBIES Stole My Liquor! (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/ZOMBIES%20Stole%20My%20Liquor%21_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 20492486,
+  "sha1": "DF8000ECD83B6BAE37A7100F4F5F73D2AD6D3088",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

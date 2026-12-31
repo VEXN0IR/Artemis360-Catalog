@@ -1,0 +1,19 @@
+{
+  "id": "head-shot-2-58550365-v0.0.0.0",
+  "title": "Head Shot 2",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Head Shot 2 (Title ID: 58550365, v0.0.0.0).",
+  "title_id": "58550365",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Head%20Shot%202_58550365_v0.0.0.0.zip",
+  "size_bytes": 39760070,
+  "sha1": "8CD87B5AB13B34C8E85906EFDA387200ADFF7DCE",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "project-delta-584e07d2-v0.0.0.0",
+  "title": "Project Delta",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Project Delta (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Project%20Delta_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 40575174,
+  "sha1": "7AFF66768D2A9AA7100BD18AEFA974956A109DCD",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

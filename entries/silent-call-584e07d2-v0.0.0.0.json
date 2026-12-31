@@ -1,0 +1,19 @@
+{
+  "id": "silent-call-584e07d2-v0.0.0.0",
+  "title": "Silent Call",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Silent Call (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Silent%20Call_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 13123782,
+  "sha1": "3B5F206F6AE89B1903824606C715AB7E06111764",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

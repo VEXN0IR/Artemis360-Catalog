@@ -1,0 +1,19 @@
+{
+  "id": "gingerbread-holiday-sharing-58550c61-v0.0.0.0",
+  "title": "Gingerbread Holiday Sharing",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Gingerbread Holiday Sharing (Title ID: 58550C61, v0.0.0.0).",
+  "title_id": "58550C61",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Gingerbread%20Holiday%20Sharing_58550C61_v0.0.0.0.zip",
+  "size_bytes": 47161542,
+  "sha1": "E6BD4E49437CACDDE9F4D2B67D1390D6489F5C03",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "aliens-vs-romans-58550d0f-v0.0.0.0",
+  "title": "Aliens vs Romans",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Aliens vs Romans (Title ID: 58550D0F, v0.0.0.0).",
+  "title_id": "58550D0F",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Aliens%20vs%20Romans_58550D0F_v0.0.0.0.zip",
+  "size_bytes": 160190662,
+  "sha1": "C36E2BA39F23A2FD8981B81F7EA1F0918388D3B0",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

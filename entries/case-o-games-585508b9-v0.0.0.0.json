@@ -1,0 +1,19 @@
+{
+  "id": "case-o-games-585508b9-v0.0.0.0",
+  "title": "Case o' Games",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Case o' Games (Title ID: 585508B9, v0.0.0.0).",
+  "title_id": "585508B9",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Case%20o%27%20Games_585508B9_v0.0.0.0.zip",
+  "size_bytes": 88105158,
+  "sha1": "A8933CF6EFDB4665DB1BB7169675C3D2B38D0D36",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

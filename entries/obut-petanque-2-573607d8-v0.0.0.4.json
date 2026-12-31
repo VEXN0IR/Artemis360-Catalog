@@ -1,0 +1,19 @@
+{
+  "id": "obut-petanque-2-573607d8-v0.0.0.4",
+  "title": "Obut Pétanque 2",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.4",
+  "description": "Obut Pétanque 2 (Title ID: 573607D8, v0.0.0.4).",
+  "title_id": "573607D8",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_6/Obut%20P%C3%A9tanque%202_573607D8_v0.0.0.4.zip",
+  "size_bytes": 3009130790,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "427F7E06855D54B7D7E64B023E15FB96611E6CDA",
+  "requires_auth": false
+}

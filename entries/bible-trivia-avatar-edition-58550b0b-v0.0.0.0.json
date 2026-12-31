@@ -1,0 +1,19 @@
+{
+  "id": "bible-trivia-avatar-edition-58550b0b-v0.0.0.0",
+  "title": "Bible Trivia Avatar Edition",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Bible Trivia Avatar Edition (Title ID: 58550B0B, v0.0.0.0).",
+  "title_id": "58550B0B",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Bible%20Trivia%20Avatar%20Edition_58550B0B_v0.0.0.0.zip",
+  "size_bytes": 35520710,
+  "sha1": "8CDEE188CFFD51937C14AED91B8CE10C1F4A83C4",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

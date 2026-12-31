@@ -1,0 +1,19 @@
+{
+  "id": "nasty-585502c2-v0.0.0.0",
+  "title": "Nasty",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Nasty (Title ID: 585502C2, v0.0.0.0).",
+  "title_id": "585502C2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Nasty_585502C2_v0.0.0.0.zip",
+  "size_bytes": 50487494,
+  "sha1": "05FDF9E808AF445FE698552BED29E8E48F2CF14B",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

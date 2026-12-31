@@ -1,0 +1,25 @@
+{
+  "id": "tu_545107ea_00000000_00000003_1",
+  "title": "Cars · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "545107EA",
+  "media_id": "00000000",
+  "base_version": "00000003",
+  "package_type": "raw_tu",
+  "tu_file": "TU_1A521VA_000000C000000.0000000000083",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=20955",
+  "size_bytes": 200704,
+  "added_date": "2011-06-08",
+  "description": "Official title update 1 for the disc with media ID 00000000 (base version 00000003), from XboxUnity.",
+  "_unity": {
+    "tuid": "20955",
+    "xboxunity_media": "031CEB32",
+    "xboxunity_base": "00000003",
+    "xboxunity_hash": "09EEF95E0AB8C25DBB0C7A63BC5A9837A8B5DF51",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

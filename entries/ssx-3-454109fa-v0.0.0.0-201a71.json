@@ -1,0 +1,19 @@
+{
+  "id": "ssx-3-454109fa-v0.0.0.0-201a71",
+  "title": "SSX 3",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "SSX 3 (Title ID: 454109FA, v0.0.0.0).",
+  "title_id": "454109FA",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbox_original_games/SSX%203_454109FA_v0.0.0.0_FD9F32B3FE7A577C0633DA59E5BC63E16E06734C.zip",
+  "size_bytes": 3416498470,
+  "sha1": "2B303FD34714EA59DD97B43E88AFE6804D849453",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

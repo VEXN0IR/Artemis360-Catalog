@@ -1,0 +1,19 @@
+{
+  "id": "blood-on-the-dance-floor-5855040b-v0.0.0.0",
+  "title": "Blood On The Dance Floor",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Blood On The Dance Floor (Title ID: 5855040B, v0.0.0.0).",
+  "title_id": "5855040B",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Blood%20On%20The%20Dance%20Floor_5855040B_v0.0.0.0.zip",
+  "size_bytes": 53981382,
+  "sha1": "DFC3A6D3AB3E5BA4A51BD00BC69252835B1E5C63",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

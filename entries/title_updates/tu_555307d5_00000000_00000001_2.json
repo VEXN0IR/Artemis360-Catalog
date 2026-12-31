@@ -1,0 +1,25 @@
+{
+  "id": "tu_555307d5_00000000_00000001_2",
+  "title": "TC's GRAW · Title Update 2",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU2",
+  "title_id": "555307D5",
+  "media_id": "00000000",
+  "base_version": "00000001",
+  "package_type": "raw_tu",
+  "tu_file": "TU_1AL61UL_0000004000000.00000000000G1",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=21550",
+  "size_bytes": 3092480,
+  "added_date": "2011-06-08",
+  "description": "Official title update 2 for the disc with media ID 00000000 (base version 00000001), from XboxUnity.",
+  "_unity": {
+    "tuid": "21550",
+    "xboxunity_media": "617C5216",
+    "xboxunity_base": "00000001",
+    "xboxunity_hash": "83FBD3DD0577D268C4D5A3F58FED2F9E69759BC6",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

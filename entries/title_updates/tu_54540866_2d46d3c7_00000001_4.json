@@ -1,0 +1,25 @@
+{
+  "id": "tu_54540866_2d46d3c7_00000001_4",
+  "title": "Borderlands (JP) · Title Update 4",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU4",
+  "title_id": "54540866",
+  "media_id": "2D46D3C7",
+  "base_version": "00000001",
+  "package_type": "raw_tu",
+  "tu_file": "TU_1A58236_0000004000000.0000000000101",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=23065",
+  "size_bytes": 2985984,
+  "added_date": "2013-06-11",
+  "description": "Official title update 4 for the disc with media ID 2D46D3C7 (base version 00000001), from XboxUnity.",
+  "_unity": {
+    "tuid": "23065",
+    "xboxunity_media": "2D46D3C7",
+    "xboxunity_base": "00000001",
+    "xboxunity_hash": "80727C9C11D6C339E4A13108A60E5E82D1250526",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

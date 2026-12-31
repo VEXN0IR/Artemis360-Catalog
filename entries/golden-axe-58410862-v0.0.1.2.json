@@ -1,0 +1,19 @@
+{
+  "id": "golden-axe-58410862-v0.0.1.2",
+  "title": "Golden Axe",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Demos",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.1.2",
+  "description": "Golden Axe (Title ID: 58410862, v0.0.1.2).",
+  "title_id": "58410862",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_game_trials/Golden%20Axe_58410862_v0.0.1.2.zip",
+  "size_bytes": 60920006,
+  "sha1": "5EC3ABB141BFD48F634C51982FD42B8C9C7A78EA",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

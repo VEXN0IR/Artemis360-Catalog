@@ -1,0 +1,19 @@
+{
+  "id": "lander-mania-5855030c-v0.0.0.0",
+  "title": "Lander Mania",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Lander Mania (Title ID: 5855030C, v0.0.0.0).",
+  "title_id": "5855030C",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Lander%20Mania_5855030C_v0.0.0.0.zip",
+  "size_bytes": 15519942,
+  "sha1": "EBD4DCB068D5D9B352CDBD1089FC291CAC0B27CF",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,15 @@
+{
+  "id": "4b4d07fd-risen-3-titan-lords",
+  "title": "Risen 3 Titan Lords",
+  "name": "Risen 3 Titan Lords",
+  "title_id": "4B4D07FD",
+  "game_title": "Risen 3 Titan Lords",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Risen%203%20Titan%20Lords_4B4D07FD.zip",
+  "size_bytes": 194253458,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

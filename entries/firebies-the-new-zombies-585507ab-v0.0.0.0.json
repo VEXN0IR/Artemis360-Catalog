@@ -1,0 +1,19 @@
+{
+  "id": "firebies-the-new-zombies-585507ab-v0.0.0.0",
+  "title": "FIREBIES, The New Zombies!",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "FIREBIES, The New Zombies! (Title ID: 585507AB, v0.0.0.0).",
+  "title_id": "585507AB",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/FIREBIES%2C%20The%20New%20Zombies%21_585507AB_v0.0.0.0.zip",
+  "size_bytes": 27422918,
+  "sha1": "D6F0D0ABB7B5A73AB7115163EAA0E01A6A0DB82E",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

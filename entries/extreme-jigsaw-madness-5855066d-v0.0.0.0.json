@@ -1,0 +1,19 @@
+{
+  "id": "extreme-jigsaw-madness-5855066d-v0.0.0.0",
+  "title": "Extreme Jigsaw Madness",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Extreme Jigsaw Madness (Title ID: 5855066D, v0.0.0.0).",
+  "title_id": "5855066D",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Extreme%20Jigsaw%20Madness_5855066D_v0.0.0.0.zip",
+  "size_bytes": 164913350,
+  "sha1": "E83C1AB29BE387F26F1D12B43B800EF49CE4C4BB",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

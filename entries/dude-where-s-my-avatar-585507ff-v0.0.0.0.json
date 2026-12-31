@@ -1,0 +1,19 @@
+{
+  "id": "dude-where-s-my-avatar-585507ff-v0.0.0.0",
+  "title": "Dude, Where's My Avatar",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Dude, Where's My Avatar (Title ID: 585507FF, v0.0.0.0).",
+  "title_id": "585507FF",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Dude%2C%20Where%27s%20My%20Avatar_585507FF_v0.0.0.0.zip",
+  "size_bytes": 17809606,
+  "sha1": "FEF7152012A01155D538E2E7B44F6977763F37A2",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

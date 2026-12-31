@@ -1,0 +1,19 @@
+{
+  "id": "call-of-duty-advanced-warfare-41560914-v0.0.0.29",
+  "title": "Call of Duty Advanced Warfare",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.29",
+  "description": "Call of Duty Advanced Warfare (Title ID: 41560914, v0.0.0.29).",
+  "title_id": "41560914",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_2/Call%20of%20Duty%20Advanced%20Warfare_41560914_v0.0.0.29.zip",
+  "size_bytes": 8149823782,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "48CC2FB4D86F60C1C486BB7A0EBBCF5AEFB6855D",
+  "requires_auth": false
+}

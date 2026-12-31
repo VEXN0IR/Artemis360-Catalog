@@ -1,0 +1,19 @@
+{
+  "id": "leximo-585505a1-v0.0.0.0",
+  "title": "Leximo",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Leximo (Title ID: 585505A1, v0.0.0.0).",
+  "title_id": "585505A1",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Leximo_585505A1_v0.0.0.0.zip",
+  "size_bytes": 40386758,
+  "sha1": "BFF40D746B00A904E6DF3B8E9673AA163C5F7662",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

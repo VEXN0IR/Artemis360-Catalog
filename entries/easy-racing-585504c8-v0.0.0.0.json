@@ -1,0 +1,19 @@
+{
+  "id": "easy-racing-585504c8-v0.0.0.0",
+  "title": "Easy Racing",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Easy Racing (Title ID: 585504C8, v0.0.0.0).",
+  "title_id": "585504C8",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Easy%20Racing_585504C8_v0.0.0.0.zip",
+  "size_bytes": 10199238,
+  "sha1": "2625414B6ABAEB5EC90A96C56D1086DA0B2B1DD4",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

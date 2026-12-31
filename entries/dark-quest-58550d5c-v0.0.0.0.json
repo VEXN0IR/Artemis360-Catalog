@@ -1,0 +1,19 @@
+{
+  "id": "dark-quest-58550d5c-v0.0.0.0",
+  "title": "Dark Quest",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Dark Quest (Title ID: 58550D5C, v0.0.0.0).",
+  "title_id": "58550D5C",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Dark%20Quest_58550D5C_v0.0.0.0.zip",
+  "size_bytes": 22655174,
+  "sha1": "82EAF174B933850EFEDE5504387D677C0AA16B44",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

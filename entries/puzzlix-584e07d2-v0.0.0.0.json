@@ -1,0 +1,19 @@
+{
+  "id": "puzzlix-584e07d2-v0.0.0.0",
+  "title": "Puzzlix",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Puzzlix (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Puzzlix_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 11038918,
+  "sha1": "7F76939E71965319258976EE6D304844C7CC9E8B",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

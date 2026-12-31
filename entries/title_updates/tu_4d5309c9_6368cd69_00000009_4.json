@@ -1,0 +1,25 @@
+{
+  "id": "tu_4d5309c9_6368cd69_00000009_4",
+  "title": "Forza Horizon · Title Update 4",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU4",
+  "title_id": "4D5309C9",
+  "media_id": "6368CD69",
+  "base_version": "00000009",
+  "package_type": "raw_tu",
+  "tu_file": "tu00000009_00000000",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=24670",
+  "size_bytes": 15728640,
+  "added_date": "2026-12-12",
+  "description": "Official title update 4 for the disc with media ID 6368CD69 (base version 00000009), from XboxUnity.",
+  "_unity": {
+    "tuid": "24670",
+    "xboxunity_media": "6368CD69",
+    "xboxunity_base": "00000009",
+    "xboxunity_hash": "CCAF3AAD2A6E8331A6EBAB16358CA899DD85627A",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

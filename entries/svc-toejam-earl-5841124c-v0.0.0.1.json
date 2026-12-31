@@ -1,0 +1,19 @@
+{
+  "id": "svc-toejam-earl-5841124c-v0.0.0.1",
+  "title": "SVC ToeJam & Earl",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.1",
+  "description": "SVC ToeJam & Earl (Title ID: 5841124C, v0.0.0.1).",
+  "title_id": "5841124C",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/SVC%20ToeJam%20%26%20Earl_5841124C_v0.0.0.1.zip",
+  "size_bytes": 150442182,
+  "sha1": "E11185153D8723E13F65366E8A0668B400B7B597",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

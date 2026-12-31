@@ -1,0 +1,19 @@
+{
+  "id": "trials-hd-5841095a-v0.0.1.4",
+  "title": "Trials HD",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.1.4",
+  "description": "Trials HD (Title ID: 5841095A, v0.0.1.4).",
+  "title_id": "5841095A",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Trials%20HD_5841095A_v0.0.1.4.zip",
+  "size_bytes": 217092294,
+  "sha1": "266C944AD3083DAD37210D40A2A39B26E98648D1",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

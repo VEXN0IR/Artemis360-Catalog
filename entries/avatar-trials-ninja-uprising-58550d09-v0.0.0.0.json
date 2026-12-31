@@ -1,0 +1,19 @@
+{
+  "id": "avatar-trials-ninja-uprising-58550d09-v0.0.0.0",
+  "title": "Avatar Trials Ninja Uprising",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Avatar Trials Ninja Uprising (Title ID: 58550D09, v0.0.0.0).",
+  "title_id": "58550D09",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Avatar%20Trials%20Ninja%20Uprising_58550D09_v0.0.0.0.zip",
+  "size_bytes": 151130310,
+  "sha1": "A07A1B9096A4F0FA30A416EF9E92B0D170436988",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

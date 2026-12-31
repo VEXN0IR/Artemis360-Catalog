@@ -1,0 +1,19 @@
+{
+  "id": "hypno-vol.-1-5855041b-v0.0.0.0",
+  "title": "Hypno Vol. 1",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Hypno Vol. 1 (Title ID: 5855041B, v0.0.0.0).",
+  "title_id": "5855041B",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Hypno%20Vol.%201_5855041B_v0.0.0.0.zip",
+  "size_bytes": 127074502,
+  "sha1": "8CDADDBEB4CFE176FF5203A1BDFDB2B6CD8C2178",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

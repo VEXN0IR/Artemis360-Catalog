@@ -1,0 +1,25 @@
+{
+  "id": "tu_455607d6_0661616e_00000002_1",
+  "title": "JASF · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "455607D6",
+  "media_id": "0661616E",
+  "base_version": "00000002",
+  "package_type": "raw_tu",
+  "tu_file": "TU_12LC1UM_0000008000000.0000000000082",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=22005",
+  "size_bytes": 1363968,
+  "added_date": "2011-11-25",
+  "description": "Official title update 1 for the disc with media ID 0661616E (base version 00000002), from XboxUnity.",
+  "_unity": {
+    "tuid": "22005",
+    "xboxunity_media": "0661616E",
+    "xboxunity_base": "00000002",
+    "xboxunity_hash": "8C2DF859A396DFA06509F12BA9DDA4F7FEF718B4",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

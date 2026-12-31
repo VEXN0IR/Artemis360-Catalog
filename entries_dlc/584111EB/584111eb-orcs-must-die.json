@@ -1,0 +1,15 @@
+{
+  "id": "584111eb-orcs-must-die",
+  "title": "Orcs Must Die!",
+  "name": "Orcs Must Die!",
+  "title_id": "584111EB",
+  "game_title": "Orcs Must Die!",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Orcs%20Must%20Die%21_584111EB.zip",
+  "size_bytes": 140452068,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

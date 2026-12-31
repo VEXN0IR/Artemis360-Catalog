@@ -1,0 +1,19 @@
+{
+  "id": "demo-durb-58550666-v0.0.0.0",
+  "title": "Demo Durb",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Demo Durb (Title ID: 58550666, v0.0.0.0).",
+  "title_id": "58550666",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Demo%20Durb_58550666_v0.0.0.0.zip",
+  "size_bytes": 20074694,
+  "sha1": "F34CFC0BD86D09AAED4405DCCD4B9B00A890F3AD",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

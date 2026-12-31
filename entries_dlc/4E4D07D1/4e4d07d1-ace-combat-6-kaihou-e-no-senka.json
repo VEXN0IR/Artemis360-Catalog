@@ -1,0 +1,15 @@
+{
+  "id": "4e4d07d1-ace-combat-6-kaihou-e-no-senka",
+  "title": "Ace Combat 6 Kaihou e no Senka",
+  "name": "Ace Combat 6 Kaihou e no Senka",
+  "title_id": "4E4D07D1",
+  "game_title": "ACE COMBAT 6",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Ace%20Combat%206%20Kaihou%20e%20no%20Senka_4E4D07D1.zip",
+  "size_bytes": 211985074,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

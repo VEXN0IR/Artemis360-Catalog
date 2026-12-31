@@ -1,0 +1,19 @@
+{
+  "id": "ball-lightning-58550989-v0.0.0.0",
+  "title": "Ball Lightning",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Ball Lightning (Title ID: 58550989, v0.0.0.0).",
+  "title_id": "58550989",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Ball%20Lightning_58550989_v0.0.0.0.zip",
+  "size_bytes": 5099718,
+  "sha1": "F2288B81BC3582C477DD6A56806868F64EB610CD",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

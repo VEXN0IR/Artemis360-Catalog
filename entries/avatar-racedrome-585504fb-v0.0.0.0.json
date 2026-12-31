@@ -1,0 +1,19 @@
+{
+  "id": "avatar-racedrome-585504fb-v0.0.0.0",
+  "title": "Avatar Racedrome",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Avatar Racedrome (Title ID: 585504FB, v0.0.0.0).",
+  "title_id": "585504FB",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Avatar%20Racedrome_585504FB_v0.0.0.0.zip",
+  "size_bytes": 45535430,
+  "sha1": "3A7D3C1F8B6276C9E90C2D5775C08A39EB989AB2",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

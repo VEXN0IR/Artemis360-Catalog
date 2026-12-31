@@ -1,0 +1,19 @@
+{
+  "id": "amass-and-collapse-585507d3-v0.0.0.0",
+  "title": "Amass and Collapse",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Amass and Collapse (Title ID: 585507D3, v0.0.0.0).",
+  "title_id": "585507D3",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Amass%20and%20Collapse_585507D3_v0.0.0.0.zip",
+  "size_bytes": 38744262,
+  "sha1": "1FAC1ECB511CDF017F29D327EBBA242C4E278678",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

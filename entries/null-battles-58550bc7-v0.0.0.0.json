@@ -1,0 +1,19 @@
+{
+  "id": "null-battles-58550bc7-v0.0.0.0",
+  "title": "Null Battles",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Null Battles (Title ID: 58550BC7, v0.0.0.0).",
+  "title_id": "58550BC7",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Null%20Battles_58550BC7_v0.0.0.0.zip",
+  "size_bytes": 13299910,
+  "sha1": "4D723655062923DBDE56BBA90B63F4E3977232E1",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

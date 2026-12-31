@@ -1,0 +1,19 @@
+{
+  "id": "itza-585509eb-v0.0.0.0",
+  "title": "Itza",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Itza (Title ID: 585509EB, v0.0.0.0).",
+  "title_id": "585509EB",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Itza_585509EB_v0.0.0.0.zip",
+  "size_bytes": 25690310,
+  "sha1": "656EF0F64C2DA5F4DEDB81C2FD68408E9EDA1047",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

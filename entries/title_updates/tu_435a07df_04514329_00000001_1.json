@@ -1,0 +1,25 @@
+{
+  "id": "tu_435a07df_04514329_00000001_1",
+  "title": "怒首領蜂 大復活 Black Label · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "435A07DF",
+  "media_id": "04514329",
+  "base_version": "00000001",
+  "package_type": "raw_tu",
+  "tu_file": "TU_11LK1UV_0000004000000.0000000000081",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=21799",
+  "size_bytes": 327680,
+  "added_date": "2011-07-30",
+  "description": "Official title update 1 for the disc with media ID 04514329 (base version 00000001), from XboxUnity.",
+  "_unity": {
+    "tuid": "21799",
+    "xboxunity_media": "04514329",
+    "xboxunity_base": "00000001",
+    "xboxunity_hash": "B152F797A21089CC3A3DCDDB9B6DC6FC887FE284",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "legioner-58550cd0-v0.0.0.0",
+  "title": "Legioner",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Legioner (Title ID: 58550CD0, v0.0.0.0).",
+  "title_id": "58550CD0",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Legioner_58550CD0_v0.0.0.0.zip",
+  "size_bytes": 15298758,
+  "sha1": "C68680DFDBB85BF6200ADEF93B8097FAD04833BC",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

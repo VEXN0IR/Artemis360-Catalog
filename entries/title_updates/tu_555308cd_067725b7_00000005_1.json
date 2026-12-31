@@ -1,0 +1,25 @@
+{
+  "id": "tu_555308cd_067725b7_00000005_1",
+  "title": "Just Dance 2015 · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "555308CD",
+  "media_id": "067725B7",
+  "base_version": "00000005",
+  "package_type": "raw_tu",
+  "tu_file": "TU_1AL626D_000000K000000.0000000000085",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=23937",
+  "size_bytes": 2273280,
+  "added_date": "2014-10-28",
+  "description": "Official title update 1 for the disc with media ID 067725B7 (base version 00000005), from XboxUnity.",
+  "_unity": {
+    "tuid": "23937",
+    "xboxunity_media": "067725B7",
+    "xboxunity_base": "00000005",
+    "xboxunity_hash": "68C4592E4471FED3C1BF3F5A117FF36D257C467E",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

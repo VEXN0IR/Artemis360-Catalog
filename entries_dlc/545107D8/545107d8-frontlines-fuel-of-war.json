@@ -1,0 +1,15 @@
+{
+  "id": "545107d8-frontlines-fuel-of-war",
+  "title": "Frontlines Fuel of War",
+  "name": "Frontlines Fuel of War",
+  "title_id": "545107D8",
+  "game_title": "Frontlines:Fuel of War",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Frontlines%20Fuel%20of%20War_545107D8.zip",
+  "size_bytes": 4159326316,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

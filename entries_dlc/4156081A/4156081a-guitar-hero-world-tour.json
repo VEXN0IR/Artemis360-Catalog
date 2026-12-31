@@ -1,0 +1,15 @@
+{
+  "id": "4156081a-guitar-hero-world-tour",
+  "title": "Guitar Hero World Tour",
+  "name": "Guitar Hero World Tour",
+  "title_id": "4156081A",
+  "game_title": "Guitar Hero World Tour",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Guitar%20Hero%20World%20Tour_4156081A.zip",
+  "size_bytes": 9923057008,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "464f07d8-naughty-bear",
+  "title": "Naughty Bear",
+  "name": "Naughty Bear",
+  "title_id": "464F07D8",
+  "game_title": "Naughty Bear",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Naughty%20Bear_464F07D8.zip",
+  "size_bytes": 511587234,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

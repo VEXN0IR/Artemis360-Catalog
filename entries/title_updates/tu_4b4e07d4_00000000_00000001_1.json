@@ -1,0 +1,25 @@
+{
+  "id": "tu_4b4e07d4_00000000_00000001_1",
+  "title": "プロ野球スピリッツ３ · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "4B4E07D4",
+  "media_id": "00000000",
+  "base_version": "00000001",
+  "package_type": "raw_tu",
+  "tu_file": "TU_15KS1UK_0000004000000.0000000000081",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=21252",
+  "size_bytes": 516096,
+  "added_date": "2011-06-08",
+  "description": "Official title update 1 for the disc with media ID 00000000 (base version 00000001), from XboxUnity.",
+  "_unity": {
+    "tuid": "21252",
+    "xboxunity_media": "07B4B9D2",
+    "xboxunity_base": "00000001",
+    "xboxunity_hash": "26AA43A63CB0109011949825C0DF8AB13C311C20",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

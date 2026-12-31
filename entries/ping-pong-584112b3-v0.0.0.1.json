@@ -1,0 +1,19 @@
+{
+  "id": "ping-pong-584112b3-v0.0.0.1",
+  "title": "Ping Pong",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.1",
+  "description": "Ping Pong (Title ID: 584112B3, v0.0.0.1).",
+  "title_id": "584112B3",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Ping%20Pong_584112B3_v0.0.0.1.zip",
+  "size_bytes": 230904006,
+  "sha1": "C824EF8655891409B63EBD0F371B347570EA6B1E",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

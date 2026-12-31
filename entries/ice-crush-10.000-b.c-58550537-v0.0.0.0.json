@@ -1,0 +1,19 @@
+{
+  "id": "ice-crush-10.000-b.c-58550537-v0.0.0.0",
+  "title": "Ice Crush 10.000 B.C",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Ice Crush 10.000 B.C (Title ID: 58550537, v0.0.0.0).",
+  "title_id": "58550537",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Ice%20Crush%2010.000%20B.C_58550537_v0.0.0.0.zip",
+  "size_bytes": 11178182,
+  "sha1": "E451E9DE47F26F2732F24751B5EE3FEC89AC6157",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

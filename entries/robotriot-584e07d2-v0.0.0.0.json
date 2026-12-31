@@ -1,0 +1,19 @@
+{
+  "id": "robotriot-584e07d2-v0.0.0.0",
+  "title": "Robotriot",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Robotriot (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Robotriot_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 11698374,
+  "sha1": "E7007B221D154CCF505D52EA357DEA0F38BF43C7",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

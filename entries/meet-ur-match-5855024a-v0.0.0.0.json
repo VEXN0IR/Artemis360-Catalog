@@ -1,0 +1,19 @@
+{
+  "id": "meet-ur-match-5855024a-v0.0.0.0",
+  "title": "Meet UR Match",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Meet UR Match (Title ID: 5855024A, v0.0.0.0).",
+  "title_id": "5855024A",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Meet%20UR%20Match_5855024A_v0.0.0.0.zip",
+  "size_bytes": 22929606,
+  "sha1": "A687B39A95D715AF41B1A017475166EC4B66A1C8",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "lingolu-585508d1-v0.0.0.0",
+  "title": "Lingolu",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Lingolu (Title ID: 585508D1, v0.0.0.0).",
+  "title_id": "585508D1",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Lingolu_585508D1_v0.0.0.0.zip",
+  "size_bytes": 38461638,
+  "sha1": "511BF53A2D9E04D761848F562584998FA0B921FA",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

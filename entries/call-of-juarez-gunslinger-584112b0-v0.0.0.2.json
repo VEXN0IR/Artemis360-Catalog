@@ -1,0 +1,19 @@
+{
+  "id": "call-of-juarez-gunslinger-584112b0-v0.0.0.2",
+  "title": "Call of Juarez® Gunslinger",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.2",
+  "description": "Call of Juarez® Gunslinger (Title ID: 584112B0, v0.0.0.2).",
+  "title_id": "584112B0",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Call%20of%20Juarez%C2%AE%20Gunslinger_584112B0_v0.0.0.2.zip",
+  "size_bytes": 2044661958,
+  "sha1": "2B18BB639904F405EC794D45EB3D7647C6657197",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

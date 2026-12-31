@@ -1,0 +1,19 @@
+{
+  "id": "cosmic-crash-5855069b-v0.0.0.0",
+  "title": "Cosmic Crash",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Cosmic Crash (Title ID: 5855069B, v0.0.0.0).",
+  "title_id": "5855069B",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Cosmic%20Crash_5855069B_v0.0.0.0.zip",
+  "size_bytes": 126582982,
+  "sha1": "317351C370424C6ABB1C20CC9253E37C59C331F3",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "load-585507ef-v0.0.0.0",
+  "title": "LOAD",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "LOAD (Title ID: 585507EF, v0.0.0.0).",
+  "title_id": "585507EF",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/LOAD_585507EF_v0.0.0.0.zip",
+  "size_bytes": 25608390,
+  "sha1": "3400FE508A3E4920A6B34EE9D96972AC8F1A1D6E",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

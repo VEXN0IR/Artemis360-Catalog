@@ -1,0 +1,19 @@
+{
+  "id": "rez-hd-584108b3-v0.0.1.2",
+  "title": "Rez HD",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.1.2",
+  "description": "Rez HD (Title ID: 584108B3, v0.0.1.2).",
+  "title_id": "584108B3",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Rez%20HD_584108B3_v0.0.1.2.zip",
+  "size_bytes": 125046982,
+  "sha1": "C5B057604752D84FB35A841FE50CCEEF8839A83C",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

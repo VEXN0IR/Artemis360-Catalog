@@ -1,0 +1,25 @@
+{
+  "id": "tu_4d5707e8_0280dac3_00000001_1",
+  "title": "Blitz: The League II · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "4D5707E8",
+  "media_id": "0280DAC3",
+  "base_version": "00000001",
+  "package_type": "raw_tu",
+  "tu_file": "TU_16LE1V8_0000004000000.0000000000081",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=21006",
+  "size_bytes": 380928,
+  "added_date": "2011-06-08",
+  "description": "Official title update 1 for the disc with media ID 0280DAC3 (base version 00000001), from XboxUnity.",
+  "_unity": {
+    "tuid": "21006",
+    "xboxunity_media": "0280DAC3",
+    "xboxunity_base": "00000001",
+    "xboxunity_hash": "232391BE93937339AC0A860FE0866A2BDF9DED5D",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

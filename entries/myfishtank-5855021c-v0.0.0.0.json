@@ -1,0 +1,19 @@
+{
+  "id": "myfishtank-5855021c-v0.0.0.0",
+  "title": "myFishtank",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "myFishtank (Title ID: 5855021C, v0.0.0.0).",
+  "title_id": "5855021C",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/myFishtank_5855021C_v0.0.0.0.zip",
+  "size_bytes": 25292998,
+  "sha1": "7B3F01CE0E86C28FD1E34C5A9EA94F08D789DBD5",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

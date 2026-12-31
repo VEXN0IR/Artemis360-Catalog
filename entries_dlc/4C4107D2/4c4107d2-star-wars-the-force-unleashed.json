@@ -1,0 +1,15 @@
+{
+  "id": "4c4107d2-star-wars-the-force-unleashed",
+  "title": "Star Wars The Force Unleashed",
+  "name": "Star Wars The Force Unleashed",
+  "title_id": "4C4107D2",
+  "game_title": "Star Wars: The Force Unleashed",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Star%20Wars%20The%20Force%20Unleashed_4C4107D2.zip",
+  "size_bytes": 3183453342,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

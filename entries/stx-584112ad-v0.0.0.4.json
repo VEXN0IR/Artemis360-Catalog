@@ -1,0 +1,19 @@
+{
+  "id": "stx-584112ad-v0.0.0.4",
+  "title": "STX",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Demos",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.4",
+  "description": "STX (Title ID: 584112AD, v0.0.0.4).",
+  "title_id": "584112AD",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_game_trials/STX_584112AD_v0.0.0.4.zip",
+  "size_bytes": 250642630,
+  "sha1": "ECBAB6C1ABBCA2D4E18772F77651744DBD038786",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

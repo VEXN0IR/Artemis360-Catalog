@@ -1,0 +1,25 @@
+{
+  "id": "tu_41560805_1e9c5cba_00000002_1",
+  "title": "Battle for the Pacific · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "41560805",
+  "media_id": "1E9C5CBA",
+  "base_version": "00000002",
+  "package_type": "raw_tu",
+  "tu_file": "TU_10LC205_0000008000000.0000000000082",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=21297",
+  "size_bytes": 794624,
+  "added_date": "2011-06-08",
+  "description": "Official title update 1 for the disc with media ID 1E9C5CBA (base version 00000002), from XboxUnity.",
+  "_unity": {
+    "tuid": "21297",
+    "xboxunity_media": "1E9C5CBA",
+    "xboxunity_base": "00000002",
+    "xboxunity_hash": "16CE4F797D81DDC94E1090B1C61DDB52FA4FAC81",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "tu_4d5307e6_699e0227_0000002a_3",
+  "title": "Halo 3 · Title Update 3",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU3",
+  "title_id": "4D5307E6",
+  "media_id": "699E0227",
+  "base_version": "0000002A",
+  "package_type": "raw_tu",
+  "tu_file": "TU_16L61V6_0000058000000.00000000000PA",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=21583",
+  "size_bytes": 974848,
+  "added_date": "2011-06-08",
+  "description": "Official title update 3 for the disc with media ID 699E0227 (base version 0000002A), from XboxUnity.",
+  "_unity": {
+    "tuid": "21583",
+    "xboxunity_media": "699E0227",
+    "xboxunity_base": "0000002A",
+    "xboxunity_hash": "3825C7B8AFDC20BF41D3EBEE84E778CCFCC47BD4",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

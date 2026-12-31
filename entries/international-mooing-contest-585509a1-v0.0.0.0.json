@@ -1,0 +1,19 @@
+{
+  "id": "international-mooing-contest-585509a1-v0.0.0.0",
+  "title": "International Mooing Contest",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "International Mooing Contest (Title ID: 585509A1, v0.0.0.0).",
+  "title_id": "585509A1",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/International%20Mooing%20Contest_585509A1_v0.0.0.0.zip",
+  "size_bytes": 28098758,
+  "sha1": "4446D5EBE69915DE9D94530647F5274A2EDD7316",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

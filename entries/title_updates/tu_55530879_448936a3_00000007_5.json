@@ -1,0 +1,25 @@
+{
+  "id": "tu_55530879_448936a3_00000007_5",
+  "title": "Assassin's Creed Revelations · Title Update 5",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU5",
+  "title_id": "55530879",
+  "media_id": "448936A3",
+  "base_version": "00000007",
+  "package_type": "raw_tu",
+  "tu_file": "tu00000007_00000000",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=22800",
+  "size_bytes": 11538432,
+  "added_date": "2013-01-22",
+  "description": "Official title update 5 for the disc with media ID 448936A3 (base version 00000007), from XboxUnity.",
+  "_unity": {
+    "tuid": "22800",
+    "xboxunity_media": "448936A3",
+    "xboxunity_base": "00000007",
+    "xboxunity_hash": "7B3F20705079BB853F968BD8129CBB4FA89325E2",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "color-break-585502de-v0.0.0.0",
+  "title": "Color Break",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Color Break (Title ID: 585502DE, v0.0.0.0).",
+  "title_id": "585502DE",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Color%20Break_585502DE_v0.0.0.0.zip",
+  "size_bytes": 9240774,
+  "sha1": "73B43FF1203435C7D5D9F2A0ECEF6ACA99CAFE95",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

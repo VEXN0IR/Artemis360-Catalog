@@ -1,0 +1,19 @@
+{
+  "id": "blocks-indie-58550799-v0.0.0.0",
+  "title": "Blocks Indie",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Blocks Indie (Title ID: 58550799, v0.0.0.0).",
+  "title_id": "58550799",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Blocks%20Indie_58550799_v0.0.0.0.zip",
+  "size_bytes": 307601606,
+  "sha1": "503262335FD12A31B43C5663C959A428F2DDA5C1",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

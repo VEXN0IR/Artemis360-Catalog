@@ -1,0 +1,19 @@
+{
+  "id": "a-snowman-s-survival-58550700-v0.0.0.0",
+  "title": "A Snowman's Survival",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "A Snowman's Survival (Title ID: 58550700, v0.0.0.0).",
+  "title_id": "58550700",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/A%20Snowman%27s%20Survival_58550700_v0.0.0.0.zip",
+  "size_bytes": 17047750,
+  "sha1": "AC0EFCD8D2D9A57E767F8A4103D5D631DD3526E3",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

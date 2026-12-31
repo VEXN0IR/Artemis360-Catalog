@@ -1,0 +1,19 @@
+{
+  "id": "game-35-585506d5-v0.0.0.0",
+  "title": "Game 35",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Game 35 (Title ID: 585506D5, v0.0.0.0).",
+  "title_id": "585506D5",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Game%2035_585506D5_v0.0.0.0.zip",
+  "size_bytes": 7061702,
+  "sha1": "D93A58B4A18B9EA65CECC457807CD1AB58F077AC",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

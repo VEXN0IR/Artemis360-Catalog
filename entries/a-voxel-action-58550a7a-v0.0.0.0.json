@@ -1,0 +1,19 @@
+{
+  "id": "a-voxel-action-58550a7a-v0.0.0.0",
+  "title": "a Voxel Action",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "a Voxel Action (Title ID: 58550A7A, v0.0.0.0).",
+  "title_id": "58550A7A",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/a%20Voxel%20Action_58550A7A_v0.0.0.0.zip",
+  "size_bytes": 26828998,
+  "sha1": "67D7F463F00CC16C378586389FD909DF6D5163D7",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "magic-gem-585504fa-v0.0.0.0",
+  "title": "MAGIC GEM",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "MAGIC GEM (Title ID: 585504FA, v0.0.0.0).",
+  "title_id": "585504FA",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/MAGIC%20GEM_585504FA_v0.0.0.0.zip",
+  "size_bytes": 5583046,
+  "sha1": "2ACC8F6045D33E2DCA93FAE631A16BBAEE2ACE3C",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

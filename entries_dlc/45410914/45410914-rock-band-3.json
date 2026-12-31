@@ -1,0 +1,15 @@
+{
+  "id": "45410914-rock-band-3",
+  "title": "Rock Band 3",
+  "name": "Rock Band 3",
+  "title_id": "45410914",
+  "game_title": "Rock Band 3",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Rock%20Band%203_45410914.zip",
+  "size_bytes": 69325605304,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

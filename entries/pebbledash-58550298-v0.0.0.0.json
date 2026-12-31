@@ -1,0 +1,19 @@
+{
+  "id": "pebbledash-58550298-v0.0.0.0",
+  "title": "PebbleDash",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "PebbleDash (Title ID: 58550298, v0.0.0.0).",
+  "title_id": "58550298",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/PebbleDash_58550298_v0.0.0.0.zip",
+  "size_bytes": 25403590,
+  "sha1": "52F8DCA816251C8F39DF63B04A138CC917F0FC5A",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "dead-or-alive-2-ultimate-543807df-v0.0.0.0",
+  "title": "Dead or Alive 2 Ultimate",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Dead or Alive 2 Ultimate (Title ID: 543807DF, v0.0.0.0).",
+  "title_id": "543807DF",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbox_original_games/Dead%20or%20Alive%202%20Ultimate_543807DF_v0.0.0.0_668CE15DB3730334674D50215E56DE65E4240592.zip",
+  "size_bytes": 4866052390,
+  "sha1": "B1F27E7754BB686768C33863EA788547F57E9156",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

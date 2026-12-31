@@ -1,0 +1,19 @@
+{
+  "id": "rock-of-ages-58410a9a-v0.0.0.2",
+  "title": "Rock of Ages",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.2",
+  "description": "Rock of Ages (Title ID: 58410A9A, v0.0.0.2).",
+  "title_id": "58410A9A",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Rock%20of%20Ages_58410A9A_v0.0.0.2.zip",
+  "size_bytes": 588730566,
+  "sha1": "D025B63ED71E6B6D857D8E4E05A500DA4BA5A38C",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

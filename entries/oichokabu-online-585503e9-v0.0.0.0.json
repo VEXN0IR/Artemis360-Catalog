@@ -1,0 +1,19 @@
+{
+  "id": "oichokabu-online-585503e9-v0.0.0.0",
+  "title": "Oichokabu Online",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Oichokabu Online (Title ID: 585503E9, v0.0.0.0).",
+  "title_id": "585503E9",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Oichokabu%20Online_585503E9_v0.0.0.0.zip",
+  "size_bytes": 250054,
+  "sha1": "8CCF25F8A7210AC8932D89E865E7C464897D0E23",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

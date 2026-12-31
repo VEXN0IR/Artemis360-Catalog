@@ -1,0 +1,15 @@
+{
+  "id": "58410a82-fire-pro-wrestling",
+  "title": "Fire Pro Wrestling",
+  "name": "Fire Pro Wrestling",
+  "title_id": "58410A82",
+  "game_title": "Fire Pro Wrestling",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Fire%20Pro%20Wrestling_58410A82.zip",
+  "size_bytes": 454924,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

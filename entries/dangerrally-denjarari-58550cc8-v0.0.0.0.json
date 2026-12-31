@@ -1,0 +1,19 @@
+{
+  "id": "dangerrally-denjarari-58550cc8-v0.0.0.0",
+  "title": "DangerRally(DENJARARI)",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "DangerRally(DENJARARI) (Title ID: 58550CC8, v0.0.0.0).",
+  "title_id": "58550CC8",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/DangerRally%28DENJARARI%29_58550CC8_v0.0.0.0.zip",
+  "size_bytes": 3481798,
+  "sha1": "A9FB8CDB0C9B64B188D16135E9470D89A16702E5",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

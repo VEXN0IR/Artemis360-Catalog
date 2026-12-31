@@ -1,0 +1,19 @@
+{
+  "id": "crate-expectations-58550345-v0.0.0.0",
+  "title": "Crate Expectations",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Crate Expectations (Title ID: 58550345, v0.0.0.0).",
+  "title_id": "58550345",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Crate%20Expectations_58550345_v0.0.0.0.zip",
+  "size_bytes": 57536710,
+  "sha1": "B72C188F27CE044D30E09D55254CCC423141E911",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

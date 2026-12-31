@@ -1,0 +1,19 @@
+{
+  "id": "frogger-hyper-arcade-edition-584111f9-v0.0.0.3",
+  "title": "Frogger Hyper Arcade Edition",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.3",
+  "description": "Frogger Hyper Arcade Edition (Title ID: 584111F9, v0.0.0.3).",
+  "title_id": "584111F9",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Frogger%20Hyper%20Arcade%20Edition_584111F9_v0.0.0.3.zip",
+  "size_bytes": 255709382,
+  "sha1": "E1DDDA932DB6D2125EC9CABA6B113F364983767F",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "heavy-recoil-58550c59-v0.0.0.0",
+  "title": "Heavy Recoil",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Heavy Recoil (Title ID: 58550C59, v0.0.0.0).",
+  "title_id": "58550C59",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Heavy%20Recoil_58550C59_v0.0.0.0.zip",
+  "size_bytes": 27283654,
+  "sha1": "5E27E90DAA779C47571FA0B47A14B65DAB3EDB33",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

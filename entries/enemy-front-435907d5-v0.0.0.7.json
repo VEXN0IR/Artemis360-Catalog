@@ -1,0 +1,19 @@
+{
+  "id": "enemy-front-435907d5-v0.0.0.7",
+  "title": "Enemy Front",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.7",
+  "description": "Enemy Front (Title ID: 435907D5, v0.0.0.7).",
+  "title_id": "435907D5",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_3/Enemy%20Front_435907D5_v0.0.0.7.zip",
+  "size_bytes": 4798783782,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "C4AEE40FE36D8081922F912147ED45E338E4B3E1",
+  "requires_auth": false
+}

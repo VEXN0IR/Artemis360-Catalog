@@ -1,0 +1,19 @@
+{
+  "id": "word-cheat-584e07d2-v0.0.0.0",
+  "title": "Word Cheat",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Word Cheat (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Word%20Cheat_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 3207366,
+  "sha1": "8A1CD40063D670F7BC5AF0AA0A9FF941882DEE6A",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

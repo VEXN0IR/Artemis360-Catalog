@@ -1,0 +1,19 @@
+{
+  "id": "guppy-collects-2-58550b87-v0.0.0.0",
+  "title": "Guppy Collects! 2",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Guppy Collects! 2 (Title ID: 58550B87, v0.0.0.0).",
+  "title_id": "58550B87",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Guppy%20Collects%21%202_58550B87_v0.0.0.0.zip",
+  "size_bytes": 21385414,
+  "sha1": "054E1E6DCF977084CCFB9DE6C0885388AB86CEB6",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

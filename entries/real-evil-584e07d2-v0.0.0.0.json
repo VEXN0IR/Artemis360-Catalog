@@ -1,0 +1,19 @@
+{
+  "id": "real-evil-584e07d2-v0.0.0.0",
+  "title": "Real Evil",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Real Evil (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Real%20Evil_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 55357638,
+  "sha1": "74DB1124CA4B643B33D98CA77DD1D7352150FE89",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

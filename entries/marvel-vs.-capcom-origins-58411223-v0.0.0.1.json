@@ -1,0 +1,19 @@
+{
+  "id": "marvel-vs.-capcom-origins-58411223-v0.0.0.1",
+  "title": "Marvel vs. Capcom Origins",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.1",
+  "description": "Marvel vs. Capcom Origins (Title ID: 58411223, v0.0.0.1).",
+  "title_id": "58411223",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Marvel%20vs.%20Capcom%20Origins_58411223_v0.0.0.1.zip",
+  "size_bytes": 304455878,
+  "sha1": "AC0BF6391B48D14DC2FB989D6B3E2132E61C91B5",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

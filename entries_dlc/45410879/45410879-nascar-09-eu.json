@@ -1,0 +1,15 @@
+{
+  "id": "45410879-nascar-09-eu",
+  "title": "NASCAR® 09 EU",
+  "name": "NASCAR® 09 EU",
+  "title_id": "45410879",
+  "game_title": "NASCAR 09 EU",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/NASCAR%C2%AE%2009%20EU_45410879.zip",
+  "size_bytes": 99517240,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

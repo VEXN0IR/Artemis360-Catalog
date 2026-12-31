@@ -1,0 +1,19 @@
+{
+  "id": "neogeo-battle-coliseum-58410a1f-v0.0.1.5",
+  "title": "NEOGEO BATTLE COLISEUM",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.1.5",
+  "description": "NEOGEO BATTLE COLISEUM (Title ID: 58410A1F, v0.0.1.5).",
+  "title_id": "58410A1F",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/NEOGEO%20BATTLE%20COLISEUM_58410A1F_v0.0.1.5.zip",
+  "size_bytes": 871096518,
+  "sha1": "12D120F8587FADE4C223A4ED460CCBBFBB2370FC",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

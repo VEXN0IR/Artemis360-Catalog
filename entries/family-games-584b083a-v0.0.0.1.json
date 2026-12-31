@@ -1,0 +1,19 @@
+{
+  "id": "family-games-584b083a-v0.0.0.1",
+  "title": "Family Games",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.1",
+  "description": "Family Games (Title ID: 584B083A, v0.0.0.1).",
+  "title_id": "584B083A",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_4/Family%20Games_584B083A_v0.0.0.1.zip",
+  "size_bytes": 561350,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "E05211E2CD7675E60E42B7CB4CA4AD59BCCF7149",
+  "requires_auth": false
+}

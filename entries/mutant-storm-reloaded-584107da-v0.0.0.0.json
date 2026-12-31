@@ -1,0 +1,19 @@
+{
+  "id": "mutant-storm-reloaded-584107da-v0.0.0.0",
+  "title": "Mutant Storm Reloaded",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Mutant Storm Reloaded (Title ID: 584107DA, v0.0.0.0).",
+  "title_id": "584107DA",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Mutant%20Storm%20Reloaded_584107DA_v0.0.0.0.zip",
+  "size_bytes": 32293062,
+  "sha1": "7EF9660284C4102AE0764054AC404F3A1BC98B2E",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

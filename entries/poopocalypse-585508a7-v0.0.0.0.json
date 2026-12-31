@@ -1,0 +1,19 @@
+{
+  "id": "poopocalypse-585508a7-v0.0.0.0",
+  "title": "Poopocalypse",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Poopocalypse (Title ID: 585508A7, v0.0.0.0).",
+  "title_id": "585508A7",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Poopocalypse_585508A7_v0.0.0.0.zip",
+  "size_bytes": 24350918,
+  "sha1": "44C3C89A7BC2BED560788B4DD88E0A938A1CE9BA",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

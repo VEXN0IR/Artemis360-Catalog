@@ -1,0 +1,19 @@
+{
+  "id": "magnetic-wars-5855062f-v0.0.0.0",
+  "title": "Magnetic Wars",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Magnetic Wars (Title ID: 5855062F, v0.0.0.0).",
+  "title_id": "5855062F",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Magnetic%20Wars_5855062F_v0.0.0.0.zip",
+  "size_bytes": 24678598,
+  "sha1": "3C098BCF50B30E6FA18B24E4B792147F19FC3383",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

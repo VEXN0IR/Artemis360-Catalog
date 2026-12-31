@@ -1,0 +1,19 @@
+{
+  "id": "skate-3-454108e6-v0.0.0.5",
+  "title": "Skate 3",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.5",
+  "description": "Skate 3 (Title ID: 454108E6, v0.0.0.5).",
+  "title_id": "454108E6",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_7/Skate%203_454108E6_v0.0.0.5.zip",
+  "size_bytes": 6437146918,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "B3A27211178425BCA088442972022E953FB9EB38",
+  "requires_auth": false
+}

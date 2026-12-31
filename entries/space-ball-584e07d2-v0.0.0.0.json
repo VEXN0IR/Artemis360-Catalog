@@ -1,0 +1,19 @@
+{
+  "id": "space-ball-584e07d2-v0.0.0.0",
+  "title": "Space Ball",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Space Ball (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Space%20Ball_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 17121478,
+  "sha1": "74FFC58BB2EFC37D915857B2630747E192EFF8E0",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

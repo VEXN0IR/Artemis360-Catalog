@@ -1,0 +1,19 @@
+{
+  "id": "decoy-58550c82-v0.0.0.0",
+  "title": "Decoy",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Decoy (Title ID: 58550C82, v0.0.0.0).",
+  "title_id": "58550C82",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Decoy_58550C82_v0.0.0.0.zip",
+  "size_bytes": 41795782,
+  "sha1": "E1B448BF0BCDB5C356EA6EA758ED4A663796CD0D",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

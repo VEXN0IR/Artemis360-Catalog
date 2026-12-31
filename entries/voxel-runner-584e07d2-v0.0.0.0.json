@@ -1,0 +1,19 @@
+{
+  "id": "voxel-runner-584e07d2-v0.0.0.0",
+  "title": "Voxel Runner",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Voxel Runner (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Voxel%20Runner_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 27787462,
+  "sha1": "8534149C2274EAB05CFB2870A6BD7A4C94C403CB",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

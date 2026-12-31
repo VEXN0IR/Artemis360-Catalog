@@ -1,0 +1,19 @@
+{
+  "id": "kobold-s-quest-5855094d-v0.0.0.0",
+  "title": "Kobold's Quest",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Kobold's Quest (Title ID: 5855094D, v0.0.0.0).",
+  "title_id": "5855094D",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Kobold%27s%20Quest_5855094D_v0.0.0.0.zip",
+  "size_bytes": 155455686,
+  "sha1": "BEB925BFF70BE285406ED950465AE801731B8143",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

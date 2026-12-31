@@ -1,0 +1,19 @@
+{
+  "id": "strider-584113c7-v0.0.0.2",
+  "title": "STRIDER",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.2",
+  "description": "STRIDER (Title ID: 584113C7, v0.0.0.2).",
+  "title_id": "584113C7",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/STRIDER_584113C7_v0.0.0.2.zip",
+  "size_bytes": 1585283270,
+  "sha1": "B51602F0BFACECC18BDCF6A886B4B4BCFE25BCCB",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

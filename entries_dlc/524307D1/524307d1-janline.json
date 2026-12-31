@@ -1,0 +1,15 @@
+{
+  "id": "524307d1-janline",
+  "title": "Janline",
+  "name": "Janline",
+  "title_id": "524307D1",
+  "game_title": "JANLINE",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Janline_524307D1.zip",
+  "size_bytes": 1495994,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

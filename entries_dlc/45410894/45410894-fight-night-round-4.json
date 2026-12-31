@@ -1,0 +1,15 @@
+{
+  "id": "45410894-fight-night-round-4",
+  "title": "Fight Night Round 4",
+  "name": "Fight Night Round 4",
+  "title_id": "45410894",
+  "game_title": "Fight Night Round 4",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Fight%20Night%20Round%204_45410894.zip",
+  "size_bytes": 1049911548,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

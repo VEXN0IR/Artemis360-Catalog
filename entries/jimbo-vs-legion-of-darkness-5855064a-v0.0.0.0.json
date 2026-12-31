@@ -1,0 +1,19 @@
+{
+  "id": "jimbo-vs-legion-of-darkness-5855064a-v0.0.0.0",
+  "title": "Jimbo Vs Legion of Darkness",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Jimbo Vs Legion of Darkness (Title ID: 5855064A, v0.0.0.0).",
+  "title_id": "5855064A",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Jimbo%20Vs%20Legion%20of%20Darkness_5855064A_v0.0.0.0.zip",
+  "size_bytes": 52060358,
+  "sha1": "43978A8AC08C6A14A0037277426B140E2768B7B4",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

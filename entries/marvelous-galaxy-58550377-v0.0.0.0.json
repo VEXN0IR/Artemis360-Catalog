@@ -1,0 +1,19 @@
+{
+  "id": "marvelous-galaxy-58550377-v0.0.0.0",
+  "title": "Marvelous Galaxy",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Marvelous Galaxy (Title ID: 58550377, v0.0.0.0).",
+  "title_id": "58550377",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Marvelous%20Galaxy_58550377_v0.0.0.0.zip",
+  "size_bytes": 46469318,
+  "sha1": "2C4F0C3E20F41598F0FCB6AA29826DE9C2928080",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

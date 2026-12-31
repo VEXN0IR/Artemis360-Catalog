@@ -1,0 +1,19 @@
+{
+  "id": "wrecked-revenge-revisited-58410b0b-v0.0.0.8",
+  "title": "Wrecked Revenge Revisited",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.8",
+  "description": "Wrecked Revenge Revisited (Title ID: 58410B0B, v0.0.0.8).",
+  "title_id": "58410B0B",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Wrecked%20Revenge%20Revisited_58410B0B_v0.0.0.8.zip",
+  "size_bytes": 921456838,
+  "sha1": "AD8AC7ABA1AED8EA0CBF38E364959AFA5B0FE766",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

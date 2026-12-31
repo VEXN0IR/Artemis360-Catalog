@@ -1,0 +1,19 @@
+{
+  "id": "zapper-425a07d1-v0.0.0.0-2716c6",
+  "title": "Zapper™",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Zapper™ (Title ID: 425A07D1, v0.0.0.0).",
+  "title_id": "425A07D1",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbox_original_games/Zapper%E2%84%A2_425A07D1_v0.0.0.0_C73A5A552BAC8D6AABCCA867210BB7EF016D9F18.zip",
+  "size_bytes": 628093126,
+  "sha1": "912A7CE6043A3F7CBEA57A54C48A941ED55F08E4",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

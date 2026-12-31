@@ -1,0 +1,19 @@
+{
+  "id": "rock-band-3-45410914-v0.0.0.7",
+  "title": "Rock Band 3",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.7",
+  "description": "Rock Band 3 (Title ID: 45410914, v0.0.0.7).",
+  "title_id": "45410914",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_7/Rock%20Band%203_45410914_v0.0.0.7.zip",
+  "size_bytes": 5919768870,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "45D89D011CCA9E21F8EA011E79A2F221A9B0AC23",
+  "requires_auth": false
+}

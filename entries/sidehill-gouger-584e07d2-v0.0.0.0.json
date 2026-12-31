@@ -1,0 +1,19 @@
+{
+  "id": "sidehill-gouger-584e07d2-v0.0.0.0",
+  "title": "Sidehill Gouger",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Sidehill Gouger (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Sidehill%20Gouger_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 26931398,
+  "sha1": "C5ACDF027094473CE79237F335B195C982C14CD4",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

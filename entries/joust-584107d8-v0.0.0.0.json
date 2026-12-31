@@ -1,0 +1,19 @@
+{
+  "id": "joust-584107d8-v0.0.0.0",
+  "title": "Joust",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Joust (Title ID: 584107D8, v0.0.0.0).",
+  "title_id": "584107D8",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Joust_584107D8_v0.0.0.0.zip",
+  "size_bytes": 19034310,
+  "sha1": "6D029D68514659D0B7E368194BCE8528F1B22334",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

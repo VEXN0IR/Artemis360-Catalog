@@ -1,0 +1,19 @@
+{
+  "id": "alderman-5855036e-v0.0.0.0",
+  "title": "Alderman",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Alderman (Title ID: 5855036E, v0.0.0.0).",
+  "title_id": "5855036E",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Alderman_5855036E_v0.0.0.0.zip",
+  "size_bytes": 41795782,
+  "sha1": "4AB497E21DB8FF0208E67683974E5F477C9B28BE",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

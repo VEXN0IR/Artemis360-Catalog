@@ -1,0 +1,15 @@
+{
+  "id": "4e4d0859-tekken-tag-tournament-2",
+  "title": "Tekken Tag Tournament 2",
+  "name": "Tekken Tag Tournament 2",
+  "title_id": "4E4D0859",
+  "game_title": "TEKKEN TAG TOURNAMENT 2",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Tekken%20Tag%20Tournament%202_4E4D0859.zip",
+  "size_bytes": 9404822380,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

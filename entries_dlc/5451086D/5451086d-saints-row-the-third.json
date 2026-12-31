@@ -1,0 +1,15 @@
+{
+  "id": "5451086d-saints-row-the-third",
+  "title": "Saints Row The Third",
+  "name": "Saints Row The Third",
+  "title_id": "5451086D",
+  "game_title": "Saints Row: The Third",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Saints%20Row%20The%20Third_5451086D.zip",
+  "size_bytes": 531600394,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

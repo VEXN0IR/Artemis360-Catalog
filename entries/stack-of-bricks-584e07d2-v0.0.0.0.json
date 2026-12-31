@@ -1,0 +1,19 @@
+{
+  "id": "stack-of-bricks-584e07d2-v0.0.0.0",
+  "title": "Stack of Bricks",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Stack of Bricks (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Stack%20of%20Bricks_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 54902982,
+  "sha1": "0C915D03B0BB54B6486FA913D78BBB23F7F02365",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "shaun-white-snowboarding-5553081e-v0.0.0.8",
+  "title": "Shaun White Snowboarding",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.8",
+  "description": "Shaun White Snowboarding (Title ID: 5553081E, v0.0.0.8).",
+  "title_id": "5553081E",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_7/Shaun%20White%20Snowboarding_5553081E_v0.0.0.8.zip",
+  "size_bytes": 4672823590,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "3446154B28FF74B469D54F462F9D6D4BDC130AF0",
+  "requires_auth": false
+}

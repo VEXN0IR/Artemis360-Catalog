@@ -1,0 +1,25 @@
+{
+  "id": "tu_4b4e07e6_55e6b71b_00000002_1",
+  "title": "PES2008 · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "4B4E07E6",
+  "media_id": "55E6B71B",
+  "base_version": "00000002",
+  "package_type": "raw_tu",
+  "tu_file": "TU_15KS1V6_0000008000000.0000000000082",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=21081",
+  "size_bytes": 1789952,
+  "added_date": "2011-06-08",
+  "description": "Official title update 1 for the disc with media ID 55E6B71B (base version 00000002), from XboxUnity.",
+  "_unity": {
+    "tuid": "21081",
+    "xboxunity_media": "55E6B71B",
+    "xboxunity_base": "00000002",
+    "xboxunity_hash": "A0DB3D733DAAB28A718EECEF2322219983A05285",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

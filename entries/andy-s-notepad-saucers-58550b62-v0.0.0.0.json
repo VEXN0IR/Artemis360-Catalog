@@ -1,0 +1,19 @@
+{
+  "id": "andy-s-notepad-saucers-58550b62-v0.0.0.0",
+  "title": "Andy's Notepad [Saucers]",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Andy's Notepad [Saucers] (Title ID: 58550B62, v0.0.0.0).",
+  "title_id": "58550B62",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Andy%27s%20Notepad%20%5BSaucers%5D_58550B62_v0.0.0.0.zip",
+  "size_bytes": 38998214,
+  "sha1": "D20D9907DD9FDB4691B8C203EC36C6E2E785B9E6",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

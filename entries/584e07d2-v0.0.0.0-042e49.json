@@ -1,0 +1,19 @@
+{
+  "id": "584e07d2-v0.0.0.0-042e49",
+  "title": "ラピスの回廊物語",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "ラピスの回廊物語 (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/%E3%83%A9%E3%83%94%E3%82%B9%E3%81%AE%E5%9B%9E%E5%BB%8A%E7%89%A9%E8%AA%9E_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 8511686,
+  "sha1": "8509C00E8CBB9F1B672958F92F305F962091B59B",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

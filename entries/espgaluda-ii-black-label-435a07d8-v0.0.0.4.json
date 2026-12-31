@@ -1,0 +1,19 @@
+{
+  "id": "espgaluda-ii-black-label-435a07d8-v0.0.0.4",
+  "title": "Espgaluda II Black Label",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.4",
+  "description": "Espgaluda II Black Label (Title ID: 435A07D8, v0.0.0.4).",
+  "title_id": "435A07D8",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_3/Espgaluda%20II%20Black%20Label_435A07D8_v0.0.0.4.zip",
+  "size_bytes": 689209542,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "1A70BD26263B55468512ACA86055FB7E1C20B4A2",
+  "requires_auth": false
+}

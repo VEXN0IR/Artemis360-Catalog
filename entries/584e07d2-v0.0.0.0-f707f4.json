@@ -1,0 +1,19 @@
+{
+  "id": "584e07d2-v0.0.0.0-f707f4",
+  "title": "メゾン・ド・魔王",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "メゾン・ド・魔王 (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/%E3%83%A1%E3%82%BE%E3%83%B3%E3%83%BB%E3%83%89%E3%83%BB%E9%AD%94%E7%8E%8B_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 39747782,
+  "sha1": "CA3303A05B68EAE722A11C82A69923A09322F762",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "midway-arcade-origins-5752082f-v0.0.0.5",
+  "title": "Midway Arcade Origins",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.5",
+  "description": "Midway Arcade Origins (Title ID: 5752082F, v0.0.0.5).",
+  "title_id": "5752082F",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_6/Midway%20Arcade%20Origins_5752082F_v0.0.0.5.zip",
+  "size_bytes": 208625862,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "A6572FBE1DE1D5AE1600064A8A93D8F76EE9325B",
+  "requires_auth": false
+}

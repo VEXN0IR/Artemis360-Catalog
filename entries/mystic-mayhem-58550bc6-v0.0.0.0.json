@@ -1,0 +1,19 @@
+{
+  "id": "mystic-mayhem-58550bc6-v0.0.0.0",
+  "title": "Mystic Mayhem",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Mystic Mayhem (Title ID: 58550BC6, v0.0.0.0).",
+  "title_id": "58550BC6",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Mystic%20Mayhem_58550BC6_v0.0.0.0.zip",
+  "size_bytes": 77246662,
+  "sha1": "E58861948D07473F88ADC1B04268703294272262",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

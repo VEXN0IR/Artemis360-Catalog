@@ -1,0 +1,19 @@
+{
+  "id": "catalyst-2012-58550c64-v0.0.0.0",
+  "title": "Catalyst 2012",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Catalyst 2012 (Title ID: 58550C64, v0.0.0.0).",
+  "title_id": "58550C64",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Catalyst%202012_58550C64_v0.0.0.0.zip",
+  "size_bytes": 45052102,
+  "sha1": "52B8887E870472981C1EEBEC6437C28330D8EFC3",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "like-favorite-shoot-58550b40-v0.0.0.0",
+  "title": "Like, Favorite, Shoot!",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Like, Favorite, Shoot! (Title ID: 58550B40, v0.0.0.0).",
+  "title_id": "58550B40",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Like%2C%20Favorite%2C%20Shoot%21_58550B40_v0.0.0.0.zip",
+  "size_bytes": 324288710,
+  "sha1": "5EC5A841847E9C76AFE27BC2A05D3681720F4886",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

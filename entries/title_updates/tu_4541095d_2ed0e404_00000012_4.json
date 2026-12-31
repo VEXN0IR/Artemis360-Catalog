@@ -1,0 +1,25 @@
+{
+  "id": "tu_4541095d_2ed0e404_00000012_4",
+  "title": "Mass Effect 3 · Title Update 4",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU4",
+  "title_id": "4541095D",
+  "media_id": "2ED0E404",
+  "base_version": "00000012",
+  "package_type": "raw_tu",
+  "tu_file": "tu00000012_00000000",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=22532",
+  "size_bytes": 10571776,
+  "added_date": "2012-10-05",
+  "description": "Official title update 4 for the disc with media ID 2ED0E404 (base version 00000012), from XboxUnity.",
+  "_unity": {
+    "tuid": "22532",
+    "xboxunity_media": "2ED0E404",
+    "xboxunity_base": "00000012",
+    "xboxunity_hash": "6DE06E166721AF6EE26B8478040915B1AF81DD3C",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

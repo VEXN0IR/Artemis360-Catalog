@@ -1,0 +1,19 @@
+{
+  "id": "grid-space-shooter-58550c8c-v0.0.0.0",
+  "title": "Grid Space Shooter",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Grid Space Shooter (Title ID: 58550C8C, v0.0.0.0).",
+  "title_id": "58550C8C",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Grid%20Space%20Shooter_58550C8C_v0.0.0.0.zip",
+  "size_bytes": 69185734,
+  "sha1": "35C014D86AF080CBA0094B5147CC4185EE33DEA4",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

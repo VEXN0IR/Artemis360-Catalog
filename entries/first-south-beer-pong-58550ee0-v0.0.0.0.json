@@ -1,0 +1,19 @@
+{
+  "id": "first-south-beer-pong-58550ee0-v0.0.0.0",
+  "title": "First South Beer Pong",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "First South Beer Pong (Title ID: 58550EE0, v0.0.0.0).",
+  "title_id": "58550EE0",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/First%20South%20Beer%20Pong_58550EE0_v0.0.0.0.zip",
+  "size_bytes": 17375430,
+  "sha1": "68683877EE2E6B18B7A02B2595018F32C7D820AF",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "2d-voxel-madness-58550c4f-v0.0.0.0",
+  "title": "2D Voxel Madness",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "2D Voxel Madness (Title ID: 58550C4F, v0.0.0.0).",
+  "title_id": "58550C4F",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/2D%20Voxel%20Madness_58550C4F_v0.0.0.0.zip",
+  "size_bytes": 20676806,
+  "sha1": "3629131D6A6F1C124C700D67EF5FB6761358BCB4",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

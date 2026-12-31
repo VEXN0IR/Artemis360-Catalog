@@ -1,0 +1,19 @@
+{
+  "id": "human-subject-58550bb3-v0.0.0.0",
+  "title": "Human Subject",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Human Subject (Title ID: 58550BB3, v0.0.0.0).",
+  "title_id": "58550BB3",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Human%20Subject_58550BB3_v0.0.0.0.zip",
+  "size_bytes": 19300550,
+  "sha1": "B9DB7EE690659977818C14E406481AC1A15D7AB9",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

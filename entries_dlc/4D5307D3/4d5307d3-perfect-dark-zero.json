@@ -1,0 +1,15 @@
+{
+  "id": "4d5307d3-perfect-dark-zero",
+  "title": "Perfect Dark Zero",
+  "name": "Perfect Dark Zero",
+  "title_id": "4D5307D3",
+  "game_title": "Perfect Dark Zero",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Perfect%20Dark%20Zero_4D5307D3.zip",
+  "size_bytes": 356176370,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

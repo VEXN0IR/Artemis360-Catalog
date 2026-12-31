@@ -1,0 +1,19 @@
+{
+  "id": "manic-miner-360-58550b57-v0.0.0.0",
+  "title": "Manic Miner 360",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Manic Miner 360 (Title ID: 58550B57, v0.0.0.0).",
+  "title_id": "58550B57",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Manic%20Miner%20360_58550B57_v0.0.0.0.zip",
+  "size_bytes": 1872070,
+  "sha1": "5A5E6FEDED1C696E0365CA2026AAAE6005BB18F4",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "aardvark-58550378-v0.0.0.0",
+  "title": "Aardvark",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Aardvark (Title ID: 58550378, v0.0.0.0).",
+  "title_id": "58550378",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Aardvark_58550378_v0.0.0.0.zip",
+  "size_bytes": 11694278,
+  "sha1": "A5CD4AF73DDACF3F782C2FDE36C1D2DD80B58E13",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "absolute-defense-58550dde-v0.0.0.0",
+  "title": "Absolute Defense",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Absolute Defense (Title ID: 58550DDE, v0.0.0.0).",
+  "title_id": "58550DDE",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Absolute%20Defense_58550DDE_v0.0.0.0.zip",
+  "size_bytes": 47268038,
+  "sha1": "7D4B2963F0F9FFB50534B41ABAD50505D9F8F504",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "flash-cards-for-kids-585502dc-v0.0.0.0",
+  "title": "Flash Cards for Kids",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Flash Cards for Kids (Title ID: 585502DC, v0.0.0.0).",
+  "title_id": "585502DC",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Flash%20Cards%20for%20Kids_585502DC_v0.0.0.0.zip",
+  "size_bytes": 35246278,
+  "sha1": "E3FD2B7E1544E9C3ED1BC68196F97E43FE5662E6",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

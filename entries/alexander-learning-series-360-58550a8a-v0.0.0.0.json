@@ -1,0 +1,19 @@
+{
+  "id": "alexander-learning-series-360-58550a8a-v0.0.0.0",
+  "title": "Alexander Learning Series 360",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Alexander Learning Series 360 (Title ID: 58550A8A, v0.0.0.0).",
+  "title_id": "58550A8A",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Alexander%20Learning%20Series%20360_58550A8A_v0.0.0.0.zip",
+  "size_bytes": 50557126,
+  "sha1": "B4BDC529CA294D2CDB73BA1CAAB56F18FA340BAF",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,25 @@
+{
+  "id": "tu_41560834_5c9da0cd_00000003_1",
+  "title": "Transformers 2 · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "41560834",
+  "media_id": "5C9DA0CD",
+  "base_version": "00000003",
+  "package_type": "raw_tu",
+  "tu_file": "TU_10LC21K_000000C000000.0000000000083",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=21022",
+  "size_bytes": 1560576,
+  "added_date": "2011-06-08",
+  "description": "Official title update 1 for the disc with media ID 5C9DA0CD (base version 00000003), from XboxUnity.",
+  "_unity": {
+    "tuid": "21022",
+    "xboxunity_media": "5C9DA0CD",
+    "xboxunity_base": "00000003",
+    "xboxunity_hash": "A1A45E8D2E1D38C376BBA4E6168103784F8870DD",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

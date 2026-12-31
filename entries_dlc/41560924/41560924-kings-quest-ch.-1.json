@@ -1,0 +1,15 @@
+{
+  "id": "41560924-kings-quest-ch.-1",
+  "title": "King’s Quest – Ch. 1",
+  "name": "King’s Quest – Ch. 1",
+  "title_id": "41560924",
+  "game_title": "King’s Quest – Ch. 1",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/King%E2%80%99s%20Quest%20%E2%80%93%20Ch.%201_41560924.zip",
+  "size_bytes": 10362222242,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

@@ -1,0 +1,25 @@
+{
+  "id": "tu_58411256_3b990908_00000003_4",
+  "title": "Spartacus Legends · Title Update 4",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU4",
+  "title_id": "58411256",
+  "media_id": "3B990908",
+  "base_version": "00000003",
+  "package_type": "raw_tu",
+  "tu_file": "tu00000003_00000000",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=24808",
+  "size_bytes": 704176128,
+  "added_date": "2026-12-27",
+  "description": "Official title update 4 for the disc with media ID 3B990908 (base version 00000003), from XboxUnity.",
+  "_unity": {
+    "tuid": "24808",
+    "xboxunity_media": "3B990908",
+    "xboxunity_base": "00000003",
+    "xboxunity_hash": "B4ED95872A661B51ED00A099A576794F1E7997A4",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "tu_57520824_45f19158_00000004_1",
+  "title": "The Witcher 2: Assassins of Kings · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "57520824",
+  "media_id": "45F19158",
+  "base_version": "00000004",
+  "package_type": "raw_tu",
+  "tu_file": "TU_1BL4214_000000G000000.0000000000084",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=22300",
+  "size_bytes": 4075520,
+  "added_date": "2012-04-19",
+  "description": "Official title update 1 for the disc with media ID 45F19158 (base version 00000004), from XboxUnity.",
+  "_unity": {
+    "tuid": "22300",
+    "xboxunity_media": "45F19158",
+    "xboxunity_base": "00000004",
+    "xboxunity_hash": "4BE94B31F94AF1006E83A8B6FA180BD37375AA94",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

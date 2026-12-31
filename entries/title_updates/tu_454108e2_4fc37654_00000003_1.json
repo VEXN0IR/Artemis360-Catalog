@@ -1,0 +1,25 @@
+{
+  "id": "tu_454108e2_4fc37654_00000003_1",
+  "title": "The Sims 3 · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "454108E2",
+  "media_id": "4FC37654",
+  "base_version": "00000003",
+  "package_type": "raw_tu",
+  "tu_file": "tu00000003_00000000",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=24108",
+  "size_bytes": 13668352,
+  "added_date": "2014-12-27",
+  "description": "Official title update 1 for the disc with media ID 4FC37654 (base version 00000003), from XboxUnity.",
+  "_unity": {
+    "tuid": "24108",
+    "xboxunity_media": "4FC37654",
+    "xboxunity_base": "00000003",
+    "xboxunity_hash": "B6BCFB401E5B858CCE6706D1CA96B0A33CE7B8F2",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

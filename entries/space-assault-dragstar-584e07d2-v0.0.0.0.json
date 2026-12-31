@@ -1,0 +1,19 @@
+{
+  "id": "space-assault-dragstar-584e07d2-v0.0.0.0",
+  "title": "Space Assault Dragstar",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Space Assault Dragstar (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Space%20Assault%20Dragstar_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 172372166,
+  "sha1": "9FF4286E484A43318E62A45818383DAC6F173B1E",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

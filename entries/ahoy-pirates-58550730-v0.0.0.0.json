@@ -1,0 +1,19 @@
+{
+  "id": "ahoy-pirates-58550730-v0.0.0.0",
+  "title": "Ahoy Pirates",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Ahoy Pirates (Title ID: 58550730, v0.0.0.0).",
+  "title_id": "58550730",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Ahoy%20Pirates_58550730_v0.0.0.0.zip",
+  "size_bytes": 42733766,
+  "sha1": "0E1F1540B3DBACCF446BEB5BCEAE3622FFA14A60",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

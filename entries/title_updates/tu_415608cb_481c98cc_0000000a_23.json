@@ -1,0 +1,25 @@
+{
+  "id": "tu_415608cb_481c98cc_0000000a_23",
+  "title": "Modern Warfare 3 · Title Update 23",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU23",
+  "title_id": "415608CB",
+  "media_id": "481C98CC",
+  "base_version": "0000000A",
+  "package_type": "raw_tu",
+  "tu_file": "tu0000000a_00000000",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=22774",
+  "size_bytes": 11927552,
+  "added_date": "2013-01-18",
+  "description": "Official title update 23 for the disc with media ID 481C98CC (base version 0000000A), from XboxUnity.",
+  "_unity": {
+    "tuid": "22774",
+    "xboxunity_media": "481C98CC",
+    "xboxunity_base": "0000000A",
+    "xboxunity_hash": "DDF586FCD850CFE15106A38B1B3C3F81612DD934",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

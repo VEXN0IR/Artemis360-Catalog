@@ -1,0 +1,19 @@
+{
+  "id": "flashback-584113fe-v0.0.0.2",
+  "title": "Flashback",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.2",
+  "description": "Flashback (Title ID: 584113FE, v0.0.0.2).",
+  "title_id": "584113FE",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Flashback_584113FE_v0.0.0.2.zip",
+  "size_bytes": 2118983878,
+  "sha1": "CDFF1C1E0FD0CE61A20BE3BFDE4D29779C2F97FD",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

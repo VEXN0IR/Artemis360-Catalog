@@ -1,0 +1,19 @@
+{
+  "id": "perturbirds-58550a97-v0.0.0.0",
+  "title": "PerturBirds",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "PerturBirds (Title ID: 58550A97, v0.0.0.0).",
+  "title_id": "58550A97",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/PerturBirds_58550A97_v0.0.0.0.zip",
+  "size_bytes": 49160390,
+  "sha1": "1C7A7124C6F8274234EB05AF5FA9B4928A492A1A",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

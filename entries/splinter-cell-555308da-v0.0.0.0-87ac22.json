@@ -1,0 +1,19 @@
+{
+  "id": "splinter-cell-555308da-v0.0.0.0-87ac22",
+  "title": "Splinter Cell",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Splinter Cell (Title ID: 555308DA, v0.0.0.0).",
+  "title_id": "555308DA",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbox_original_games/Splinter%20Cell_555308DA_v0.0.0.0_38EA7DC99C72CD2F10F301067E1EFE4F9A1EC8FC.zip",
+  "size_bytes": 4162003238,
+  "sha1": "4E557A9D11730AC240753FCAEF2A10C8CE26C9B5",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

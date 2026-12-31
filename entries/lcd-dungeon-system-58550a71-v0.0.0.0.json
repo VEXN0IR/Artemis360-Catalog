@@ -1,0 +1,19 @@
+{
+  "id": "lcd-dungeon-system-58550a71-v0.0.0.0",
+  "title": "LCD Dungeon System",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "LCD Dungeon System (Title ID: 58550A71, v0.0.0.0).",
+  "title_id": "58550A71",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/LCD%20Dungeon%20System_58550A71_v0.0.0.0.zip",
+  "size_bytes": 21856454,
+  "sha1": "0C5EA82106411BC36AC3CA4B9CF7E46393DD0479",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

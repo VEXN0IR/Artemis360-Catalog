@@ -1,0 +1,19 @@
+{
+  "id": "584e07d2-v0.0.0.0-b8c62b",
+  "title": "みみ いんざ すかい",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "みみ いんざ すかい (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/%E3%81%BF%E3%81%BF%20%E3%81%84%E3%82%93%E3%81%96%20%E3%81%99%E3%81%8B%E3%81%84_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 5673158,
+  "sha1": "164DD49369A66BD9D369776B5B6530F926F12F2C",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

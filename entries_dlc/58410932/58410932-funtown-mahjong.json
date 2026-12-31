@@ -1,0 +1,15 @@
+{
+  "id": "58410932-funtown-mahjong",
+  "title": "FunTown Mahjong",
+  "name": "FunTown Mahjong",
+  "title_id": "58410932",
+  "game_title": "FunTown Mahjong",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/FunTown%20Mahjong_58410932.zip",
+  "size_bytes": 60572726,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

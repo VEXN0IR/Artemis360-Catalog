@@ -1,0 +1,19 @@
+{
+  "id": "dig-dug-58410836-v0.0.0.0",
+  "title": "DIG DUG",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "DIG DUG (Title ID: 58410836, v0.0.0.0).",
+  "title_id": "58410836",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/DIG%20DUG_58410836_v0.0.0.0.zip",
+  "size_bytes": 12091590,
+  "sha1": "6E8DFB8BD2379AD80D082498542BAC93003BB03E",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

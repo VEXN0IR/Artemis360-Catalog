@@ -1,0 +1,19 @@
+{
+  "id": "color-2-58550e2c-v0.0.0.0",
+  "title": "Color 2",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Color 2 (Title ID: 58550E2C, v0.0.0.0).",
+  "title_id": "58550E2C",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Color%202_58550E2C_v0.0.0.0.zip",
+  "size_bytes": 11182278,
+  "sha1": "2C0DEFAB6B6E5853F2D8E8F4FD663413FC5FE5F7",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

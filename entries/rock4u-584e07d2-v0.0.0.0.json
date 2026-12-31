@@ -1,0 +1,19 @@
+{
+  "id": "rock4u-584e07d2-v0.0.0.0",
+  "title": "Rock4U",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Rock4U (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Rock4U_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 25538758,
+  "sha1": "6B16C44F2B7963268887742A84AE71606BE46649",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

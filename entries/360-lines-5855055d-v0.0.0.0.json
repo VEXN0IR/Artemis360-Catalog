@@ -1,0 +1,19 @@
+{
+  "id": "360-lines-5855055d-v0.0.0.0",
+  "title": "360 Lines",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "360 Lines (Title ID: 5855055D, v0.0.0.0).",
+  "title_id": "5855055D",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/360%20Lines_5855055D_v0.0.0.0.zip",
+  "size_bytes": 25424070,
+  "sha1": "AFE0EB8ABDB9532E12355925FD86863E706129F1",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

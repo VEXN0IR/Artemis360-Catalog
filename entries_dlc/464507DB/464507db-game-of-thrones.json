@@ -1,0 +1,15 @@
+{
+  "id": "464507db-game-of-thrones",
+  "title": "Game of Thrones",
+  "name": "Game of Thrones",
+  "title_id": "464507DB",
+  "game_title": "Game of Thrones",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Game%20of%20Thrones_464507DB.zip",
+  "size_bytes": 196510340,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

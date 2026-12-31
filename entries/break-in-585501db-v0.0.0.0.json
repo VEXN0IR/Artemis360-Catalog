@@ -1,0 +1,19 @@
+{
+  "id": "break-in-585501db-v0.0.0.0",
+  "title": "Break In",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Break In (Title ID: 585501DB, v0.0.0.0).",
+  "title_id": "585501DB",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Break%20In_585501DB_v0.0.0.0.zip",
+  "size_bytes": 1351878,
+  "sha1": "1B0005A0BA9558B289F208AAB5021D4BFA62AB6E",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

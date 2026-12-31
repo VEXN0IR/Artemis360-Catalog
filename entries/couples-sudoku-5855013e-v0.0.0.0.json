@@ -1,0 +1,19 @@
+{
+  "id": "couples-sudoku-5855013e-v0.0.0.0",
+  "title": "Couples Sudoku",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Couples Sudoku (Title ID: 5855013E, v0.0.0.0).",
+  "title_id": "5855013E",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Couples%20Sudoku_5855013E_v0.0.0.0.zip",
+  "size_bytes": 20406470,
+  "sha1": "A177B16F76600FC22FBDD10F8B02EF4211486D1C",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

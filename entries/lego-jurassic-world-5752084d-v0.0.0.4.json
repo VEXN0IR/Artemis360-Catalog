@@ -1,0 +1,19 @@
+{
+  "id": "lego-jurassic-world-5752084d-v0.0.0.4",
+  "title": "LEGO Jurassic World",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.4",
+  "description": "LEGO Jurassic World (Title ID: 5752084D, v0.0.0.4).",
+  "title_id": "5752084D",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_5/LEGO%20Jurassic%20World_5752084D_v0.0.0.4.zip",
+  "size_bytes": 7177867558,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "C98C3779A9E9C62E355A9C35F09B01C606DF54A6",
+  "requires_auth": false
+}

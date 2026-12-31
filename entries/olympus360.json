@@ -1,0 +1,16 @@
+{
+  "id": "olympus360",
+  "title": "Olympus 360 Save Tool",
+  "section": "homebrew",
+  "category": "Tools & apps",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-27",
+  "description": "Save manager for the Xbox 360, in the spirit of Apollo Save Tool.",
+  "package_type": "zip",
+  "_repo": "Olympus360",
+  "archive_url": "https://github.com/VEXN0IR/Artemis360-Catalog/releases/download/olympus360/olympus360.zip",
+  "size_bytes": 3145728,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

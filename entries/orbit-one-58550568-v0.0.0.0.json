@@ -1,0 +1,19 @@
+{
+  "id": "orbit-one-58550568-v0.0.0.0",
+  "title": "Orbit One",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Orbit One (Title ID: 58550568, v0.0.0.0).",
+  "title_id": "58550568",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Orbit%20One_58550568_v0.0.0.0.zip",
+  "size_bytes": 2830534,
+  "sha1": "17F820DF3825D0A8D2279C03C42C723D0A67953F",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

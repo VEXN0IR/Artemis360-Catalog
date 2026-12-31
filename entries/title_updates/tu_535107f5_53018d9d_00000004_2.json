@@ -1,0 +1,25 @@
+{
+  "id": "tu_535107f5_53018d9d_00000004_2",
+  "title": "Dungeon Siege III · Title Update 2",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU2",
+  "title_id": "535107F5",
+  "media_id": "53018D9D",
+  "base_version": "00000004",
+  "package_type": "raw_tu",
+  "tu_file": "TU_19L21VL_000000G000000.00000000000G4",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=24158",
+  "size_bytes": 4517888,
+  "added_date": "2015-01-07",
+  "description": "Official title update 2 for the disc with media ID 53018D9D (base version 00000004), from XboxUnity.",
+  "_unity": {
+    "tuid": "24158",
+    "xboxunity_media": "53018D9D",
+    "xboxunity_base": "00000004",
+    "xboxunity_hash": "537A9C58751DC03846516BF4A29C3DF16A26F1EE",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

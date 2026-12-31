@@ -1,0 +1,19 @@
+{
+  "id": "gt-attack-58550e81-v0.0.0.0",
+  "title": "GT Attack",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "GT Attack (Title ID: 58550E81, v0.0.0.0).",
+  "title_id": "58550E81",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/GT%20Attack_58550E81_v0.0.0.0.zip",
+  "size_bytes": 42053830,
+  "sha1": "AA3373ABFA23016A4BF09CC45222A01FC1FBDCA3",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

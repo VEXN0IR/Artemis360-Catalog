@@ -1,0 +1,25 @@
+{
+  "id": "tu_5553080b_547c4493_00000002_2",
+  "title": "SplinterCellConviction · Title Update 2",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU2",
+  "title_id": "5553080B",
+  "media_id": "547C4493",
+  "base_version": "00000002",
+  "package_type": "raw_tu",
+  "tu_file": "TU_1AL620B_0000008000000.00000000000G2",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=21841",
+  "size_bytes": 2383872,
+  "added_date": "2011-09-05",
+  "description": "Official title update 2 for the disc with media ID 547C4493 (base version 00000002), from XboxUnity.",
+  "_unity": {
+    "tuid": "21841",
+    "xboxunity_media": "547C4493",
+    "xboxunity_base": "00000002",
+    "xboxunity_hash": "4DD8C3DC38DACD451F0085B0F1689BFD8B2ADA9C",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

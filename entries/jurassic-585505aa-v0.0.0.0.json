@@ -1,0 +1,19 @@
+{
+  "id": "jurassic-585505aa-v0.0.0.0",
+  "title": "Jurassic",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Jurassic (Title ID: 585505AA, v0.0.0.0).",
+  "title_id": "585505AA",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Jurassic_585505AA_v0.0.0.0.zip",
+  "size_bytes": 49385670,
+  "sha1": "3E85DECDBD68A69FBAE27A8C5933203786D91ED8",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

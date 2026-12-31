@@ -1,0 +1,15 @@
+{
+  "id": "5454080e-bioshock",
+  "title": "BioShock",
+  "name": "BioShock",
+  "title_id": "5454080E",
+  "game_title": "BioShock",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/BioShock_5454080E.zip",
+  "size_bytes": 20377868,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

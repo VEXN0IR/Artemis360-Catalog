@@ -1,0 +1,19 @@
+{
+  "id": "all-fives-dominos-v1-58550cc6-v0.0.0.0",
+  "title": "All Fives Dominos v1",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "All Fives Dominos v1 (Title ID: 58550CC6, v0.0.0.0).",
+  "title_id": "58550CC6",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/All%20Fives%20Dominos%20v1_58550CC6_v0.0.0.0.zip",
+  "size_bytes": 33370310,
+  "sha1": "E0816577A13BA6868172A9573F0B6126EDAD92F8",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

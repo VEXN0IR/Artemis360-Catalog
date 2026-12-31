@@ -1,0 +1,19 @@
+{
+  "id": "adventures-of-sid-5855042a-v0.0.0.0",
+  "title": "Adventures Of Sid",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Adventures Of Sid (Title ID: 5855042A, v0.0.0.0).",
+  "title_id": "5855042A",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Adventures%20Of%20Sid_5855042A_v0.0.0.0.zip",
+  "size_bytes": 37298374,
+  "sha1": "0B9020158ACE91094E4AEA0E79D8C8F89FCCB490",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

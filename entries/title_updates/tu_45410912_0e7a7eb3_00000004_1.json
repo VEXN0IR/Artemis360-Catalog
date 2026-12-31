@@ -1,0 +1,25 @@
+{
+  "id": "tu_45410912_0e7a7eb3_00000004_1",
+  "title": "Portal 2 · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "45410912",
+  "media_id": "0E7A7EB3",
+  "base_version": "00000004",
+  "package_type": "raw_tu",
+  "tu_file": "TU_12K228I_000000G000000.0000000000084",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=21878",
+  "size_bytes": 2486272,
+  "added_date": "2011-10-05",
+  "description": "Official title update 1 for the disc with media ID 0E7A7EB3 (base version 00000004), from XboxUnity.",
+  "_unity": {
+    "tuid": "21878",
+    "xboxunity_media": "0E7A7EB3",
+    "xboxunity_base": "00000004",
+    "xboxunity_hash": "5C1A5F67D2EC2E5ADBB221FA572E21DDCC4D95EE",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

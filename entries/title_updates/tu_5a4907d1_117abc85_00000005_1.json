@@ -1,0 +1,25 @@
+{
+  "id": "tu_5a4907d1_117abc85_00000005_1",
+  "title": "Rambo The Video Game · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "5A4907D1",
+  "media_id": "117ABC85",
+  "base_version": "00000005",
+  "package_type": "raw_tu",
+  "tu_file": "TU_1D4I1UH_000000K000000.0000000000085",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=23569",
+  "size_bytes": 372736,
+  "added_date": "2014-03-17",
+  "description": "Official title update 1 for the disc with media ID 117ABC85 (base version 00000005), from XboxUnity.",
+  "_unity": {
+    "tuid": "23569",
+    "xboxunity_media": "117ABC85",
+    "xboxunity_base": "00000005",
+    "xboxunity_hash": "1A2F3F0B747A8E707297453A81B12F266F089B25",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

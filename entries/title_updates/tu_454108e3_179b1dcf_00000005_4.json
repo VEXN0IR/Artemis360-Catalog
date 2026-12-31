@@ -1,0 +1,25 @@
+{
+  "id": "tu_454108e3_179b1dcf_00000005_4",
+  "title": "Crysis 2 · Title Update 4",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU4",
+  "title_id": "454108E3",
+  "media_id": "179B1DCF",
+  "base_version": "00000005",
+  "package_type": "raw_tu",
+  "tu_file": "tu00000005_00000000",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=22079",
+  "size_bytes": 7847936,
+  "added_date": "2011-12-31",
+  "description": "Official title update 4 for the disc with media ID 179B1DCF (base version 00000005), from XboxUnity.",
+  "_unity": {
+    "tuid": "22079",
+    "xboxunity_media": "179B1DCF",
+    "xboxunity_base": "00000005",
+    "xboxunity_hash": "DDCE679E357F1C5EFEF2585DB2519751365DA9E2",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

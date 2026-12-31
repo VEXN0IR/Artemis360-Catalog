@@ -1,0 +1,19 @@
+{
+  "id": "metaelectric-guitar-585505a0-v0.0.0.0",
+  "title": "MetaElectric Guitar",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "MetaElectric Guitar (Title ID: 585505A0, v0.0.0.0).",
+  "title_id": "585505A0",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/MetaElectric%20Guitar_585505A0_v0.0.0.0.zip",
+  "size_bytes": 37077190,
+  "sha1": "D80C0C39BE00CEBAE0A2A01DA133DE753B8BC0AA",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

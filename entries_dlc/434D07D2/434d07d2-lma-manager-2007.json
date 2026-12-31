@@ -1,0 +1,15 @@
+{
+  "id": "434d07d2-lma-manager-2007",
+  "title": "LMA Manager 2007",
+  "name": "LMA Manager 2007",
+  "title_id": "434D07D2",
+  "game_title": "LMA Manager 2007",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/LMA%20Manager%202007_434D07D2.zip",
+  "size_bytes": 1753330,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

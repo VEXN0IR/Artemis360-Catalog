@@ -1,0 +1,19 @@
+{
+  "id": "stereo3d-gallery-584e07d2-v0.0.0.0",
+  "title": "Stereo3D Gallery",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Stereo3D Gallery (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Stereo3D%20Gallery_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 51515590,
+  "sha1": "3CC425166B2C58E30A0889CB1F11CD1FE11005DC",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "pixel-animator-3d-58550998-v0.0.0.0",
+  "title": "Pixel Animator 3D",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Pixel Animator 3D (Title ID: 58550998, v0.0.0.0).",
+  "title_id": "58550998",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Pixel%20Animator%203D_58550998_v0.0.0.0.zip",
+  "size_bytes": 82858182,
+  "sha1": "5B5417E9E20696FE7F10FA12C6A9F3C55C06AEFD",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "rotor-scope-584e07d2-v0.0.0.0",
+  "title": "Rotor'scope",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Rotor'scope (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Rotor%27scope_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 101601478,
+  "sha1": "5104E666A9702F71DBBE7D6AA0F82CB4EB2B5C53",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

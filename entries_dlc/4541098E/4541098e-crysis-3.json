@@ -1,0 +1,15 @@
+{
+  "id": "4541098e-crysis-3",
+  "title": "Crysis 3",
+  "name": "Crysis 3",
+  "title_id": "4541098E",
+  "game_title": "Crysis 3",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Crysis%203_4541098E.zip",
+  "size_bytes": 738226438,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

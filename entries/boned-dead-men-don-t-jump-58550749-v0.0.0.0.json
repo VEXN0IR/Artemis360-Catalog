@@ -1,0 +1,19 @@
+{
+  "id": "boned-dead-men-don-t-jump-58550749-v0.0.0.0",
+  "title": "BoneD Dead Men Don't Jump",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "BoneD Dead Men Don't Jump (Title ID: 58550749, v0.0.0.0).",
+  "title_id": "58550749",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/BoneD%20Dead%20Men%20Don%27t%20Jump_58550749_v0.0.0.0.zip",
+  "size_bytes": 151609542,
+  "sha1": "CE8EA890EE6F08031033DF7F68C0A248D2120E5B",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

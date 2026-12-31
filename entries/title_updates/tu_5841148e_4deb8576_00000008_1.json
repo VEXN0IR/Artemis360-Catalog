@@ -1,0 +1,25 @@
+{
+  "id": "tu_5841148e_4deb8576_00000008_1",
+  "title": "Monster Jam Battlegrounds · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "5841148E",
+  "media_id": "4DEB8576",
+  "base_version": "00000008",
+  "package_type": "raw_tu",
+  "tu_file": "tu00000008_00000000",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=24706",
+  "size_bytes": 557056,
+  "added_date": "2026-12-26",
+  "description": "Official title update 1 for the disc with media ID 4DEB8576 (base version 00000008), from XboxUnity.",
+  "_unity": {
+    "tuid": "24706",
+    "xboxunity_media": "4DEB8576",
+    "xboxunity_base": "00000008",
+    "xboxunity_hash": "4697D5858084165EA15A195444AAFA98235D6A3F",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

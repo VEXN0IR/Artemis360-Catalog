@@ -1,0 +1,19 @@
+{
+  "id": "slime-volleyball-2.5d-584e07d2-v0.0.0.0",
+  "title": "Slime Volleyball, 2.5D",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Slime Volleyball, 2.5D (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Slime%20Volleyball%2C%202.5D_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 19968198,
+  "sha1": "5C424B9A9A79D123360D3C72D3CB308D895945F2",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

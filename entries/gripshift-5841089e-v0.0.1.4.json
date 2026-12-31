@@ -1,0 +1,19 @@
+{
+  "id": "gripshift-5841089e-v0.0.1.4",
+  "title": "GripShift",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.1.4",
+  "description": "GripShift (Title ID: 5841089E, v0.0.1.4).",
+  "title_id": "5841089E",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/GripShift_5841089E_v0.0.1.4.zip",
+  "size_bytes": 154898630,
+  "sha1": "98C49832BCAC542385230BB44DBF2A387EF73D3E",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

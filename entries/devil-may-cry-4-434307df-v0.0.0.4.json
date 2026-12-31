@@ -1,0 +1,19 @@
+{
+  "id": "devil-may-cry-4-434307df-v0.0.0.4",
+  "title": "Devil May Cry 4",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.4",
+  "description": "Devil May Cry 4 (Title ID: 434307DF, v0.0.0.4).",
+  "title_id": "434307DF",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_3/Devil%20May%20Cry%204_434307DF_v0.0.0.4.zip",
+  "size_bytes": 6960615718,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "88D90D2E06BFAB4A6CD6581BDD033490B5673B2C",
+  "requires_auth": false
+}

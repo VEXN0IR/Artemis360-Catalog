@@ -1,0 +1,19 @@
+{
+  "id": "microbot-58410a9c-v0.0.0.4",
+  "title": "MicroBot",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.4",
+  "description": "MicroBot (Title ID: 58410A9C, v0.0.0.4).",
+  "title_id": "58410A9C",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/MicroBot_58410A9C_v0.0.0.4.zip",
+  "size_bytes": 178909382,
+  "sha1": "D14EF0DC5B92CCB2DEC30B660DFF9D2D4066010D",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

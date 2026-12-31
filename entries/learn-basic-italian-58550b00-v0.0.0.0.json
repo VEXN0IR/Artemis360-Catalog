@@ -1,0 +1,19 @@
+{
+  "id": "learn-basic-italian-58550b00-v0.0.0.0",
+  "title": "Learn Basic Italian",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Learn Basic Italian (Title ID: 58550B00, v0.0.0.0).",
+  "title_id": "58550B00",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Learn%20Basic%20Italian_58550B00_v0.0.0.0.zip",
+  "size_bytes": 99926214,
+  "sha1": "9C21592E2D0E1478DD5F5FFAD060B3B05FC852CF",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

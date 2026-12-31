@@ -1,0 +1,19 @@
+{
+  "id": "sonic-the-hedgehog-4-episode-i-58410a07-v0.0.0.2",
+  "title": "SONIC THE HEDGEHOG 4 Episode I",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.2",
+  "description": "SONIC THE HEDGEHOG 4 Episode I (Title ID: 58410A07, v0.0.0.2).",
+  "title_id": "58410A07",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/SONIC%20THE%20HEDGEHOG%204%20Episode%20I_58410A07_v0.0.0.2.zip",
+  "size_bytes": 199815346,
+  "sha1": "F684D720CD26043EFE83CD57B71F38D18B2A9161",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

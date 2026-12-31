@@ -1,0 +1,19 @@
+{
+  "id": "don-t-be-late-for-your-date-58550ddf-v0.0.0.0",
+  "title": "Don't Be Late For Your Date",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Don't Be Late For Your Date (Title ID: 58550DDF, v0.0.0.0).",
+  "title_id": "58550DDF",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Don%27t%20Be%20Late%20For%20Your%20Date_58550DDF_v0.0.0.0.zip",
+  "size_bytes": 11706566,
+  "sha1": "9375739DC08CB135D07C82ABCC20E2BC4A7A1135",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

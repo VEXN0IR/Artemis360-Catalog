@@ -1,0 +1,19 @@
+{
+  "id": "evan-quest-58550a96-v0.0.0.0",
+  "title": "Evan Quest",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Evan Quest (Title ID: 58550A96, v0.0.0.0).",
+  "title_id": "58550A96",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Evan%20Quest_58550A96_v0.0.0.0.zip",
+  "size_bytes": 1601734,
+  "sha1": "72AA66A88DACA31ED74F296973E977FF830DD069",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

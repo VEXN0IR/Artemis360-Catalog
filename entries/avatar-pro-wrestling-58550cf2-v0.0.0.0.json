@@ -1,0 +1,19 @@
+{
+  "id": "avatar-pro-wrestling-58550cf2-v0.0.0.0",
+  "title": "Avatar Pro Wrestling",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Avatar Pro Wrestling (Title ID: 58550CF2, v0.0.0.0).",
+  "title_id": "58550CF2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Avatar%20Pro%20Wrestling_58550CF2_v0.0.0.0.zip",
+  "size_bytes": 62746822,
+  "sha1": "8CF5D9899A771450DCD2E6FEFC3F5BA9E32808C4",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

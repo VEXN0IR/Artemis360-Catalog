@@ -1,0 +1,15 @@
+{
+  "id": "4d5307f9-project-gotham-racing-4",
+  "title": "Project Gotham Racing 4",
+  "name": "Project Gotham Racing 4",
+  "title_id": "4D5307F9",
+  "game_title": "PGR 4",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Project%20Gotham%20Racing%204_4D5307F9.zip",
+  "size_bytes": 31347182,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

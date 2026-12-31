@@ -1,0 +1,19 @@
+{
+  "id": "furball-585506d6-v0.0.0.0",
+  "title": "Furball",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Furball (Title ID: 585506D6, v0.0.0.0).",
+  "title_id": "585506D6",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Furball_585506D6_v0.0.0.0.zip",
+  "size_bytes": 9408710,
+  "sha1": "F48599D3E672D1993D53D4338EEFC5A89970B42B",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

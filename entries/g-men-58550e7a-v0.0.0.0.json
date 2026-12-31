@@ -1,0 +1,19 @@
+{
+  "id": "g-men-58550e7a-v0.0.0.0",
+  "title": "G-Men",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "G-Men (Title ID: 58550E7A, v0.0.0.0).",
+  "title_id": "58550E7A",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/G-Men_58550E7A_v0.0.0.0.zip",
+  "size_bytes": 12992710,
+  "sha1": "3D261DE0B2A3B5FCCAA78713952C5A50E38F8B95",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

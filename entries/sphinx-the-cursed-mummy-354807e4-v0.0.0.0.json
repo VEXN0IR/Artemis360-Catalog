@@ -1,0 +1,19 @@
+{
+  "id": "sphinx-the-cursed-mummy-354807e4-v0.0.0.0",
+  "title": "Sphinx & the Cursed Mummy",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Sphinx & the Cursed Mummy (Title ID: 354807E4, v0.0.0.0).",
+  "title_id": "354807E4",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbox_original_games/Sphinx%20%26%20the%20Cursed%20Mummy_354807E4_v0.0.0.0_80243E1D551C69914BC13E778E46AB5B73A1D4A7.zip",
+  "size_bytes": 1438302406,
+  "sha1": "0404FA609B7684E7722518421A48AFA849BA2E44",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

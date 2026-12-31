@@ -1,0 +1,19 @@
+{
+  "id": "abmastrophy-5855088c-v0.0.0.0",
+  "title": "Abmastrophy",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Abmastrophy (Title ID: 5855088C, v0.0.0.0).",
+  "title_id": "5855088C",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Abmastrophy_5855088C_v0.0.0.0.zip",
+  "size_bytes": 18043078,
+  "sha1": "3CAD37B3F1F805CA9A8FE1FAA9DFDFDC80A08074",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

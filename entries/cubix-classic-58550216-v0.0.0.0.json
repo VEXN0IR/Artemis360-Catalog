@@ -1,0 +1,19 @@
+{
+  "id": "cubix-classic-58550216-v0.0.0.0",
+  "title": "Cubix Classic",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Cubix Classic (Title ID: 58550216, v0.0.0.0).",
+  "title_id": "58550216",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Cubix%20Classic_58550216_v0.0.0.0.zip",
+  "size_bytes": 31359174,
+  "sha1": "91035BA5A12B14F9DE8C906888543786910C04D5",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

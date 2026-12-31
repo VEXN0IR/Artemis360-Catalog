@@ -1,0 +1,19 @@
+{
+  "id": "send-in-jimmy-584e07d2-v0.0.0.0",
+  "title": "Send In Jimmy",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Send In Jimmy (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Send%20In%20Jimmy_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 31260870,
+  "sha1": "F10D34E80E9F7D4C3D18AB8A6E4BA8B074ABA907",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

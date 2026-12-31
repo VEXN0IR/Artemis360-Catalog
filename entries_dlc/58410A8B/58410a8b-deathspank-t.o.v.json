@@ -1,0 +1,15 @@
+{
+  "id": "58410a8b-deathspank-t.o.v",
+  "title": "DeathSpank T.O.V",
+  "name": "DeathSpank T.O.V",
+  "title_id": "58410A8B",
+  "game_title": "DeathSpank: T.O.V.",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/DeathSpank%20T.O.V_58410A8B.zip",
+  "size_bytes": 13590962,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

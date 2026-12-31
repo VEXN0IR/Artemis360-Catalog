@@ -1,0 +1,19 @@
+{
+  "id": "paint-wars-58550da0-v0.0.0.0",
+  "title": "Paint Wars",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Paint Wars (Title ID: 58550DA0, v0.0.0.0).",
+  "title_id": "58550DA0",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Paint%20Wars_58550DA0_v0.0.0.0.zip",
+  "size_bytes": 14110918,
+  "sha1": "73D0309414D635D60618C87672CEF85DB04F2D14",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,15 @@
+{
+  "id": "4b4e07ef-dance-dance-revolution-universe-3",
+  "title": "Dance Dance Revolution Universe 3",
+  "name": "Dance Dance Revolution Universe 3",
+  "title_id": "4B4E07EF",
+  "game_title": "DDR Universe 3",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Dance%20Dance%20Revolution%20Universe%203_4B4E07EF.zip",
+  "size_bytes": 1384784,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

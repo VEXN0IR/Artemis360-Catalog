@@ -1,0 +1,19 @@
+{
+  "id": "dunjax-58550ae3-v0.0.0.0",
+  "title": "Dunjax",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Dunjax (Title ID: 58550AE3, v0.0.0.0).",
+  "title_id": "58550AE3",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Dunjax_58550AE3_v0.0.0.0.zip",
+  "size_bytes": 13349062,
+  "sha1": "49CC2B446DAF69E90D32C2BB9DAEB041FC9CFD57",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

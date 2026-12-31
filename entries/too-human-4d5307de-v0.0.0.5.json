@@ -1,0 +1,19 @@
+{
+  "id": "too-human-4d5307de-v0.0.0.5",
+  "title": "Too Human",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.5",
+  "description": "Too Human (Title ID: 4D5307DE, v0.0.0.5).",
+  "title_id": "4D5307DE",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_8/Too%20Human_4D5307DE_v0.0.0.5.zip",
+  "size_bytes": 6673965350,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "855BB2FE25DC82C6B0837DFB9013CDC30344B34A",
+  "requires_auth": false
+}

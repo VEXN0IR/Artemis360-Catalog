@@ -1,0 +1,19 @@
+{
+  "id": "ezmuze-break-and-house-edition-58550146-v0.0.0.0",
+  "title": "EZMuze Break and House edition",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "EZMuze Break and House edition (Title ID: 58550146, v0.0.0.0).",
+  "title_id": "58550146",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/EZMuze%20Break%20and%20House%20edition_58550146_v0.0.0.0.zip",
+  "size_bytes": 16466118,
+  "sha1": "61BB2F2317FE7FAA30EFBFD792BA359528CD2367",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

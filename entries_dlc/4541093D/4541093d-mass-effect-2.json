@@ -1,0 +1,15 @@
+{
+  "id": "4541093d-mass-effect-2",
+  "title": "Mass Effect 2",
+  "name": "Mass Effect 2",
+  "title_id": "4541093D",
+  "game_title": "Mass Effect 2",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Mass%20Effect%202_4541093D.zip",
+  "size_bytes": 514184486,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

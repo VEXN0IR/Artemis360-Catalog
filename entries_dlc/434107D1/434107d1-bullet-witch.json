@@ -1,0 +1,15 @@
+{
+  "id": "434107d1-bullet-witch",
+  "title": "Bullet Witch",
+  "name": "Bullet Witch",
+  "title_id": "434107D1",
+  "game_title": "BulletWitch",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Bullet%20Witch_434107D1.zip",
+  "size_bytes": 122192888,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

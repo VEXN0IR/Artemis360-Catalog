@@ -1,0 +1,19 @@
+{
+  "id": "black-454109fd-v0.0.0.0",
+  "title": "BLACK",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "BLACK (Title ID: 454109FD, v0.0.0.0).",
+  "title_id": "454109FD",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbox_original_games/BLACK_454109FD_v0.0.0.0_1FCF6765716562A031A656D7B24177195107F69D.zip",
+  "size_bytes": 1719537862,
+  "sha1": "C7D6A46042B501848244729993D81DCEAAE792B7",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

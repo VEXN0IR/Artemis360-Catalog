@@ -1,0 +1,19 @@
+{
+  "id": "3-in-1-game-compilation-58550512-v0.0.0.0",
+  "title": "3 in 1 - game compilation",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "3 in 1 - game compilation (Title ID: 58550512, v0.0.0.0).",
+  "title_id": "58550512",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/3%20in%201%20-%20game%20compilation_58550512_v0.0.0.0.zip",
+  "size_bytes": 2793670,
+  "sha1": "0DCF529CE874033353870B208B2D94D5DC44BEE4",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

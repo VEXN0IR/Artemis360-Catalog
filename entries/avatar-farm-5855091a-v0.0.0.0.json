@@ -1,0 +1,19 @@
+{
+  "id": "avatar-farm-5855091a-v0.0.0.0",
+  "title": "Avatar Farm!",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Avatar Farm! (Title ID: 5855091A, v0.0.0.0).",
+  "title_id": "5855091A",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Avatar%20Farm%21_5855091A_v0.0.0.0.zip",
+  "size_bytes": 50360518,
+  "sha1": "3A582035C88D55DC8397AF982F93685BD81F13A2",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

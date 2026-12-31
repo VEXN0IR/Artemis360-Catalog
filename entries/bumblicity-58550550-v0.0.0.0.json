@@ -1,0 +1,19 @@
+{
+  "id": "bumblicity-58550550-v0.0.0.0",
+  "title": "Bumblicity",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Bumblicity (Title ID: 58550550, v0.0.0.0).",
+  "title_id": "58550550",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Bumblicity_58550550_v0.0.0.0.zip",
+  "size_bytes": 15630534,
+  "sha1": "3557262EF15DEC6BEF81FC2496898C91086C4092",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "outpost-defender-1.0-58550e68-v0.0.0.0",
+  "title": "Outpost Defender 1.0",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Outpost Defender 1.0 (Title ID: 58550E68, v0.0.0.0).",
+  "title_id": "58550E68",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Outpost%20Defender%201.0_58550E68_v0.0.0.0.zip",
+  "size_bytes": 49713350,
+  "sha1": "23BC61A29BD2F23441183AD962C6908FB80310E5",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

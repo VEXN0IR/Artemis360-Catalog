@@ -1,0 +1,15 @@
+{
+  "id": "5841098b-yosumin-live",
+  "title": "Yosumin! LIVE",
+  "name": "Yosumin! LIVE",
+  "title_id": "5841098B",
+  "game_title": "Yosumin! LIVE",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Yosumin%21%20LIVE_5841098B.zip",
+  "size_bytes": 14282988,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

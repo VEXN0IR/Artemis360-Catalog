@@ -1,0 +1,19 @@
+{
+  "id": "the-undead-syndrome-584e07d2-v0.0.0.0",
+  "title": "The Undead Syndrome",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "The Undead Syndrome (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/The%20Undead%20Syndrome_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 22819014,
+  "sha1": "092747C5E6B2C315A57FCDD7C763CA104E480D48",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

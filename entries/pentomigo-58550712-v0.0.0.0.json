@@ -1,0 +1,19 @@
+{
+  "id": "pentomigo-58550712-v0.0.0.0",
+  "title": "PentomiGo",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "PentomiGo (Title ID: 58550712, v0.0.0.0).",
+  "title_id": "58550712",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/PentomiGo_58550712_v0.0.0.0.zip",
+  "size_bytes": 8077510,
+  "sha1": "09DD0716B9E45A2BDFCF3CC08E16590D1A6460AA",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

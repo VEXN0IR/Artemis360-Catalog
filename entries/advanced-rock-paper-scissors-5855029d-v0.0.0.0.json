@@ -1,0 +1,19 @@
+{
+  "id": "advanced-rock-paper-scissors-5855029d-v0.0.0.0",
+  "title": "Advanced Rock Paper Scissors",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Advanced Rock Paper Scissors (Title ID: 5855029D, v0.0.0.0).",
+  "title_id": "5855029D",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Advanced%20Rock%20Paper%20Scissors_5855029D_v0.0.0.0.zip",
+  "size_bytes": 11632838,
+  "sha1": "06979AD4EDCCED449FF478921D0DC7E7792EAC5D",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

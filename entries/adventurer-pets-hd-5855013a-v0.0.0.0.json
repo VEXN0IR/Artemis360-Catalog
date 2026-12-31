@@ -1,0 +1,19 @@
+{
+  "id": "adventurer-pets-hd-5855013a-v0.0.0.0",
+  "title": "Adventurer Pets HD",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Adventurer Pets HD (Title ID: 5855013A, v0.0.0.0).",
+  "title_id": "5855013A",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Adventurer%20Pets%20HD_5855013A_v0.0.0.0.zip",
+  "size_bytes": 41169094,
+  "sha1": "76C71F5493D9D8F6426DCB2646AC012479FC43DB",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

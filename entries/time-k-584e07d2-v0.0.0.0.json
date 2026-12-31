@@ -1,0 +1,19 @@
+{
+  "id": "time-k-584e07d2-v0.0.0.0",
+  "title": "TiME K",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "TiME K (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/TiME%20K_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 48124102,
+  "sha1": "9BA0A96D9ECA9691DB6B0A0A0D1DCB6255215A18",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

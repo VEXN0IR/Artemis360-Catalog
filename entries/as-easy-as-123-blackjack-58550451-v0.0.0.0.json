@@ -1,0 +1,19 @@
+{
+  "id": "as-easy-as-123-blackjack-58550451-v0.0.0.0",
+  "title": "As Easy As 123 BlackJack",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "As Easy As 123 BlackJack (Title ID: 58550451, v0.0.0.0).",
+  "title_id": "58550451",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/As%20Easy%20As%20123%20BlackJack_58550451_v0.0.0.0.zip",
+  "size_bytes": 5697734,
+  "sha1": "00B69B4794061F0511011CDB2F5B71899B105BCF",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

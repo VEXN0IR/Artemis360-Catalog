@@ -1,0 +1,19 @@
+{
+  "id": "dust-devils-585504e3-v0.0.0.0",
+  "title": "Dust Devils",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Dust Devils (Title ID: 585504E3, v0.0.0.0).",
+  "title_id": "585504E3",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Dust%20Devils_585504E3_v0.0.0.0.zip",
+  "size_bytes": 47706310,
+  "sha1": "7990E02392F8C1215A74FDD4FB2AC87C041453A8",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

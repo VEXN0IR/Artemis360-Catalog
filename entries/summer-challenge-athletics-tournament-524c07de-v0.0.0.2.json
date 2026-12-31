@@ -1,0 +1,19 @@
+{
+  "id": "summer-challenge-athletics-tournament-524c07de-v0.0.0.2",
+  "title": "Summer Challenge Athletics Tournament",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.2",
+  "description": "Summer Challenge Athletics Tournament (Title ID: 524C07DE, v0.0.0.2).",
+  "title_id": "524C07DE",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_7/Summer%20Challenge%20Athletics%20Tournament_524C07DE_v0.0.0.2.zip",
+  "size_bytes": 1929855174,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "C7D5454D36F46C8C7E94BEB1B9871F51B27F108F",
+  "requires_auth": false
+}

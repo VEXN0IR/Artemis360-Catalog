@@ -1,0 +1,19 @@
+{
+  "id": "monsters-swimming-5855081b-v0.0.0.0",
+  "title": "Monsters Swimming",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Monsters Swimming (Title ID: 5855081B, v0.0.0.0).",
+  "title_id": "5855081B",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Monsters%20Swimming_5855081B_v0.0.0.0.zip",
+  "size_bytes": 8016070,
+  "sha1": "F90CCAB7C0F08C162514068189635426A0023221",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

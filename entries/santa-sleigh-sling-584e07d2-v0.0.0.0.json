@@ -1,0 +1,19 @@
+{
+  "id": "santa-sleigh-sling-584e07d2-v0.0.0.0",
+  "title": "Santa Sleigh Sling",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Santa Sleigh Sling (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Santa%20Sleigh%20Sling_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 5230790,
+  "sha1": "479C268FDE0FEE5DE3036C6BBAE37708A4C3CDCD",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

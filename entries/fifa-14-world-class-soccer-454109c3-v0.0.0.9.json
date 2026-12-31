@@ -1,0 +1,19 @@
+{
+  "id": "fifa-14-world-class-soccer-454109c3-v0.0.0.9",
+  "title": "FIFA 14 World Class Soccer",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.9",
+  "description": "FIFA 14 World Class Soccer (Title ID: 454109C3, v0.0.0.9).",
+  "title_id": "454109C3",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_4/FIFA%2014%20World%20Class%20Soccer_454109C3_v0.0.0.9.zip",
+  "size_bytes": 6462144806,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "5E081206E8D518D7CB2AC62BB0C96724B43F6379",
+  "requires_auth": false
+}

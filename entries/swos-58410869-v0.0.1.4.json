@@ -1,0 +1,19 @@
+{
+  "id": "swos-58410869-v0.0.1.4",
+  "title": "SWOS",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.1.4",
+  "description": "SWOS (Title ID: 58410869, v0.0.1.4).",
+  "title_id": "58410869",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/SWOS_58410869_v0.0.1.4.zip",
+  "size_bytes": 71708870,
+  "sha1": "192F3A75686B0D43ACFBA01E1B403A724849B3FC",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

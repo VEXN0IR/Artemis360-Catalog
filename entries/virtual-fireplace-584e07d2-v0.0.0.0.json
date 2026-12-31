@@ -1,0 +1,19 @@
+{
+  "id": "virtual-fireplace-584e07d2-v0.0.0.0",
+  "title": "Virtual Fireplace",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Virtual Fireplace (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Virtual%20Fireplace_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 46633158,
+  "sha1": "00E3F78B56A4A824F3522D3581E9FFE4C83C671A",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

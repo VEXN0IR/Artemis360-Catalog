@@ -1,0 +1,19 @@
+{
+  "id": "in-the-pit-58550113-v0.0.0.0",
+  "title": "In the Pit",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "In the Pit (Title ID: 58550113, v0.0.0.0).",
+  "title_id": "58550113",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/In%20the%20Pit_58550113_v0.0.0.0.zip",
+  "size_bytes": 43569350,
+  "sha1": "EE78F8C071BA4D2EC7CC0E57E2D86E2F100299A7",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

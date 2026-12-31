@@ -1,0 +1,19 @@
+{
+  "id": "football-league-simulator-58550416-v0.0.0.0",
+  "title": "Football League Simulator",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Football League Simulator (Title ID: 58550416, v0.0.0.0).",
+  "title_id": "58550416",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Football%20League%20Simulator_58550416_v0.0.0.0.zip",
+  "size_bytes": 1921222,
+  "sha1": "59E8E213DD82B1133A5F475136E74BE43CEB628F",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

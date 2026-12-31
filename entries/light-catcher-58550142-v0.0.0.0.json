@@ -1,0 +1,19 @@
+{
+  "id": "light-catcher-58550142-v0.0.0.0",
+  "title": "Light Catcher",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Light Catcher (Title ID: 58550142, v0.0.0.0).",
+  "title_id": "58550142",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Light%20Catcher_58550142_v0.0.0.0.zip",
+  "size_bytes": 13418694,
+  "sha1": "ED201D61A9B1C3E588F2FCA8EC5552963D22CC1C",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

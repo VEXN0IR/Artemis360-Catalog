@@ -1,0 +1,19 @@
+{
+  "id": "my-chabudai-58550b3e-v0.0.0.0",
+  "title": "My Chabudai",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "My Chabudai (Title ID: 58550B3E, v0.0.0.0).",
+  "title_id": "58550B3E",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/My%20Chabudai_58550B3E_v0.0.0.0.zip",
+  "size_bytes": 50716870,
+  "sha1": "B6DF978BFB33D5D10F2CA5D91BFC858D51C83691",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

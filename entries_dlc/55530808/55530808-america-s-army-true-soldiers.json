@@ -1,0 +1,15 @@
+{
+  "id": "55530808-america-s-army-true-soldiers",
+  "title": "America's Army True Soldiers",
+  "name": "America's Army True Soldiers",
+  "title_id": "55530808",
+  "game_title": "AA: True Soldiers",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/America%27s%20Army%20True%20Soldiers_55530808.zip",
+  "size_bytes": 74006,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

@@ -1,0 +1,25 @@
+{
+  "id": "tu_454109f4_4368ed0b_00000009_4",
+  "title": "EA SPORTS™ FIFA 17 · Title Update 4",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU4",
+  "title_id": "454109F4",
+  "media_id": "4368ED0B",
+  "base_version": "00000009",
+  "package_type": "raw_tu",
+  "tu_file": "tu00000009_00000000",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=24531",
+  "size_bytes": 36409344,
+  "added_date": "2016-12-01",
+  "description": "Official title update 4 for the disc with media ID 4368ED0B (base version 00000009), from XboxUnity.",
+  "_unity": {
+    "tuid": "24531",
+    "xboxunity_media": "4368ED0B",
+    "xboxunity_base": "00000009",
+    "xboxunity_hash": "ABB57FBB183EB36074692E52B6F8275EDE3122DA",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

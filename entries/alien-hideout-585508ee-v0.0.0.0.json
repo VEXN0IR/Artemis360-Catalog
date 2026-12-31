@@ -1,0 +1,19 @@
+{
+  "id": "alien-hideout-585508ee-v0.0.0.0",
+  "title": "Alien Hideout",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Alien Hideout (Title ID: 585508EE, v0.0.0.0).",
+  "title_id": "585508EE",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Alien%20Hideout_585508EE_v0.0.0.0.zip",
+  "size_bytes": 51605702,
+  "sha1": "5602951B5325555AD488B0106E15485B60926139",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

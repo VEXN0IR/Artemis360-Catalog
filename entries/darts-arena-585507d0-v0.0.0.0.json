@@ -1,0 +1,19 @@
+{
+  "id": "darts-arena-585507d0-v0.0.0.0",
+  "title": "Darts Arena",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Darts Arena (Title ID: 585507D0, v0.0.0.0).",
+  "title_id": "585507D0",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Darts%20Arena_585507D0_v0.0.0.0.zip",
+  "size_bytes": 27701446,
+  "sha1": "FD851FFAB81C93DC0B619645C40516AA127D0FCB",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

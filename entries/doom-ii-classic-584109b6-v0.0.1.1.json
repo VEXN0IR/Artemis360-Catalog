@@ -1,0 +1,19 @@
+{
+  "id": "doom-ii-classic-584109b6-v0.0.1.1",
+  "title": "DOOM II (Classic)",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Demos",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.1.1",
+  "description": "DOOM II (Classic) (Title ID: 584109B6, v0.0.1.1).",
+  "title_id": "584109B6",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_game_trials/DOOM%20II%20%28Classic%29_584109B6_v0.0.1.1.zip",
+  "size_bytes": 36155590,
+  "sha1": "5BF736F379FDDFCDCFF0AE9E059436CCE6130159",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

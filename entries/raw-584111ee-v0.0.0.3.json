@@ -1,0 +1,19 @@
+{
+  "id": "raw-584111ee-v0.0.0.3",
+  "title": "RAW",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.3",
+  "description": "RAW (Title ID: 584111EE, v0.0.0.3).",
+  "title_id": "584111EE",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/RAW_584111EE_v0.0.0.3.zip",
+  "size_bytes": 902123718,
+  "sha1": "1225E42F8A7D2A9DECBB9618187005D6B7C08A7D",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

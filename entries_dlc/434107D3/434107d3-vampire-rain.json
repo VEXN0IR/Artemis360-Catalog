@@ -1,0 +1,15 @@
+{
+  "id": "434107d3-vampire-rain",
+  "title": "Vampire Rain",
+  "name": "Vampire Rain",
+  "title_id": "434107D3",
+  "game_title": "Vampire Rain",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Vampire%20Rain_434107D3.zip",
+  "size_bytes": 328522,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

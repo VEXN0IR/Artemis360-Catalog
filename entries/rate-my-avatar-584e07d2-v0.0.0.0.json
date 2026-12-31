@@ -1,0 +1,19 @@
+{
+  "id": "rate-my-avatar-584e07d2-v0.0.0.0",
+  "title": "Rate My Avatar",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Rate My Avatar (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Rate%20My%20Avatar_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 31924422,
+  "sha1": "B451A71351BEDA5597E0ECB8E5E18B44AC27F0E7",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

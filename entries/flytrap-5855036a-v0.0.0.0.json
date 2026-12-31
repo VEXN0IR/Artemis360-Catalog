@@ -1,0 +1,19 @@
+{
+  "id": "flytrap-5855036a-v0.0.0.0",
+  "title": "Flytrap",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Flytrap (Title ID: 5855036A, v0.0.0.0).",
+  "title_id": "5855036A",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Flytrap_5855036A_v0.0.0.0.zip",
+  "size_bytes": 53059782,
+  "sha1": "827427AAA0FA64A480555BD334F51F2AB5D3DA95",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

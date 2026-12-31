@@ -1,0 +1,19 @@
+{
+  "id": "spanker-s-army-584e07d2-v0.0.0.0",
+  "title": "Spanker's Army",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Spanker's Army (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Spanker%27s%20Army_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 42250438,
+  "sha1": "250AC16605816E20DAB0C5EAA90F1096FE1154F2",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

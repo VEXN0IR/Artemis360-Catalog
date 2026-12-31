@@ -1,0 +1,19 @@
+{
+  "id": "starship-slots-584e07d2-v0.0.0.0",
+  "title": "Starship Slots",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Starship Slots (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Starship%20Slots_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 10789062,
+  "sha1": "8D9E797EC9FFC5898BBA7E695470EE85F2BB9445",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

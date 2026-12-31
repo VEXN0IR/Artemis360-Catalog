@@ -1,0 +1,19 @@
+{
+  "id": "dead.kings-58550e77-v0.0.0.0",
+  "title": "Dead.Kings",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Dead.Kings (Title ID: 58550E77, v0.0.0.0).",
+  "title_id": "58550E77",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Dead.Kings_58550E77_v0.0.0.0.zip",
+  "size_bytes": 102092998,
+  "sha1": "97FEE1F1D217D0EC7B70FE877281F34B183D0B23",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

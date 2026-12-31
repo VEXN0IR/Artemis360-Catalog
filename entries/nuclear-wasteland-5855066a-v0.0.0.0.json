@@ -1,0 +1,19 @@
+{
+  "id": "nuclear-wasteland-5855066a-v0.0.0.0",
+  "title": "Nuclear Wasteland",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Nuclear Wasteland (Title ID: 5855066A, v0.0.0.0).",
+  "title_id": "5855066A",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Nuclear%20Wasteland_5855066A_v0.0.0.0.zip",
+  "size_bytes": 56312006,
+  "sha1": "8549A242FD31BF446839C92A5E20295D8BBDB079",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

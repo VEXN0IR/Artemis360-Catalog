@@ -1,0 +1,19 @@
+{
+  "id": "astro-taxi-58550305-v0.0.0.0",
+  "title": "Astro Taxi",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Astro Taxi (Title ID: 58550305, v0.0.0.0).",
+  "title_id": "58550305",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Astro%20Taxi_58550305_v0.0.0.0.zip",
+  "size_bytes": 4972742,
+  "sha1": "4C3A7283C6E9E145A4FF750B3A34E622C21ED7BD",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

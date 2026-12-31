@@ -1,0 +1,19 @@
+{
+  "id": "batman-the-telltale-series-584114bb-v0.0.0.1",
+  "title": "Batman The Telltale Series",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.1",
+  "description": "Batman The Telltale Series (Title ID: 584114BB, v0.0.0.1).",
+  "title_id": "584114BB",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Batman%20The%20Telltale%20Series_584114BB_v0.0.0.1.zip",
+  "size_bytes": 750833862,
+  "sha1": "EB3384588F068D8129ADB66173D785F276C01D9B",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,25 @@
+{
+  "id": "tu_454109ec_3cf2a23f_00000004_1",
+  "title": "EA SPORTS™ NHL® Legacy Edition · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "454109EC",
+  "media_id": "3CF2A23F",
+  "base_version": "00000004",
+  "package_type": "raw_tu",
+  "tu_file": "tu00000004_00000000",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=24456",
+  "size_bytes": 67506176,
+  "added_date": "2016-01-28",
+  "description": "Official title update 1 for the disc with media ID 3CF2A23F (base version 00000004), from XboxUnity.",
+  "_unity": {
+    "tuid": "24456",
+    "xboxunity_media": "3CF2A23F",
+    "xboxunity_base": "00000004",
+    "xboxunity_hash": "A296DEF094AB6F7310AFA0DADA3FB9A9C40C43A1",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "tu_45410876_1c73feff_00000003_3",
+  "title": "NFS Undercover · Title Update 3",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU3",
+  "title_id": "45410876",
+  "media_id": "1C73FEFF",
+  "base_version": "00000003",
+  "package_type": "raw_tu",
+  "tu_file": "TU_12K223M_000000C000000.00000000000O3",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=22786",
+  "size_bytes": 2396160,
+  "added_date": "2013-01-21",
+  "description": "Official title update 3 for the disc with media ID 1C73FEFF (base version 00000003), from XboxUnity.",
+  "_unity": {
+    "tuid": "22786",
+    "xboxunity_media": "1C73FEFF",
+    "xboxunity_base": "00000003",
+    "xboxunity_hash": "066E548CFA5A34E765CCA92441CA4A0A2A1C820F",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

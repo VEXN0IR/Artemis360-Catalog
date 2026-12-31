@@ -1,0 +1,19 @@
+{
+  "id": "pac-man-museum-58411410-v0.0.0.1",
+  "title": "PAC-MAN MUSEUM",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Demos",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.1",
+  "description": "PAC-MAN MUSEUM (Title ID: 58411410, v0.0.0.1).",
+  "title_id": "58411410",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_game_trials/PAC-MAN%20MUSEUM_58411410_v0.0.0.1.zip",
+  "size_bytes": 240726214,
+  "sha1": "3857CD68D75EC80BDADE717862381B45D6BF65F1",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "assassins-creed-liberation-hd-584113fc-v0.0.0.2",
+  "title": "Assassin’s Creed® Liberation HD",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Demos",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.2",
+  "description": "Assassin’s Creed® Liberation HD (Title ID: 584113FC, v0.0.0.2).",
+  "title_id": "584113FC",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_game_trials/Assassin%E2%80%99s%20Creed%C2%AE%20Liberation%20HD_584113FC_v0.0.0.2.zip",
+  "size_bytes": 1882390726,
+  "sha1": "00322467DD454EAED6972A84B8EDCD1BCBB1A5C1",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

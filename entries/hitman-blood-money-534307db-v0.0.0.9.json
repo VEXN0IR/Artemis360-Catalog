@@ -1,0 +1,19 @@
+{
+  "id": "hitman-blood-money-534307db-v0.0.0.9",
+  "title": "Hitman Blood Money",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.9",
+  "description": "Hitman Blood Money (Title ID: 534307DB, v0.0.0.9).",
+  "title_id": "534307DB",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_5/Hitman%20Blood%20Money_534307DB_v0.0.0.9.zip",
+  "size_bytes": 5309411622,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "E015E8405C0DB5A31904D2F66BC78EFDD36585C9",
+  "requires_auth": false
+}

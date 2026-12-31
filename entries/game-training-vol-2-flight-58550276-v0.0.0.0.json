@@ -1,0 +1,19 @@
+{
+  "id": "game-training-vol-2-flight-58550276-v0.0.0.0",
+  "title": "Game Training Vol 2 Flight",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Game Training Vol 2 Flight (Title ID: 58550276, v0.0.0.0).",
+  "title_id": "58550276",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Game%20Training%20Vol%202%20Flight_58550276_v0.0.0.0.zip",
+  "size_bytes": 47558854,
+  "sha1": "22903B5CBF1FBDB5E310DD27E63FE44D4B522A03",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

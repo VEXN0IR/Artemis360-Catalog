@@ -1,0 +1,19 @@
+{
+  "id": "worms-2-armageddon-58410912-v0.0.1.5",
+  "title": "Worms 2 Armageddon",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.1.5",
+  "description": "Worms 2 Armageddon (Title ID: 58410912, v0.0.1.5).",
+  "title_id": "58410912",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Worms%202%20Armageddon_58410912_v0.0.1.5.zip",
+  "size_bytes": 184967366,
+  "sha1": "9839D3F1033D5FFD30181EA33186794938AEFC2D",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,25 @@
+{
+  "id": "tu_4d5309c1_0e440fee_00000003_1",
+  "title": "Disneyland Adventures · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "4D5309C1",
+  "media_id": "0E440FEE",
+  "base_version": "00000003",
+  "package_type": "raw_tu",
+  "tu_file": "TU_16L62E1_000000C000000.0000000000083",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=21964",
+  "size_bytes": 1200128,
+  "added_date": "2011-11-21",
+  "description": "Official title update 1 for the disc with media ID 0E440FEE (base version 00000003), from XboxUnity.",
+  "_unity": {
+    "tuid": "21964",
+    "xboxunity_media": "0E440FEE",
+    "xboxunity_base": "00000003",
+    "xboxunity_hash": "8645D9083B2D0796C00DEC9E9AEBA0ED18DA6F93",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

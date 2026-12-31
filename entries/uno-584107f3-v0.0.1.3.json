@@ -1,0 +1,19 @@
+{
+  "id": "uno-584107f3-v0.0.1.3",
+  "title": "UNO",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Demos",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.1.3",
+  "description": "UNO (Title ID: 584107F3, v0.0.1.3).",
+  "title_id": "584107F3",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_game_trials/UNO_584107F3_v0.0.1.3.zip",
+  "size_bytes": 25510086,
+  "sha1": "CD2A8A26C6E2DB155F6AA3562913DF329EC774BE",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

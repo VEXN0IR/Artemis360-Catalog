@@ -1,0 +1,19 @@
+{
+  "id": "endless-midnight-zombie-swarm-5855084d-v0.0.0.0",
+  "title": "Endless Midnight Zombie Swarm",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Endless Midnight Zombie Swarm (Title ID: 5855084D, v0.0.0.0).",
+  "title_id": "5855084D",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Endless%20Midnight%20Zombie%20Swarm_5855084D_v0.0.0.0.zip",
+  "size_bytes": 9633990,
+  "sha1": "7B6D06DEAAAE05CCAA1ECD9C203671B8A8303450",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

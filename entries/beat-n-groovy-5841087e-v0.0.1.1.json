@@ -1,0 +1,19 @@
+{
+  "id": "beat-n-groovy-5841087e-v0.0.1.1",
+  "title": "Beat'n Groovy™",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.1.1",
+  "description": "Beat'n Groovy™ (Title ID: 5841087E, v0.0.1.1).",
+  "title_id": "5841087E",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Beat%27n%20Groovy%E2%84%A2_5841087E_v0.0.1.1.zip",
+  "size_bytes": 130273478,
+  "sha1": "2EA8B9CD6258C41BAE3B17A2289149BFD3C18847",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

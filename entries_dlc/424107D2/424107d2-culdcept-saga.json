@@ -1,0 +1,15 @@
+{
+  "id": "424107d2-culdcept-saga",
+  "title": "Culdcept Saga",
+  "name": "Culdcept Saga",
+  "title_id": "424107D2",
+  "game_title": "Culdcept SAGA",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Culdcept%20Saga_424107D2.zip",
+  "size_bytes": 6439094,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

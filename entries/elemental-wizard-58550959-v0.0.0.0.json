@@ -1,0 +1,19 @@
+{
+  "id": "elemental-wizard-58550959-v0.0.0.0",
+  "title": "Elemental Wizard",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Elemental Wizard (Title ID: 58550959, v0.0.0.0).",
+  "title_id": "58550959",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Elemental%20Wizard_58550959_v0.0.0.0.zip",
+  "size_bytes": 21426374,
+  "sha1": "90506A7B340CE10E48B343EC89A8ECA5753D44E7",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

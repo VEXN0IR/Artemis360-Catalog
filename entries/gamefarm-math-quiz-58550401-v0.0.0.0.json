@@ -1,0 +1,19 @@
+{
+  "id": "gamefarm-math-quiz-58550401-v0.0.0.0",
+  "title": "Gamefarm Math Quiz",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Gamefarm Math Quiz (Title ID: 58550401, v0.0.0.0).",
+  "title_id": "58550401",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Gamefarm%20Math%20Quiz_58550401_v0.0.0.0.zip",
+  "size_bytes": 12738758,
+  "sha1": "CA8DB103F143A0D3A9AB30505B2DBE0546250028",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

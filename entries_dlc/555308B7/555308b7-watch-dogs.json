@@ -1,0 +1,15 @@
+{
+  "id": "555308b7-watch-dogs",
+  "title": "Watch Dogs",
+  "name": "Watch Dogs",
+  "title_id": "555308B7",
+  "game_title": "Watch Dogs",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Watch_Dogs_555308B7.zip",
+  "size_bytes": 5337311286,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

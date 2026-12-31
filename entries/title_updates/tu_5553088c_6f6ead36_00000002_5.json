@@ -1,0 +1,25 @@
+{
+  "id": "tu_5553088c_6f6ead36_00000002_5",
+  "title": "Far Cry 3 · Title Update 5",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU5",
+  "title_id": "5553088C",
+  "media_id": "6F6EAD36",
+  "base_version": "00000002",
+  "package_type": "raw_tu",
+  "tu_file": "tu00000002_00000000",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=22885",
+  "size_bytes": 7974912,
+  "added_date": "2013-03-06",
+  "description": "Official title update 5 for the disc with media ID 6F6EAD36 (base version 00000002), from XboxUnity.",
+  "_unity": {
+    "tuid": "22885",
+    "xboxunity_media": "6F6EAD36",
+    "xboxunity_base": "00000002",
+    "xboxunity_hash": "1FC7BA07B9CA10127C530D757287CB71D67CAFAF",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

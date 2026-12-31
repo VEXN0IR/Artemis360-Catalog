@@ -1,0 +1,19 @@
+{
+  "id": "avatar-deluxe-blackjack-585504d4-v0.0.0.0",
+  "title": "Avatar Deluxe Blackjack",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Avatar Deluxe Blackjack (Title ID: 585504D4, v0.0.0.0).",
+  "title_id": "585504D4",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Avatar%20Deluxe%20Blackjack_585504D4_v0.0.0.0.zip",
+  "size_bytes": 45670598,
+  "sha1": "904F7D6DAA3855AE7551619FDCEDFE83D6AB44C2",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

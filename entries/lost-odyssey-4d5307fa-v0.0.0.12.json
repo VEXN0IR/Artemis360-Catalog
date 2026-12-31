@@ -1,0 +1,19 @@
+{
+  "id": "lost-odyssey-4d5307fa-v0.0.0.12",
+  "title": "Lost Odyssey",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.12",
+  "description": "Lost Odyssey (Title ID: 4D5307FA, v0.0.0.12).",
+  "title_id": "4D5307FA",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_5/Lost%20Odyssey_4D5307FA_v0.0.0.12.zip",
+  "size_bytes": 16032702758,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "7D7688E6398598554BC112839C3E7112488425A8",
+  "requires_auth": false
+}

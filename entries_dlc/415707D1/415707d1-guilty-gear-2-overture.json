@@ -1,0 +1,15 @@
+{
+  "id": "415707d1-guilty-gear-2-overture",
+  "title": "Guilty Gear 2 Overture",
+  "name": "Guilty Gear 2 Overture",
+  "title_id": "415707D1",
+  "game_title": "GUILTY GEAR 2",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Guilty%20Gear%202%20Overture_415707D1.zip",
+  "size_bytes": 67273758,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

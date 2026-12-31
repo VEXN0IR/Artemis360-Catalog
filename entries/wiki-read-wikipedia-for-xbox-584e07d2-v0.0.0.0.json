@@ -1,0 +1,19 @@
+{
+  "id": "wiki-read-wikipedia-for-xbox-584e07d2-v0.0.0.0",
+  "title": "Wiki Read Wikipedia for Xbox",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Wiki Read Wikipedia for Xbox (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Wiki%20Read%20Wikipedia%20for%20Xbox_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 174268614,
+  "sha1": "C9E2D33EBB69E8ADC8338940BDCFCEBE2753E33C",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

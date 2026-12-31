@@ -1,0 +1,15 @@
+{
+  "id": "58480811-kinect-fun-labs",
+  "title": "Kinect Fun Labs",
+  "name": "Kinect Fun Labs",
+  "title_id": "58480811",
+  "game_title": "Kinect Fun Labs",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Kinect%20Fun%20Labs_58480811.zip",
+  "size_bytes": 757309670,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

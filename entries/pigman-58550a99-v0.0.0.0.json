@@ -1,0 +1,19 @@
+{
+  "id": "pigman-58550a99-v0.0.0.0",
+  "title": "PigMan",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "PigMan (Title ID: 58550A99, v0.0.0.0).",
+  "title_id": "58550A99",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/PigMan_58550A99_v0.0.0.0.zip",
+  "size_bytes": 16068806,
+  "sha1": "D5F65B9D9A881668A646E4C76446BE901DFA2635",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "discs-of-tron-5841088f-v0.0.1.2",
+  "title": "Discs Of Tron",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.1.2",
+  "description": "Discs Of Tron (Title ID: 5841088F, v0.0.1.2).",
+  "title_id": "5841088F",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Discs%20Of%20Tron_5841088F_v0.0.1.2.zip",
+  "size_bytes": 51421382,
+  "sha1": "3C81040602B2BAC3CB242A13F44A9458834C6DE8",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

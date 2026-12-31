@@ -1,0 +1,25 @@
+{
+  "id": "tu_465307da_4cad08e0_00000001_4",
+  "title": "AC for Answer · Title Update 4",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU4",
+  "title_id": "465307DA",
+  "media_id": "4CAD08E0",
+  "base_version": "00000001",
+  "package_type": "raw_tu",
+  "tu_file": "TU_13561UQ_0000004000000.0000000000101",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=21374",
+  "size_bytes": 3207168,
+  "added_date": "2011-06-08",
+  "description": "Official title update 4 for the disc with media ID 4CAD08E0 (base version 00000001), from XboxUnity.",
+  "_unity": {
+    "tuid": "21374",
+    "xboxunity_media": "4CAD08E0",
+    "xboxunity_base": "00000001",
+    "xboxunity_hash": "777E8E3FFEBDB4A30272F132C742FF984EFCE8DC",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

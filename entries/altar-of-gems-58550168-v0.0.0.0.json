@@ -1,0 +1,19 @@
+{
+  "id": "altar-of-gems-58550168-v0.0.0.0",
+  "title": "Altar of Gems",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Altar of Gems (Title ID: 58550168, v0.0.0.0).",
+  "title_id": "58550168",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Altar%20of%20Gems_58550168_v0.0.0.0.zip",
+  "size_bytes": 32284870,
+  "sha1": "7A8617229323777A6712D46248FE1F48E2560C96",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

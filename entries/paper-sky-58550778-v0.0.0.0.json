@@ -1,0 +1,19 @@
+{
+  "id": "paper-sky-58550778-v0.0.0.0",
+  "title": "Paper Sky",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Paper Sky (Title ID: 58550778, v0.0.0.0).",
+  "title_id": "58550778",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Paper%20Sky_58550778_v0.0.0.0.zip",
+  "size_bytes": 52568262,
+  "sha1": "B37A80D5E2F14D89806A4A9EC3ACF94998FED4C4",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

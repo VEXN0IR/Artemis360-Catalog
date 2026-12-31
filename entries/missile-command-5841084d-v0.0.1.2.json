@@ -1,0 +1,19 @@
+{
+  "id": "missile-command-5841084d-v0.0.1.2",
+  "title": "Missile Command",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.1.2",
+  "description": "Missile Command (Title ID: 5841084D, v0.0.1.2).",
+  "title_id": "5841084D",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Missile%20Command_5841084D_v0.0.1.2.zip",
+  "size_bytes": 35143878,
+  "sha1": "1D0E6C733795F39FDB91E58A5E5AD9D1EFF415C8",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

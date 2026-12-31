@@ -1,0 +1,19 @@
+{
+  "id": "heli-good-spelunker-5855022d-v0.0.0.0",
+  "title": "Heli Good Spelunker",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Heli Good Spelunker (Title ID: 5855022D, v0.0.0.0).",
+  "title_id": "5855022D",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Heli%20Good%20Spelunker_5855022D_v0.0.0.0.zip",
+  "size_bytes": 475334,
+  "sha1": "0331D682D70F51273A731C95E835D54A522113DA",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

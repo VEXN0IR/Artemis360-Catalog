@@ -1,0 +1,15 @@
+{
+  "id": "5841085e-marathon-durandal",
+  "title": "Marathon Durandal",
+  "name": "Marathon Durandal",
+  "title_id": "5841085E",
+  "game_title": "Marathon: Durandal",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Marathon%20Durandal_5841085E.zip",
+  "size_bytes": 6742478,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

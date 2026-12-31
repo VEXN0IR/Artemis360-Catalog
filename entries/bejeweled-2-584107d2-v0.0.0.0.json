@@ -1,0 +1,19 @@
+{
+  "id": "bejeweled-2-584107d2-v0.0.0.0",
+  "title": "Bejeweled 2",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Bejeweled 2 (Title ID: 584107D2, v0.0.0.0).",
+  "title_id": "584107D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Bejeweled%202_584107D2_v0.0.0.0.zip",
+  "size_bytes": 25411782,
+  "sha1": "00FAD60EF5258CD516806D5C61BACA100344A394",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,15 @@
+{
+  "id": "584114b0-prison-architect-xbox-360-edition",
+  "title": "Prison Architect Xbox 360 Edition",
+  "name": "Prison Architect Xbox 360 Edition",
+  "title_id": "584114B0",
+  "game_title": "Prison Architect: Xbox 360 Edition",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Prison%20Architect%20Xbox%20360%20Edition_584114B0.zip",
+  "size_bytes": 57564,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

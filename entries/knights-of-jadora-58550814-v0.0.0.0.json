@@ -1,0 +1,19 @@
+{
+  "id": "knights-of-jadora-58550814-v0.0.0.0",
+  "title": "Knights Of Jadora",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Knights Of Jadora (Title ID: 58550814, v0.0.0.0).",
+  "title_id": "58550814",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Knights%20Of%20Jadora_58550814_v0.0.0.0.zip",
+  "size_bytes": 97231046,
+  "sha1": "DBCC2896325642FE483F419CADDB52E2C31EA45D",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

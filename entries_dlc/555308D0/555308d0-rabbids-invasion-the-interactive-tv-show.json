@@ -1,0 +1,15 @@
+{
+  "id": "555308d0-rabbids-invasion-the-interactive-tv-show",
+  "title": "Rabbids Invasion The Interactive TV Show",
+  "name": "Rabbids Invasion The Interactive TV Show",
+  "title_id": "555308D0",
+  "game_title": "Rabbids Invasion: The Interactive TV Show",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Rabbids%20Invasion%20The%20Interactive%20TV%20Show_555308D0.zip",
+  "size_bytes": 7406765588,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

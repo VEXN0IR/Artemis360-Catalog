@@ -1,0 +1,19 @@
+{
+  "id": "manhunt-543807db-v0.0.0.0-efb7a7",
+  "title": "Manhunt",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Manhunt (Title ID: 543807DB, v0.0.0.0).",
+  "title_id": "543807DB",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbox_original_games/Manhunt_543807DB_v0.0.0.0_78CCE8F43C71B2932A4C758617B7037130950918.zip",
+  "size_bytes": 2661245222,
+  "sha1": "6D1AAB62431AD41782C776CA282FD5DE4447CEDE",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

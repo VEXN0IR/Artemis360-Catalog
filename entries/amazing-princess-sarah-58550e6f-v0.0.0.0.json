@@ -1,0 +1,19 @@
+{
+  "id": "amazing-princess-sarah-58550e6f-v0.0.0.0",
+  "title": "Amazing Princess Sarah",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Amazing Princess Sarah (Title ID: 58550E6F, v0.0.0.0).",
+  "title_id": "58550E6F",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Amazing%20Princess%20Sarah_58550E6F_v0.0.0.0.zip",
+  "size_bytes": 37126342,
+  "sha1": "CC0E843B11B764628E9595C777F3C6497A7E7F6A",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

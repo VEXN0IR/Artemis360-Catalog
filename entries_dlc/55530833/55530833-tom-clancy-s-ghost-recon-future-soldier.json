@@ -1,0 +1,15 @@
+{
+  "id": "55530833-tom-clancy-s-ghost-recon-future-soldier",
+  "title": "Tom Clancy's Ghost Recon Future Soldier",
+  "name": "Tom Clancy's Ghost Recon Future Soldier",
+  "title_id": "55530833",
+  "game_title": "Ghost Recon: Future Soldier",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Tom%20Clancy%27s%20Ghost%20Recon%20Future%20Soldier_55530833.zip",
+  "size_bytes": 4495074854,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

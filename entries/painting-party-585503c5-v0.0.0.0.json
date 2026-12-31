@@ -1,0 +1,19 @@
+{
+  "id": "painting-party-585503c5-v0.0.0.0",
+  "title": "Painting Party",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Painting Party (Title ID: 585503C5, v0.0.0.0).",
+  "title_id": "585503C5",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Painting%20Party_585503C5_v0.0.0.0.zip",
+  "size_bytes": 3027142,
+  "sha1": "3C85C9B970257A64CC0C1A11DE559759F6C5295A",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

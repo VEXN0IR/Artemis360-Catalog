@@ -1,0 +1,25 @@
+{
+  "id": "tu_425307e3_17fdbcb6_00000007_4",
+  "title": "Dishonored · Title Update 4",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU4",
+  "title_id": "425307E3",
+  "media_id": "17FDBCB6",
+  "base_version": "00000007",
+  "package_type": "raw_tu",
+  "tu_file": "TU_11561V3_000000S000000.0000000000107",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=23143",
+  "size_bytes": 4071424,
+  "added_date": "2013-08-17",
+  "description": "Official title update 4 for the disc with media ID 17FDBCB6 (base version 00000007), from XboxUnity.",
+  "_unity": {
+    "tuid": "23143",
+    "xboxunity_media": "17FDBCB6",
+    "xboxunity_base": "00000007",
+    "xboxunity_hash": "25A659F49DDE1AD2600B0A531234ADFA835013D3",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

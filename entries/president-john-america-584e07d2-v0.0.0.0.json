@@ -1,0 +1,19 @@
+{
+  "id": "president-john-america-584e07d2-v0.0.0.0",
+  "title": "President John America",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "President John America (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/President%20John%20America_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 128274630,
+  "sha1": "3AB3C6B6CB4987BE8BFFF0B62D4ED72E525EC6B5",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

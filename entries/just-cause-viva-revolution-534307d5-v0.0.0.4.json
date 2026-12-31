@@ -1,0 +1,19 @@
+{
+  "id": "just-cause-viva-revolution-534307d5-v0.0.0.4",
+  "title": "Just Cause Viva Revolution",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.4",
+  "description": "Just Cause Viva Revolution (Title ID: 534307D5, v0.0.0.4).",
+  "title_id": "534307D5",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_5/Just%20Cause%20Viva%20Revolution_534307D5_v0.0.0.4.zip",
+  "size_bytes": 5789794598,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "7C15FA48816B44C8AB11F54C98233475456D396E",
+  "requires_auth": false
+}

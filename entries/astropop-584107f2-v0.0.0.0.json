@@ -1,0 +1,19 @@
+{
+  "id": "astropop-584107f2-v0.0.0.0",
+  "title": "Astropop",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Astropop (Title ID: 584107F2, v0.0.0.0).",
+  "title_id": "584107F2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Astropop_584107F2_v0.0.0.0.zip",
+  "size_bytes": 27324614,
+  "sha1": "07F3541C9B7CD8B33E026504ED85527FCD1255AF",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

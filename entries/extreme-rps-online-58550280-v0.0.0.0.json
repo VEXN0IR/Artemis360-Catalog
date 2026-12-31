@@ -1,0 +1,19 @@
+{
+  "id": "extreme-rps-online-58550280-v0.0.0.0",
+  "title": "Extreme RPS Online",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Extreme RPS Online (Title ID: 58550280, v0.0.0.0).",
+  "title_id": "58550280",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Extreme%20RPS%20Online_58550280_v0.0.0.0.zip",
+  "size_bytes": 52555974,
+  "sha1": "2540A1D5828FBE9D4F4732B9EF895D5FE7A037DA",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

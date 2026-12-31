@@ -1,0 +1,25 @@
+{
+  "id": "tu_4256081e_7d760fc9_00000018_3",
+  "title": "Disney Infinity · Title Update 3",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU3",
+  "title_id": "4256081E",
+  "media_id": "7D760FC9",
+  "base_version": "00000018",
+  "package_type": "raw_tu",
+  "tu_file": "tu00000018_00000000",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=23431",
+  "size_bytes": 32845824,
+  "added_date": "2013-12-29",
+  "description": "Official title update 3 for the disc with media ID 7D760FC9 (base version 00000018), from XboxUnity.",
+  "_unity": {
+    "tuid": "23431",
+    "xboxunity_media": "7D760FC9",
+    "xboxunity_base": "00000018",
+    "xboxunity_hash": "4367A120F6CDABCF6688964DEF24A24049078289",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "denizen-s-den-the-black-knight-58550b09-v0.0.0.0",
+  "title": "Denizen's Den-The Black Knight",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Denizen's Den-The Black Knight (Title ID: 58550B09, v0.0.0.0).",
+  "title_id": "58550B09",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Denizen%27s%20Den-The%20Black%20Knight_58550B09_v0.0.0.0.zip",
+  "size_bytes": 40911046,
+  "sha1": "BF74BB57211F8E59E491858BA2AB14A4B7F05DD8",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

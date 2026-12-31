@@ -1,0 +1,19 @@
+{
+  "id": "insane-zombie-carnage-58550aff-v0.0.0.0",
+  "title": "Insane Zombie Carnage",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Insane Zombie Carnage (Title ID: 58550AFF, v0.0.0.0).",
+  "title_id": "58550AFF",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Insane%20Zombie%20Carnage_58550AFF_v0.0.0.0.zip",
+  "size_bytes": 13521094,
+  "sha1": "E4AB6327FF04C84D2E54C9BD5DF3758F0314398A",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

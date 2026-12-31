@@ -1,0 +1,15 @@
+{
+  "id": "584807f9-espn-add-on",
+  "title": "ESPN Add-on",
+  "name": "ESPN Add-on",
+  "title_id": "584807F9",
+  "game_title": "ESPN Add-on",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/ESPN%20Add-on_584807F9.zip",
+  "size_bytes": 115114,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "fluffy-operation-overkill-585508be-v0.0.0.0",
+  "title": "Fluffy Operation Overkill",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Fluffy Operation Overkill (Title ID: 585508BE, v0.0.0.0).",
+  "title_id": "585508BE",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Fluffy%20Operation%20Overkill_585508BE_v0.0.0.0.zip",
+  "size_bytes": 104554694,
+  "sha1": "C807C418F7F64472E5DA1783927A24D7C83C16F1",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

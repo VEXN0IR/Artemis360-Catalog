@@ -1,0 +1,19 @@
+{
+  "id": "x-over-584e07d2-v0.0.0.0",
+  "title": "X OVER（クロス・オーバー）",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "X OVER（クロス・オーバー） (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/X%20OVER%EF%BC%88%E3%82%AF%E3%83%AD%E3%82%B9%E3%83%BB%E3%82%AA%E3%83%BC%E3%83%90%E3%83%BC%EF%BC%89_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 116547782,
+  "sha1": "8D6D17720B8C04D1595FFA73CB5095679FC02AE5",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "block-world-58550bb1-v0.0.0.0",
+  "title": "Block World",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Block World (Title ID: 58550BB1, v0.0.0.0).",
+  "title_id": "58550BB1",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Block%20World_58550BB1_v0.0.0.0.zip",
+  "size_bytes": 43090118,
+  "sha1": "ECCCDBB9591E6BC285F3638E9EE4AF3017673B99",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

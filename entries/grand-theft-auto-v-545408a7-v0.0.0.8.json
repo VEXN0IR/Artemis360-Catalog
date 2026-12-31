@@ -1,0 +1,19 @@
+{
+  "id": "grand-theft-auto-v-545408a7-v0.0.0.8",
+  "title": "Grand Theft Auto V",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.8",
+  "description": "Grand Theft Auto V (Title ID: 545408A7, v0.0.0.8).",
+  "title_id": "545408A7",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_4/Grand%20Theft%20Auto%20V_545408A7_v0.0.0.8.zip",
+  "size_bytes": 8188387622,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "F1FBDBFC13C0B7CF4F2932068BEBDE3C2648311E",
+  "requires_auth": false
+}

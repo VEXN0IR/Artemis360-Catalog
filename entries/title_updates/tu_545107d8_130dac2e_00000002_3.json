@@ -1,0 +1,25 @@
+{
+  "id": "tu_545107d8_130dac2e_00000002_3",
+  "title": "Frontlines:Fuel of War · Title Update 3",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU3",
+  "title_id": "545107D8",
+  "media_id": "130DAC2E",
+  "base_version": "00000002",
+  "package_type": "raw_tu",
+  "tu_file": "TU_1A521UO_0000008000000.00000000000O2",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=24154",
+  "size_bytes": 2019328,
+  "added_date": "2015-01-06",
+  "description": "Official title update 3 for the disc with media ID 130DAC2E (base version 00000002), from XboxUnity.",
+  "_unity": {
+    "tuid": "24154",
+    "xboxunity_media": "130DAC2E",
+    "xboxunity_base": "00000002",
+    "xboxunity_hash": "0F7C8694DF9402BCC1951B1CE57E1B726ED68799",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

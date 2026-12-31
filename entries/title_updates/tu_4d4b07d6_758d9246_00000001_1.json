@@ -1,0 +1,25 @@
+{
+  "id": "tu_4d4b07d6_758d9246_00000001_1",
+  "title": "Carrier Command · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "4D4B07D6",
+  "media_id": "758D9246",
+  "base_version": "00000001",
+  "package_type": "raw_tu",
+  "tu_file": "TU_16KM1UM_0000004000000.0000000000081",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=22525",
+  "size_bytes": 3436544,
+  "added_date": "2012-10-03",
+  "description": "Official title update 1 for the disc with media ID 758D9246 (base version 00000001), from XboxUnity.",
+  "_unity": {
+    "tuid": "22525",
+    "xboxunity_media": "758D9246",
+    "xboxunity_base": "00000001",
+    "xboxunity_hash": "2C9E021522814B986ABA267A9B412013088FAD94",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

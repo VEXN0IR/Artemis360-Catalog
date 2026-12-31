@@ -1,0 +1,19 @@
+{
+  "id": "live-draft-tracker-5841093a-v0.0.1.2",
+  "title": "Live Draft Tracker",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Demos",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.1.2",
+  "description": "Live Draft Tracker (Title ID: 5841093A, v0.0.1.2).",
+  "title_id": "5841093A",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_game_trials/Live%20Draft%20Tracker_5841093A_v0.0.1.2.zip",
+  "size_bytes": 352055494,
+  "sha1": "D080069810CDA31848ABFB735E9600C5D9009589",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "defy-gravity-extended-58550a6a-v0.0.0.0",
+  "title": "Defy Gravity Extended",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Defy Gravity Extended (Title ID: 58550A6A, v0.0.0.0).",
+  "title_id": "58550A6A",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Defy%20Gravity%20Extended_58550A6A_v0.0.0.0.zip",
+  "size_bytes": 45740230,
+  "sha1": "6BDEF6A40FCB08A61E7774475DE88E6CA429B1D0",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,25 @@
+{
+  "id": "tu_5454087d_32400dc0_00000001_2",
+  "title": "Mafia II · Title Update 2",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU2",
+  "title_id": "5454087D",
+  "media_id": "32400DC0",
+  "base_version": "00000001",
+  "package_type": "raw_tu",
+  "tu_file": "TU_1A5823T_0000004000000.00000000000G1",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=21821",
+  "size_bytes": 2609152,
+  "added_date": "2011-08-19",
+  "description": "Official title update 2 for the disc with media ID 32400DC0 (base version 00000001), from XboxUnity.",
+  "_unity": {
+    "tuid": "21821",
+    "xboxunity_media": "32400DC0",
+    "xboxunity_base": "00000001",
+    "xboxunity_hash": "9853665D01693666F48970CB3C3A3C0D8051A733",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

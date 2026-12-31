@@ -1,0 +1,15 @@
+{
+  "id": "534407fc-way-of-the-samurai-3",
+  "title": "Way of the Samurai 3",
+  "name": "Way of the Samurai 3",
+  "title_id": "534407FC",
+  "game_title": "Way of the Samurai 3",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Way%20of%20the%20Samurai%203_534407FC.zip",
+  "size_bytes": 131542,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

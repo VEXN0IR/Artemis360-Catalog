@@ -1,0 +1,19 @@
+{
+  "id": "il-2-sturmovik-birds-of-prey-464f07d1-v0.0.0.5",
+  "title": "IL-2 Sturmovik Birds of Prey",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.5",
+  "description": "IL-2 Sturmovik Birds of Prey (Title ID: 464F07D1, v0.0.0.5).",
+  "title_id": "464F07D1",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_5/IL-2%20Sturmovik%20Birds%20of%20Prey_464F07D1_v0.0.0.5.zip",
+  "size_bytes": 3755249958,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "71C5FD3CA1B554F3D875A186D9DEA4B371AD5FB8",
+  "requires_auth": false
+}

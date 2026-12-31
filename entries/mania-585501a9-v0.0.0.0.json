@@ -1,0 +1,19 @@
+{
+  "id": "mania-585501a9-v0.0.0.0",
+  "title": "Mania",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Mania (Title ID: 585501A9, v0.0.0.0).",
+  "title_id": "585501A9",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Mania_585501A9_v0.0.0.0.zip",
+  "size_bytes": 42533062,
+  "sha1": "6368C084060A9FA4CDD0DC37B600953C3ADF077D",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

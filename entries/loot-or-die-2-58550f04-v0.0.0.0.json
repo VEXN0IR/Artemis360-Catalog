@@ -1,0 +1,19 @@
+{
+  "id": "loot-or-die-2-58550f04-v0.0.0.0",
+  "title": "Loot or Die 2",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Loot or Die 2 (Title ID: 58550F04, v0.0.0.0).",
+  "title_id": "58550F04",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Loot%20or%20Die%202_58550F04_v0.0.0.0.zip",
+  "size_bytes": 19902662,
+  "sha1": "B4F81E40A9BF3341DF084EFC58F5F960FCF97843",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

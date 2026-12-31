@@ -1,0 +1,25 @@
+{
+  "id": "tu_4b4d07e7_413f332c_00000002_2",
+  "title": "Sacred 3 · Title Update 2",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU2",
+  "title_id": "4B4D07E7",
+  "media_id": "413F332C",
+  "base_version": "00000002",
+  "package_type": "raw_tu",
+  "tu_file": "tu00000002_00000000",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=23919",
+  "size_bytes": 45076480,
+  "added_date": "2014-10-22",
+  "description": "Official title update 2 for the disc with media ID 413F332C (base version 00000002), from XboxUnity.",
+  "_unity": {
+    "tuid": "23919",
+    "xboxunity_media": "413F332C",
+    "xboxunity_base": "00000002",
+    "xboxunity_hash": "46EE2E2E01BC7022501F7845464F44756855BACC",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

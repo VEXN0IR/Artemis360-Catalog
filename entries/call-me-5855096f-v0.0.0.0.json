@@ -1,0 +1,19 @@
+{
+  "id": "call-me-5855096f-v0.0.0.0",
+  "title": "Call Me",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Call Me (Title ID: 5855096F, v0.0.0.0).",
+  "title_id": "5855096F",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Call%20Me_5855096F_v0.0.0.0.zip",
+  "size_bytes": 41472198,
+  "sha1": "99E537AD2CE06D39D61EAC8C559D0F11F29131A1",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

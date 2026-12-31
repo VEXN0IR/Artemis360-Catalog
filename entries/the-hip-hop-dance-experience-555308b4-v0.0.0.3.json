@@ -1,0 +1,19 @@
+{
+  "id": "the-hip-hop-dance-experience-555308b4-v0.0.0.3",
+  "title": "The Hip Hop Dance Experience",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.3",
+  "description": "The Hip Hop Dance Experience (Title ID: 555308B4, v0.0.0.3).",
+  "title_id": "555308B4",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_8/The%20Hip%20Hop%20Dance%20Experience_555308B4_v0.0.0.3.zip",
+  "size_bytes": 3798192422,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "D62C911DE9BADC61507B4B8C4C5F13880C644772",
+  "requires_auth": false
+}

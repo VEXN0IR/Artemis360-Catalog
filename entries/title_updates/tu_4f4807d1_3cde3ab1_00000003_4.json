@@ -1,0 +1,25 @@
+{
+  "id": "tu_4f4807d1_3cde3ab1_00000003_4",
+  "title": "NASCAR '15 · Title Update 4",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU4",
+  "title_id": "4F4807D1",
+  "media_id": "3CDE3AB1",
+  "base_version": "00000003",
+  "package_type": "raw_tu",
+  "tu_file": "tu00000003_00000000",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=24423",
+  "size_bytes": 108781568,
+  "added_date": "2015-11-09",
+  "description": "Official title update 4 for the disc with media ID 3CDE3AB1 (base version 00000003), from XboxUnity.",
+  "_unity": {
+    "tuid": "24423",
+    "xboxunity_media": "3CDE3AB1",
+    "xboxunity_base": "00000003",
+    "xboxunity_hash": "C41B15CADC8C78F56DA6947EE43D3B4D1C8BB864",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

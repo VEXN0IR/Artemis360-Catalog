@@ -1,0 +1,19 @@
+{
+  "id": "x-men-58410b11-v0.0.0.1",
+  "title": "X-MEN",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.1",
+  "description": "X-MEN (Title ID: 58410B11, v0.0.0.1).",
+  "title_id": "58410B11",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/X-MEN_58410B11_v0.0.0.1.zip",
+  "size_bytes": 45338822,
+  "sha1": "841FE4D6CDBC802FB419BD9DFBBA33579666E1F9",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

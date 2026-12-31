@@ -1,0 +1,19 @@
+{
+  "id": "cyber-lander-mission-space-585505d5-v0.0.0.0",
+  "title": "Cyber Lander Mission Space",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Cyber Lander Mission Space (Title ID: 585505D5, v0.0.0.0).",
+  "title_id": "585505D5",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Cyber%20Lander%20Mission%20Space_585505D5_v0.0.0.0.zip",
+  "size_bytes": 14565574,
+  "sha1": "34FE8952823AFEF70DD0141AF9A74B273DB63547",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

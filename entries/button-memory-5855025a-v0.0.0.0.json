@@ -1,0 +1,19 @@
+{
+  "id": "button-memory-5855025a-v0.0.0.0",
+  "title": "Button Memory",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Button Memory (Title ID: 5855025A, v0.0.0.0).",
+  "title_id": "5855025A",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Button%20Memory_5855025A_v0.0.0.0.zip",
+  "size_bytes": 18632902,
+  "sha1": "84D22F2124FF33243A174E9A6F3E7D29CF4FF0DF",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

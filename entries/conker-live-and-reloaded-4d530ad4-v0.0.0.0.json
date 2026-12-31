@@ -1,0 +1,19 @@
+{
+  "id": "conker-live-and-reloaded-4d530ad4-v0.0.0.0",
+  "title": "Conker Live and Reloaded",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Conker Live and Reloaded (Title ID: 4D530AD4, v0.0.0.0).",
+  "title_id": "4D530AD4",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbox_original_games/Conker%20Live%20and%20Reloaded_4D530AD4_v0.0.0.0_D35AA639D82ABB35517B6EACB97AC52E32262C80.zip",
+  "size_bytes": 4899393830,
+  "sha1": "E9D7925A3CA773F001B1DB09EC1A04B47DCB778C",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

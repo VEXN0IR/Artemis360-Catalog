@@ -1,0 +1,19 @@
+{
+  "id": "fire-pro-wrestling-58410a82-v0.0.0.4",
+  "title": "Fire Pro Wrestling",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.4",
+  "description": "Fire Pro Wrestling (Title ID: 58410A82, v0.0.0.4).",
+  "title_id": "58410A82",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Fire%20Pro%20Wrestling_58410A82_v0.0.0.4.zip",
+  "size_bytes": 844452038,
+  "sha1": "11D13343D7D470B33D8C23BC7DA591B3D1A5A635",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

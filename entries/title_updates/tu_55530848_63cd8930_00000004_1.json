@@ -1,0 +1,25 @@
+{
+  "id": "tu_55530848_63cd8930_00000004_1",
+  "title": "Tom Clancy€s H.A.W.X. 2 · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "55530848",
+  "media_id": "63CD8930",
+  "base_version": "00000004",
+  "package_type": "raw_tu",
+  "tu_file": "TU_1AL6228_000000G000000.0000000000084",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=24089",
+  "size_bytes": 1171456,
+  "added_date": "2014-12-21",
+  "description": "Official title update 1 for the disc with media ID 63CD8930 (base version 00000004), from XboxUnity.",
+  "_unity": {
+    "tuid": "24089",
+    "xboxunity_media": "63CD8930",
+    "xboxunity_base": "00000004",
+    "xboxunity_hash": "94C82982FCC26A90901226AC20E482B0B4562141",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

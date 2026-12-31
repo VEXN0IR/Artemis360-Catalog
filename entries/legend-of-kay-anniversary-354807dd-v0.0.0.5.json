@@ -1,0 +1,19 @@
+{
+  "id": "legend-of-kay-anniversary-354807dd-v0.0.0.5",
+  "title": "Legend of Kay Anniversary",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.5",
+  "description": "Legend of Kay Anniversary (Title ID: 354807DD, v0.0.0.5).",
+  "title_id": "354807DD",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_5/Legend%20of%20Kay%20Anniversary_354807DD_v0.0.0.5.zip",
+  "size_bytes": 2866614566,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "CC27101C55910C4E33FA57128A4FD4012601E782",
+  "requires_auth": false
+}

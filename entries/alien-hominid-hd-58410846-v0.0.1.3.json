@@ -1,0 +1,19 @@
+{
+  "id": "alien-hominid-hd-58410846-v0.0.1.3",
+  "title": "Alien Hominid HD",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.1.3",
+  "description": "Alien Hominid HD (Title ID: 58410846, v0.0.1.3).",
+  "title_id": "58410846",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Alien%20Hominid%20HD_58410846_v0.0.1.3.zip",
+  "size_bytes": 51749062,
+  "sha1": "0BD97F85933443A82C150FB510F81642997482A8",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

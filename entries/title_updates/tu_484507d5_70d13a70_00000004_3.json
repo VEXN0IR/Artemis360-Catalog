@@ -1,0 +1,25 @@
+{
+  "id": "tu_484507d5_70d13a70_00000004_3",
+  "title": "Rugby League Live 2 · Title Update 3",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU3",
+  "title_id": "484507D5",
+  "media_id": "70D13A70",
+  "base_version": "00000004",
+  "package_type": "raw_tu",
+  "tu_file": "tu00000004_00000000",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=23385",
+  "size_bytes": 5365760,
+  "added_date": "2013-12-13",
+  "description": "Official title update 3 for the disc with media ID 70D13A70 (base version 00000004), from XboxUnity.",
+  "_unity": {
+    "tuid": "23385",
+    "xboxunity_media": "70D13A70",
+    "xboxunity_base": "00000004",
+    "xboxunity_hash": "004674BEF9CDFDB8E82A2081E1FAED8DA9D328BD",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

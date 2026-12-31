@@ -1,0 +1,19 @@
+{
+  "id": "rush-n-attack-58410819-v0.0.1.2",
+  "title": "Rush'n Attack",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.1.2",
+  "description": "Rush'n Attack (Title ID: 58410819, v0.0.1.2).",
+  "title_id": "58410819",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Rush%27n%20Attack_58410819_v0.0.1.2.zip",
+  "size_bytes": 41816262,
+  "sha1": "4364655E73370C274095FCA47EDE762A85C41736",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

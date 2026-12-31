@@ -1,0 +1,15 @@
+{
+  "id": "584111f5-joe-danger-special-edition",
+  "title": "Joe Danger Special Edition",
+  "name": "Joe Danger Special Edition",
+  "title_id": "584111F5",
+  "game_title": "Joe Danger Special Edition",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Joe%20Danger%20Special%20Edition_584111F5.zip",
+  "size_bytes": 44998904,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "writer-s-block-584e07d2-v0.0.0.0",
+  "title": "Writer's Block",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Writer's Block (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Writer%27s%20Block_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 28786886,
+  "sha1": "C0C7AFD69071FC2BAC71C89935418E1C4F2360E9",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

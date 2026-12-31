@@ -1,0 +1,19 @@
+{
+  "id": "excruciating-guitar-voyage-5855067c-v0.0.0.0",
+  "title": "Excruciating Guitar Voyage",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Excruciating Guitar Voyage (Title ID: 5855067C, v0.0.0.0).",
+  "title_id": "5855067C",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Excruciating%20Guitar%20Voyage_5855067C_v0.0.0.0.zip",
+  "size_bytes": 126329030,
+  "sha1": "F1B57D7066AF55DC60F2F6592612F4353C3254D3",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

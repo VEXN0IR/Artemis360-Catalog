@@ -1,0 +1,15 @@
+{
+  "id": "57520835-lego-marvel-super-heroes",
+  "title": "LEGO Marvel Super Heroes",
+  "name": "LEGO Marvel Super Heroes",
+  "title_id": "57520835",
+  "game_title": "LEGO Marvel",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/LEGO%20Marvel%20Super%20Heroes_57520835.zip",
+  "size_bytes": 479672,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

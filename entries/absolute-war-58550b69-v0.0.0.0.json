@@ -1,0 +1,19 @@
+{
+  "id": "absolute-war-58550b69-v0.0.0.0",
+  "title": "Absolute War",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Absolute War (Title ID: 58550B69, v0.0.0.0).",
+  "title_id": "58550B69",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Absolute%20War_58550B69_v0.0.0.0.zip",
+  "size_bytes": 2859206,
+  "sha1": "5FD20241F24420900313ADFEAED0B64549A5515E",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,15 @@
+{
+  "id": "4156084c-transformers-war-for-cybertron",
+  "title": "Transformers War for Cybertron",
+  "name": "Transformers War for Cybertron",
+  "title_id": "4156084C",
+  "game_title": "Transformers: WFC",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Transformers%20War%20for%20Cybertron_4156084C.zip",
+  "size_bytes": 915313722,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

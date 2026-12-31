@@ -1,0 +1,19 @@
+{
+  "id": "livelayer-prototype-585502ad-v0.0.0.0",
+  "title": "LIVELAYER PROTOTYPE",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "LIVELAYER PROTOTYPE (Title ID: 585502AD, v0.0.0.0).",
+  "title_id": "585502AD",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/LIVELAYER%20PROTOTYPE_585502AD_v0.0.0.0.zip",
+  "size_bytes": 43659462,
+  "sha1": "DB1B7468E776D673AB1628D68D01F9EC68A5D2CC",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

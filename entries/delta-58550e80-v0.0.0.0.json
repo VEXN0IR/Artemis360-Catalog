@@ -1,0 +1,19 @@
+{
+  "id": "delta-58550e80-v0.0.0.0",
+  "title": "DELTA",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "DELTA (Title ID: 58550E80, v0.0.0.0).",
+  "title_id": "58550E80",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/DELTA_58550E80_v0.0.0.0.zip",
+  "size_bytes": 4104390,
+  "sha1": "DDE3F9CDD4E48812865F684FA3FDD5CC0E45FE5A",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

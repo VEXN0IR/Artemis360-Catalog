@@ -1,0 +1,19 @@
+{
+  "id": "minecraft-xbox-360-edition-58411437-v0.0.0.1",
+  "title": "Minecraft Xbox 360 Edition",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.1",
+  "description": "Minecraft Xbox 360 Edition (Title ID: 58411437, v0.0.0.1).",
+  "title_id": "58411437",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Minecraft%20Xbox%20360%20Edition_58411437_v0.0.0.1.zip",
+  "size_bytes": 27410630,
+  "sha1": "4A1E147E924FD783D43A2ABF7CD523BE9E649A19",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

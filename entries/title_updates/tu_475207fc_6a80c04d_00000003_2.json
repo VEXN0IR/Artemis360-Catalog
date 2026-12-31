@@ -1,0 +1,25 @@
+{
+  "id": "tu_475207fc_6a80c04d_00000003_2",
+  "title": "Under Defeat HD · Title Update 2",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU2",
+  "title_id": "475207FC",
+  "media_id": "6A80C04D",
+  "base_version": "00000003",
+  "package_type": "raw_tu",
+  "tu_file": "TU_13L41VS_000000C000000.00000000000G3",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=23170",
+  "size_bytes": 704512,
+  "added_date": "2013-08-30",
+  "description": "Official title update 2 for the disc with media ID 6A80C04D (base version 00000003), from XboxUnity.",
+  "_unity": {
+    "tuid": "23170",
+    "xboxunity_media": "6A80C04D",
+    "xboxunity_base": "00000003",
+    "xboxunity_hash": "A7F57A8821B69466FE9D22516D6E00ECCAB13C65",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

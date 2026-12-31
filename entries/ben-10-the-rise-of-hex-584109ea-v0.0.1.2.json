@@ -1,0 +1,19 @@
+{
+  "id": "ben-10-the-rise-of-hex-584109ea-v0.0.1.2",
+  "title": "Ben 10 The Rise of Hex",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Demos",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.1.2",
+  "description": "Ben 10 The Rise of Hex (Title ID: 584109EA, v0.0.1.2).",
+  "title_id": "584109EA",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_game_trials/Ben%2010%20The%20Rise%20of%20Hex_584109EA_v0.0.1.2.zip",
+  "size_bytes": 203403462,
+  "sha1": "7109510E2FB71F5D07760EF5F35D77F4F5340044",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

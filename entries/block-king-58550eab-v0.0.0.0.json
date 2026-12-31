@@ -1,0 +1,19 @@
+{
+  "id": "block-king-58550eab-v0.0.0.0",
+  "title": "Block King",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Block King (Title ID: 58550EAB, v0.0.0.0).",
+  "title_id": "58550EAB",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Block%20King_58550EAB_v0.0.0.0.zip",
+  "size_bytes": 17236166,
+  "sha1": "5E38FC42AC1C8F6C38B444521B39FF1476095A54",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

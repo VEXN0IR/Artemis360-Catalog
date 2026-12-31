@@ -1,0 +1,15 @@
+{
+  "id": "4b4e084d-castlevania-lords-of-shadow-2",
+  "title": "Castlevania Lords of Shadow 2",
+  "name": "Castlevania Lords of Shadow 2",
+  "title_id": "4B4E084D",
+  "game_title": "Castlevania: Lords of Shadow 2",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Castlevania%20Lords%20of%20Shadow%202_4B4E084D.zip",
+  "size_bytes": 1788445744,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

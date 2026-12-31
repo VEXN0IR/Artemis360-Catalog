@@ -1,0 +1,19 @@
+{
+  "id": "joy-ride-turbo-5841125e-v0.0.0.2",
+  "title": "Joy Ride Turbo",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.2",
+  "description": "Joy Ride Turbo (Title ID: 5841125E, v0.0.0.2).",
+  "title_id": "5841125E",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Joy%20Ride%20Turbo_5841125E_v0.0.0.2.zip",
+  "size_bytes": 861188294,
+  "sha1": "0D3209188AAD0EA0727A6358C1F6415C6FD5685E",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

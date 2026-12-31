@@ -1,0 +1,19 @@
+{
+  "id": "kollosus-roar-58550e16-v0.0.0.0",
+  "title": "Kollosus Roar",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Kollosus Roar (Title ID: 58550E16, v0.0.0.0).",
+  "title_id": "58550E16",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Kollosus%20Roar_58550E16_v0.0.0.0.zip",
+  "size_bytes": 19681478,
+  "sha1": "187F33F6BECF2F88AB4F7ABEA4FFB20FA274651D",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

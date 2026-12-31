@@ -1,0 +1,19 @@
+{
+  "id": "maison-kanraku-58550ed6-v0.0.0.0",
+  "title": "Maison Kanraku",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Maison Kanraku (Title ID: 58550ED6, v0.0.0.0).",
+  "title_id": "58550ED6",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Maison%20Kanraku_58550ED6_v0.0.0.0.zip",
+  "size_bytes": 7254214,
+  "sha1": "8864CDBC23979CFB44DA9B396D8472E4DCC602D9",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

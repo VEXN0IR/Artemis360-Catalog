@@ -1,0 +1,19 @@
+{
+  "id": "flatland-585504f3-v0.0.0.0",
+  "title": "Flatland",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Flatland (Title ID: 585504F3, v0.0.0.0).",
+  "title_id": "585504F3",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Flatland_585504F3_v0.0.0.0.zip",
+  "size_bytes": 139903174,
+  "sha1": "131AADE35253BB5FFA61326981F1438334B905B6",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

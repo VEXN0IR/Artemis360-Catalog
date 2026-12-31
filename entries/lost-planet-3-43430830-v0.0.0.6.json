@@ -1,0 +1,19 @@
+{
+  "id": "lost-planet-3-43430830-v0.0.0.6",
+  "title": "Lost Planet 3",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.6",
+  "description": "Lost Planet 3 (Title ID: 43430830, v0.0.0.6).",
+  "title_id": "43430830",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_5/Lost%20Planet%203_43430830_v0.0.0.6.zip",
+  "size_bytes": 7537393958,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "BA3870D435779A7E7DC74955CF67FB3AF0E69746",
+  "requires_auth": false
+}

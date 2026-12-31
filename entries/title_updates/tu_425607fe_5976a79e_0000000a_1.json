@@ -1,0 +1,25 @@
+{
+  "id": "tu_425607fe_5976a79e_0000000a_1",
+  "title": "Cars 2: The Video Game · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "425607FE",
+  "media_id": "5976A79E",
+  "base_version": "0000000A",
+  "package_type": "raw_tu",
+  "tu_file": "tu0000000a_00000000",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=24719",
+  "size_bytes": 884736,
+  "added_date": "2026-12-26",
+  "description": "Official title update 1 for the disc with media ID 5976A79E (base version 0000000A), from XboxUnity.",
+  "_unity": {
+    "tuid": "24719",
+    "xboxunity_media": "5976A79E",
+    "xboxunity_base": "0000000A",
+    "xboxunity_hash": "EE9AD99125DE384B9DF20855D991C2C7F4360DF5",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

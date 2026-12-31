@@ -1,0 +1,15 @@
+{
+  "id": "4b5607e8-dead-or-alive-5-ultimate",
+  "title": "Dead or Alive 5 Ultimate",
+  "name": "Dead or Alive 5 Ultimate",
+  "title_id": "4B5607E8",
+  "game_title": "DOA5 Ultimate",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Dead%20or%20Alive%205%20Ultimate_4B5607E8.zip",
+  "size_bytes": 3909094754,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

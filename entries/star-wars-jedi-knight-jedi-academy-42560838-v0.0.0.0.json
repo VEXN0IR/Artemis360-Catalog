@@ -1,0 +1,19 @@
+{
+  "id": "star-wars-jedi-knight-jedi-academy-42560838-v0.0.0.0",
+  "title": "Star Wars Jedi Knight Jedi Academy",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Star Wars Jedi Knight Jedi Academy (Title ID: 42560838, v0.0.0.0).",
+  "title_id": "42560838",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbox_original_games/Star%20Wars%20Jedi%20Knight%20Jedi%20Academy_42560838_v0.0.0.0_6A087F990D1C5A7026B99AC0D3D9C926CD739A60.zip",
+  "size_bytes": 1694724294,
+  "sha1": "879F0793777F2FBB5B9EED45474127C050B82532",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

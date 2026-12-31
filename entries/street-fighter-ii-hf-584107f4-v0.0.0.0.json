@@ -1,0 +1,19 @@
+{
+  "id": "street-fighter-ii-hf-584107f4-v0.0.0.0",
+  "title": "Street Fighter II' HF",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Street Fighter II' HF (Title ID: 584107F4, v0.0.0.0).",
+  "title_id": "584107F4",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Street%20Fighter%20II%27%20HF_584107F4_v0.0.0.0.zip",
+  "size_bytes": 51093702,
+  "sha1": "F61639B1F6235993573976AE13EA79F15E736084",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

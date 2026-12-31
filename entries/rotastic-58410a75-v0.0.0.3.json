@@ -1,0 +1,19 @@
+{
+  "id": "rotastic-58410a75-v0.0.0.3",
+  "title": "Rotastic",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.3",
+  "description": "Rotastic (Title ID: 58410A75, v0.0.0.3).",
+  "title_id": "58410A75",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Rotastic_58410A75_v0.0.0.3.zip",
+  "size_bytes": 216211654,
+  "sha1": "DAF634F96634333B12DD3C859DA01D2C13CB87EF",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

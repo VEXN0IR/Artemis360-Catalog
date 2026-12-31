@@ -1,0 +1,25 @@
+{
+  "id": "tu_42560802_24b81dd2_00000002_1",
+  "title": "LEGO Pirates of the Caribbean: The Video Game · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "42560802",
+  "media_id": "24B81DD2",
+  "base_version": "00000002",
+  "package_type": "raw_tu",
+  "tu_file": "TU_115C202_0000008000000.0000000000082",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=21849",
+  "size_bytes": 2220032,
+  "added_date": "2011-09-10",
+  "description": "Official title update 1 for the disc with media ID 24B81DD2 (base version 00000002), from XboxUnity.",
+  "_unity": {
+    "tuid": "21849",
+    "xboxunity_media": "24B81DD2",
+    "xboxunity_base": "00000002",
+    "xboxunity_hash": "B979FE91EFBDC24DDF1D17CC99F8D7ABDD6F9C92",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

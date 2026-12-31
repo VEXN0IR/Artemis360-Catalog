@@ -1,0 +1,19 @@
+{
+  "id": "supreme-commander-415907d1-v0.0.0.3",
+  "title": "Supreme Commander",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.3",
+  "description": "Supreme Commander (Title ID: 415907D1, v0.0.0.3).",
+  "title_id": "415907D1",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_7/Supreme%20Commander_415907D1_v0.0.0.3.zip",
+  "size_bytes": 3873325350,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "E2B168D4DA86C8BB0626264010C11DC109E02CAE",
+  "requires_auth": false
+}

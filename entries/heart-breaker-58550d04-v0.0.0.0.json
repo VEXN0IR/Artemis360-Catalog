@@ -1,0 +1,19 @@
+{
+  "id": "heart-breaker-58550d04-v0.0.0.0",
+  "title": "Heart Breaker",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Heart Breaker (Title ID: 58550D04, v0.0.0.0).",
+  "title_id": "58550D04",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Heart%20Breaker_58550D04_v0.0.0.0.zip",
+  "size_bytes": 18006214,
+  "sha1": "C27AAD1579CF092F30234284E73102D90D916045",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

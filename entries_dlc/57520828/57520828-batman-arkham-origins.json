@@ -1,0 +1,15 @@
+{
+  "id": "57520828-batman-arkham-origins",
+  "title": "Batman Arkham Origins",
+  "name": "Batman Arkham Origins",
+  "title_id": "57520828",
+  "game_title": "Batman: Arkham Origins",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Batman%20Arkham%20Origins_57520828.zip",
+  "size_bytes": 5194013916,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

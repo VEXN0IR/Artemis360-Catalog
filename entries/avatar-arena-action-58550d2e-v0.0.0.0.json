@@ -1,0 +1,19 @@
+{
+  "id": "avatar-arena-action-58550d2e-v0.0.0.0",
+  "title": "Avatar Arena Action",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Avatar Arena Action (Title ID: 58550D2E, v0.0.0.0).",
+  "title_id": "58550D2E",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Avatar%20Arena%20Action_58550D2E_v0.0.0.0.zip",
+  "size_bytes": 305094854,
+  "sha1": "186B14FA0D0855453C4F7B0A908FF3491B6647CF",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

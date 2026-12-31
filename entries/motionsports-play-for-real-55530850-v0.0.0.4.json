@@ -1,0 +1,19 @@
+{
+  "id": "motionsports-play-for-real-55530850-v0.0.0.4",
+  "title": "Motionsports Play for Real",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.4",
+  "description": "Motionsports Play for Real (Title ID: 55530850, v0.0.0.4).",
+  "title_id": "55530850",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_6/Motionsports%20Play%20for%20Real_55530850_v0.0.0.4.zip",
+  "size_bytes": 2609860902,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "3EB791B794AAC13276456B19CF4697093B5D77E5",
+  "requires_auth": false
+}

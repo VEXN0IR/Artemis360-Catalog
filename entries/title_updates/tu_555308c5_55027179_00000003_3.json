@@ -1,0 +1,25 @@
+{
+  "id": "tu_555308c5_55027179_00000003_3",
+  "title": "The Stick of Truth · Title Update 3",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU3",
+  "title_id": "555308C5",
+  "media_id": "55027179",
+  "base_version": "00000003",
+  "package_type": "raw_tu",
+  "tu_file": "tu00000003_00000000",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=23676",
+  "size_bytes": 12615680,
+  "added_date": "2014-04-23",
+  "description": "Official title update 3 for the disc with media ID 55027179 (base version 00000003), from XboxUnity.",
+  "_unity": {
+    "tuid": "23676",
+    "xboxunity_media": "55027179",
+    "xboxunity_base": "00000003",
+    "xboxunity_hash": "2E84BE16C30AFC39580C3D0CB9C850959734618B",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

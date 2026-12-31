@@ -1,0 +1,19 @@
+{
+  "id": "duckinator-585508df-v0.0.0.0",
+  "title": "Duckinator",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Duckinator (Title ID: 585508DF, v0.0.0.0).",
+  "title_id": "585508DF",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Duckinator_585508DF_v0.0.0.0.zip",
+  "size_bytes": 19235014,
+  "sha1": "23F775E440D7D0B478508DB35F8BD57EA6AEA71E",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

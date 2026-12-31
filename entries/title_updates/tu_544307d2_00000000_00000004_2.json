@@ -1,0 +1,25 @@
+{
+  "id": "tu_544307d2_00000000_00000004_2",
+  "title": "DEAD OR ALIVE Xtreme 2 · Title Update 2",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU2",
+  "title_id": "544307D2",
+  "media_id": "00000000",
+  "base_version": "00000004",
+  "package_type": "raw_tu",
+  "tu_file": "TU_1A461UI_000000G000000.00000000000G4",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=21635",
+  "size_bytes": 671744,
+  "added_date": "2011-06-08",
+  "description": "Official title update 2 for the disc with media ID 00000000 (base version 00000004), from XboxUnity.",
+  "_unity": {
+    "tuid": "21635",
+    "xboxunity_media": "55E5891E",
+    "xboxunity_base": "00000004",
+    "xboxunity_hash": "C43DA15C41E549B32A371A6E8435DDB27914DF02",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

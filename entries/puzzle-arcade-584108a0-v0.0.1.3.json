@@ -1,0 +1,19 @@
+{
+  "id": "puzzle-arcade-584108a0-v0.0.1.3",
+  "title": "Puzzle Arcade",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.1.3",
+  "description": "Puzzle Arcade (Title ID: 584108A0, v0.0.1.3).",
+  "title_id": "584108A0",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Puzzle%20Arcade_584108A0_v0.0.1.3.zip",
+  "size_bytes": 157876422,
+  "sha1": "13732988F5EA43C78B6BE2D9DBB4BF29E92399AC",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

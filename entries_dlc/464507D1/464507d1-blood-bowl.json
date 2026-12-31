@@ -1,0 +1,15 @@
+{
+  "id": "464507d1-blood-bowl",
+  "title": "Blood Bowl",
+  "name": "Blood Bowl",
+  "title_id": "464507D1",
+  "game_title": "Blood Bowl",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Blood%20Bowl_464507D1.zip",
+  "size_bytes": 102080732,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

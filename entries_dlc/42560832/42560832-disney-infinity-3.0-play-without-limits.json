@@ -1,0 +1,15 @@
+{
+  "id": "42560832-disney-infinity-3.0-play-without-limits",
+  "title": "Disney Infinity 3.0 Play Without Limits",
+  "name": "Disney Infinity 3.0 Play Without Limits",
+  "title_id": "42560832",
+  "game_title": "Disney Infinity 3.0",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Disney%20Infinity%203.0%20Play%20Without%20Limits_42560832.zip",
+  "size_bytes": 73621974,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

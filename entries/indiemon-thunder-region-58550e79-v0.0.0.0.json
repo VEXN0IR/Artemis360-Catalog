@@ -1,0 +1,19 @@
+{
+  "id": "indiemon-thunder-region-58550e79-v0.0.0.0",
+  "title": "Indiemon Thunder Region",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Indiemon Thunder Region (Title ID: 58550E79, v0.0.0.0).",
+  "title_id": "58550E79",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Indiemon%20Thunder%20Region_58550E79_v0.0.0.0.zip",
+  "size_bytes": 96051398,
+  "sha1": "3C0BECD44744A3941E28C401A9B3EF321FD06ACF",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

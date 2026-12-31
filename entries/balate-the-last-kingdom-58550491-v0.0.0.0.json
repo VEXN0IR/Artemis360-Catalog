@@ -1,0 +1,19 @@
+{
+  "id": "balate-the-last-kingdom-58550491-v0.0.0.0",
+  "title": "Balate - The Last Kingdom",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Balate - The Last Kingdom (Title ID: 58550491, v0.0.0.0).",
+  "title_id": "58550491",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Balate%20-%20The%20Last%20Kingdom_58550491_v0.0.0.0.zip",
+  "size_bytes": 41607366,
+  "sha1": "E0FD14252E2E0A84348A5B33C06CC1DDC964DA27",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

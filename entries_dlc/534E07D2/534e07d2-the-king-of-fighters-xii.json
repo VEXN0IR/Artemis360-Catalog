@@ -1,0 +1,15 @@
+{
+  "id": "534e07d2-the-king-of-fighters-xii",
+  "title": "The King of Fighters XII",
+  "name": "The King of Fighters XII",
+  "title_id": "534E07D2",
+  "game_title": "KOF XII",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/The%20King%20of%20Fighters%20XII_534E07D2.zip",
+  "size_bytes": 49460148,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

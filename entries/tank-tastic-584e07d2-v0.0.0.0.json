@@ -1,0 +1,19 @@
+{
+  "id": "tank-tastic-584e07d2-v0.0.0.0",
+  "title": "Tank-tastic!",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Tank-tastic! (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Tank-tastic%21_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 14811334,
+  "sha1": "272AD94142B8148174E362AD6DAE3BDE3E33AEA5",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

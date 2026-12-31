@@ -1,0 +1,19 @@
+{
+  "id": "portal-2-45410912-v0.0.0.5",
+  "title": "Portal 2",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.5",
+  "description": "Portal 2 (Title ID: 45410912, v0.0.0.5).",
+  "title_id": "45410912",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_6/Portal%202_45410912_v0.0.0.5.zip",
+  "size_bytes": 4977131814,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "9D21E33EB5ED92C4A289696B5C5D28323807EEFD",
+  "requires_auth": false
+}

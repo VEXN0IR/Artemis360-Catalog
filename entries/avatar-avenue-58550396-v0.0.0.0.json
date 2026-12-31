@@ -1,0 +1,19 @@
+{
+  "id": "avatar-avenue-58550396-v0.0.0.0",
+  "title": "Avatar Avenue",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Avatar Avenue (Title ID: 58550396, v0.0.0.0).",
+  "title_id": "58550396",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Avatar%20Avenue_58550396_v0.0.0.0.zip",
+  "size_bytes": 22663366,
+  "sha1": "984D0AE0A90E19B9AD97E51D0E56510CF6B31840",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "fields-soldier-of-time-5855017a-v0.0.0.0",
+  "title": "Fields - Soldier of Time",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Fields - Soldier of Time (Title ID: 5855017A, v0.0.0.0).",
+  "title_id": "5855017A",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Fields%20-%20Soldier%20of%20Time_5855017A_v0.0.0.0.zip",
+  "size_bytes": 94216390,
+  "sha1": "82F2009681363ABA47B6D6D5501A5CBC16216F56",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

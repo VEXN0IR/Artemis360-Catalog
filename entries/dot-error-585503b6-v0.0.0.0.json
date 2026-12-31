@@ -1,0 +1,19 @@
+{
+  "id": "dot-error-585503b6-v0.0.0.0",
+  "title": "Dot Error",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Dot Error (Title ID: 585503B6, v0.0.0.0).",
+  "title_id": "585503B6",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Dot%20Error_585503B6_v0.0.0.0.zip",
+  "size_bytes": 11178182,
+  "sha1": "D07C49FC586FEA3C7E32E861D27DA6C4B9A083FB",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

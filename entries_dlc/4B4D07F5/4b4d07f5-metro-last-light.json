@@ -1,0 +1,15 @@
+{
+  "id": "4b4d07f5-metro-last-light",
+  "title": "Metro Last Light",
+  "name": "Metro Last Light",
+  "title_id": "4B4D07F5",
+  "game_title": "Metro: Last Light",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Metro%20Last%20Light_4B4D07F5.zip",
+  "size_bytes": 1536939384,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

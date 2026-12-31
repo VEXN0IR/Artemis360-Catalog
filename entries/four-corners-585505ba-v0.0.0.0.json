@@ -1,0 +1,19 @@
+{
+  "id": "four-corners-585505ba-v0.0.0.0",
+  "title": "Four Corners",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Four Corners (Title ID: 585505BA, v0.0.0.0).",
+  "title_id": "585505BA",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Four%20Corners_585505BA_v0.0.0.0.zip",
+  "size_bytes": 16285894,
+  "sha1": "385631B35D9BB023E15AE43B157DD4C00C29FE9E",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

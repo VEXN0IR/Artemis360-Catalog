@@ -1,0 +1,15 @@
+{
+  "id": "4b5907df-port-royale-3-pirates-merchants",
+  "title": "Port Royale 3 Pirates & Merchants",
+  "name": "Port Royale 3 Pirates & Merchants",
+  "title_id": "4B5907DF",
+  "game_title": "Port Royale 3",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Port%20Royale%203%20Pirates%20%26%20Merchants_4B5907DF.zip",
+  "size_bytes": 214311158,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

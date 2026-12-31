@@ -1,0 +1,19 @@
+{
+  "id": "puzzle-cubicle-584e07d2-v0.0.0.0",
+  "title": "Puzzle Cubicle",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Puzzle Cubicle (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Puzzle%20Cubicle_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 44171462,
+  "sha1": "AEB1436FA673C8D1C32674EBD31E21F0A5A64D7D",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

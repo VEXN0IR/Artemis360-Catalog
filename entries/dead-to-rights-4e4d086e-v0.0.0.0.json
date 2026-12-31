@@ -1,0 +1,19 @@
+{
+  "id": "dead-to-rights-4e4d086e-v0.0.0.0",
+  "title": "Dead to Rights",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Dead to Rights (Title ID: 4E4D086E, v0.0.0.0).",
+  "title_id": "4E4D086E",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbox_original_games/Dead%20to%20Rights_4E4D086E_v0.0.0.0.zip",
+  "size_bytes": 2504311078,
+  "sha1": "A9A32077976A96F42BF59A9972DB1848B3146FF2",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

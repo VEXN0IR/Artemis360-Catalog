@@ -1,0 +1,19 @@
+{
+  "id": "birth-order-58550ab9-v0.0.0.0",
+  "title": "Birth Order",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Birth Order (Title ID: 58550AB9, v0.0.0.0).",
+  "title_id": "58550AB9",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Birth%20Order_58550AB9_v0.0.0.0.zip",
+  "size_bytes": 54091974,
+  "sha1": "F76AB22A0D7950752C6A9E10400E3050DB3FE33F",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "hot-potato-hd-585504e7-v0.0.0.0",
+  "title": "Hot Potato HD",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Hot Potato HD (Title ID: 585504E7, v0.0.0.0).",
+  "title_id": "585504E7",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Hot%20Potato%20HD_585504E7_v0.0.0.0.zip",
+  "size_bytes": 37630150,
+  "sha1": "3D08D1745BB3DF5C66EDDA5A29B1A312FE62E97D",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

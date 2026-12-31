@@ -1,0 +1,19 @@
+{
+  "id": "so-many-girls-so-little-time-584e07d2-v0.0.0.0",
+  "title": "So Many Girls So Little Time",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "So Many Girls So Little Time (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/So%20Many%20Girls%20So%20Little%20Time_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 35135686,
+  "sha1": "3EF7BF56CC6F770CFF35F09E31338FF549313882",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

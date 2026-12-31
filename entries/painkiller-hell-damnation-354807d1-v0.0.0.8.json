@@ -1,0 +1,19 @@
+{
+  "id": "painkiller-hell-damnation-354807d1-v0.0.0.8",
+  "title": "Painkiller Hell & Damnation",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.8",
+  "description": "Painkiller Hell & Damnation (Title ID: 354807D1, v0.0.0.8).",
+  "title_id": "354807D1",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_6/Painkiller%20Hell%20%26%20Damnation_354807D1_v0.0.0.8.zip",
+  "size_bytes": 2121949382,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "984D34A306605ECC040B4B8038CD45A98A04A0FD",
+  "requires_auth": false
+}

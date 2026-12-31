@@ -1,0 +1,19 @@
+{
+  "id": "crisis-north-korea-585507f5-v0.0.0.0",
+  "title": "Crisis North Korea",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Crisis North Korea (Title ID: 585507F5, v0.0.0.0).",
+  "title_id": "585507F5",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Crisis%20North%20Korea_585507F5_v0.0.0.0.zip",
+  "size_bytes": 815302,
+  "sha1": "7678D64E4EA8CD078D2B5CC5688962555BB4ABA0",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,15 @@
+{
+  "id": "58410a79-costume-quest",
+  "title": "Costume Quest",
+  "name": "Costume Quest",
+  "title_id": "58410A79",
+  "game_title": "Costume Quest",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Costume%20Quest_58410A79.zip",
+  "size_bytes": 133136642,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

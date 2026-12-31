@@ -1,0 +1,19 @@
+{
+  "id": "monkeyairboard-5855057d-v0.0.0.0",
+  "title": "MonkeyAirBoard",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "MonkeyAirBoard (Title ID: 5855057D, v0.0.0.0).",
+  "title_id": "5855057D",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/MonkeyAirBoard_5855057D_v0.0.0.0.zip",
+  "size_bytes": 39329990,
+  "sha1": "F34206E89531C304B0436FCC4E4640F2AE063CCA",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

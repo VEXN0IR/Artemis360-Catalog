@@ -1,0 +1,19 @@
+{
+  "id": "proxy-blade-zero-584e07d2-v0.0.0.0",
+  "title": "Proxy Blade Zero",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Proxy Blade Zero (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Proxy%20Blade%20Zero_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 376447174,
+  "sha1": "54E38B721027A5D7FE72076FD4FFF493199DCC3D",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

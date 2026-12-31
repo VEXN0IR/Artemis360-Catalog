@@ -1,0 +1,19 @@
+{
+  "id": "south-park-the-stick-of-truth-555308c5-v0.0.0.14",
+  "title": "South Park The Stick of Truth",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.14",
+  "description": "South Park The Stick of Truth (Title ID: 555308C5, v0.0.0.14).",
+  "title_id": "555308C5",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_7/South%20Park%20The%20Stick%20of%20Truth_555308C5_v0.0.0.14.zip",
+  "size_bytes": 3889750310,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "9F0C8DFB4879C0C8045E77BCA8A3D1F79504C6AB",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "flappy-feathers-58550e2e-v0.0.0.0",
+  "title": "Flappy Feathers",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Flappy Feathers (Title ID: 58550E2E, v0.0.0.0).",
+  "title_id": "58550E2E",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Flappy%20Feathers_58550E2E_v0.0.0.0.zip",
+  "size_bytes": 4038854,
+  "sha1": "0F59C0F57C451330BD62AF09016E6C3DB00D7F83",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,25 @@
+{
+  "id": "tu_454107f7_188f9e73_00000001_1",
+  "title": "NBA STREET Homecourt · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "454107F7",
+  "media_id": "188F9E73",
+  "base_version": "00000001",
+  "package_type": "raw_tu",
+  "tu_file": "TU_12K21VN_0000004000000.0000000000081",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=21331",
+  "size_bytes": 450560,
+  "added_date": "2011-06-08",
+  "description": "Official title update 1 for the disc with media ID 188F9E73 (base version 00000001), from XboxUnity.",
+  "_unity": {
+    "tuid": "21331",
+    "xboxunity_media": "188F9E73",
+    "xboxunity_base": "00000001",
+    "xboxunity_hash": "B2740D65D447FE6F5D6EFEEE143FB13B5A666903",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "outbreak-on-uranus-585506ee-v0.0.0.0",
+  "title": "Outbreak On Uranus",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Outbreak On Uranus (Title ID: 585506EE, v0.0.0.0).",
+  "title_id": "585506EE",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Outbreak%20On%20Uranus_585506EE_v0.0.0.0.zip",
+  "size_bytes": 40644806,
+  "sha1": "3C2E451FE81E518AEBC840744F924F86ED6418CA",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

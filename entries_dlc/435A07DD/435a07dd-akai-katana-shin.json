@@ -1,0 +1,15 @@
+{
+  "id": "435a07dd-akai-katana-shin",
+  "title": "Akai Katana Shin",
+  "name": "Akai Katana Shin",
+  "title_id": "435A07DD",
+  "game_title": "赤い刀 真 (Akai Katana Shin)",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Akai%20Katana%20Shin_435A07DD.zip",
+  "size_bytes": 12718356,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

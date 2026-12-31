@@ -1,0 +1,19 @@
+{
+  "id": "kittie-s-mazes-585501b8-v0.0.0.0",
+  "title": "Kittie's Mazes",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Kittie's Mazes (Title ID: 585501B8, v0.0.0.0).",
+  "title_id": "585501B8",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Kittie%27s%20Mazes_585501B8_v0.0.0.0.zip",
+  "size_bytes": 3600582,
+  "sha1": "F5D3A69E896BD42EDAEE988BCE9139C8E3E073DD",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

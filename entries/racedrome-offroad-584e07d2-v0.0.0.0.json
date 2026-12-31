@@ -1,0 +1,19 @@
+{
+  "id": "racedrome-offroad-584e07d2-v0.0.0.0",
+  "title": "Racedrome Offroad",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Racedrome Offroad (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Racedrome%20Offroad_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 49475782,
+  "sha1": "E974865FEE541592AAA8CC1B2160CEDF0FC41998",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

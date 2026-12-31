@@ -1,0 +1,25 @@
+{
+  "id": "tu_4d4607d3_3bb01027_00000002_1",
+  "title": "BandFuse: Rock Legends · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "4D4607D3",
+  "media_id": "3BB01027",
+  "base_version": "00000002",
+  "package_type": "raw_tu",
+  "tu_file": "tu00000002_00000000",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=23470",
+  "size_bytes": 19984384,
+  "added_date": "2014-02-04",
+  "description": "Official title update 1 for the disc with media ID 3BB01027 (base version 00000002), from XboxUnity.",
+  "_unity": {
+    "tuid": "23470",
+    "xboxunity_media": "3BB01027",
+    "xboxunity_base": "00000002",
+    "xboxunity_hash": "1966B0899134A289763A515A0EABF6287D28C973",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

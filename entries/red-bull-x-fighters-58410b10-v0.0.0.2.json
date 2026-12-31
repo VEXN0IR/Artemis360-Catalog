@@ -1,0 +1,19 @@
+{
+  "id": "red-bull-x-fighters-58410b10-v0.0.0.2",
+  "title": "Red Bull X-Fighters",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.2",
+  "description": "Red Bull X-Fighters (Title ID: 58410B10, v0.0.0.2).",
+  "title_id": "58410B10",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Red%20Bull%20X-Fighters_58410B10_v0.0.0.2.zip",
+  "size_bytes": 229781702,
+  "sha1": "ACF64C3B5675570EAFC7F8DDF437185ABB899A5A",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

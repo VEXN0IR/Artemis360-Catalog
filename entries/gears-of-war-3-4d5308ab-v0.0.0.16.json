@@ -1,0 +1,19 @@
+{
+  "id": "gears-of-war-3-4d5308ab-v0.0.0.16",
+  "title": "Gears of War 3",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.16",
+  "description": "Gears of War 3 (Title ID: 4D5308AB, v0.0.0.16).",
+  "title_id": "4D5308AB",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_4/Gears%20of%20War%203_4D5308AB_v0.0.0.16.zip",
+  "size_bytes": 7834710310,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "B93D36DD55446C90A78780793B3011D3354ABD33",
+  "requires_auth": false
+}

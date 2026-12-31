@@ -1,0 +1,15 @@
+{
+  "id": "4b4e0820-def-jam-rapstar",
+  "title": "Def Jam Rapstar",
+  "name": "Def Jam Rapstar",
+  "title_id": "4B4E0820",
+  "game_title": "DEF JAM RAPSTAR",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Def%20Jam%20Rapstar_4B4E0820.zip",
+  "size_bytes": 4474824758,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

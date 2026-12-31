@@ -1,0 +1,19 @@
+{
+  "id": "ava-the-firefly-5855045f-v0.0.0.0",
+  "title": "Ava the Firefly",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Ava the Firefly (Title ID: 5855045F, v0.0.0.0).",
+  "title_id": "5855045F",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Ava%20the%20Firefly_5855045F_v0.0.0.0.zip",
+  "size_bytes": 44048582,
+  "sha1": "CDD21A25CDF99C49C2F5E05B5F0572E5C1D3E1B8",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "mpl-slots-1-58550cfd-v0.0.0.0",
+  "title": "MPL Slots #1",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "MPL Slots #1 (Title ID: 58550CFD, v0.0.0.0).",
+  "title_id": "58550CFD",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/MPL%20Slots%20%231_58550CFD_v0.0.0.0.zip",
+  "size_bytes": 13390022,
+  "sha1": "CFA58D1D8AAC02EA41901FEE3BC42EE0E7DF8921",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "venatio-creo-584e07d2-v0.0.0.0",
+  "title": "Venatio Creo",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Venatio Creo (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Venatio%20Creo_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 41746630,
+  "sha1": "80026376BFD45CB409813A9340676D6964DAC4A9",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

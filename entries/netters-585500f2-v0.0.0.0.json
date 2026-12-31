@@ -1,0 +1,19 @@
+{
+  "id": "netters-585500f2-v0.0.0.0",
+  "title": "Netters",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Netters (Title ID: 585500F2, v0.0.0.0).",
+  "title_id": "585500F2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Netters_585500F2_v0.0.0.0_A55A11D92263100393D5A220A6A166690925F706.zip",
+  "size_bytes": 786630,
+  "sha1": "87DAAC2BAE0E29E6392A574A0BE038B884D3CB5D",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "constructor360-5855022a-v0.0.0.0",
+  "title": "Constructor360",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Constructor360 (Title ID: 5855022A, v0.0.0.0).",
+  "title_id": "5855022A",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Constructor360_5855022A_v0.0.0.0.zip",
+  "size_bytes": 23695558,
+  "sha1": "D13667F97926ADDF9BD5C723FAC01D8230FFB406",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

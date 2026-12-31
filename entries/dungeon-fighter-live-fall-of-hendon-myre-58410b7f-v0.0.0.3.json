@@ -1,0 +1,19 @@
+{
+  "id": "dungeon-fighter-live-fall-of-hendon-myre-58410b7f-v0.0.0.3",
+  "title": "Dungeon Fighter LIVE Fall Of Hendon Myre",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Demos",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.3",
+  "description": "Dungeon Fighter LIVE Fall Of Hendon Myre (Title ID: 58410B7F, v0.0.0.3).",
+  "title_id": "58410B7F",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_game_trials/Dungeon%20Fighter%20LIVE%20Fall%20Of%20Hendon%20Myre_58410B7F_v0.0.0.3.zip",
+  "size_bytes": 413769926,
+  "sha1": "282A0558A4219282C0D78912CF4124BAC544E643",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

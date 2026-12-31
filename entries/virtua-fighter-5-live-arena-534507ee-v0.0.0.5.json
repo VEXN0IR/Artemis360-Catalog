@@ -1,0 +1,19 @@
+{
+  "id": "virtua-fighter-5-live-arena-534507ee-v0.0.0.5",
+  "title": "Virtua Fighter 5 Live Arena",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.5",
+  "description": "Virtua Fighter 5 Live Arena (Title ID: 534507EE, v0.0.0.5).",
+  "title_id": "534507EE",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_8/Virtua%20Fighter%205%20Live%20Arena_534507EE_v0.0.0.5.zip",
+  "size_bytes": 3629232422,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "2ACD6D970CC7506FDDE73BB601155EDD0B84A64E",
+  "requires_auth": false
+}

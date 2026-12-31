@@ -1,0 +1,19 @@
+{
+  "id": "jawsome-585509cf-v0.0.0.0",
+  "title": "JAWSOME",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "JAWSOME (Title ID: 585509CF, v0.0.0.0).",
+  "title_id": "585509CF",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/JAWSOME_585509CF_v0.0.0.0.zip",
+  "size_bytes": 51646662,
+  "sha1": "276E01EAC0D4B320B6D17F04E58F95684EF3429B",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

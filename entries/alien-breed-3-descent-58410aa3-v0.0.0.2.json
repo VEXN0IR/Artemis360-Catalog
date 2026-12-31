@@ -1,0 +1,19 @@
+{
+  "id": "alien-breed-3-descent-58410aa3-v0.0.0.2",
+  "title": "Alien Breed 3 Descent",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.2",
+  "description": "Alien Breed 3 Descent (Title ID: 58410AA3, v0.0.0.2).",
+  "title_id": "58410AA3",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Alien%20Breed%203%20Descent_58410AA3_v0.0.0.2.zip",
+  "size_bytes": 588591302,
+  "sha1": "2C6F5858D40F20522FCB91CF005B065EAC9E29B7",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

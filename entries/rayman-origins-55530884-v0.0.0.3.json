@@ -1,0 +1,19 @@
+{
+  "id": "rayman-origins-55530884-v0.0.0.3",
+  "title": "Rayman Origins",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.3",
+  "description": "Rayman Origins (Title ID: 55530884, v0.0.0.3).",
+  "title_id": "55530884",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_6/Rayman%20Origins_55530884_v0.0.0.3.zip",
+  "size_bytes": 5858795814,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "529FAAC1122C34E4943C339A96C83474CCB47E76",
+  "requires_auth": false
+}

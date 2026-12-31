@@ -1,0 +1,15 @@
+{
+  "id": "454108fc-ea-sports-mma",
+  "title": "EA Sports MMA",
+  "name": "EA Sports MMA",
+  "title_id": "454108FC",
+  "game_title": "EA SPORTS MMA",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/EA%20Sports%20MMA_454108FC.zip",
+  "size_bytes": 518230,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

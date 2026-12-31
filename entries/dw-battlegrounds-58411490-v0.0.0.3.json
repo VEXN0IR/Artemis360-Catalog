@@ -1,0 +1,19 @@
+{
+  "id": "dw-battlegrounds-58411490-v0.0.0.3",
+  "title": "DW Battlegrounds",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.3",
+  "description": "DW Battlegrounds (Title ID: 58411490, v0.0.0.3).",
+  "title_id": "58411490",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/DW%20Battlegrounds_58411490_v0.0.0.3.zip",
+  "size_bytes": 621510854,
+  "sha1": "225542E20F61B10524C4075EB4E61605A3E5D38D",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

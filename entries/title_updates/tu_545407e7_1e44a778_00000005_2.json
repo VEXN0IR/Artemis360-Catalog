@@ -1,0 +1,25 @@
+{
+  "id": "tu_545407e7_1e44a778_00000005_2",
+  "title": "Borderlands · Title Update 2",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU2",
+  "title_id": "545407E7",
+  "media_id": "1E44A778",
+  "base_version": "00000005",
+  "package_type": "raw_tu",
+  "tu_file": "TU_1A581V7_000000K000000.00000000000G5",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=21657",
+  "size_bytes": 4055040,
+  "added_date": "2011-06-08",
+  "description": "Official title update 2 for the disc with media ID 1E44A778 (base version 00000005), from XboxUnity.",
+  "_unity": {
+    "tuid": "21657",
+    "xboxunity_media": "380D3355",
+    "xboxunity_base": "00000005",
+    "xboxunity_hash": "9DA74497D430FD5DA083254EFEB860ACEDE5A03B",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

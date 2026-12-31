@@ -1,0 +1,19 @@
+{
+  "id": "avatar-rail-panic-58550845-v0.0.0.0",
+  "title": "Avatar Rail Panic",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Avatar Rail Panic (Title ID: 58550845, v0.0.0.0).",
+  "title_id": "58550845",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Avatar%20Rail%20Panic_58550845_v0.0.0.0.zip",
+  "size_bytes": 45949126,
+  "sha1": "D7C9684A0AE42D1DCB4AAD2EBF7441A65EDA47B5",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

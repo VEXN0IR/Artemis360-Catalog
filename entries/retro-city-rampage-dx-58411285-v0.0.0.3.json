@@ -1,0 +1,19 @@
+{
+  "id": "retro-city-rampage-dx-58411285-v0.0.0.3",
+  "title": "Retro City Rampage DX",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.3",
+  "description": "Retro City Rampage DX (Title ID: 58411285, v0.0.0.3).",
+  "title_id": "58411285",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Retro%20City%20Rampage%20DX_58411285_v0.0.0.3.zip",
+  "size_bytes": 45256902,
+  "sha1": "52ECD2607A024915AEB1E43E2DE0C0DC974AB03A",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

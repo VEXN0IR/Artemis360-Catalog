@@ -1,0 +1,19 @@
+{
+  "id": "tecmo-bowl-throwback-58410a60-v0.0.1.4",
+  "title": "Tecmo Bowl Throwback®",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.1.4",
+  "description": "Tecmo Bowl Throwback® (Title ID: 58410A60, v0.0.1.4).",
+  "title_id": "58410A60",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Tecmo%20Bowl%20Throwback%C2%AE_58410A60_v0.0.1.4.zip",
+  "size_bytes": 157245638,
+  "sha1": "A79CA0C56BF3119B896D66C8550963EBD965814F",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

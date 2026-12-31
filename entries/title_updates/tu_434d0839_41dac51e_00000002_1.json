@@ -1,0 +1,25 @@
+{
+  "id": "tu_434d0839_41dac51e_00000002_1",
+  "title": "Bodycount · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "434D0839",
+  "media_id": "41DAC51E",
+  "base_version": "00000002",
+  "package_type": "raw_tu",
+  "tu_file": "TU_11KQ21P_0000008000000.0000000000082",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=21839",
+  "size_bytes": 1708032,
+  "added_date": "2011-09-02",
+  "description": "Official title update 1 for the disc with media ID 41DAC51E (base version 00000002), from XboxUnity.",
+  "_unity": {
+    "tuid": "21839",
+    "xboxunity_media": "41DAC51E",
+    "xboxunity_base": "00000002",
+    "xboxunity_hash": "D3F222CB53CF4565F617985302CBF04DA74A4056",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

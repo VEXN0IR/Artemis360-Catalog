@@ -1,0 +1,19 @@
+{
+  "id": "metal-slug-xx-58410972-v0.0.1.1",
+  "title": "Metal Slug XX",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.1.1",
+  "description": "Metal Slug XX (Title ID: 58410972, v0.0.1.1).",
+  "title_id": "58410972",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Metal%20Slug%20XX_58410972_v0.0.1.1.zip",
+  "size_bytes": 189018310,
+  "sha1": "0B0C65C98CC2120E23407486D167D1D3A9EB4D02",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

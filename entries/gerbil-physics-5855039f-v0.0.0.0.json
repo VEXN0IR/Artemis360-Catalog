@@ -1,0 +1,19 @@
+{
+  "id": "gerbil-physics-5855039f-v0.0.0.0",
+  "title": "Gerbil Physics",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Gerbil Physics (Title ID: 5855039F, v0.0.0.0).",
+  "title_id": "5855039F",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Gerbil%20Physics_5855039F_v0.0.0.0.zip",
+  "size_bytes": 45363398,
+  "sha1": "D5F7255B9EE7AECB5E354F399E8083A796C1AF3D",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

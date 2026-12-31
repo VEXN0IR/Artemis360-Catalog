@@ -1,0 +1,19 @@
+{
+  "id": "dark-4b5907e6-v0.0.0.8",
+  "title": "Dark",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.8",
+  "description": "Dark (Title ID: 4B5907E6, v0.0.0.8).",
+  "title_id": "4B5907E6",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_2/Dark_4B5907E6_v0.0.0.8.zip",
+  "size_bytes": 5596918054,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "05D06C6CB0F1D2C3D4FB93F953E1566B12280D16",
+  "requires_auth": false
+}

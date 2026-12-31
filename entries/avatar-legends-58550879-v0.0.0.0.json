@@ -1,0 +1,19 @@
+{
+  "id": "avatar-legends-58550879-v0.0.0.0",
+  "title": "Avatar Legends",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Avatar Legends (Title ID: 58550879, v0.0.0.0).",
+  "title_id": "58550879",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Avatar%20Legends_58550879_v0.0.0.0.zip",
+  "size_bytes": 139464902,
+  "sha1": "8BF5CC9452DD8F9B2C4901EBD5E02232B8C754D8",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

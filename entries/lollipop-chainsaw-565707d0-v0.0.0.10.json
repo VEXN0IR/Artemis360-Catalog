@@ -1,0 +1,19 @@
+{
+  "id": "lollipop-chainsaw-565707d0-v0.0.0.10",
+  "title": "Lollipop Chainsaw",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.10",
+  "description": "Lollipop Chainsaw (Title ID: 565707D0, v0.0.0.10).",
+  "title_id": "565707D0",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_5/Lollipop%20Chainsaw_565707D0_v0.0.0.10.zip",
+  "size_bytes": 7140765990,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "6C148E7EE5F44EE5EC0E0383993B07681B98690A",
+  "requires_auth": false
+}

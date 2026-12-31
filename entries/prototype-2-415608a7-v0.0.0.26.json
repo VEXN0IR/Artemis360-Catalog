@@ -1,0 +1,19 @@
+{
+  "id": "prototype-2-415608a7-v0.0.0.26",
+  "title": "Prototype 2",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.26",
+  "description": "Prototype 2 (Title ID: 415608A7, v0.0.0.26).",
+  "title_id": "415608A7",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_6/Prototype%202_415608A7_v0.0.0.26.zip",
+  "size_bytes": 7838232870,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "CC8FF9888ED2994AA1BD09F7496576EC4BF0431C",
+  "requires_auth": false
+}

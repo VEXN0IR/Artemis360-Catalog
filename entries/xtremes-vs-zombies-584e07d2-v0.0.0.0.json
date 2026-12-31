@@ -1,0 +1,19 @@
+{
+  "id": "xtremes-vs-zombies-584e07d2-v0.0.0.0",
+  "title": "Xtremes vs Zombies",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Xtremes vs Zombies (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Xtremes%20vs%20Zombies_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 53559494,
+  "sha1": "B9F423EF97E98BFE415A80C53BAB2010D1FECB86",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

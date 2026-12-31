@@ -1,0 +1,19 @@
+{
+  "id": "living-dead-585509ae-v0.0.0.0",
+  "title": "Living Dead",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Living Dead (Title ID: 585509AE, v0.0.0.0).",
+  "title_id": "585509AE",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Living%20Dead_585509AE_v0.0.0.0.zip",
+  "size_bytes": 2707654,
+  "sha1": "BCCF127358998EBBA0F030C7AF157D78E7954348",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

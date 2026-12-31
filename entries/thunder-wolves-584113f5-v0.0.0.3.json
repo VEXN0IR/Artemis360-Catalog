@@ -1,0 +1,19 @@
+{
+  "id": "thunder-wolves-584113f5-v0.0.0.3",
+  "title": "Thunder Wolves",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.3",
+  "description": "Thunder Wolves (Title ID: 584113F5, v0.0.0.3).",
+  "title_id": "584113F5",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Thunder%20Wolves_584113F5_v0.0.0.3.zip",
+  "size_bytes": 1019289798,
+  "sha1": "24B56D798028EFC05D88B470D62A987499C565A2",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

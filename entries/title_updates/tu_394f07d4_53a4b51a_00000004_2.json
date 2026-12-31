@@ -1,0 +1,25 @@
+{
+  "id": "tu_394f07d4_53a4b51a_00000004_2",
+  "title": "Diablo III Reaper of Souls · Title Update 2",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU2",
+  "title_id": "394F07D4",
+  "media_id": "53A4B51A",
+  "base_version": "00000004",
+  "package_type": "raw_tu",
+  "tu_file": "tu00000004_00000000",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=23873",
+  "size_bytes": 6709248,
+  "added_date": "2014-09-23",
+  "description": "Official title update 2 for the disc with media ID 53A4B51A (base version 00000004), from XboxUnity.",
+  "_unity": {
+    "tuid": "23873",
+    "xboxunity_media": "53A4B51A",
+    "xboxunity_base": "00000004",
+    "xboxunity_hash": "CE17F99A3C339E86F34626E026A1338901236934",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "arkedo-series-03-pixel-585503c9-v0.0.0.0",
+  "title": "Arkedo Series - 03 PIXEL!",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Arkedo Series - 03 PIXEL! (Title ID: 585503C9, v0.0.0.0).",
+  "title_id": "585503C9",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Arkedo%20Series%20-%2003%20PIXEL%21_585503C9_v0.0.0.0.zip",
+  "size_bytes": 40632518,
+  "sha1": "0AED6151DB48A9A7F23EE1AE659F97DE75788C26",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,25 @@
+{
+  "id": "tu_545407e6_03dfe3c7_00000002_4",
+  "title": "Mafia II · Title Update 4",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU4",
+  "title_id": "545407E6",
+  "media_id": "03DFE3C7",
+  "base_version": "00000002",
+  "package_type": "raw_tu",
+  "tu_file": "TU_1A581V6_0000008000000.0000000000102",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=22213",
+  "size_bytes": 2592768,
+  "added_date": "2012-03-21",
+  "description": "Official title update 4 for the disc with media ID 03DFE3C7 (base version 00000002), from XboxUnity.",
+  "_unity": {
+    "tuid": "22213",
+    "xboxunity_media": "03DFE3C7",
+    "xboxunity_base": "00000002",
+    "xboxunity_hash": "8E97ACB30B0CA80EF567CC866FE70598359184B1",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

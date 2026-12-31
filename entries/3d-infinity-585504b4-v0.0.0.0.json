@@ -1,0 +1,19 @@
+{
+  "id": "3d-infinity-585504b4-v0.0.0.0",
+  "title": "3D Infinity",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "3D Infinity (Title ID: 585504B4, v0.0.0.0).",
+  "title_id": "585504B4",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/3D%20Infinity_585504B4_v0.0.0.0.zip",
+  "size_bytes": 29790406,
+  "sha1": "3F1AA62E84B6F6A53FE27A9E3777D4723309D213",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

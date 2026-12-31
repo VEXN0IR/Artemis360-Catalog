@@ -1,0 +1,19 @@
+{
+  "id": "dark-souls-ii-scholar-of-the-first-sin-465307e4-v0.0.0.9",
+  "title": "Dark Souls II Scholar of the First Sin",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.9",
+  "description": "Dark Souls II Scholar of the First Sin (Title ID: 465307E4, v0.0.0.9).",
+  "title_id": "465307E4",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_2/Dark%20Souls%20II%20Scholar%20of%20the%20First%20Sin_465307E4_v0.0.0.9.zip",
+  "size_bytes": 6171128102,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "0F47F399655706D029797C4E40AB45DB815B1D77",
+  "requires_auth": false
+}

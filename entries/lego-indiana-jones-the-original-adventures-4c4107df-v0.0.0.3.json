@@ -1,0 +1,19 @@
+{
+  "id": "lego-indiana-jones-the-original-adventures-4c4107df-v0.0.0.3",
+  "title": "LEGO Indiana Jones The Original Adventures",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.3",
+  "description": "LEGO Indiana Jones The Original Adventures (Title ID: 4C4107DF, v0.0.0.3).",
+  "title_id": "4C4107DF",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_5/LEGO%20Indiana%20Jones%20The%20Original%20Adventures_4C4107DF_v0.0.0.3.zip",
+  "size_bytes": 3790147878,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "34765BB2DEB7EA0926DC7DCDCB3C5E2E8D5930CA",
+  "requires_auth": false
+}

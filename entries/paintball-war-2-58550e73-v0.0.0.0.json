@@ -1,0 +1,19 @@
+{
+  "id": "paintball-war-2-58550e73-v0.0.0.0",
+  "title": "Paintball War 2",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Paintball War 2 (Title ID: 58550E73, v0.0.0.0).",
+  "title_id": "58550E73",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Paintball%20War%202_58550E73_v0.0.0.0.zip",
+  "size_bytes": 82383046,
+  "sha1": "86D44D55D966D950A73A32230246C7A3ADDC00C9",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

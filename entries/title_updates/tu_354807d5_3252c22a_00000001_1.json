@@ -1,0 +1,25 @@
+{
+  "id": "tu_354807d5_3252c22a_00000001_1",
+  "title": "Deadfall Adventures · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "354807D5",
+  "media_id": "3252C22A",
+  "base_version": "00000001",
+  "package_type": "raw_tu",
+  "tu_file": "TU_0QKG1UL_0000004000000.0000000000081",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=23301",
+  "size_bytes": 2072576,
+  "added_date": "2013-11-11",
+  "description": "Official title update 1 for the disc with media ID 3252C22A (base version 00000001), from XboxUnity.",
+  "_unity": {
+    "tuid": "23301",
+    "xboxunity_media": "3252C22A",
+    "xboxunity_base": "00000001",
+    "xboxunity_hash": "79E2D1EC7B68F8A2F6CD65F2E3397C4347D40503",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "avatar-golf-585502d8-v0.0.0.0",
+  "title": "Avatar Golf",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Avatar Golf (Title ID: 585502D8, v0.0.0.0).",
+  "title_id": "585502D8",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Avatar%20Golf_585502D8_v0.0.0.0.zip",
+  "size_bytes": 90144966,
+  "sha1": "3AEBB76D52DC2A566A5AE4950663922046859555",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

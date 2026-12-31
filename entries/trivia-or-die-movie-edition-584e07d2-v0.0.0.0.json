@@ -1,0 +1,19 @@
+{
+  "id": "trivia-or-die-movie-edition-584e07d2-v0.0.0.0",
+  "title": "Trivia Or Die Movie Edition",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Trivia Or Die Movie Edition (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Trivia%20Or%20Die%20Movie%20Edition_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 17350854,
+  "sha1": "42BAFC0B36D3D7A8CB2C1C56CD692778DA274A7D",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

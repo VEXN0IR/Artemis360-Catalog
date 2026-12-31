@@ -1,0 +1,19 @@
+{
+  "id": "rugby-league-live-2-484507d5-v0.0.0.5",
+  "title": "Rugby League Live 2",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.5",
+  "description": "Rugby League Live 2 (Title ID: 484507D5, v0.0.0.5).",
+  "title_id": "484507D5",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_7/Rugby%20League%20Live%202_484507D5_v0.0.0.5.zip",
+  "size_bytes": 2552373542,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "B85CC3382DDD9C244D0477E64E9EB446DD2D75BD",
+  "requires_auth": false
+}

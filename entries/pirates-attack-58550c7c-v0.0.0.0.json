@@ -1,0 +1,19 @@
+{
+  "id": "pirates-attack-58550c7c-v0.0.0.0",
+  "title": "Pirates Attack",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Pirates Attack (Title ID: 58550C7C, v0.0.0.0).",
+  "title_id": "58550C7C",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Pirates%20Attack_58550C7C_v0.0.0.0.zip",
+  "size_bytes": 86925510,
+  "sha1": "6826CC30EB9405340D9846F336667B716CFE5070",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

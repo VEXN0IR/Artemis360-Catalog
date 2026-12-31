@@ -1,0 +1,19 @@
+{
+  "id": "ura-kaiten-patissier-584e07d2-v0.0.0.0",
+  "title": "URA KAITEN PATISSIER",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "URA KAITEN PATISSIER (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/URA%20KAITEN%20PATISSIER_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 32596166,
+  "sha1": "137E50E0DB6FBFB7DFC3BDFAB85A10EA3F2ADDE1",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

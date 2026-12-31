@@ -1,0 +1,19 @@
+{
+  "id": "spooky-584e07d2-v0.0.0.0",
+  "title": "Spooky",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Spooky (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Spooky_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 16289990,
+  "sha1": "B960A2657FEA3A7D3B28E0D585B02EBB03C0A312",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

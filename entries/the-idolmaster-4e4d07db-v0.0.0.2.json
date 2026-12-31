@@ -1,0 +1,19 @@
+{
+  "id": "the-idolmaster-4e4d07db-v0.0.0.2",
+  "title": "The Idolmaster",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.2",
+  "description": "The Idolmaster (Title ID: 4E4D07DB, v0.0.0.2).",
+  "title_id": "4E4D07DB",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_8/The%20Idolmaster_4E4D07DB_v0.0.0.2.zip",
+  "size_bytes": 5032456486,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "9988D895396C3370AE7DBBE6F140535C645663CE",
+  "requires_auth": false
+}

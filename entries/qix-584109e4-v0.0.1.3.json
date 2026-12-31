@@ -1,0 +1,19 @@
+{
+  "id": "qix-584109e4-v0.0.1.3",
+  "title": "QIX++",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.1.3",
+  "description": "QIX++ (Title ID: 584109E4, v0.0.1.3).",
+  "title_id": "584109E4",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/QIX%2B%2B_584109E4_v0.0.1.3.zip",
+  "size_bytes": 63869126,
+  "sha1": "A92F1FFFA4083B855674B2A3518561E3FDA5AC5F",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

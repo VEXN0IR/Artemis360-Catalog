@@ -1,0 +1,19 @@
+{
+  "id": "ophidian-wars-opac-s-journey-585505b5-v0.0.0.0",
+  "title": "Ophidian Wars Opac's Journey",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Ophidian Wars Opac's Journey (Title ID: 585505B5, v0.0.0.0).",
+  "title_id": "585505B5",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Ophidian%20Wars%20Opac%27s%20Journey_585505B5_v0.0.0.0.zip",
+  "size_bytes": 26607814,
+  "sha1": "F48358FD2858BB091D74614BD6B293F322411196",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

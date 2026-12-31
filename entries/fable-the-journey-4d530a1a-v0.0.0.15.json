@@ -1,0 +1,19 @@
+{
+  "id": "fable-the-journey-4d530a1a-v0.0.0.15",
+  "title": "Fable The Journey",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.15",
+  "description": "Fable The Journey (Title ID: 4D530A1A, v0.0.0.15).",
+  "title_id": "4D530A1A",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_4/Fable%20The%20Journey_4D530A1A_v0.0.0.15.zip",
+  "size_bytes": 7148568870,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "EAE7A04CC3FF6DA18C954D67F4D2531A0CB0378F",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "glowbz-585509aa-v0.0.0.0",
+  "title": "Glowbz",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Glowbz (Title ID: 585509AA, v0.0.0.0).",
+  "title_id": "585509AA",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Glowbz_585509AA_v0.0.0.0.zip",
+  "size_bytes": 34169030,
+  "sha1": "578299E1ADE10EC39BEFAFB2773583BBA8F3EB09",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

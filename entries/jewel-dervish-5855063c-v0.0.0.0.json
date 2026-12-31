@@ -1,0 +1,19 @@
+{
+  "id": "jewel-dervish-5855063c-v0.0.0.0",
+  "title": "Jewel Dervish",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Jewel Dervish (Title ID: 5855063C, v0.0.0.0).",
+  "title_id": "5855063C",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Jewel%20Dervish_5855063C_v0.0.0.0.zip",
+  "size_bytes": 8147142,
+  "sha1": "6AFA7114536E5C64CB514CAC7DF28385456C1616",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

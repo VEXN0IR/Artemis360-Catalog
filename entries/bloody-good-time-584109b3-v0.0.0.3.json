@@ -1,0 +1,19 @@
+{
+  "id": "bloody-good-time-584109b3-v0.0.0.3",
+  "title": "Bloody Good Time",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.3",
+  "description": "Bloody Good Time (Title ID: 584109B3, v0.0.0.3).",
+  "title_id": "584109B3",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Bloody%20Good%20Time_584109B3_v0.0.0.3.zip",
+  "size_bytes": 438440134,
+  "sha1": "36D30A3A2A21FC57C8F194781F08D8496783A331",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

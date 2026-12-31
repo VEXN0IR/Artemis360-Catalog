@@ -1,0 +1,15 @@
+{
+  "id": "4b4d07e9-ride-to-hell-retribution",
+  "title": "Ride to Hell Retribution",
+  "name": "Ride to Hell Retribution",
+  "title_id": "4B4D07E9",
+  "game_title": "Ride to Hell: Retribution",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Ride%20to%20Hell%20Retribution_4B4D07E9.zip",
+  "size_bytes": 809423100,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

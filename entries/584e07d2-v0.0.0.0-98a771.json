@@ -1,0 +1,19 @@
+{
+  "id": "584e07d2-v0.0.0.0-98a771",
+  "title": "麻雀 三六荘",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "麻雀 三六荘 (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/%E9%BA%BB%E9%9B%80%20%E4%B8%89%E5%85%AD%E8%8D%98_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 72364230,
+  "sha1": "D94C28DA94FF0DCADF537CBE4AA91C619CDF97CD",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "battle-havoc-585501cb-v0.0.0.0",
+  "title": "Battle Havoc",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Battle Havoc (Title ID: 585501CB, v0.0.0.0).",
+  "title_id": "585501CB",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Battle%20Havoc_585501CB_v0.0.0.0.zip",
+  "size_bytes": 44683462,
+  "sha1": "BBA5880070F00AC3F6AA9460209490CA8C7E65AA",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

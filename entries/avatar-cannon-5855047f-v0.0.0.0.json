@@ -1,0 +1,19 @@
+{
+  "id": "avatar-cannon-5855047f-v0.0.0.0",
+  "title": "Avatar Cannon",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Avatar Cannon (Title ID: 5855047F, v0.0.0.0).",
+  "title_id": "5855047F",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Avatar%20Cannon_5855047F_v0.0.0.0.zip",
+  "size_bytes": 60809414,
+  "sha1": "6C9D6DAE4356130378F0A92DA0B6007EF0E41384",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

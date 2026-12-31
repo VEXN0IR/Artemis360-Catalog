@@ -1,0 +1,19 @@
+{
+  "id": "tassurus-3012-584e07d2-v0.0.0.0",
+  "title": "TASSURUS 3012",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "TASSURUS 3012 (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/TASSURUS%203012_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 37728454,
+  "sha1": "638B955027A954252C8FA265412D70ED50420FAE",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

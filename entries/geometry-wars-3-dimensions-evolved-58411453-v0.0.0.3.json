@@ -1,0 +1,19 @@
+{
+  "id": "geometry-wars-3-dimensions-evolved-58411453-v0.0.0.3",
+  "title": "Geometry Wars™ 3 Dimensions Evolved",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.3",
+  "description": "Geometry Wars™ 3 Dimensions Evolved (Title ID: 58411453, v0.0.0.3).",
+  "title_id": "58411453",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Geometry%20Wars%E2%84%A2%203%20Dimensions%20Evolved_58411453_v0.0.0.3.zip",
+  "size_bytes": 110649542,
+  "sha1": "C95B1273792E4DA3424DFD17D50AAFE7984DBF0F",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

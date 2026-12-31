@@ -1,0 +1,19 @@
+{
+  "id": "learn-the-controller-58550ce7-v0.0.0.0",
+  "title": "Learn the Controller",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Learn the Controller (Title ID: 58550CE7, v0.0.0.0).",
+  "title_id": "58550CE7",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Learn%20the%20Controller_58550CE7_v0.0.0.0.zip",
+  "size_bytes": 9216198,
+  "sha1": "F11F3E1C119C482671E398807F9EA3053F18B5D1",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

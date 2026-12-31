@@ -1,0 +1,25 @@
+{
+  "id": "tu_45410997_48f274c6_00000009_7",
+  "title": "Dragon Age™: Inquisition · Title Update 7",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU7",
+  "title_id": "45410997",
+  "media_id": "48F274C6",
+  "base_version": "00000009",
+  "package_type": "raw_tu",
+  "tu_file": "tu00000009_00000000",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=24679",
+  "size_bytes": 742170624,
+  "added_date": "2026-12-22",
+  "description": "Official title update 7 for the disc with media ID 48F274C6 (base version 00000009), from XboxUnity.",
+  "_unity": {
+    "tuid": "24679",
+    "xboxunity_media": "48F274C6",
+    "xboxunity_base": "00000009",
+    "xboxunity_hash": "F8A20B7066FD91717AEA9FA512690A004B5E09AF",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

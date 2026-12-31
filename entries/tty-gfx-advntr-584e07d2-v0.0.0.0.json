@@ -1,0 +1,19 @@
+{
+  "id": "tty-gfx-advntr-584e07d2-v0.0.0.0",
+  "title": "TTY GFX ADVNTR",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "TTY GFX ADVNTR (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/TTY%20GFX%20ADVNTR_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 9744582,
+  "sha1": "3B1723D373F8F97FDCF870746F6E5541321E26E9",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

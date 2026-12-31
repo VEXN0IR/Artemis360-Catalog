@@ -1,0 +1,19 @@
+{
+  "id": "fs-racing-5855065c-v0.0.0.0",
+  "title": "FS racing",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "FS racing (Title ID: 5855065C, v0.0.0.0).",
+  "title_id": "5855065C",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/FS%20racing_5855065C_v0.0.0.0.zip",
+  "size_bytes": 38523078,
+  "sha1": "CD74B6372E57D6DAFF3CEDE0D3F6383F953988DD",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

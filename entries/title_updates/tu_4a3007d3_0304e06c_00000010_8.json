@@ -1,0 +1,25 @@
+{
+  "id": "tu_4a3007d3_0304e06c_00000010_8",
+  "title": "PRO EVOLUTION SOCCER 2018 · Title Update 8",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU8",
+  "title_id": "4A3007D3",
+  "media_id": "0304E06C",
+  "base_version": "00000010",
+  "package_type": "raw_tu",
+  "tu_file": "TU_15301UJ_0000020000000.000000000020G",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=24551",
+  "size_bytes": 3411968,
+  "added_date": "2026-02-28",
+  "description": "Official title update 8 for the disc with media ID 0304E06C (base version 00000010), from XboxUnity.",
+  "_unity": {
+    "tuid": "24551",
+    "xboxunity_media": "0304E06C",
+    "xboxunity_base": "00000010",
+    "xboxunity_hash": "89C48CD304AA4D816685D3EA450EAEAC90447681",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

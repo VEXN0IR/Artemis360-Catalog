@@ -1,0 +1,25 @@
+{
+  "id": "tu_4c5307eb_056d79ca_00000005_1",
+  "title": "WRC 2 · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "4C5307EB",
+  "media_id": "056D79CA",
+  "base_version": "00000005",
+  "package_type": "raw_tu",
+  "tu_file": "TU_16561VB_000000K000000.0000000000085",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=21896",
+  "size_bytes": 1650688,
+  "added_date": "2011-10-15",
+  "description": "Official title update 1 for the disc with media ID 056D79CA (base version 00000005), from XboxUnity.",
+  "_unity": {
+    "tuid": "21896",
+    "xboxunity_media": "056D79CA",
+    "xboxunity_base": "00000005",
+    "xboxunity_hash": "C7194F4716DF3B6E4BDAC0EE203F9FEF9B3A5EF7",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

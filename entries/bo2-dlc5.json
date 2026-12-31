@@ -1,0 +1,25 @@
+{
+  "id": "bo2-dlc5",
+  "title": "BO2 DLC 5 Maps",
+  "section": "ports",
+  "category": "Shooter",
+  "featured_rank": 2,
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-27",
+  "version": "1.2.0",
+  "description": "The cut DLC 5 Zombies maps for Black Ops 2, restored, with the Solo-EE package.",
+  "title_id": "415608C3",
+  "works_with": [
+    "Peer Pressure",
+    "RGH/JTAG",
+    "BadUpdate"
+  ],
+  "needs_title_id": "415608C3",
+  "needs_tu": 18,
+  "package_type": "port",
+  "archive_url": "https://github.com/VEXN0IR/Artemis360-Catalog/releases/download/bo2-dlc5/bo2-dlc5.json",
+  "size_bytes": 61440,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

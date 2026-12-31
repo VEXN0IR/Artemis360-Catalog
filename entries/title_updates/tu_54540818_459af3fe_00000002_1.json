@@ -1,0 +1,25 @@
+{
+  "id": "tu_54540818_459af3fe_00000002_1",
+  "title": "College Hoops 2K8 · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "54540818",
+  "media_id": "459AF3FE",
+  "base_version": "00000002",
+  "package_type": "raw_tu",
+  "tu_file": "TU_1A5820O_0000008000000.0000000000082",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=21086",
+  "size_bytes": 1089536,
+  "added_date": "2011-06-08",
+  "description": "Official title update 1 for the disc with media ID 459AF3FE (base version 00000002), from XboxUnity.",
+  "_unity": {
+    "tuid": "21086",
+    "xboxunity_media": "459AF3FE",
+    "xboxunity_base": "00000002",
+    "xboxunity_hash": "219B2EFFD2C7C9692DB0C5802959F8FAB82F2D23",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

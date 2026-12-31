@@ -1,0 +1,19 @@
+{
+  "id": "dual-zone-5855039d-v0.0.0.0",
+  "title": "Dual Zone",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Dual Zone (Title ID: 5855039D, v0.0.0.0).",
+  "title_id": "5855039D",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Dual%20Zone_5855039D_v0.0.0.0.zip",
+  "size_bytes": 42598598,
+  "sha1": "D1FF36A74F376ABF6AC40B1CAF05D40E7914FFA8",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

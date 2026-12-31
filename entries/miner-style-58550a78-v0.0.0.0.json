@@ -1,0 +1,19 @@
+{
+  "id": "miner-style-58550a78-v0.0.0.0",
+  "title": "Miner Style",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Miner Style (Title ID: 58550A78, v0.0.0.0).",
+  "title_id": "58550A78",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Miner%20Style_58550A78_v0.0.0.0.zip",
+  "size_bytes": 30728390,
+  "sha1": "9C127D9D6E9FD3C943978715694CFEFB5D84F192",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

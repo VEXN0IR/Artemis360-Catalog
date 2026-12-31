@@ -1,0 +1,15 @@
+{
+  "id": "454108ba-nhl-10",
+  "title": "NHL 10",
+  "name": "NHL 10",
+  "title_id": "454108BA",
+  "game_title": "NHL 10",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/NHL%2010_454108BA.zip",
+  "size_bytes": 806348,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

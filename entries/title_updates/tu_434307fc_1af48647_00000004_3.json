@@ -1,0 +1,25 @@
+{
+  "id": "tu_434307fc_1af48647_00000004_3",
+  "title": "SUPER STREETFIGHTER IV ARCADE EDITION · Title Update 3",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU3",
+  "title_id": "434307FC",
+  "media_id": "1AF48647",
+  "base_version": "00000004",
+  "package_type": "raw_tu",
+  "tu_file": "tu00000004_00000000",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=23784",
+  "size_bytes": 25444352,
+  "added_date": "2014-06-21",
+  "description": "Official title update 3 for the disc with media ID 1AF48647 (base version 00000004), from XboxUnity.",
+  "_unity": {
+    "tuid": "23784",
+    "xboxunity_media": "7C72BA41",
+    "xboxunity_base": "00000004",
+    "xboxunity_hash": "EFE3F62D123FF508904179691CB68E49F733051D",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

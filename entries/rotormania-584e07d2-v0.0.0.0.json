@@ -1,0 +1,19 @@
+{
+  "id": "rotormania-584e07d2-v0.0.0.0",
+  "title": "RotorMania",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "RotorMania (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/RotorMania_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 27226310,
+  "sha1": "3B6EEDDC29DD1796B1C9B65EE2EA3CF4008EEE38",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "words-in-a-word-584e07d2-v0.0.0.0",
+  "title": "Words In A Word",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Words In A Word (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Words%20In%20A%20Word_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 28676294,
+  "sha1": "037652353DFC68F73620D9791E44E0EB0DA125EF",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

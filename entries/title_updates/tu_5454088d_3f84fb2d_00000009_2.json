@@ -1,0 +1,25 @@
+{
+  "id": "tu_5454088d_3f84fb2d_00000009_2",
+  "title": "The Darkness II · Title Update 2",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU2",
+  "title_id": "5454088D",
+  "media_id": "3F84FB2D",
+  "base_version": "00000009",
+  "package_type": "raw_tu",
+  "tu_file": "TU_1A5824D_0000014000000.00000000000G9",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=22199",
+  "size_bytes": 1478656,
+  "added_date": "2012-03-10",
+  "description": "Official title update 2 for the disc with media ID 3F84FB2D (base version 00000009), from XboxUnity.",
+  "_unity": {
+    "tuid": "22199",
+    "xboxunity_media": "3F84FB2D",
+    "xboxunity_base": "00000009",
+    "xboxunity_hash": "17C36323727EE0E06253E114E5526FB092009A4D",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

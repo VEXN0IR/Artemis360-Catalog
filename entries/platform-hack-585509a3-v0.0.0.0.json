@@ -1,0 +1,19 @@
+{
+  "id": "platform-hack-585509a3-v0.0.0.0",
+  "title": "Platform Hack",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Platform Hack (Title ID: 585509A3, v0.0.0.0).",
+  "title_id": "585509A3",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Platform%20Hack_585509A3_v0.0.0.0.zip",
+  "size_bytes": 47431878,
+  "sha1": "BD0AB4B51BF36559D0D65F00A98E09D3BAB5BA57",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

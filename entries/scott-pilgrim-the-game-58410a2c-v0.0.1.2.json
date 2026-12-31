@@ -1,0 +1,19 @@
+{
+  "id": "scott-pilgrim-the-game-58410a2c-v0.0.1.2",
+  "title": "SCOTT PILGRIM THE GAME",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Demos",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.1.2",
+  "description": "SCOTT PILGRIM THE GAME (Title ID: 58410A2C, v0.0.1.2).",
+  "title_id": "58410A2C",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_game_trials/SCOTT%20PILGRIM%20THE%20GAME_58410A2C_v0.0.1.2.zip",
+  "size_bytes": 174276806,
+  "sha1": "8D42A79E52D5AA829CD1CC152E6F551808362DFB",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

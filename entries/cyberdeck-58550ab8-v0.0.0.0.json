@@ -1,0 +1,19 @@
+{
+  "id": "cyberdeck-58550ab8-v0.0.0.0",
+  "title": "CyberDeck",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "CyberDeck (Title ID: 58550AB8, v0.0.0.0).",
+  "title_id": "58550AB8",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/CyberDeck_58550AB8_v0.0.0.0.zip",
+  "size_bytes": 47444166,
+  "sha1": "4B189BF5EF497DA36CA2BBBC0783745E9EA6855B",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

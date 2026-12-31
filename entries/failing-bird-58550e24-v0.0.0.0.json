@@ -1,0 +1,19 @@
+{
+  "id": "failing-bird-58550e24-v0.0.0.0",
+  "title": "Failing Bird",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Failing Bird (Title ID: 58550E24, v0.0.0.0).",
+  "title_id": "58550E24",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Failing%20Bird_58550E24_v0.0.0.0.zip",
+  "size_bytes": 22753478,
+  "sha1": "41C7420D5D7D666400D938BEC2784085F6672970",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

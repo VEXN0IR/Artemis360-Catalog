@@ -1,0 +1,19 @@
+{
+  "id": "astral-war-58550e9f-v0.0.0.0",
+  "title": "Astral War",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Astral War (Title ID: 58550E9F, v0.0.0.0).",
+  "title_id": "58550E9F",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Astral%20War_58550E9F_v0.0.0.0.zip",
+  "size_bytes": 10444998,
+  "sha1": "CCEEA3B978F1BF4265630F2B278841EA801BB156",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

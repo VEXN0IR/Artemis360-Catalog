@@ -1,0 +1,19 @@
+{
+  "id": "fractal-dive-585503a1-v0.0.0.0",
+  "title": "Fractal Dive",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Fractal Dive (Title ID: 585503A1, v0.0.0.0).",
+  "title_id": "585503A1",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Fractal%20Dive_585503A1_v0.0.0.0.zip",
+  "size_bytes": 876742,
+  "sha1": "6489457186FAE664C9FEB7000FFAEA4E0540B66E",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

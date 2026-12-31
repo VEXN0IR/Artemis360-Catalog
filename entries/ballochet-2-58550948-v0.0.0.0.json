@@ -1,0 +1,19 @@
+{
+  "id": "ballochet-2-58550948-v0.0.0.0",
+  "title": "Ballochet 2",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Ballochet 2 (Title ID: 58550948, v0.0.0.0).",
+  "title_id": "58550948",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Ballochet%202_58550948_v0.0.0.0.zip",
+  "size_bytes": 47358150,
+  "sha1": "A02797A4AA041CD081651E9241D9839FB5E76B18",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

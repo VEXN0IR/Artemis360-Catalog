@@ -1,0 +1,19 @@
+{
+  "id": "ladybird-galaxy-58550136-v0.0.0.0",
+  "title": "Ladybird Galaxy",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Ladybird Galaxy (Title ID: 58550136, v0.0.0.0).",
+  "title_id": "58550136",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Ladybird%20Galaxy_58550136_v0.0.0.0.zip",
+  "size_bytes": 4808902,
+  "sha1": "1CF06741C83B62C266DC8BE92A7F2BC53D75BBB2",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

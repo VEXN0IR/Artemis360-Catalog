@@ -1,0 +1,19 @@
+{
+  "id": "call-of-duty-modern-warfare-3-415608cb-v0.0.0.13",
+  "title": "Call of Duty Modern Warfare 3",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.13",
+  "description": "Call of Duty Modern Warfare 3 (Title ID: 415608CB, v0.0.0.13).",
+  "title_id": "415608CB",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_2/Call%20of%20Duty%20Modern%20Warfare%203_415608CB_v0.0.0.13.zip",
+  "size_bytes": 8058319142,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "696431570A64ACAE271B3628BAE9552DB0E01E5F",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "stacking-58410a73-v0.0.0.2",
+  "title": "Stacking",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.2",
+  "description": "Stacking (Title ID: 58410A73, v0.0.0.2).",
+  "title_id": "58410A73",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Stacking_58410A73_v0.0.0.2.zip",
+  "size_bytes": 1041875142,
+  "sha1": "F42527F52D0A9D7158D87ABDEFC49CD089FB2125",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

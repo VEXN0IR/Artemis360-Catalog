@@ -1,0 +1,19 @@
+{
+  "id": "jordans-asteroids-58550161-v0.0.0.0",
+  "title": "Jordans Asteroids",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Jordans Asteroids (Title ID: 58550161, v0.0.0.0).",
+  "title_id": "58550161",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Jordans%20Asteroids_58550161_v0.0.0.0.zip",
+  "size_bytes": 6234310,
+  "sha1": "5B0FAB80447B1CE301C80607B06028968F79D100",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

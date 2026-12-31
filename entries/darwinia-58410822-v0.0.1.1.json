@@ -1,0 +1,19 @@
+{
+  "id": "darwinia-58410822-v0.0.1.1",
+  "title": "Darwinia+",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.1.1",
+  "description": "Darwinia+ (Title ID: 58410822, v0.0.1.1).",
+  "title_id": "58410822",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Darwinia%2B_58410822_v0.0.1.1.zip",
+  "size_bytes": 71209158,
+  "sha1": "99B63E51E1F710B6DC29715DBCD1E4C492463234",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

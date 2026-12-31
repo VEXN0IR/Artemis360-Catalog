@@ -1,0 +1,19 @@
+{
+  "id": "pixelbit-snooker-pool-58550768-v0.0.0.0",
+  "title": "Pixelbit Snooker & Pool",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Pixelbit Snooker & Pool (Title ID: 58550768, v0.0.0.0).",
+  "title_id": "58550768",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Pixelbit%20Snooker%20%26%20Pool_58550768_v0.0.0.0.zip",
+  "size_bytes": 4022470,
+  "sha1": "716023CD3B157119A33A7DBF1180304E15E07E82",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "hop-and-pop-58550adc-v0.0.0.0",
+  "title": "Hop and Pop",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Hop and Pop (Title ID: 58550ADC, v0.0.0.0).",
+  "title_id": "58550ADC",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Hop%20and%20Pop_58550ADC_v0.0.0.0.zip",
+  "size_bytes": 19730630,
+  "sha1": "74A33594D90618AC2C1839B6F27D41112258FCF3",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

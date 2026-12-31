@@ -1,0 +1,15 @@
+{
+  "id": "5752080c-sesame-street-once-upon-a-monster",
+  "title": "Sesame Street Once Upon a Monster",
+  "name": "Sesame Street Once Upon a Monster",
+  "title_id": "5752080C",
+  "game_title": "Sesame Street: Once Upon a Monster",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Sesame%20Street%20Once%20Upon%20a%20Monster_5752080C.zip",
+  "size_bytes": 369570038,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

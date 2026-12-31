@@ -1,0 +1,25 @@
+{
+  "id": "tu_54510866_60cef505_00000005_2",
+  "title": "WWE All Stars · Title Update 2",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU2",
+  "title_id": "54510866",
+  "media_id": "60CEF505",
+  "base_version": "00000005",
+  "package_type": "raw_tu",
+  "tu_file": "tu00000005_00000000",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=23145",
+  "size_bytes": 6651904,
+  "added_date": "2013-08-19",
+  "description": "Official title update 2 for the disc with media ID 60CEF505 (base version 00000005), from XboxUnity.",
+  "_unity": {
+    "tuid": "23145",
+    "xboxunity_media": "60CEF505",
+    "xboxunity_base": "00000005",
+    "xboxunity_hash": "624C19BC1739FFB528F3AF52C43A907CB76834B1",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

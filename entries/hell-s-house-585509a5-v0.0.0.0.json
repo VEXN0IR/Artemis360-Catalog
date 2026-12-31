@@ -1,0 +1,19 @@
+{
+  "id": "hell-s-house-585509a5-v0.0.0.0",
+  "title": "Hell's House",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Hell's House (Title ID: 585509A5, v0.0.0.0).",
+  "title_id": "585509A5",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Hell%27s%20House_585509A5_v0.0.0.0.zip",
+  "size_bytes": 46596294,
+  "sha1": "193B1155A5449925E071BA5BE1D81CD8AC3F7896",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

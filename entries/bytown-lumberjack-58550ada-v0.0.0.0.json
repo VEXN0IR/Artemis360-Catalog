@@ -1,0 +1,19 @@
+{
+  "id": "bytown-lumberjack-58550ada-v0.0.0.0",
+  "title": "Bytown Lumberjack",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Bytown Lumberjack (Title ID: 58550ADA, v0.0.0.0).",
+  "title_id": "58550ADA",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Bytown%20Lumberjack_58550ADA_v0.0.0.0.zip",
+  "size_bytes": 19468486,
+  "sha1": "6CB30A059021E992E031422236179CA1C1DF1263",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

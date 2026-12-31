@@ -1,0 +1,19 @@
+{
+  "id": "dreamworks-shrek-the-third-415607e8-v0.0.0.10",
+  "title": "DreamWorks Shrek the Third",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.10",
+  "description": "DreamWorks Shrek the Third (Title ID: 415607E8, v0.0.0.10).",
+  "title_id": "415607E8",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_3/DreamWorks%20Shrek%20the%20Third_415607E8_v0.0.0.10.zip",
+  "size_bytes": 6449127718,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "5A06DD67754B08D952C6E6375FE5CFA98BB16940",
+  "requires_auth": false
+}

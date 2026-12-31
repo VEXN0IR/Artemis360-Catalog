@@ -1,0 +1,19 @@
+{
+  "id": "dynasty-warriors-6-4b4f07e1-v0.0.0.2",
+  "title": "Dynasty Warriors 6",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.2",
+  "description": "Dynasty Warriors 6 (Title ID: 4B4F07E1, v0.0.0.2).",
+  "title_id": "4B4F07E1",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_3/Dynasty%20Warriors%206_4B4F07E1_v0.0.0.2.zip",
+  "size_bytes": 7232844070,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "58B53639A09AE30A902638BE7A1818D11E920B0A",
+  "requires_auth": false
+}

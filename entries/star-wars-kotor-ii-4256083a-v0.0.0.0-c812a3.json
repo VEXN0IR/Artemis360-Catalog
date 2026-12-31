@@ -1,0 +1,19 @@
+{
+  "id": "star-wars-kotor-ii-4256083a-v0.0.0.0-c812a3",
+  "title": "STAR WARS KOTOR II",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "STAR WARS KOTOR II (Title ID: 4256083A, v0.0.0.0).",
+  "title_id": "4256083A",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbox_original_games/STAR%20WARS%20KOTOR%20II_4256083A_v0.0.0.0_574BBE356A206C66529820FC6D224AED3938B12A.zip",
+  "size_bytes": 3971420454,
+  "sha1": "F5140BCF6291516B58E6A0FF4AFB03D1B58D36CA",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

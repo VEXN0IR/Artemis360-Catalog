@@ -1,0 +1,15 @@
+{
+  "id": "4d5707e5-john-woo-presents-stranglehold",
+  "title": "John Woo Presents Stranglehold",
+  "name": "John Woo Presents Stranglehold",
+  "title_id": "4D5707E5",
+  "game_title": "John Woo Presents Stranglehold",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/John%20Woo%20Presents%20Stranglehold_4D5707E5.zip",
+  "size_bytes": 631419122,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

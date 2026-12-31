@@ -1,0 +1,19 @@
+{
+  "id": "color-sense-58550bdd-v0.0.0.0",
+  "title": "Color Sense",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Color Sense (Title ID: 58550BDD, v0.0.0.0).",
+  "title_id": "58550BDD",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Color%20Sense_58550BDD_v0.0.0.0.zip",
+  "size_bytes": 10432710,
+  "sha1": "65190C1FF65855703A903EEAB1E66CBF3137488B",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

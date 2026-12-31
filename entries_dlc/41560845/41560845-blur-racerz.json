@@ -1,0 +1,15 @@
+{
+  "id": "41560845-blur-racerz",
+  "title": "Blur Racerz",
+  "name": "Blur Racerz",
+  "title_id": "41560845",
+  "game_title": "Blur",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Blur%20Racerz_41560845.zip",
+  "size_bytes": 185012,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "roogoo-584108f3-v0.0.1.2",
+  "title": "Roogoo",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Demos",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.1.2",
+  "description": "Roogoo (Title ID: 584108F3, v0.0.1.2).",
+  "title_id": "584108F3",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_game_trials/Roogoo_584108F3_v0.0.1.2.zip",
+  "size_bytes": 69198022,
+  "sha1": "8DB0EC56BA7144763D150127CC311F864B7A7A4A",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

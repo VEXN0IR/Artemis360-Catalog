@@ -1,0 +1,19 @@
+{
+  "id": "avatar-slam-dunk-58550629-v0.0.0.0",
+  "title": "Avatar Slam Dunk",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Avatar Slam Dunk (Title ID: 58550629, v0.0.0.0).",
+  "title_id": "58550629",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Avatar%20Slam%20Dunk_58550629_v0.0.0.0.zip",
+  "size_bytes": 13304006,
+  "sha1": "4FBE127DD86A8D31C245510528EE4C7EF234DF45",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

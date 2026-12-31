@@ -1,0 +1,19 @@
+{
+  "id": "zeno-clash-2-58411277-v0.0.0.6",
+  "title": "Zeno Clash 2",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.6",
+  "description": "Zeno Clash 2 (Title ID: 58411277, v0.0.0.6).",
+  "title_id": "58411277",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Zeno%20Clash%202_58411277_v0.0.0.6.zip",
+  "size_bytes": 1153159366,
+  "sha1": "50349DE0AF2BE11886F022216830F0EBFBA647C9",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

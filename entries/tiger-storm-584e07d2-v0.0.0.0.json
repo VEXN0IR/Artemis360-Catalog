@@ -1,0 +1,19 @@
+{
+  "id": "tiger-storm-584e07d2-v0.0.0.0",
+  "title": "Tiger Storm",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Tiger Storm (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Tiger%20Storm_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 94904518,
+  "sha1": "AED3695D9A949D4BD06ECF434A254E9115B093F7",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

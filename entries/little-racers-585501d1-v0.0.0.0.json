@@ -1,0 +1,19 @@
+{
+  "id": "little-racers-585501d1-v0.0.0.0",
+  "title": "Little Racers",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Little Racers (Title ID: 585501D1, v0.0.0.0).",
+  "title_id": "585501D1",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Little%20Racers_585501D1_v0.0.0.0.zip",
+  "size_bytes": 61313222,
+  "sha1": "F396FF275B6881B99E3B4E8E47E203A745A9783F",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

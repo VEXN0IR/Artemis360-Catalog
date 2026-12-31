@@ -1,0 +1,25 @@
+{
+  "id": "tu_565507da_773f3e18_00000003_2",
+  "title": "TimeShift · Title Update 2",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU2",
+  "title_id": "565507DA",
+  "media_id": "773F3E18",
+  "base_version": "00000003",
+  "package_type": "raw_tu",
+  "tu_file": "TU_1B5A1UQ_000000C000000.00000000000G3",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=21537",
+  "size_bytes": 1662976,
+  "added_date": "2011-06-08",
+  "description": "Official title update 2 for the disc with media ID 773F3E18 (base version 00000003), from XboxUnity.",
+  "_unity": {
+    "tuid": "21537",
+    "xboxunity_media": "773F3E18",
+    "xboxunity_base": "00000003",
+    "xboxunity_hash": "4E9C6B85629686E45D6FFA9880055F4BBCE0C065",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

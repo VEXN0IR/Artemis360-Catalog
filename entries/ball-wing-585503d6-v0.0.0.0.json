@@ -1,0 +1,19 @@
+{
+  "id": "ball-wing-585503d6-v0.0.0.0",
+  "title": "Ball Wing",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Ball Wing (Title ID: 585503D6, v0.0.0.0).",
+  "title_id": "585503D6",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Ball%20Wing_585503D6_v0.0.0.0.zip",
+  "size_bytes": 42291398,
+  "sha1": "BF0C7F49687D78A582A08616DF06DF7C14EBEC65",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,15 @@
+{
+  "id": "41560855-call-of-duty-black-ops",
+  "title": "Call of Duty Black Ops",
+  "name": "Call of Duty Black Ops",
+  "title_id": "41560855",
+  "game_title": "Call of Duty: Black Ops",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Call%20of%20Duty%20Black%20Ops_41560855.zip",
+  "size_bytes": 37565858662,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

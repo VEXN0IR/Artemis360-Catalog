@@ -1,0 +1,19 @@
+{
+  "id": "enemy-at-the-gate-585502ea-v0.0.0.0",
+  "title": "Enemy at the Gate",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Enemy at the Gate (Title ID: 585502EA, v0.0.0.0).",
+  "title_id": "585502EA",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Enemy%20at%20the%20Gate_585502EA_v0.0.0.0.zip",
+  "size_bytes": 48705734,
+  "sha1": "DBCB2DA86C1A3C719443E2FB1C6545C9F6ACEFE1",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

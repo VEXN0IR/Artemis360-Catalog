@@ -1,0 +1,19 @@
+{
+  "id": "final-fantasy-xiii-535107e4-v0.0.0.9",
+  "title": "Final Fantasy XIII",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.9",
+  "description": "Final Fantasy XIII (Title ID: 535107E4, v0.0.0.9).",
+  "title_id": "535107E4",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_4/Final%20Fantasy%20XIII_535107E4_v0.0.0.9.zip",
+  "size_bytes": 15963730214,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "5721457C01C8A32F7A0EE4A6AB8FB7458D092141",
+  "requires_auth": false
+}

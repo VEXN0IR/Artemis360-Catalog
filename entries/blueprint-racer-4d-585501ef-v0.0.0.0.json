@@ -1,0 +1,19 @@
+{
+  "id": "blueprint-racer-4d-585501ef-v0.0.0.0",
+  "title": "BluePrint Racer 4D",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "BluePrint Racer 4D (Title ID: 585501EF, v0.0.0.0).",
+  "title_id": "585501EF",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/BluePrint%20Racer%204D_585501EF_v0.0.0.0.zip",
+  "size_bytes": 6525126,
+  "sha1": "D2F41D842A433171159D940E560A0612D34D4783",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

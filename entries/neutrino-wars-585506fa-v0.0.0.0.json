@@ -1,0 +1,19 @@
+{
+  "id": "neutrino-wars-585506fa-v0.0.0.0",
+  "title": "Neutrino Wars",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Neutrino Wars (Title ID: 585506FA, v0.0.0.0).",
+  "title_id": "585506FA",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Neutrino%20Wars_585506FA_v0.0.0.0.zip",
+  "size_bytes": 6213830,
+  "sha1": "E2765FAAC07F913ED7E1AE49A5541CA1B5D86B1F",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

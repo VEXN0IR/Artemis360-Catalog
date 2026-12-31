@@ -1,0 +1,19 @@
+{
+  "id": "metro-2033-54510842-v0.0.0.6",
+  "title": "Metro 2033",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.6",
+  "description": "Metro 2033 (Title ID: 54510842, v0.0.0.6).",
+  "title_id": "54510842",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_6/Metro%202033_54510842_v0.0.0.6.zip",
+  "size_bytes": 5255557414,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "61A3F218DA0182D972E9E05C07B03CE82BCF6AC8",
+  "requires_auth": false
+}

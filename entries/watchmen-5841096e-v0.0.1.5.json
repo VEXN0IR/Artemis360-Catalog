@@ -1,0 +1,19 @@
+{
+  "id": "watchmen-5841096e-v0.0.1.5",
+  "title": "WATCHMEN",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.1.5",
+  "description": "WATCHMEN (Title ID: 5841096E, v0.0.1.5).",
+  "title_id": "5841096E",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/WATCHMEN_5841096E_v0.0.1.5.zip",
+  "size_bytes": 1453408454,
+  "sha1": "0E2B719A88CE04810B76EC7777BA9044B6E27459",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

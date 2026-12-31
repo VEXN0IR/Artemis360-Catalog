@@ -1,0 +1,19 @@
+{
+  "id": "gravsheep-58550211-v0.0.0.0",
+  "title": "GravSheep",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "GravSheep (Title ID: 58550211, v0.0.0.0).",
+  "title_id": "58550211",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/GravSheep_58550211_v0.0.0.0.zip",
+  "size_bytes": 9613510,
+  "sha1": "FD0DC40B3D95C889B71AD7E1E0DC5CB10318A57C",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

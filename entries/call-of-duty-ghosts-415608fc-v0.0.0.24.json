@@ -1,0 +1,19 @@
+{
+  "id": "call-of-duty-ghosts-415608fc-v0.0.0.24",
+  "title": "Call of Duty Ghosts",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.24",
+  "description": "Call of Duty Ghosts (Title ID: 415608FC, v0.0.0.24).",
+  "title_id": "415608FC",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_2/Call%20of%20Duty%20Ghosts_415608FC_v0.0.0.24.zip",
+  "size_bytes": 7617868070,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "08BFF2DDE039842D5482F6735F3EA15568AD0686",
+  "requires_auth": false
+}

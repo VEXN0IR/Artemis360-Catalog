@@ -1,0 +1,19 @@
+{
+  "id": "akane-the-kunoichi-5855087b-v0.0.0.0",
+  "title": "Akane the Kunoichi",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Akane the Kunoichi (Title ID: 5855087B, v0.0.0.0).",
+  "title_id": "5855087B",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Akane%20the%20Kunoichi_5855087B_v0.0.0.0.zip",
+  "size_bytes": 51519686,
+  "sha1": "2D719F34D436345C603C6747990428F098CF3900",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "ctg-58550807-v0.0.0.0",
+  "title": "CTG",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "CTG (Title ID: 58550807, v0.0.0.0).",
+  "title_id": "58550807",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/CTG_58550807_v0.0.0.0.zip",
+  "size_bytes": 18190534,
+  "sha1": "422F2EE41ED9AD37AC52B1EA968F053A198188F1",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

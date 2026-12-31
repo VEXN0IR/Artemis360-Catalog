@@ -1,0 +1,19 @@
+{
+  "id": "cubism-585503e4-v0.0.0.0",
+  "title": "Cubism",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Cubism (Title ID: 585503E4, v0.0.0.0).",
+  "title_id": "585503E4",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Cubism_585503E4_v0.0.0.0.zip",
+  "size_bytes": 48787654,
+  "sha1": "C25255FD2FDBEBC0A60E6F5A1900DC4A11B31EAD",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

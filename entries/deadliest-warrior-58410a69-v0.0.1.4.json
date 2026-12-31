@@ -1,0 +1,19 @@
+{
+  "id": "deadliest-warrior-58410a69-v0.0.1.4",
+  "title": "Deadliest Warrior",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.1.4",
+  "description": "Deadliest Warrior (Title ID: 58410A69, v0.0.1.4).",
+  "title_id": "58410A69",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Deadliest%20Warrior_58410A69_v0.0.1.4.zip",
+  "size_bytes": 901836998,
+  "sha1": "40A10BA0C63C212D872674DEA52BC3C9ECE75562",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

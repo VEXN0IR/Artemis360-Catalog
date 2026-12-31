@@ -1,0 +1,19 @@
+{
+  "id": "catherine-4b4d07ea-v0.0.0.2",
+  "title": "Catherine",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.2",
+  "description": "Catherine (Title ID: 4B4D07EA, v0.0.0.2).",
+  "title_id": "4B4D07EA",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_2/Catherine_4B4D07EA_v0.0.0.2.zip",
+  "size_bytes": 5715190054,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "687A38188AEB1D5169E74D2A86299A103EDF1BDD",
+  "requires_auth": false
+}

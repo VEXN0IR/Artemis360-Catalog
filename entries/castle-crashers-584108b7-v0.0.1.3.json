@@ -1,0 +1,19 @@
+{
+  "id": "castle-crashers-584108b7-v0.0.1.3",
+  "title": "Castle Crashers",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Demos",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.1.3",
+  "description": "Castle Crashers (Title ID: 584108B7, v0.0.1.3).",
+  "title_id": "584108B7",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_game_trials/Castle%20Crashers_584108B7_v0.0.1.3.zip",
+  "size_bytes": 146616518,
+  "sha1": "63C7998AF9567A98CFC183683EAF61929BCD2B8C",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "kaiten-patissier-58550324-v0.0.0.0",
+  "title": "KAITEN PATISSIER",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "KAITEN PATISSIER (Title ID: 58550324, v0.0.0.0).",
+  "title_id": "58550324",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/KAITEN%20PATISSIER_58550324_v0.0.0.0.zip",
+  "size_bytes": 23113926,
+  "sha1": "9BA1D3BCC86A82E17EBD4CAD37E6150B8BD9DE29",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

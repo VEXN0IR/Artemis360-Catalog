@@ -1,0 +1,19 @@
+{
+  "id": "virtual-on-584113c5-v0.0.0.1",
+  "title": "Virtual-on",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.1",
+  "description": "Virtual-on (Title ID: 584113C5, v0.0.0.1).",
+  "title_id": "584113C5",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Virtual-on_584113C5_v0.0.0.1.zip",
+  "size_bytes": 125092038,
+  "sha1": "77432699522C9465D53EEF0531550E33B6EE706C",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "lego-star-wars-iii-the-clone-wars-4c4107f3-v0.0.0.4",
+  "title": "LEGO Star Wars III The Clone Wars",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.4",
+  "description": "LEGO Star Wars III The Clone Wars (Title ID: 4C4107F3, v0.0.0.4).",
+  "title_id": "4C4107F3",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_5/LEGO%20Star%20Wars%20III%20The%20Clone%20Wars_4C4107F3_v0.0.0.4.zip",
+  "size_bytes": 6477975846,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "4727BD8D179C0DC48263A127C348595E52D2E295",
+  "requires_auth": false
+}

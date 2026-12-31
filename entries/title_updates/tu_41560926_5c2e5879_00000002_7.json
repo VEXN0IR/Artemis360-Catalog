@@ -1,0 +1,25 @@
+{
+  "id": "tu_41560926_5c2e5879_00000002_7",
+  "title": "King's Quest · Title Update 7",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU7",
+  "title_id": "41560926",
+  "media_id": "5C2E5879",
+  "base_version": "00000002",
+  "package_type": "raw_tu",
+  "tu_file": "tu00000002_00000000",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=24511",
+  "size_bytes": 114855936,
+  "added_date": "2016-09-28",
+  "description": "Official title update 7 for the disc with media ID 5C2E5879 (base version 00000002), from XboxUnity.",
+  "_unity": {
+    "tuid": "24511",
+    "xboxunity_media": "5C2E5879",
+    "xboxunity_base": "00000002",
+    "xboxunity_hash": "2F61FCA200AC0F81E1269E6A5703A73F08AEA57E",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

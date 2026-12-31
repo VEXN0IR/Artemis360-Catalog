@@ -1,0 +1,19 @@
+{
+  "id": "bc-rearmed-58410937-v0.0.1.4",
+  "title": "BC Rearmed",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.1.4",
+  "description": "BC Rearmed (Title ID: 58410937, v0.0.1.4).",
+  "title_id": "58410937",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/BC%20Rearmed_58410937_v0.0.1.4.zip",
+  "size_bytes": 223428806,
+  "sha1": "3B20448F76B571A6B9B6478A14CBB910CBB67166",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

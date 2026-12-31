@@ -1,0 +1,19 @@
+{
+  "id": "convict-minigames-58550987-v0.0.0.0",
+  "title": "Convict Minigames",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Convict Minigames (Title ID: 58550987, v0.0.0.0).",
+  "title_id": "58550987",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Convict%20Minigames_58550987_v0.0.0.0.zip",
+  "size_bytes": 37900486,
+  "sha1": "7ECCE3EC835423D744B21834118054298A6F59FE",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

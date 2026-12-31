@@ -1,0 +1,19 @@
+{
+  "id": "space-ark-5841096f-v0.0.1.1",
+  "title": "Space Ark",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.1.1",
+  "description": "Space Ark (Title ID: 5841096F, v0.0.1.1).",
+  "title_id": "5841096F",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Space%20Ark_5841096F_v0.0.1.1.zip",
+  "size_bytes": 297603270,
+  "sha1": "A038A20BF97115CE78E8853F359C19BA8BBBCB99",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

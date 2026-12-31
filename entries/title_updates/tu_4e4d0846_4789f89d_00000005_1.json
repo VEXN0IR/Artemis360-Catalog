@@ -1,0 +1,25 @@
+{
+  "id": "tu_4e4d0846_4789f89d_00000005_1",
+  "title": "Dragon Ball Z UT · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "4E4D0846",
+  "media_id": "4789F89D",
+  "base_version": "00000005",
+  "package_type": "raw_tu",
+  "tu_file": "TU_174Q226_000000K000000.0000000000085",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=22068",
+  "size_bytes": 212992,
+  "added_date": "2011-12-22",
+  "description": "Official title update 1 for the disc with media ID 4789F89D (base version 00000005), from XboxUnity.",
+  "_unity": {
+    "tuid": "22068",
+    "xboxunity_media": "4789F89D",
+    "xboxunity_base": "00000005",
+    "xboxunity_hash": "E1C3566A2A6E6D31BD500F15FE4AD5220B395FA8",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

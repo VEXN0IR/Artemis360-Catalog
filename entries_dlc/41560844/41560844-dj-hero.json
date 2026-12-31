@@ -1,0 +1,15 @@
+{
+  "id": "41560844-dj-hero",
+  "title": "DJ Hero",
+  "name": "DJ Hero",
+  "title_id": "41560844",
+  "game_title": "DJ Hero",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/DJ%20Hero_41560844.zip",
+  "size_bytes": 237504026,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

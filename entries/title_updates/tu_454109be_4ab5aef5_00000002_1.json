@@ -1,0 +1,25 @@
+{
+  "id": "tu_454109be_4ab5aef5_00000002_1",
+  "title": "NHL14 · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "454109BE",
+  "media_id": "4AB5AEF5",
+  "base_version": "00000002",
+  "package_type": "raw_tu",
+  "tu_file": "tu00000002_00000000",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=23263",
+  "size_bytes": 7147520,
+  "added_date": "2013-10-18",
+  "description": "Official title update 1 for the disc with media ID 4AB5AEF5 (base version 00000002), from XboxUnity.",
+  "_unity": {
+    "tuid": "23263",
+    "xboxunity_media": "4AB5AEF5",
+    "xboxunity_base": "00000002",
+    "xboxunity_hash": "03FB3228ED8AA26FAB72A69F42A470A32AEFAA9A",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "ballern2d-585505ac-v0.0.0.0",
+  "title": "Ballern2D",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Ballern2D (Title ID: 585505AC, v0.0.0.0).",
+  "title_id": "585505AC",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Ballern2D_585505AC_v0.0.0.0.zip",
+  "size_bytes": 6283462,
+  "sha1": "6881172DE02B8616015AA187B3DB74E5C6B65FF1",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "light-fighters-58550c63-v0.0.0.0",
+  "title": "Light Fighters",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Light Fighters (Title ID: 58550C63, v0.0.0.0).",
+  "title_id": "58550C63",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Light%20Fighters_58550C63_v0.0.0.0.zip",
+  "size_bytes": 88715462,
+  "sha1": "23E666F522AA4AADC2A8664DB95B166B8DA6212A",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

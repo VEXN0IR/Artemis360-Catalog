@@ -1,0 +1,19 @@
+{
+  "id": "pillar-58550ec5-v0.0.0.0",
+  "title": "Pillar",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Pillar (Title ID: 58550EC5, v0.0.0.0).",
+  "title_id": "58550EC5",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Pillar_58550EC5_v0.0.0.0.zip",
+  "size_bytes": 197066950,
+  "sha1": "9917557965EC80DAB1E59ACC34B730FFBD6DA168",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

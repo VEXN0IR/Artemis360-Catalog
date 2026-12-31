@@ -1,0 +1,19 @@
+{
+  "id": "aesop-s-garden-58550373-v0.0.0.0",
+  "title": "Aesop's Garden",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Aesop's Garden (Title ID: 58550373, v0.0.0.0).",
+  "title_id": "58550373",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Aesop%27s%20Garden_58550373_v0.0.0.0.zip",
+  "size_bytes": 12280006,
+  "sha1": "E4A07AF944B36C4E6CA6CF915CF9682625A05B73",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

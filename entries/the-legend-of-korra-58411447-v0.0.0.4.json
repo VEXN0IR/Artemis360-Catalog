@@ -1,0 +1,19 @@
+{
+  "id": "the-legend-of-korra-58411447-v0.0.0.4",
+  "title": "The Legend of Korra™",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.4",
+  "description": "The Legend of Korra™ (Title ID: 58411447, v0.0.0.4).",
+  "title_id": "58411447",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/The%20Legend%20of%20Korra%E2%84%A2_58411447_v0.0.0.4.zip",
+  "size_bytes": 1928855750,
+  "sha1": "1227516152E3C3B57785606E8E774F2026A265A4",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

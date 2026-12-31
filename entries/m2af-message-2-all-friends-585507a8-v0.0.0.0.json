@@ -1,0 +1,19 @@
+{
+  "id": "m2af-message-2-all-friends-585507a8-v0.0.0.0",
+  "title": "M2AF Message 2 All Friends",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "M2AF Message 2 All Friends (Title ID: 585507A8, v0.0.0.0).",
+  "title_id": "585507A8",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/M2AF%20Message%202%20All%20Friends_585507A8_v0.0.0.0.zip",
+  "size_bytes": 12193990,
+  "sha1": "9230F54C4710A26223F2FF58D6811FEB4DF875A6",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

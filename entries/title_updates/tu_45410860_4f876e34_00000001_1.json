@@ -1,0 +1,25 @@
+{
+  "id": "tu_45410860_4f876e34_00000001_1",
+  "title": "C&C Red Alert 3 · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "45410860",
+  "media_id": "4F876E34",
+  "base_version": "00000001",
+  "package_type": "raw_tu",
+  "tu_file": "TU_12K2230_0000004000000.0000000000081",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=23855",
+  "size_bytes": 2695168,
+  "added_date": "2014-09-12",
+  "description": "Official title update 1 for the disc with media ID 4F876E34 (base version 00000001), from XboxUnity.",
+  "_unity": {
+    "tuid": "23855",
+    "xboxunity_media": "4F876E34",
+    "xboxunity_base": "00000001",
+    "xboxunity_hash": "7CE94BC6FBD59C3F454E02379906D85C0855D16D",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

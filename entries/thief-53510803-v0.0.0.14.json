@@ -1,0 +1,19 @@
+{
+  "id": "thief-53510803-v0.0.0.14",
+  "title": "Thief",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.14",
+  "description": "Thief (Title ID: 53510803, v0.0.0.14).",
+  "title_id": "53510803",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_8/Thief_53510803_v0.0.0.14.zip",
+  "size_bytes": 5696831782,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "0E5ABAC8547ACB9BF39652C6FBBF19A8A1230815",
+  "requires_auth": false
+}

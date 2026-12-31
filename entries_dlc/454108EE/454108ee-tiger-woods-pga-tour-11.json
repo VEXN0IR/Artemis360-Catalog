@@ -1,0 +1,15 @@
+{
+  "id": "454108ee-tiger-woods-pga-tour-11",
+  "title": "Tiger Woods PGA Tour 11",
+  "name": "Tiger Woods PGA Tour 11",
+  "title_id": "454108EE",
+  "game_title": "TigerWoodsPGATOUR 11",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Tiger%20Woods%20PGA%20Tour%2011_454108EE.zip",
+  "size_bytes": 5207830972,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

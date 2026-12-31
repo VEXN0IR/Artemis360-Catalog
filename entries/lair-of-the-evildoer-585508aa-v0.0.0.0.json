@@ -1,0 +1,19 @@
+{
+  "id": "lair-of-the-evildoer-585508aa-v0.0.0.0",
+  "title": "Lair of the Evildoer",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Lair of the Evildoer (Title ID: 585508AA, v0.0.0.0).",
+  "title_id": "585508AA",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Lair%20of%20the%20Evildoer_585508AA_v0.0.0.0.zip",
+  "size_bytes": 21262534,
+  "sha1": "124BCA4ADD8B5999DBBF15E49EEF6BDE0711DB2C",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "21-ball-snooker-live-58550b7b-v0.0.0.0",
+  "title": "21 Ball Snooker LIVE",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "21 Ball Snooker LIVE (Title ID: 58550B7B, v0.0.0.0).",
+  "title_id": "58550B7B",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/21%20Ball%20Snooker%20LIVE_58550B7B_v0.0.0.0.zip",
+  "size_bytes": 80007366,
+  "sha1": "6488F66B6BE40883BB21EADFEB50B6A965C1AF47",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

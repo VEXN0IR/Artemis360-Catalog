@@ -1,0 +1,19 @@
+{
+  "id": "3d-stereo-studio-58550a5f-v0.0.0.0",
+  "title": "3D Stereo Studio",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "3D Stereo Studio (Title ID: 58550A5F, v0.0.0.0).",
+  "title_id": "58550A5F",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/3D%20Stereo%20Studio_58550A5F_v0.0.0.0.zip",
+  "size_bytes": 42492102,
+  "sha1": "964B4231D331F88FCE78E4C2B60638D1C73D3547",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "dmc-devil-may-cry-43430824-v0.0.0.8",
+  "title": "DmC Devil May Cry",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.8",
+  "description": "DmC Devil May Cry (Title ID: 43430824, v0.0.0.8).",
+  "title_id": "43430824",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_3/DmC%20Devil%20May%20Cry_43430824_v0.0.0.8.zip",
+  "size_bytes": 7052431654,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "36CE27CEE645619A7F82B7F75123F3C0B6B46CD2",
+  "requires_auth": false
+}

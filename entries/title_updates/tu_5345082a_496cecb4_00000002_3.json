@@ -1,0 +1,25 @@
+{
+  "id": "tu_5345082a_496cecb4_00000002_3",
+  "title": "Aliens vs Predator · Title Update 3",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU3",
+  "title_id": "5345082A",
+  "media_id": "496CECB4",
+  "base_version": "00000002",
+  "package_type": "raw_tu",
+  "tu_file": "TU_19KA21A_0000008000000.00000000000O2",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=24403",
+  "size_bytes": 3682304,
+  "added_date": "2015-10-07",
+  "description": "Official title update 3 for the disc with media ID 496CECB4 (base version 00000002), from XboxUnity.",
+  "_unity": {
+    "tuid": "24403",
+    "xboxunity_media": "496CECB4",
+    "xboxunity_base": "00000002",
+    "xboxunity_hash": "67D1840176018C355A5288C78BC3D82808442FDD",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

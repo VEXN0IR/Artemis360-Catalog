@@ -1,0 +1,19 @@
+{
+  "id": "harvester-58550c80-v0.0.0.0",
+  "title": "Harvester",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Harvester (Title ID: 58550C80, v0.0.0.0).",
+  "title_id": "58550C80",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Harvester_58550C80_v0.0.0.0.zip",
+  "size_bytes": 5402822,
+  "sha1": "50F2D4612BBBC239454D4A2B4F36856CDDF981F1",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

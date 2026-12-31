@@ -1,0 +1,15 @@
+{
+  "id": "425307d9-brink",
+  "title": "Brink",
+  "name": "Brink",
+  "title_id": "425307D9",
+  "game_title": "Brink",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Brink_425307D9.zip",
+  "size_bytes": 526614984,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

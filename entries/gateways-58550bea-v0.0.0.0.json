@@ -1,0 +1,19 @@
+{
+  "id": "gateways-58550bea-v0.0.0.0",
+  "title": "Gateways!",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Gateways! (Title ID: 58550BEA, v0.0.0.0).",
+  "title_id": "58550BEA",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Gateways%21_58550BEA_v0.0.0.0.zip",
+  "size_bytes": 52510918,
+  "sha1": "42C71B3D25D1F1F6C680744212E14578839D274F",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

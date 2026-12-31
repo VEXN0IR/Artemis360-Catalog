@@ -1,0 +1,19 @@
+{
+  "id": "doritos-crash-course-2-5841124f-v0.0.0.5",
+  "title": "Doritos Crash Course 2",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.5",
+  "description": "Doritos Crash Course 2 (Title ID: 5841124F, v0.0.0.5).",
+  "title_id": "5841124F",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Doritos%20Crash%20Course%202_5841124F_v0.0.0.5.zip",
+  "size_bytes": 349036742,
+  "sha1": "19815C0FE5D12E3A29C412D2AB8CC6B274457861",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

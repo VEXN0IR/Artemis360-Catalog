@@ -1,0 +1,19 @@
+{
+  "id": "counter-strike-go-5841125a-v0.0.0.5",
+  "title": "Counter-Strike GO",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Demos",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.5",
+  "description": "Counter-Strike GO (Title ID: 5841125A, v0.0.0.5).",
+  "title_id": "5841125A",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_game_trials/Counter-Strike%20GO_5841125A_v0.0.0.5.zip",
+  "size_bytes": 2070659270,
+  "sha1": "22374575BD841AC0C85DD3BA3E57B68BC28C7792",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

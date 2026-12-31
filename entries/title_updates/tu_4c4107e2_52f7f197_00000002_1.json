@@ -1,0 +1,25 @@
+{
+  "id": "tu_4c4107e2_52f7f197_00000002_1",
+  "title": "SWTCW: Republic Heroes · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "4C4107E2",
+  "media_id": "52F7F197",
+  "base_version": "00000002",
+  "package_type": "raw_tu",
+  "tu_file": "TU_16421V2_0000008000000.0000000000082",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=21257",
+  "size_bytes": 1839104,
+  "added_date": "2011-06-08",
+  "description": "Official title update 1 for the disc with media ID 52F7F197 (base version 00000002), from XboxUnity.",
+  "_unity": {
+    "tuid": "21257",
+    "xboxunity_media": "52F7F197",
+    "xboxunity_base": "00000002",
+    "xboxunity_hash": "4B5820E22A941C3D4D24C598D5917F9C1ED0B553",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "war-in-box-hakoniwasen-584e07d2-v0.0.0.0",
+  "title": "War In Box (HAKONIWASEN)",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "War In Box (HAKONIWASEN) (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/War%20In%20Box%20%28HAKONIWASEN%29_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 6258886,
+  "sha1": "98BFA90E6AD4983B9675CB7092E1269BEA3D6D4A",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

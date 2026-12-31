@@ -1,0 +1,19 @@
+{
+  "id": "lost-planet-extreme-condition-colonies-edition-434307de-v0.0",
+  "title": "Lost Planet Extreme Condition Colonies Edition",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.4",
+  "description": "Lost Planet Extreme Condition Colonies Edition (Title ID: 434307DE, v0.0.0.4).",
+  "title_id": "434307DE",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_5/Lost%20Planet%20Extreme%20Condition%20Colonies%20Edition_434307DE_v0.0.0.4.zip",
+  "size_bytes": 7109210406,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "8C032CCCCEDFDCCEC299A73BE6AD8451BB6C77BB",
+  "requires_auth": false
+}

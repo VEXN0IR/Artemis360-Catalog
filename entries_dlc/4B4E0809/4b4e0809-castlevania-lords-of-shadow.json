@@ -1,0 +1,15 @@
+{
+  "id": "4b4e0809-castlevania-lords-of-shadow",
+  "title": "Castlevania Lords of Shadow",
+  "name": "Castlevania Lords of Shadow",
+  "title_id": "4B4E0809",
+  "game_title": "Castlevania: Lords of Shadow",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Castlevania%20Lords%20of%20Shadow_4B4E0809.zip",
+  "size_bytes": 1809744384,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

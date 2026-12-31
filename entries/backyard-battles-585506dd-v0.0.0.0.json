@@ -1,0 +1,19 @@
+{
+  "id": "backyard-battles-585506dd-v0.0.0.0",
+  "title": "Backyard Battles",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Backyard Battles (Title ID: 585506DD, v0.0.0.0).",
+  "title_id": "585506DD",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Backyard%20Battles_585506DD_v0.0.0.0.zip",
+  "size_bytes": 32858310,
+  "sha1": "C09E68781128265EC9BE3AC79D3A10242DFF4F87",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

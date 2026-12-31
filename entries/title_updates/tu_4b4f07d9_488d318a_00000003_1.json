@@ -1,0 +1,25 @@
+{
+  "id": "tu_4b4f07d9_488d318a_00000003_1",
+  "title": "WARRIORS OROCHI · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "4B4F07D9",
+  "media_id": "488D318A",
+  "base_version": "00000003",
+  "package_type": "raw_tu",
+  "tu_file": "TU_15KU1UP_000000C000000.0000000000083",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=21423",
+  "size_bytes": 176128,
+  "added_date": "2011-06-08",
+  "description": "Official title update 1 for the disc with media ID 488D318A (base version 00000003), from XboxUnity.",
+  "_unity": {
+    "tuid": "21423",
+    "xboxunity_media": "488D318A",
+    "xboxunity_base": "00000003",
+    "xboxunity_hash": "3E4C7F04A5F6CFFE10F3015803B8F0680327697D",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

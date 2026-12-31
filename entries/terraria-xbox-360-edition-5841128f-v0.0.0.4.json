@@ -1,0 +1,19 @@
+{
+  "id": "terraria-xbox-360-edition-5841128f-v0.0.0.4",
+  "title": "Terraria – Xbox 360 Edition",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.4",
+  "description": "Terraria – Xbox 360 Edition (Title ID: 5841128F, v0.0.0.4).",
+  "title_id": "5841128F",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Terraria%20%E2%80%93%20Xbox%20360%20Edition_5841128F_v0.0.0.4.zip",
+  "size_bytes": 34930886,
+  "sha1": "BF9936A4F76040AB9A4085378FB24801D08947A2",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

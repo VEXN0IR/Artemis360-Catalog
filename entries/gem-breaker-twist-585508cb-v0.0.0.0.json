@@ -1,0 +1,19 @@
+{
+  "id": "gem-breaker-twist-585508cb-v0.0.0.0",
+  "title": "Gem Breaker Twist",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Gem Breaker Twist (Title ID: 585508CB, v0.0.0.0).",
+  "title_id": "585508CB",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Gem%20Breaker%20Twist_585508CB_v0.0.0.0.zip",
+  "size_bytes": 3952838,
+  "sha1": "19E8DE317FC06DA552627AB8A4C58C777EA201AB",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

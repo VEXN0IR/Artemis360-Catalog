@@ -1,0 +1,19 @@
+{
+  "id": "cut-and-run-585503bb-v0.0.0.0",
+  "title": "Cut And Run",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Cut And Run (Title ID: 585503BB, v0.0.0.0).",
+  "title_id": "585503BB",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Cut%20And%20Run_585503BB_v0.0.0.0.zip",
+  "size_bytes": 28516550,
+  "sha1": "281101BC7D692C73CB82751FA276CE1C2214210E",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

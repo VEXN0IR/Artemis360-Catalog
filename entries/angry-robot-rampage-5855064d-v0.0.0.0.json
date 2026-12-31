@@ -1,0 +1,19 @@
+{
+  "id": "angry-robot-rampage-5855064d-v0.0.0.0",
+  "title": "Angry Robot Rampage",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Angry Robot Rampage (Title ID: 5855064D, v0.0.0.0).",
+  "title_id": "5855064D",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Angry%20Robot%20Rampage_5855064D_v0.0.0.0.zip",
+  "size_bytes": 10862790,
+  "sha1": "6022218814A12907679DD6966F0C92B755337E02",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

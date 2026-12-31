@@ -1,0 +1,15 @@
+{
+  "id": "584d07d1-avatar-editor",
+  "title": "Avatar Editor",
+  "name": "Avatar Editor",
+  "title_id": "584D07D1",
+  "game_title": "Avatar Editor",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Avatar%20Editor_584D07D1.zip",
+  "size_bytes": 33788146,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

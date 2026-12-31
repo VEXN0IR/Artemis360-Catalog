@@ -1,0 +1,19 @@
+{
+  "id": "10-seconds-or-less-58550440-v0.0.0.0",
+  "title": "10 Seconds or Less",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "10 Seconds or Less (Title ID: 58550440, v0.0.0.0).",
+  "title_id": "58550440",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/10%20Seconds%20or%20Less_58550440_v0.0.0.0.zip",
+  "size_bytes": 50426054,
+  "sha1": "24C1CA388230B8FC4F85396C44DC866CC1DD7AAD",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

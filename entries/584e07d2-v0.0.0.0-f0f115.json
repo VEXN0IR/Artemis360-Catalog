@@ -1,0 +1,19 @@
+{
+  "id": "584e07d2-v0.0.0.0-f0f115",
+  "title": "沈黙の磁石",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "沈黙の磁石 (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/%E6%B2%88%E9%BB%99%E3%81%AE%E7%A3%81%E7%9F%B3_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 36745414,
+  "sha1": "8570321786D7190845B3F707D7E857B4228CEA4B",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

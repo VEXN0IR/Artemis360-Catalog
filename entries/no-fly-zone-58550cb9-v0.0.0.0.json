@@ -1,0 +1,19 @@
+{
+  "id": "no-fly-zone-58550cb9-v0.0.0.0",
+  "title": "No-Fly Zone",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "No-Fly Zone (Title ID: 58550CB9, v0.0.0.0).",
+  "title_id": "58550CB9",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/No-Fly%20Zone_58550CB9_v0.0.0.0.zip",
+  "size_bytes": 4862150,
+  "sha1": "EF041C25E16EE158ED0AE431E4393B093F187204",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

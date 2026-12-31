@@ -1,0 +1,19 @@
+{
+  "id": "astral-58550aab-v0.0.0.0",
+  "title": "Astral",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Astral (Title ID: 58550AAB, v0.0.0.0).",
+  "title_id": "58550AAB",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Astral_58550AAB_v0.0.0.0.zip",
+  "size_bytes": 67002566,
+  "sha1": "AF76D0746154FA6B2D771A2EC65FD4788581D2AE",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

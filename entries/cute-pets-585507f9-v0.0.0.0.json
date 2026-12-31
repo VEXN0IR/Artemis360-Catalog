@@ -1,0 +1,19 @@
+{
+  "id": "cute-pets-585507f9-v0.0.0.0",
+  "title": "Cute Pets",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Cute Pets (Title ID: 585507F9, v0.0.0.0).",
+  "title_id": "585507F9",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Cute%20Pets_585507F9_v0.0.0.0.zip",
+  "size_bytes": 31883462,
+  "sha1": "3C4AED0033BF18795DDD7014890039FEC4991EE9",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

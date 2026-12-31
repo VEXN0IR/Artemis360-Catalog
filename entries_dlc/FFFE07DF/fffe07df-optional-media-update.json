@@ -1,0 +1,15 @@
+{
+  "id": "fffe07df-optional-media-update",
+  "title": "Optional Media Update",
+  "name": "Optional Media Update",
+  "title_id": "FFFE07DF",
+  "game_title": "Optional Media Update",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Optional%20Media%20Update_FFFE07DF.zip",
+  "size_bytes": 500140,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

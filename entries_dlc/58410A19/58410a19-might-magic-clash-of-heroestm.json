@@ -1,0 +1,15 @@
+{
+  "id": "58410a19-might-magic-clash-of-heroestm",
+  "title": "Might & Magic Clash of Heroes™",
+  "name": "Might & Magic Clash of Heroes™",
+  "title_id": "58410A19",
+  "game_title": "Might & Magic Clash of Heroes",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Might%20%26%20Magic%20Clash%20of%20Heroes%E2%84%A2_58410A19.zip",
+  "size_bytes": 5865736,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

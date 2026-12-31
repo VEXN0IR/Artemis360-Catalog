@@ -1,0 +1,19 @@
+{
+  "id": "ganbare-natsuki-san-5855034d-v0.0.0.0",
+  "title": "GANBARE NATSUKI SAN",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "GANBARE NATSUKI SAN (Title ID: 5855034D, v0.0.0.0).",
+  "title_id": "5855034D",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/GANBARE%20NATSUKI%20SAN_5855034D_v0.0.0.0.zip",
+  "size_bytes": 27381958,
+  "sha1": "CA3ECEA7724A8703C17F46D7A92D6C41978760D3",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "schar-blue-shield-alliance-584e07d2-v0.0.0.0",
+  "title": "SCHAR Blue Shield Alliance",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "SCHAR Blue Shield Alliance (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/SCHAR%20Blue%20Shield%20Alliance_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 106156230,
+  "sha1": "D36ACF992B131526A19312506A5C48C0BB28628B",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,25 @@
+{
+  "id": "tu_4b5607e5_74da3d23_00000007_3",
+  "title": "Dynasty Warriors 8 · Title Update 3",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU3",
+  "title_id": "4B5607E5",
+  "media_id": "74DA3D23",
+  "base_version": "00000007",
+  "package_type": "raw_tu",
+  "tu_file": "TU_15LC1V5_000000S000000.00000000000O7",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=23480",
+  "size_bytes": 462848,
+  "added_date": "2014-02-07",
+  "description": "Official title update 3 for the disc with media ID 74DA3D23 (base version 00000007), from XboxUnity.",
+  "_unity": {
+    "tuid": "23480",
+    "xboxunity_media": "74DA3D23",
+    "xboxunity_base": "00000007",
+    "xboxunity_hash": "289712B22523E8114EA76469D3F689C8A3C072BA",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

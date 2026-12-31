@@ -1,0 +1,15 @@
+{
+  "id": "57520829-injustice-gods-among-us",
+  "title": "Injustice Gods Among Us",
+  "name": "Injustice Gods Among Us",
+  "title_id": "57520829",
+  "game_title": "Injustice: Gods Among Us",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Injustice%20Gods%20Among%20Us_57520829.zip",
+  "size_bytes": 1035610988,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

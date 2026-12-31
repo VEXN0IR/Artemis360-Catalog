@@ -1,0 +1,25 @@
+{
+  "id": "tu_45410967_48859940_00000009_7",
+  "title": "FIFA 12 · Title Update 7",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU7",
+  "title_id": "45410967",
+  "media_id": "48859940",
+  "base_version": "00000009",
+  "package_type": "raw_tu",
+  "tu_file": "tu00000009_00000000",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=22432",
+  "size_bytes": 13815808,
+  "added_date": "2012-07-06",
+  "description": "Official title update 7 for the disc with media ID 48859940 (base version 00000009), from XboxUnity.",
+  "_unity": {
+    "tuid": "22432",
+    "xboxunity_media": "48859940",
+    "xboxunity_base": "00000009",
+    "xboxunity_hash": "2B720C0D8B8F8A088B8E8D18B4944EFC43F32519",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

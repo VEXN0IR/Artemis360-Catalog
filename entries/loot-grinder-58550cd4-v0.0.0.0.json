@@ -1,0 +1,19 @@
+{
+  "id": "loot-grinder-58550cd4-v0.0.0.0",
+  "title": "Loot Grinder",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Loot Grinder (Title ID: 58550CD4, v0.0.0.0).",
+  "title_id": "58550CD4",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Loot%20Grinder_58550CD4_v0.0.0.0.zip",
+  "size_bytes": 34623686,
+  "sha1": "9F9C6C7E5EF81C42B2D7AD587C8FED283C6A70E2",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,15 @@
+{
+  "id": "58410b92-hell-yeah-wrath-of-the-dead-rabbit",
+  "title": "HELL YEAH! Wrath of the Dead Rabbit",
+  "name": "HELL YEAH! Wrath of the Dead Rabbit",
+  "title_id": "58410B92",
+  "game_title": "HELL YEAH! Wrath of the Dead Rabbit",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/HELL%20YEAH%21%20Wrath%20of%20the%20Dead%20Rabbit_58410B92.zip",
+  "size_bytes": 65872790,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

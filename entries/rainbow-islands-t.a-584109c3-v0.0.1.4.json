@@ -1,0 +1,19 @@
+{
+  "id": "rainbow-islands-t.a-584109c3-v0.0.1.4",
+  "title": "RAINBOW ISLANDS T.A",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.1.4",
+  "description": "RAINBOW ISLANDS T.A (Title ID: 584109C3, v0.0.1.4).",
+  "title_id": "584109C3",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/RAINBOW%20ISLANDS%20T.A_584109C3_v0.0.1.4.zip",
+  "size_bytes": 97026246,
+  "sha1": "D0E8D23D9BB63CE28E6BD6067D9BEFEF081859BD",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

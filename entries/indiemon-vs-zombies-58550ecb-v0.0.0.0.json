@@ -1,0 +1,19 @@
+{
+  "id": "indiemon-vs-zombies-58550ecb-v0.0.0.0",
+  "title": "Indiemon VS Zombies",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Indiemon VS Zombies (Title ID: 58550ECB, v0.0.0.0).",
+  "title_id": "58550ECB",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Indiemon%20VS%20Zombies_58550ECB_v0.0.0.0.zip",
+  "size_bytes": 25227462,
+  "sha1": "CCFDD0585925F4180EB8FA55820D1F46184521F9",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "apppack-58550848-v0.0.0.0",
+  "title": "AppPack",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "AppPack (Title ID: 58550848, v0.0.0.0).",
+  "title_id": "58550848",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/AppPack_58550848_v0.0.0.0.zip",
+  "size_bytes": 55615686,
+  "sha1": "920FC7552A44ACBDA9C61996BEEEA70FD5B60B7A",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

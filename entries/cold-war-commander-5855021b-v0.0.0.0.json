@@ -1,0 +1,19 @@
+{
+  "id": "cold-war-commander-5855021b-v0.0.0.0",
+  "title": "Cold War Commander",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Cold War Commander (Title ID: 5855021B, v0.0.0.0).",
+  "title_id": "5855021B",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Cold%20War%20Commander_5855021B_v0.0.0.0.zip",
+  "size_bytes": 44298438,
+  "sha1": "F5C0E5D61962AB4337F3F561D37ECDA2885343C1",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "creed-arena-585503eb-v0.0.0.0",
+  "title": "Creed Arena",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Creed Arena (Title ID: 585503EB, v0.0.0.0).",
+  "title_id": "585503EB",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Creed%20Arena_585503EB_v0.0.0.0.zip",
+  "size_bytes": 114004166,
+  "sha1": "815BF192C0843CF5ECF6B063EB2746191239AEF5",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

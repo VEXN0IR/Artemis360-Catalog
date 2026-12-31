@@ -1,0 +1,19 @@
+{
+  "id": "curse-of-the-crescent-isle-58550711-v0.0.0.0",
+  "title": "Curse of the Crescent Isle",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Curse of the Crescent Isle (Title ID: 58550711, v0.0.0.0).",
+  "title_id": "58550711",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Curse%20of%20the%20Crescent%20Isle_58550711_v0.0.0.0.zip",
+  "size_bytes": 31953094,
+  "sha1": "F3B72D60FC970B5893E58259EFCB0448FB04072F",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

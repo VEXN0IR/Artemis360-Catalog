@@ -1,0 +1,25 @@
+{
+  "id": "tu_4b5607da_566d7d7d_0000000b_3",
+  "title": "Dead or Alive 5 · Title Update 3",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU3",
+  "title_id": "4B5607DA",
+  "media_id": "566D7D7D",
+  "base_version": "0000000B",
+  "package_type": "raw_tu",
+  "tu_file": "tu0000000b_00000000",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=22863",
+  "size_bytes": 7036928,
+  "added_date": "2013-02-26",
+  "description": "Official title update 3 for the disc with media ID 566D7D7D (base version 0000000B), from XboxUnity.",
+  "_unity": {
+    "tuid": "22863",
+    "xboxunity_media": "566D7D7D",
+    "xboxunity_base": "0000000B",
+    "xboxunity_hash": "5466B3FD7DDA0DEC008133CC87595855ECD83487",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

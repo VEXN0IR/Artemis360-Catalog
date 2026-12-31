@@ -1,0 +1,19 @@
+{
+  "id": "fable-ii-pub-games-5841091d-v0.0.1.1",
+  "title": "Fable® II Pub Games",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.1.1",
+  "description": "Fable® II Pub Games (Title ID: 5841091D, v0.0.1.1).",
+  "title_id": "5841091D",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Fable%C2%AE%20II%20Pub%20Games_5841091D_v0.0.1.1.zip",
+  "size_bytes": 95944902,
+  "sha1": "ADFA230AC0AD050A53B764EB84ECC090E6FACAD3",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

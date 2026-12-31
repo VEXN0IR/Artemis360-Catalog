@@ -1,0 +1,15 @@
+{
+  "id": "584108ec-ticket-to-ridetm",
+  "title": "Ticket to Ride™",
+  "name": "Ticket to Ride™",
+  "title_id": "584108EC",
+  "game_title": "Ticket to Ride",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Ticket%20to%20Ride%E2%84%A2_584108EC.zip",
+  "size_bytes": 860658,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "yet-another-zombie-defense-2-58550f0a-v0.0.0.0",
+  "title": "Yet Another Zombie Defense 2",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Yet Another Zombie Defense 2 (Title ID: 58550F0A, v0.0.0.0).",
+  "title_id": "58550F0A",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Yet%20Another%20Zombie%20Defense%202_58550F0A_v0.0.0.0.zip",
+  "size_bytes": 57614534,
+  "sha1": "6E58CC15CFC0E3E44F73420C6FB225A6C26BDD4F",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

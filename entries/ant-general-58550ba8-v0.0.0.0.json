@@ -1,0 +1,19 @@
+{
+  "id": "ant-general-58550ba8-v0.0.0.0",
+  "title": "Ant General",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Ant General (Title ID: 58550BA8, v0.0.0.0).",
+  "title_id": "58550BA8",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Ant%20General_58550BA8_v0.0.0.0.zip",
+  "size_bytes": 11686086,
+  "sha1": "24ACAF23926D955869317A96FAC8958F5B10F6D0",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

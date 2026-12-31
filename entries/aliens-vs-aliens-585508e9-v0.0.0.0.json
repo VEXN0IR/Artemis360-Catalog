@@ -1,0 +1,19 @@
+{
+  "id": "aliens-vs-aliens-585508e9-v0.0.0.0",
+  "title": "Aliens VS Aliens",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Aliens VS Aliens (Title ID: 585508E9, v0.0.0.0).",
+  "title_id": "585508E9",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Aliens%20VS%20Aliens_585508E9_v0.0.0.0.zip",
+  "size_bytes": 49049798,
+  "sha1": "E1EB5D4D1A4464AC1DD05F7F26B9FE8BFAA91D91",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

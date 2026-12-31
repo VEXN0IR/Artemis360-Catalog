@@ -1,0 +1,19 @@
+{
+  "id": "rock-band-blitz-5841122d-v0.0.0.2",
+  "title": "Rock Band Blitz",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.2",
+  "description": "Rock Band Blitz (Title ID: 5841122D, v0.0.0.2).",
+  "title_id": "5841122D",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Rock%20Band%20Blitz_5841122D_v0.0.0.2.zip",
+  "size_bytes": 373694662,
+  "sha1": "B4057140F3F422A379E5E309820EA9169C628C6E",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

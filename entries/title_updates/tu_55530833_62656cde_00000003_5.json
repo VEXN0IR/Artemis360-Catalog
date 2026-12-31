@@ -1,0 +1,25 @@
+{
+  "id": "tu_55530833_62656cde_00000003_5",
+  "title": "Ghost Recon: Future Soldier · Title Update 5",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU5",
+  "title_id": "55530833",
+  "media_id": "62656CDE",
+  "base_version": "00000003",
+  "package_type": "raw_tu",
+  "tu_file": "TU_1AL621J_000000C000000.0000000000183",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=23719",
+  "size_bytes": 3682304,
+  "added_date": "2014-05-15",
+  "description": "Official title update 5 for the disc with media ID 62656CDE (base version 00000003), from XboxUnity.",
+  "_unity": {
+    "tuid": "23719",
+    "xboxunity_media": "2DF41A75",
+    "xboxunity_base": "00000003",
+    "xboxunity_hash": "CD8EA0DBCA48CBA71B7386F073537676C0AD3FFD",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "avataaah-58550bb5-v0.0.0.0",
+  "title": "AvatAAAH!!!",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "AvatAAAH!!! (Title ID: 58550BB5, v0.0.0.0).",
+  "title_id": "58550BB5",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/AvatAAAH%21%21%21_58550BB5_v0.0.0.0.zip",
+  "size_bytes": 15999174,
+  "sha1": "AA2CF29352167E80C5995C79F214F5BF4D950FBD",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

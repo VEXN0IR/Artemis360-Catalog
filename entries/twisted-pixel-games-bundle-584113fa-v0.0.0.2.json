@@ -1,0 +1,19 @@
+{
+  "id": "twisted-pixel-games-bundle-584113fa-v0.0.0.2",
+  "title": "Twisted Pixel Games Bundle",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.2",
+  "description": "Twisted Pixel Games Bundle (Title ID: 584113FA, v0.0.0.2).",
+  "title_id": "584113FA",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Twisted%20Pixel%20Games%20Bundle_584113FA_v0.0.0.2.zip",
+  "size_bytes": 10182854,
+  "sha1": "7AAE4D7707DFAD4BBA9349CCE967C3D4E6FA932A",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,25 @@
+{
+  "id": "tu_4156091d_33b8d0ad_00000005_8",
+  "title": "COD: Black Ops III · Title Update 8",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU8",
+  "title_id": "4156091D",
+  "media_id": "33B8D0AD",
+  "base_version": "00000005",
+  "package_type": "raw_tu",
+  "tu_file": "tu00000005_00000000",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=24473",
+  "size_bytes": 116740096,
+  "added_date": "2016-05-03",
+  "description": "Official title update 8 for the disc with media ID 33B8D0AD (base version 00000005), from XboxUnity.",
+  "_unity": {
+    "tuid": "24473",
+    "xboxunity_media": "33B8D0AD",
+    "xboxunity_base": "00000005",
+    "xboxunity_hash": "EC39FC1A8F9525C7AC01DF21FEC1CCB14C279155",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

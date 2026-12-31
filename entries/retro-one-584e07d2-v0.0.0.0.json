@@ -1,0 +1,19 @@
+{
+  "id": "retro-one-584e07d2-v0.0.0.0",
+  "title": "Retro One",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Retro One (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Retro%20One_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 6660294,
+  "sha1": "9779F572AEAC552B80FD3CF05B71E042455BE8AE",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

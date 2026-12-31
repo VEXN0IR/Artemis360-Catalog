@@ -1,0 +1,19 @@
+{
+  "id": "backbreaker-vengeance-58410b39-v0.0.0.2",
+  "title": "Backbreaker Vengeance",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.2",
+  "description": "Backbreaker Vengeance (Title ID: 58410B39, v0.0.0.2).",
+  "title_id": "58410B39",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Backbreaker%20Vengeance_58410B39_v0.0.0.2.zip",
+  "size_bytes": 402231494,
+  "sha1": "3134E617034965EBBDFF29A6411B33D0D8E1CA1D",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

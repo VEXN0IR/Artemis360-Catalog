@@ -1,0 +1,19 @@
+{
+  "id": "mini-ninjas-adventures-5841123c-v0.0.0.3",
+  "title": "Mini Ninjas Adventures",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.3",
+  "description": "Mini Ninjas Adventures (Title ID: 5841123C, v0.0.0.3).",
+  "title_id": "5841123C",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Mini%20Ninjas%20Adventures_5841123C_v0.0.0.3.zip",
+  "size_bytes": 554594502,
+  "sha1": "91713F1C449F951797C0D3C63A0880BDB057CE8C",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

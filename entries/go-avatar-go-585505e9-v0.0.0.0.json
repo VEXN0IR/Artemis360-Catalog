@@ -1,0 +1,19 @@
+{
+  "id": "go-avatar-go-585505e9-v0.0.0.0",
+  "title": "Go Avatar Go",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Go Avatar Go (Title ID: 585505E9, v0.0.0.0).",
+  "title_id": "585505E9",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Go%20Avatar%20Go_585505E9_v0.0.0.0.zip",
+  "size_bytes": 22225094,
+  "sha1": "D47E363D2DE8146A50BC9190AA94D7AFA058C40D",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

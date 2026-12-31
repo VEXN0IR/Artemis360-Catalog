@@ -1,0 +1,25 @@
+{
+  "id": "tu_53510811_6364795c_0000000c_1",
+  "title": "Sleeping Dogs · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "53510811",
+  "media_id": "6364795C",
+  "base_version": "0000000C",
+  "package_type": "raw_tu",
+  "tu_file": "tu0000000c_00000000",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=22579",
+  "size_bytes": 17059840,
+  "added_date": "2012-10-27",
+  "description": "Official title update 1 for the disc with media ID 6364795C (base version 0000000C), from XboxUnity.",
+  "_unity": {
+    "tuid": "22579",
+    "xboxunity_media": "6364795C",
+    "xboxunity_base": "0000000C",
+    "xboxunity_hash": "2257CCE72561955AE82B8F9A85C0BE5F747D689D",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "island-adventure-iv-58550e86-v0.0.0.0",
+  "title": "Island Adventure IV",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Island Adventure IV (Title ID: 58550E86, v0.0.0.0).",
+  "title_id": "58550E86",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Island%20Adventure%20IV_58550E86_v0.0.0.0.zip",
+  "size_bytes": 136585414,
+  "sha1": "F34D148920983FC31AEBBD4487E7928EAB317726",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

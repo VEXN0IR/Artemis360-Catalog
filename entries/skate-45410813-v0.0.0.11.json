@@ -1,0 +1,19 @@
+{
+  "id": "skate-45410813-v0.0.0.11",
+  "title": "Skate",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.11",
+  "description": "Skate (Title ID: 45410813, v0.0.0.11).",
+  "title_id": "45410813",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_7/Skate_45410813_v0.0.0.11.zip",
+  "size_bytes": 5366333734,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "60159FA68EB7BA209DDED0FF7B5D687DCF2CB5D0",
+  "requires_auth": false
+}

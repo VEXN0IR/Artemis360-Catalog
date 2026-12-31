@@ -1,0 +1,19 @@
+{
+  "id": "phibian-5855079f-v0.0.0.0",
+  "title": "Phibian",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Phibian (Title ID: 5855079F, v0.0.0.0).",
+  "title_id": "5855079F",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Phibian_5855079F_v0.0.0.0.zip",
+  "size_bytes": 34009286,
+  "sha1": "E69E62683AE7C1F7FA633F5332AA9ACF3D9A907B",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

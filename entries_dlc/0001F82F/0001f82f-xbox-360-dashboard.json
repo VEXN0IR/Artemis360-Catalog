@@ -1,0 +1,15 @@
+{
+  "id": "0001f82f-xbox-360-dashboard",
+  "title": "Xbox 360 Dashboard",
+  "name": "Xbox 360 Dashboard",
+  "title_id": "0001F82F",
+  "game_title": "Xbox 360 Dashboard",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Xbox%20360%20Dashboard_0001F82F.zip",
+  "size_bytes": 14173202,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

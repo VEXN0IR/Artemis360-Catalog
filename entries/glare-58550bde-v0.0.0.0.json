@@ -1,0 +1,19 @@
+{
+  "id": "glare-58550bde-v0.0.0.0",
+  "title": "Glare",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Glare (Title ID: 58550BDE, v0.0.0.0).",
+  "title_id": "58550BDE",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Glare_58550BDE_v0.0.0.0.zip",
+  "size_bytes": 37847238,
+  "sha1": "DEF50A6072BCBA07FDA9AC3E7C196136CF0B93F2",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

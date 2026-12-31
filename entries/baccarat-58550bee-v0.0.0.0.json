@@ -1,0 +1,19 @@
+{
+  "id": "baccarat-58550bee-v0.0.0.0",
+  "title": "Baccarat",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Baccarat (Title ID: 58550BEE, v0.0.0.0).",
+  "title_id": "58550BEE",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Baccarat_58550BEE_v0.0.0.0.zip",
+  "size_bytes": 25784518,
+  "sha1": "91FC82627A45382718A0D8E076347C8F47995947",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

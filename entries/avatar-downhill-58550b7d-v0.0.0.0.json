@@ -1,0 +1,19 @@
+{
+  "id": "avatar-downhill-58550b7d-v0.0.0.0",
+  "title": "Avatar downhill",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Avatar downhill (Title ID: 58550B7D, v0.0.0.0).",
+  "title_id": "58550B7D",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Avatar%20downhill_58550B7D_v0.0.0.0.zip",
+  "size_bytes": 78110918,
+  "sha1": "12DF0F36E66C2A93002109E1D3368720DDC62519",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

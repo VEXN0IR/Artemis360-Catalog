@@ -1,0 +1,19 @@
+{
+  "id": "anger-management-2-585504e9-v0.0.0.0",
+  "title": "Anger Management 2",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Anger Management 2 (Title ID: 585504E9, v0.0.0.0).",
+  "title_id": "585504E9",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Anger%20Management%202_585504E9_v0.0.0.0.zip",
+  "size_bytes": 36606150,
+  "sha1": "D1C100825824957C25E3AE354CEB8B0BAAFB9D7D",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

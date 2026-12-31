@@ -1,0 +1,19 @@
+{
+  "id": "spherendipity-584e07d2-v0.0.0.0",
+  "title": "Spherendipity",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Spherendipity (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Spherendipity_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 12492998,
+  "sha1": "9EEBBE311CB01F2E1C4590071FBC014B8ACBC621",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,15 @@
+{
+  "id": "4e4d083d-soulcalibur-v",
+  "title": "Soulcalibur V",
+  "name": "Soulcalibur V",
+  "title_id": "4E4D083D",
+  "game_title": "SOULCALIBUR Ⅴ",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Soulcalibur%20V_4E4D083D.zip",
+  "size_bytes": 328108636,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

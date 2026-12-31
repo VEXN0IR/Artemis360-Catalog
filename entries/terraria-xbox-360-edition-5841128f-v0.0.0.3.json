@@ -1,0 +1,19 @@
+{
+  "id": "terraria-xbox-360-edition-5841128f-v0.0.0.3",
+  "title": "Terraria – Xbox 360 Edition",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Demos",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.3",
+  "description": "Terraria – Xbox 360 Edition (Title ID: 5841128F, v0.0.0.3).",
+  "title_id": "5841128F",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_game_trials/Terraria%20%E2%80%93%20Xbox%20360%20Edition_5841128F_v0.0.0.3.zip",
+  "size_bytes": 34930886,
+  "sha1": "34CF264471E8CCA61CDD8D59381A50CA5171BF5A",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

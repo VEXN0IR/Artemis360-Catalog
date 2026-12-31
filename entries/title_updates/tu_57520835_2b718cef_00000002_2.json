@@ -1,0 +1,25 @@
+{
+  "id": "tu_57520835_2b718cef_00000002_2",
+  "title": "LEGO Marvel · Title Update 2",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU2",
+  "title_id": "57520835",
+  "media_id": "2B718CEF",
+  "base_version": "00000002",
+  "package_type": "raw_tu",
+  "tu_file": "tu00000002_00000000",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=24593",
+  "size_bytes": 11100160,
+  "added_date": "2026-11-18",
+  "description": "Official title update 2 for the disc with media ID 2B718CEF (base version 00000002), from XboxUnity.",
+  "_unity": {
+    "tuid": "24593",
+    "xboxunity_media": "2B718CEF",
+    "xboxunity_base": "00000002",
+    "xboxunity_hash": "78C22012E70788E0CAA839697CED84DC5BA153E5",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "breath-of-death-vii-585504bd-v0.0.0.0",
+  "title": "Breath of Death VII",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Breath of Death VII (Title ID: 585504BD, v0.0.0.0).",
+  "title_id": "585504BD",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Breath%20of%20Death%20VII_585504BD_v0.0.0.0.zip",
+  "size_bytes": 47354054,
+  "sha1": "5AD44A7F23D71435D8BC2EF071C612BF32A1805F",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

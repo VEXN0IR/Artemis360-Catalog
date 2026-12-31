@@ -1,0 +1,19 @@
+{
+  "id": "primary-attack-5855034f-v0.0.0.0",
+  "title": "Primary Attack",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Primary Attack (Title ID: 5855034F, v0.0.0.0).",
+  "title_id": "5855034F",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Primary%20Attack_5855034F_v0.0.0.0.zip",
+  "size_bytes": 7815366,
+  "sha1": "E979F0BD0304A9DD853B22C48EDAC8D1721CC698",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

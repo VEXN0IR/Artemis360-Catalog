@@ -1,0 +1,19 @@
+{
+  "id": "christmas-carnage-58550c47-v0.0.0.0",
+  "title": "Christmas Carnage",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Christmas Carnage (Title ID: 58550C47, v0.0.0.0).",
+  "title_id": "58550C47",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Christmas%20Carnage_58550C47_v0.0.0.0.zip",
+  "size_bytes": 22937798,
+  "sha1": "2A215DFAD5C025651EA491AB6CD76A01A7D16BF8",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

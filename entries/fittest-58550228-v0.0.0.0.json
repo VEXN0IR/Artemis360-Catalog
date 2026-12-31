@@ -1,0 +1,19 @@
+{
+  "id": "fittest-58550228-v0.0.0.0",
+  "title": "Fittest",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Fittest (Title ID: 58550228, v0.0.0.0).",
+  "title_id": "58550228",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Fittest_58550228_v0.0.0.0.zip",
+  "size_bytes": 73343174,
+  "sha1": "A5D7BD7F5CEFE0F1A2B27DCFEACA9F14E9E7BCE5",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

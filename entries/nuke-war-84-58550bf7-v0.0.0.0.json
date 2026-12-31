@@ -1,0 +1,19 @@
+{
+  "id": "nuke-war-84-58550bf7-v0.0.0.0",
+  "title": "Nuke War '84",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Nuke War '84 (Title ID: 58550BF7, v0.0.0.0).",
+  "title_id": "58550BF7",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Nuke%20War%20%2784_58550BF7_v0.0.0.0.zip",
+  "size_bytes": 29741254,
+  "sha1": "12B15AC9E296CC0B52A916C9030453C7212516C5",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "angry-fish-58550972-v0.0.0.0",
+  "title": "Angry Fish",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Angry Fish (Title ID: 58550972, v0.0.0.0).",
+  "title_id": "58550972",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Angry%20Fish_58550972_v0.0.0.0.zip",
+  "size_bytes": 100786374,
+  "sha1": "FBD9A517D69648F16A3839610B378B757C4397D1",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

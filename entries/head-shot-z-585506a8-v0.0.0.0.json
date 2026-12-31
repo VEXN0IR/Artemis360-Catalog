@@ -1,0 +1,19 @@
+{
+  "id": "head-shot-z-585506a8-v0.0.0.0",
+  "title": "Head Shot Z",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Head Shot Z (Title ID: 585506A8, v0.0.0.0).",
+  "title_id": "585506A8",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Head%20Shot%20Z_585506A8_v0.0.0.0.zip",
+  "size_bytes": 38830278,
+  "sha1": "C2480EBA07F41D8E492B4682D857477CCD9FCF80",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

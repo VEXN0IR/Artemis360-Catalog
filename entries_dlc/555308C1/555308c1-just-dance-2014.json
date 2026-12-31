@@ -1,0 +1,15 @@
+{
+  "id": "555308c1-just-dance-2014",
+  "title": "Just Dance 2014",
+  "name": "Just Dance 2014",
+  "title_id": "555308C1",
+  "game_title": "Just Dance 2014",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Just%20Dance%202014_555308C1.zip",
+  "size_bytes": 3229411328,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "584807df-canal-a-la-demande",
+  "title": "Canal+ à la demande",
+  "name": "Canal+ à la demande",
+  "title_id": "584807DF",
+  "game_title": "Canal+ à la demande",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Canal%2B%20%C3%A0%20la%20demande_584807DF.zip",
+  "size_bytes": 4649198,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

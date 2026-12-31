@@ -1,0 +1,19 @@
+{
+  "id": "deathspank-t.o.v-58410a8b-v0.0.1.2",
+  "title": "DeathSpank T.O.V",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.1.2",
+  "description": "DeathSpank T.O.V (Title ID: 58410A8B, v0.0.1.2).",
+  "title_id": "58410A8B",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/DeathSpank%20T.O.V_58410A8B_v0.0.1.2.zip",
+  "size_bytes": 1333055686,
+  "sha1": "43F0EE5524DA2B04CBDF84B0CC7B4412D0ED7F5E",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

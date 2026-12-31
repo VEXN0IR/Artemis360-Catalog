@@ -1,0 +1,19 @@
+{
+  "id": "the-shadows-in-the-underworld-584e07d2-v0.0.0.0",
+  "title": "The Shadows in the Underworld",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "The Shadows in the Underworld (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/The%20Shadows%20in%20the%20Underworld_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 58867910,
+  "sha1": "817CC4C8F89C68E6D70F11C54A1C453F97486BAB",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

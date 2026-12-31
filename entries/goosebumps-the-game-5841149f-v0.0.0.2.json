@@ -1,0 +1,19 @@
+{
+  "id": "goosebumps-the-game-5841149f-v0.0.0.2",
+  "title": "Goosebumps The Game",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.2",
+  "description": "Goosebumps The Game (Title ID: 5841149F, v0.0.0.2).",
+  "title_id": "5841149F",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Goosebumps%20The%20Game_5841149F_v0.0.0.2.zip",
+  "size_bytes": 283844806,
+  "sha1": "4645675AF9DECEFE8CD0DA9DEC0B0E02563E1E87",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,15 @@
+{
+  "id": "5454086c-l.a.-noire",
+  "title": "L.A. Noire",
+  "name": "L.A. Noire",
+  "title_id": "5454086C",
+  "game_title": "L.A. Noire",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/L.A.%20Noire_5454086C.zip",
+  "size_bytes": 5348872138,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

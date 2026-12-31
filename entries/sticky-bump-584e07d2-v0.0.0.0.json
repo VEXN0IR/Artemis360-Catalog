@@ -1,0 +1,19 @@
+{
+  "id": "sticky-bump-584e07d2-v0.0.0.0",
+  "title": "Sticky Bump",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Sticky Bump (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Sticky%20Bump_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 25878726,
+  "sha1": "5731E52DD6510F548F62E797AB5851EB3BD408CB",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

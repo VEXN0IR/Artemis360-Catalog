@@ -1,0 +1,15 @@
+{
+  "id": "584107f7-mad-tracks",
+  "title": "Mad Tracks",
+  "name": "Mad Tracks",
+  "title_id": "584107F7",
+  "game_title": "Mad Tracks",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Mad%20Tracks_584107F7.zip",
+  "size_bytes": 34288060,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

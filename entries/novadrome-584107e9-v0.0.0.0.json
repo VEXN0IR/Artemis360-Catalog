@@ -1,0 +1,19 @@
+{
+  "id": "novadrome-584107e9-v0.0.0.0",
+  "title": "Novadrome",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Novadrome (Title ID: 584107E9, v0.0.0.0).",
+  "title_id": "584107E9",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Novadrome_584107E9_v0.0.0.0.zip",
+  "size_bytes": 46141638,
+  "sha1": "5BE7A6832EFA098A02DEBE405DB80E53D1AB33A7",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

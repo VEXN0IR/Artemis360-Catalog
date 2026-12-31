@@ -1,0 +1,19 @@
+{
+  "id": "assault-ops-warzone-58550eb6-v0.0.0.0",
+  "title": "Assault Ops Warzone",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Assault Ops Warzone (Title ID: 58550EB6, v0.0.0.0).",
+  "title_id": "58550EB6",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Assault%20Ops%20Warzone_58550EB6_v0.0.0.0.zip",
+  "size_bytes": 95961286,
+  "sha1": "92F145AE5CA97B2FD52B175D6380FF56FDB20185",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

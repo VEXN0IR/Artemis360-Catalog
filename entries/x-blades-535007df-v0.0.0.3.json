@@ -1,0 +1,19 @@
+{
+  "id": "x-blades-535007df-v0.0.0.3",
+  "title": "X-Blades",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.3",
+  "description": "X-Blades (Title ID: 535007DF, v0.0.0.3).",
+  "title_id": "535007DF",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_8/X-Blades_535007DF_v0.0.0.3.zip",
+  "size_bytes": 2193486118,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "0B4061E8FEAA73BA1B57315159897CB6F1CB3538",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "avaglide-585505b9-v0.0.0.0",
+  "title": "AvaGlide",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "AvaGlide (Title ID: 585505B9, v0.0.0.0).",
+  "title_id": "585505B9",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/AvaGlide_585505B9_v0.0.0.0.zip",
+  "size_bytes": 54165702,
+  "sha1": "BAE66B29EAC0B41977CB278B9386F7041F7EDA74",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

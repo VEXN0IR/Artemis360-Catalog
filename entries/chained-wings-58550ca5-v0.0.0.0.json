@@ -1,0 +1,19 @@
+{
+  "id": "chained-wings-58550ca5-v0.0.0.0",
+  "title": "Chained Wings",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Chained Wings (Title ID: 58550CA5, v0.0.0.0).",
+  "title_id": "58550CA5",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Chained%20Wings_58550CA5_v0.0.0.0.zip",
+  "size_bytes": 111653062,
+  "sha1": "E9BC5698A0ABC08AF913F171FD730D7329DEE9FC",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

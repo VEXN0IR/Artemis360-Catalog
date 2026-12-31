@@ -1,0 +1,19 @@
+{
+  "id": "warbirds-at-work-584e07d2-v0.0.0.0",
+  "title": "Warbirds At Work",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Warbirds At Work (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Warbirds%20At%20Work_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 27943110,
+  "sha1": "C58A4559F686CD46B0E3711C2158BDEB39D6A2AB",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

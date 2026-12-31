@@ -1,0 +1,19 @@
+{
+  "id": "snowflakes-584e07d2-v0.0.0.0",
+  "title": "Snowflakes",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Snowflakes (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Snowflakes_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 868550,
+  "sha1": "A5127BDA592F7EDB20E24F3AF5505EDD3CFA4E2C",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "missile-escape-58550486-v0.0.0.0",
+  "title": "Missile Escape",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Missile Escape (Title ID: 58550486, v0.0.0.0).",
+  "title_id": "58550486",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Missile%20Escape_58550486_v0.0.0.0.zip",
+  "size_bytes": 19996870,
+  "sha1": "35532051569AF9BEC8DE6B2418F2CCBABA79DFCB",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

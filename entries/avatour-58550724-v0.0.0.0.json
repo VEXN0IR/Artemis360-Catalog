@@ -1,0 +1,19 @@
+{
+  "id": "avatour-58550724-v0.0.0.0",
+  "title": "AVATOUR",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "AVATOUR (Title ID: 58550724, v0.0.0.0).",
+  "title_id": "58550724",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/AVATOUR_58550724_v0.0.0.0.zip",
+  "size_bytes": 47116486,
+  "sha1": "9D39559F404863554106AD0FC16EECC8AC5C7528",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

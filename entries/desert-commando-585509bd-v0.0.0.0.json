@@ -1,0 +1,19 @@
+{
+  "id": "desert-commando-585509bd-v0.0.0.0",
+  "title": "Desert Commando",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Desert Commando (Title ID: 585509BD, v0.0.0.0).",
+  "title_id": "585509BD",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Desert%20Commando_585509BD_v0.0.0.0.zip",
+  "size_bytes": 15564998,
+  "sha1": "C3BC96E56A94E922CD4B14ED33E922D14B5C7A56",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

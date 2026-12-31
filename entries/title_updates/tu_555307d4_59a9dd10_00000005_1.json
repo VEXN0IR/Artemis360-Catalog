@@ -1,0 +1,25 @@
+{
+  "id": "tu_555307d4_59a9dd10_00000005_1",
+  "title": "Assassin's Creed · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "555307D4",
+  "media_id": "59A9DD10",
+  "base_version": "00000005",
+  "package_type": "raw_tu",
+  "tu_file": "tu00000004_00000000",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=22424",
+  "size_bytes": 2011136,
+  "added_date": "2012-06-29",
+  "description": "Official title update 1 for the disc with media ID 59A9DD10 (base version 00000005), from XboxUnity.",
+  "_unity": {
+    "tuid": "22424",
+    "xboxunity_media": "59A9DD10",
+    "xboxunity_base": "00000005",
+    "xboxunity_hash": "D03967ED5B9DB0FAF305E42F8CFA45C3826F61CB",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

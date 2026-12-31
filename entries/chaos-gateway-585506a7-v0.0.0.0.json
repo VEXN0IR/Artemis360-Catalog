@@ -1,0 +1,19 @@
+{
+  "id": "chaos-gateway-585506a7-v0.0.0.0",
+  "title": "Chaos Gateway",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Chaos Gateway (Title ID: 585506A7, v0.0.0.0).",
+  "title_id": "585506A7",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Chaos%20Gateway_585506A7_v0.0.0.0.zip",
+  "size_bytes": 125604038,
+  "sha1": "9EF18CA4861AE636A5E6AA97394A539E648B57F1",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

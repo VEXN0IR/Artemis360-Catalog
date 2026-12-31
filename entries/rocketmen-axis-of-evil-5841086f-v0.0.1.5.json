@@ -1,0 +1,19 @@
+{
+  "id": "rocketmen-axis-of-evil-5841086f-v0.0.1.5",
+  "title": "Rocketmen Axis of Evil",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Demos",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.1.5",
+  "description": "Rocketmen Axis of Evil (Title ID: 5841086F, v0.0.1.5).",
+  "title_id": "5841086F",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_game_trials/Rocketmen%20Axis%20of%20Evil_5841086F_v0.0.1.5.zip",
+  "size_bytes": 124326086,
+  "sha1": "62CF712382160EA2B92B923DF3FF6884386B23A1",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

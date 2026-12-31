@@ -1,0 +1,19 @@
+{
+  "id": "deadlyspace-58550682-v0.0.0.0",
+  "title": "DeadlySpace",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "DeadlySpace (Title ID: 58550682, v0.0.0.0).",
+  "title_id": "58550682",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/DeadlySpace_58550682_v0.0.0.0.zip",
+  "size_bytes": 120705222,
+  "sha1": "E3682DFF1922720C0840ED2734C7E25EF0752994",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

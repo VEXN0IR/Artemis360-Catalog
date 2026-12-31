@@ -1,0 +1,19 @@
+{
+  "id": "intel-discovered-584112bb-v0.0.0.2",
+  "title": "Intel Discovered",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.2",
+  "description": "Intel Discovered (Title ID: 584112BB, v0.0.0.2).",
+  "title_id": "584112BB",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Intel%20Discovered_584112BB_v0.0.0.2.zip",
+  "size_bytes": 1963294918,
+  "sha1": "E57B919303EAA58DB44D0E0614BABF70EF7C13E1",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

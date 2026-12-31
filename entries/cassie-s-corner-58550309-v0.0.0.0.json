@@ -1,0 +1,19 @@
+{
+  "id": "cassie-s-corner-58550309-v0.0.0.0",
+  "title": "Cassie's Corner",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Cassie's Corner (Title ID: 58550309, v0.0.0.0).",
+  "title_id": "58550309",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Cassie%27s%20Corner_58550309_v0.0.0.0.zip",
+  "size_bytes": 24834246,
+  "sha1": "59ABE5F0F2DC025C8A675F82B4E771ACAE0CFD1C",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

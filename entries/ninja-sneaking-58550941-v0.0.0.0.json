@@ -1,0 +1,19 @@
+{
+  "id": "ninja-sneaking-58550941-v0.0.0.0",
+  "title": "Ninja Sneaking",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Ninja Sneaking (Title ID: 58550941, v0.0.0.0).",
+  "title_id": "58550941",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Ninja%20Sneaking_58550941_v0.0.0.0.zip",
+  "size_bytes": 20865222,
+  "sha1": "FBE0DF93812C55C3E909CC96486E869D2A899CAB",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

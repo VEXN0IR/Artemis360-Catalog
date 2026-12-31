@@ -1,0 +1,19 @@
+{
+  "id": "kinectimals-now-with-bears-4d5308b3-v0.0.0.4",
+  "title": "Kinectimals Now with Bears!",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.4",
+  "description": "Kinectimals Now with Bears! (Title ID: 4D5308B3, v0.0.0.4).",
+  "title_id": "4D5308B3",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_5/Kinectimals%20Now%20with%20Bears%21_4D5308B3_v0.0.0.4.zip",
+  "size_bytes": 2710200614,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "F58FEA9C036F13C99683ACB2129863264506DC38",
+  "requires_auth": false
+}

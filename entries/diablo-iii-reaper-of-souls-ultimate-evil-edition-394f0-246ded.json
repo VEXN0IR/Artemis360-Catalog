@@ -1,0 +1,19 @@
+{
+  "id": "diablo-iii-reaper-of-souls-ultimate-evil-edition-394f0-246ded",
+  "title": "Diablo III Reaper of Souls Ultimate Evil Edition",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.3",
+  "description": "Diablo III Reaper of Souls Ultimate Evil Edition (Title ID: 394F07D4, v0.0.0.3).",
+  "title_id": "394F07D4",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_3/Diablo%20III%20Reaper%20of%20Souls%20Ultimate%20Evil%20Edition_394F07D4_v0.0.0.3.zip",
+  "size_bytes": 7816069414,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "80DAEFCB0C09C65C147FD27DC4C117409DD248BD",
+  "requires_auth": false
+}

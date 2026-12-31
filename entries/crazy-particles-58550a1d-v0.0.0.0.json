@@ -1,0 +1,19 @@
+{
+  "id": "crazy-particles-58550a1d-v0.0.0.0",
+  "title": "Crazy Particles",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Crazy Particles (Title ID: 58550A1D, v0.0.0.0).",
+  "title_id": "58550A1D",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Crazy%20Particles_58550A1D_v0.0.0.0.zip",
+  "size_bytes": 18600134,
+  "sha1": "B674568789ADF959532C206B45FA33296F68085B",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "interpol-58410977-v0.0.1.2",
+  "title": "Interpol",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.1.2",
+  "description": "Interpol (Title ID: 58410977, v0.0.1.2).",
+  "title_id": "58410977",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Interpol_58410977_v0.0.1.2.zip",
+  "size_bytes": 141816006,
+  "sha1": "091A931E7CEF1B6B25ADA662E28CC3ADFE80F92D",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

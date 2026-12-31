@@ -1,0 +1,15 @@
+{
+  "id": "4541085b-fifa-soccer-09",
+  "title": "FIFA Soccer 09",
+  "name": "FIFA Soccer 09",
+  "title_id": "4541085B",
+  "game_title": "FIFA 09",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/FIFA%20Soccer%2009_4541085B.zip",
+  "size_bytes": 19148031132,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

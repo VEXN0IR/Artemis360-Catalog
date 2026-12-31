@@ -1,0 +1,15 @@
+{
+  "id": "584109db-a-world-of-keflings",
+  "title": "A World of Keflings",
+  "name": "A World of Keflings",
+  "title_id": "584109DB",
+  "game_title": "A World of Keflings",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/A%20World%20of%20Keflings_584109DB.zip",
+  "size_bytes": 139604686,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

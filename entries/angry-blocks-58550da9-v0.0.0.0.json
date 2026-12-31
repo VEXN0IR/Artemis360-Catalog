@@ -1,0 +1,19 @@
+{
+  "id": "angry-blocks-58550da9-v0.0.0.0",
+  "title": "Angry Blocks",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Angry Blocks (Title ID: 58550DA9, v0.0.0.0).",
+  "title_id": "58550DA9",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Angry%20Blocks_58550DA9_v0.0.0.0.zip",
+  "size_bytes": 26140870,
+  "sha1": "39AF432B3FEF3AF2F1CE0301F1B9044271CBFE67",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

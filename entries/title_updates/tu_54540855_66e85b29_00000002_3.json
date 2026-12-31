@@ -1,0 +1,25 @@
+{
+  "id": "tu_54540855_66e85b29_00000002_3",
+  "title": "MLB 2K10 · Title Update 3",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU3",
+  "title_id": "54540855",
+  "media_id": "66E85B29",
+  "base_version": "00000002",
+  "package_type": "raw_tu",
+  "tu_file": "TU_1A5822L_0000008000000.00000000000O2",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=21083",
+  "size_bytes": 1179648,
+  "added_date": "2011-06-08",
+  "description": "Official title update 3 for the disc with media ID 66E85B29 (base version 00000002), from XboxUnity.",
+  "_unity": {
+    "tuid": "21083",
+    "xboxunity_media": "66E85B29",
+    "xboxunity_base": "00000002",
+    "xboxunity_hash": "2CA7ADC746AA1E8E42275175CD00D16B2E6A17B5",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

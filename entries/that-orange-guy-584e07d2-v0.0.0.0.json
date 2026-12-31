@@ -1,0 +1,19 @@
+{
+  "id": "that-orange-guy-584e07d2-v0.0.0.0",
+  "title": "That Orange Guy",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "That Orange Guy (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/That%20Orange%20Guy_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 51536070,
+  "sha1": "8D9FAD06ECD50B73E7EC1F1A869271EE28E6826B",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

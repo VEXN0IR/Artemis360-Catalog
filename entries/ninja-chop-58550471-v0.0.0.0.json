@@ -1,0 +1,19 @@
+{
+  "id": "ninja-chop-58550471-v0.0.0.0",
+  "title": "Ninja Chop!!",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Ninja Chop!! (Title ID: 58550471, v0.0.0.0).",
+  "title_id": "58550471",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Ninja%20Chop%21%21_58550471_v0.0.0.0.zip",
+  "size_bytes": 40984774,
+  "sha1": "64E5FC66922A953E310581B46666925F2B56CB65",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,15 @@
+{
+  "id": "5451080d-red-faction-guerrilla",
+  "title": "Red Faction Guerrilla",
+  "name": "Red Faction Guerrilla",
+  "title_id": "5451080D",
+  "game_title": "Red Faction: Guerrilla",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Red%20Faction%20Guerrilla_5451080D.zip",
+  "size_bytes": 2699388342,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

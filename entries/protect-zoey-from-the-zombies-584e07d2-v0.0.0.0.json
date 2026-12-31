@@ -1,0 +1,19 @@
+{
+  "id": "protect-zoey-from-the-zombies-584e07d2-v0.0.0.0",
+  "title": "Protect Zoey from the Zombies",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Protect Zoey from the Zombies (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Protect%20Zoey%20from%20the%20Zombies_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 663750,
+  "sha1": "05C981FC7214F7E74509630A67A4F38DBA684C96",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

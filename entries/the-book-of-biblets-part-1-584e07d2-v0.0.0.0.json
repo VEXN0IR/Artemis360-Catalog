@@ -1,0 +1,19 @@
+{
+  "id": "the-book-of-biblets-part-1-584e07d2-v0.0.0.0",
+  "title": "The Book of Biblets - Part 1",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "The Book of Biblets - Part 1 (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/The%20Book%20of%20Biblets%20-%20Part%201_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 123564230,
+  "sha1": "389A8813790E7BBE097DF033DDFCD3C52300514B",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

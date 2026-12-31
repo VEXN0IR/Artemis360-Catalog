@@ -1,0 +1,19 @@
+{
+  "id": "cosmic-caverns-58550846-v0.0.0.0",
+  "title": "Cosmic Caverns",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Cosmic Caverns (Title ID: 58550846, v0.0.0.0).",
+  "title_id": "58550846",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Cosmic%20Caverns_58550846_v0.0.0.0.zip",
+  "size_bytes": 55427270,
+  "sha1": "7AF76DFCA4747E8DEAAEEDA2DF1372B9729C877B",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

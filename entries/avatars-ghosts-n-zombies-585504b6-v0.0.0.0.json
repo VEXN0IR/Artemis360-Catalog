@@ -1,0 +1,19 @@
+{
+  "id": "avatars-ghosts-n-zombies-585504b6-v0.0.0.0",
+  "title": "Avatars, Ghosts'n Zombies",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Avatars, Ghosts'n Zombies (Title ID: 585504B6, v0.0.0.0).",
+  "title_id": "585504B6",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Avatars%2C%20Ghosts%27n%20Zombies_585504B6_v0.0.0.0.zip",
+  "size_bytes": 52486342,
+  "sha1": "70263190CC873A3823185BFBE1778A7311CBC9EC",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

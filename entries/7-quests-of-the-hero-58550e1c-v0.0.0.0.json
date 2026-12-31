@@ -1,0 +1,19 @@
+{
+  "id": "7-quests-of-the-hero-58550e1c-v0.0.0.0",
+  "title": "7 Quests of the Hero",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "7 Quests of the Hero (Title ID: 58550E1C, v0.0.0.0).",
+  "title_id": "58550E1C",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/7%20Quests%20of%20the%20Hero_58550E1C_v0.0.0.0.zip",
+  "size_bytes": 78856390,
+  "sha1": "E39498C8A88E51A1BD5AD563AA85DE8264395D26",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

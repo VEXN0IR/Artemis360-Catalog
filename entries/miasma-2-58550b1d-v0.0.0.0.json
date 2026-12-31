@@ -1,0 +1,19 @@
+{
+  "id": "miasma-2-58550b1d-v0.0.0.0",
+  "title": "Miasma 2",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Miasma 2 (Title ID: 58550B1D, v0.0.0.0).",
+  "title_id": "58550B1D",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Miasma%202_58550B1D_v0.0.0.0.zip",
+  "size_bytes": 182390982,
+  "sha1": "A5DA2D76D90A7741B0FBD93DE93A6FF6ADFD8DB9",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

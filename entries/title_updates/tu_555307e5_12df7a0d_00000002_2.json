@@ -1,0 +1,25 @@
+{
+  "id": "tu_555307e5_12df7a0d_00000002_2",
+  "title": "Naruto Rise Of A Ninja · Title Update 2",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU2",
+  "title_id": "555307E5",
+  "media_id": "12DF7A0D",
+  "base_version": "00000002",
+  "package_type": "raw_tu",
+  "tu_file": "TU_1AL61V5_0000008000000.00000000000G2",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=21642",
+  "size_bytes": 704512,
+  "added_date": "2011-06-08",
+  "description": "Official title update 2 for the disc with media ID 12DF7A0D (base version 00000002), from XboxUnity.",
+  "_unity": {
+    "tuid": "21642",
+    "xboxunity_media": "12DF7A0D",
+    "xboxunity_base": "00000002",
+    "xboxunity_hash": "90A38CC2791E1E27C2581B65778F2F1F625602DA",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "firecracker-hd-585503df-v0.0.0.0",
+  "title": "Firecracker HD",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Firecracker HD (Title ID: 585503DF, v0.0.0.0).",
+  "title_id": "585503DF",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Firecracker%20HD_585503DF_v0.0.0.0.zip",
+  "size_bytes": 17916102,
+  "sha1": "47EA7D67CA3A53AB35D0ED296396BFA1E5E00A05",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

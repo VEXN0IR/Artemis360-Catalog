@@ -1,0 +1,19 @@
+{
+  "id": "sonic-adventure-58410a25-v0.0.0.2",
+  "title": "Sonic Adventure",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.2",
+  "description": "Sonic Adventure (Title ID: 58410A25, v0.0.0.2).",
+  "title_id": "58410A25",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Sonic%20Adventure_58410A25_v0.0.0.2.zip",
+  "size_bytes": 1614000326,
+  "sha1": "194DE75396B8408868AEFDA14C8C757FF226EC04",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "r-type-dimensions-584108ad-v0.0.1.3",
+  "title": "R-Type Dimensions™",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.1.3",
+  "description": "R-Type Dimensions™ (Title ID: 584108AD, v0.0.1.3).",
+  "title_id": "584108AD",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/R-Type%20Dimensions%E2%84%A2_584108AD_v0.0.1.3.zip",
+  "size_bytes": 156016838,
+  "sha1": "86C5C92DF45B2947AE685F1BB992AE155868C4B2",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

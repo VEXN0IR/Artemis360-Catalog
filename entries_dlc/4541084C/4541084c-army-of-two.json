@@ -1,0 +1,15 @@
+{
+  "id": "4541084c-army-of-two",
+  "title": "Army of Two",
+  "name": "Army of Two",
+  "title_id": "4541084C",
+  "game_title": "Army of Two (EU)",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Army%20of%20Two_4541084C.zip",
+  "size_bytes": 1456067064,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

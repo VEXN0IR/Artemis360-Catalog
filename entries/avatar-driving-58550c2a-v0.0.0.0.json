@@ -1,0 +1,19 @@
+{
+  "id": "avatar-driving-58550c2a-v0.0.0.0",
+  "title": "Avatar Driving",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Avatar Driving (Title ID: 58550C2A, v0.0.0.0).",
+  "title_id": "58550C2A",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Avatar%20Driving_58550C2A_v0.0.0.0.zip",
+  "size_bytes": 50467014,
+  "sha1": "465B2C5C46AE9DA531E9D4676C41CF8D61DE7370",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

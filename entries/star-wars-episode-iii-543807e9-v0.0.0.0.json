@@ -1,0 +1,19 @@
+{
+  "id": "star-wars-episode-iii-543807e9-v0.0.0.0",
+  "title": "STAR WARS Episode III",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "STAR WARS Episode III (Title ID: 543807E9, v0.0.0.0).",
+  "title_id": "543807E9",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbox_original_games/STAR%20WARS%20Episode%20III_543807E9_v0.0.0.0.zip",
+  "size_bytes": 2784530726,
+  "sha1": "CBA542910F5CE7263F55369BC9907EC79B72FC86",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,15 @@
+{
+  "id": "5841086f-rocketmen-axis-of-evil",
+  "title": "Rocketmen Axis of Evil",
+  "name": "Rocketmen Axis of Evil",
+  "title_id": "5841086F",
+  "game_title": "Rocketmen:Axis of Evil",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Rocketmen%20Axis%20of%20Evil_5841086F.zip",
+  "size_bytes": 21860610,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

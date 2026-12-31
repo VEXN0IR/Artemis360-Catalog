@@ -1,0 +1,25 @@
+{
+  "id": "tu_524c07d2_27e68a32_00000001_1",
+  "title": "RTL Winter Sports 2009 · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "524C07D2",
+  "media_id": "27E68A32",
+  "base_version": "00000001",
+  "package_type": "raw_tu",
+  "tu_file": "TU_194O1UI_0000004000000.0000000000081",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=20946",
+  "size_bytes": 282624,
+  "added_date": "2011-06-08",
+  "description": "Official title update 1 for the disc with media ID 27E68A32 (base version 00000001), from XboxUnity.",
+  "_unity": {
+    "tuid": "20946",
+    "xboxunity_media": "27E68A32",
+    "xboxunity_base": "00000001",
+    "xboxunity_hash": "1459C64748ABDCE241F9DB70FC1F8DEB846768E7",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

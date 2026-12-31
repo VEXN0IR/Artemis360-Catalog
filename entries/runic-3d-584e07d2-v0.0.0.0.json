@@ -1,0 +1,19 @@
+{
+  "id": "runic-3d-584e07d2-v0.0.0.0",
+  "title": "Runic 3D",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Runic 3D (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Runic%203D_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 23896262,
+  "sha1": "49F541FB4971E26CE54C6D657EF92F77D72D8B4D",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "darksiders-ii-54510896-v0.0.0.4",
+  "title": "Darksiders II",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.4",
+  "description": "Darksiders II (Title ID: 54510896, v0.0.0.4).",
+  "title_id": "54510896",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_2/Darksiders%20II_54510896_v0.0.0.4.zip",
+  "size_bytes": 7677239590,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "A26A869207507308E5E6B28DFC20601997E19F0A",
+  "requires_auth": false
+}

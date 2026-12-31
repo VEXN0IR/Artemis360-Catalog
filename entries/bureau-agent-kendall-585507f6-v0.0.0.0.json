@@ -1,0 +1,19 @@
+{
+  "id": "bureau-agent-kendall-585507f6-v0.0.0.0",
+  "title": "Bureau - Agent Kendall",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Bureau - Agent Kendall (Title ID: 585507F6, v0.0.0.0).",
+  "title_id": "585507F6",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Bureau%20-%20Agent%20Kendall_585507F6_v0.0.0.0.zip",
+  "size_bytes": 164638918,
+  "sha1": "6081A4903D2655BE5BF5CF1D69A1647D3E3013BB",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

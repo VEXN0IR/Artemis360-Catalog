@@ -1,0 +1,19 @@
+{
+  "id": "magnetized-58550d54-v0.0.0.0",
+  "title": "Magnetized",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Magnetized (Title ID: 58550D54, v0.0.0.0).",
+  "title_id": "58550D54",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Magnetized_58550D54_v0.0.0.0.zip",
+  "size_bytes": 4325574,
+  "sha1": "F27BE92CB934B411A17C434958610FBBF42537AB",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

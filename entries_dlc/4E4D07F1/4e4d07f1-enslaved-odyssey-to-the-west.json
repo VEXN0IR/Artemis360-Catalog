@@ -1,0 +1,15 @@
+{
+  "id": "4e4d07f1-enslaved-odyssey-to-the-west",
+  "title": "Enslaved Odyssey to the West",
+  "name": "Enslaved Odyssey to the West",
+  "title_id": "4E4D07F1",
+  "game_title": "ENSLAVED",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Enslaved%20Odyssey%20to%20the%20West_4E4D07F1.zip",
+  "size_bytes": 1414255444,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

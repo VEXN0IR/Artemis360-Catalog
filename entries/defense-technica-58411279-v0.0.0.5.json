@@ -1,0 +1,19 @@
+{
+  "id": "defense-technica-58411279-v0.0.0.5",
+  "title": "Defense Technica",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.5",
+  "description": "Defense Technica (Title ID: 58411279, v0.0.0.5).",
+  "title_id": "58411279",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Defense%20Technica_58411279_v0.0.0.5.zip",
+  "size_bytes": 426295494,
+  "sha1": "69784BC1850DAD67AFCB92D4A97C65588A93A1A2",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

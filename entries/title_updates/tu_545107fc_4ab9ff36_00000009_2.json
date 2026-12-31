@@ -1,0 +1,25 @@
+{
+  "id": "tu_545107fc_4ab9ff36_00000009_2",
+  "title": "Saints Row 2 · Title Update 2",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU2",
+  "title_id": "545107FC",
+  "media_id": "4AB9FF36",
+  "base_version": "00000009",
+  "package_type": "raw_tu",
+  "tu_file": "TU_1A521VS_0000014000000.00000000000G9",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=21315",
+  "size_bytes": 2686976,
+  "added_date": "2011-06-08",
+  "description": "Official title update 2 for the disc with media ID 4AB9FF36 (base version 00000009), from XboxUnity.",
+  "_unity": {
+    "tuid": "21315",
+    "xboxunity_media": "4AB9FF36",
+    "xboxunity_base": "00000009",
+    "xboxunity_hash": "C1E15102451468E18E4C1B1A4F491F85B9490211",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "21-ball-snooker-champion-58550a03-v0.0.0.0",
+  "title": "21 Ball Snooker Champion",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "21 Ball Snooker Champion (Title ID: 58550A03, v0.0.0.0).",
+  "title_id": "58550A03",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/21%20Ball%20Snooker%20Champion_58550A03_v0.0.0.0.zip",
+  "size_bytes": 51843270,
+  "sha1": "B83C33EA870E628FF2E5953CC675B9A80DFD8C63",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

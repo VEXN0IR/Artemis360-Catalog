@@ -1,0 +1,19 @@
+{
+  "id": "playing-in-traffic-58550a22-v0.0.0.0",
+  "title": "Playing in Traffic",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Playing in Traffic (Title ID: 58550A22, v0.0.0.0).",
+  "title_id": "58550A22",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Playing%20in%20Traffic_58550A22_v0.0.0.0.zip",
+  "size_bytes": 36102342,
+  "sha1": "BEE9C85B842328571BE1A438D7C7B26BF117BC16",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

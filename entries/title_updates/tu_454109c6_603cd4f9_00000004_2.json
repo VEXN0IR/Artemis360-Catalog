@@ -1,0 +1,25 @@
+{
+  "id": "tu_454109c6_603cd4f9_00000004_2",
+  "title": "Need for Speed Rivals · Title Update 2",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU2",
+  "title_id": "454109C6",
+  "media_id": "603CD4F9",
+  "base_version": "00000004",
+  "package_type": "raw_tu",
+  "tu_file": "tu00000004_00000000",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=23386",
+  "size_bytes": 17514496,
+  "added_date": "2013-12-13",
+  "description": "Official title update 2 for the disc with media ID 603CD4F9 (base version 00000004), from XboxUnity.",
+  "_unity": {
+    "tuid": "23386",
+    "xboxunity_media": "603CD4F9",
+    "xboxunity_base": "00000004",
+    "xboxunity_hash": "AA550A7BB8EA0CDF94B9F4B96EB332F93DA36F3E",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

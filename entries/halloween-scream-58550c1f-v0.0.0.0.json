@@ -1,0 +1,19 @@
+{
+  "id": "halloween-scream-58550c1f-v0.0.0.0",
+  "title": "Halloween Scream",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Halloween Scream (Title ID: 58550C1F, v0.0.0.0).",
+  "title_id": "58550C1F",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Halloween%20Scream_58550C1F_v0.0.0.0.zip",
+  "size_bytes": 61124806,
+  "sha1": "35BFFEBBF6DED8ADC9F73301CF7AAC51BE91DB23",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

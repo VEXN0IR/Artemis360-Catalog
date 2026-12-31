@@ -1,0 +1,19 @@
+{
+  "id": "ninja-vs.-zombie-58550639-v0.0.0.0",
+  "title": "Ninja VS. Zombie",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Ninja VS. Zombie (Title ID: 58550639, v0.0.0.0).",
+  "title_id": "58550639",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Ninja%20VS.%20Zombie_58550639_v0.0.0.0.zip",
+  "size_bytes": 10379462,
+  "sha1": "C9D058E81895F1F02E8268BEC79C1A1B7ACC655E",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,25 @@
+{
+  "id": "tu_434d0811_43cb4b22_00000001_2",
+  "title": "OF: Dragon Rising · Title Update 2",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU2",
+  "title_id": "434D0811",
+  "media_id": "43CB4B22",
+  "base_version": "00000001",
+  "package_type": "raw_tu",
+  "tu_file": "TU_11KQ20H_0000004000000.00000000000G1",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=21637",
+  "size_bytes": 4046848,
+  "added_date": "2011-06-08",
+  "description": "Official title update 2 for the disc with media ID 43CB4B22 (base version 00000001), from XboxUnity.",
+  "_unity": {
+    "tuid": "21637",
+    "xboxunity_media": "43CB4B22",
+    "xboxunity_base": "00000001",
+    "xboxunity_hash": "CDD51B54B67CF295A8386D2A591562C9C0F43933",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

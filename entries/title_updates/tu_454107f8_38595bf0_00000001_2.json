@@ -1,0 +1,25 @@
+{
+  "id": "tu_454107f8_38595bf0_00000001_2",
+  "title": "Army of Two · Title Update 2",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU2",
+  "title_id": "454107F8",
+  "media_id": "38595BF0",
+  "base_version": "00000001",
+  "package_type": "raw_tu",
+  "tu_file": "TU_12K21VO_0000004000000.00000000000G1",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=22035",
+  "size_bytes": 2187264,
+  "added_date": "2011-12-09",
+  "description": "Official title update 2 for the disc with media ID 38595BF0 (base version 00000001), from XboxUnity.",
+  "_unity": {
+    "tuid": "22035",
+    "xboxunity_media": "38595BF0",
+    "xboxunity_base": "00000001",
+    "xboxunity_hash": "D7F84B0C9DD7DFEF9F26A3B328D2302264BB8AAA",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

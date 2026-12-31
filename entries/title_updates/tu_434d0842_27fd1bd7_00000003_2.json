@@ -1,0 +1,25 @@
+{
+  "id": "tu_434d0842_27fd1bd7_00000003_2",
+  "title": "F1 2011 · Title Update 2",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU2",
+  "title_id": "434D0842",
+  "media_id": "27FD1BD7",
+  "base_version": "00000003",
+  "package_type": "raw_tu",
+  "tu_file": "tu00000003_00000000",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=21995",
+  "size_bytes": 5689344,
+  "added_date": "2011-11-23",
+  "description": "Official title update 2 for the disc with media ID 27FD1BD7 (base version 00000003), from XboxUnity.",
+  "_unity": {
+    "tuid": "21995",
+    "xboxunity_media": "27FD1BD7",
+    "xboxunity_base": "00000003",
+    "xboxunity_hash": "08EC29276FC78C3F126D3997662125A1973C5CC5",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "divinity-ii-ego-draconis-445407d3-v0.0.0.5",
+  "title": "Divinity II Ego Draconis",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.5",
+  "description": "Divinity II Ego Draconis (Title ID: 445407D3, v0.0.0.5).",
+  "title_id": "445407D3",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_3/Divinity%20II%20Ego%20Draconis_445407D3_v0.0.0.5.zip",
+  "size_bytes": 6435246374,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "7289C45CDA57371D6B255A3C6566FAC18E26CE20",
+  "requires_auth": false
+}

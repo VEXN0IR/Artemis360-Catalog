@@ -1,0 +1,19 @@
+{
+  "id": "one-night-two-crazies-58550e8e-v0.0.0.0",
+  "title": "One Night Two Crazies",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "One Night Two Crazies (Title ID: 58550E8E, v0.0.0.0).",
+  "title_id": "58550E8E",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/One%20Night%20Two%20Crazies_58550E8E_v0.0.0.0.zip",
+  "size_bytes": 38596806,
+  "sha1": "43152D67966D8569DD5D2C4997BA15CD39BA68E7",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

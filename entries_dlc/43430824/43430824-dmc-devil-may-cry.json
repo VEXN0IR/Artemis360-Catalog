@@ -1,0 +1,15 @@
+{
+  "id": "43430824-dmc-devil-may-cry",
+  "title": "DmC Devil May Cry",
+  "name": "DmC Devil May Cry",
+  "title_id": "43430824",
+  "game_title": "DmC",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/DmC%20Devil%20May%20Cry_43430824.zip",
+  "size_bytes": 4521815038,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

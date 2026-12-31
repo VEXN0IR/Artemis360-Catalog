@@ -1,0 +1,19 @@
+{
+  "id": "tenchu-senran-465307d1-v0.0.0.3",
+  "title": "Tenchu Senran",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.3",
+  "description": "Tenchu Senran (Title ID: 465307D1, v0.0.0.3).",
+  "title_id": "465307D1",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_7/Tenchu%20Senran_465307D1_v0.0.0.3.zip",
+  "size_bytes": 3420619046,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "03FCB7A318BA19D2F7172FCBFD9406BEB190FB29",
+  "requires_auth": false
+}

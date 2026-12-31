@@ -1,0 +1,19 @@
+{
+  "id": "beautiful-puzzle-pack-58411417-v0.0.0.2",
+  "title": "Beautiful Puzzle Pack",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.2",
+  "description": "Beautiful Puzzle Pack (Title ID: 58411417, v0.0.0.2).",
+  "title_id": "58411417",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Beautiful%20Puzzle%20Pack_58411417_v0.0.0.2.zip",
+  "size_bytes": 9707718,
+  "sha1": "01DD8169FCDC7657320A6B3B7DF46C8BC902FCF6",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

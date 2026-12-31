@@ -1,0 +1,15 @@
+{
+  "id": "45410821-tiger-woods-pga-tour-08",
+  "title": "Tiger Woods PGA Tour 08",
+  "name": "Tiger Woods PGA Tour 08",
+  "title_id": "45410821",
+  "game_title": "TigerWoodsPGATOUR 08",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Tiger%20Woods%20PGA%20Tour%2008_45410821.zip",
+  "size_bytes": 519615502,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

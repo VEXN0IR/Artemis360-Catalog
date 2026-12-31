@@ -1,0 +1,19 @@
+{
+  "id": "alpha-blasters-58550707-v0.0.0.0",
+  "title": "Alpha Blasters",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Alpha Blasters (Title ID: 58550707, v0.0.0.0).",
+  "title_id": "58550707",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Alpha%20Blasters_58550707_v0.0.0.0.zip",
+  "size_bytes": 13652166,
+  "sha1": "6D3F78AB64675E2C37A1C0A2E95D433141D1A0CD",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "a-jumper-robot-adventure-58550609-v0.0.0.0",
+  "title": "A Jumper Robot Adventure",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "A Jumper Robot Adventure (Title ID: 58550609, v0.0.0.0).",
+  "title_id": "58550609",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/A%20Jumper%20Robot%20Adventure_58550609_v0.0.0.0.zip",
+  "size_bytes": 26943686,
+  "sha1": "6E80F092B0FCE17B35DDC80F901335B8753E32C1",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

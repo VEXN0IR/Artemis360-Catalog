@@ -1,0 +1,19 @@
+{
+  "id": "merger-58550bbf-v0.0.0.0",
+  "title": "Merger",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Merger (Title ID: 58550BBF, v0.0.0.0).",
+  "title_id": "58550BBF",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Merger_58550BBF_v0.0.0.0.zip",
+  "size_bytes": 10690758,
+  "sha1": "870709FD651BD83645336E35AA6D76395A85EAC2",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

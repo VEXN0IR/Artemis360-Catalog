@@ -1,0 +1,19 @@
+{
+  "id": "firing-range-2-58550afe-v0.0.0.0",
+  "title": "Firing Range 2",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Firing Range 2 (Title ID: 58550AFE, v0.0.0.0).",
+  "title_id": "58550AFE",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Firing%20Range%202_58550AFE_v0.0.0.0.zip",
+  "size_bytes": 45846726,
+  "sha1": "1774CC65F3B41BD8A6D3FB18F271C8D5F16E0EB2",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

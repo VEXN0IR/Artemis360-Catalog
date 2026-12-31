@@ -1,0 +1,19 @@
+{
+  "id": "hotel-danger-585502c8-v0.0.0.0",
+  "title": "Hotel Danger",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Hotel Danger (Title ID: 585502C8, v0.0.0.0).",
+  "title_id": "585502C8",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Hotel%20Danger_585502C8_v0.0.0.0.zip",
+  "size_bytes": 6725830,
+  "sha1": "BAEF4B92A90663ED422471A552F29E13AF389A96",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

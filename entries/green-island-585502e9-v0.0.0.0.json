@@ -1,0 +1,19 @@
+{
+  "id": "green-island-585502e9-v0.0.0.0",
+  "title": "GREEN ISLAND",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "GREEN ISLAND (Title ID: 585502E9, v0.0.0.0).",
+  "title_id": "585502E9",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/GREEN%20ISLAND_585502E9_v0.0.0.0.zip",
+  "size_bytes": 29610182,
+  "sha1": "A576523CAF3A5C32D545EBF7E89756B8CCB9883A",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

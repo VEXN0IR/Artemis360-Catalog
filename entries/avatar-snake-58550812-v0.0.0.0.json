@@ -1,0 +1,19 @@
+{
+  "id": "avatar-snake-58550812-v0.0.0.0",
+  "title": "Avatar Snake",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Avatar Snake (Title ID: 58550812, v0.0.0.0).",
+  "title_id": "58550812",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Avatar%20Snake_58550812_v0.0.0.0.zip",
+  "size_bytes": 26153158,
+  "sha1": "3BF2B9C488576EFF2B0697616F729EF54FBC8FC7",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

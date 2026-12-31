@@ -1,0 +1,15 @@
+{
+  "id": "545407ee-the-darkness",
+  "title": "The Darkness",
+  "name": "The Darkness",
+  "title_id": "545407EE",
+  "game_title": "The Darkness",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/The%20Darkness_545407EE.zip",
+  "size_bytes": 37265646,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

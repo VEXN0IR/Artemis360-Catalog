@@ -1,0 +1,19 @@
+{
+  "id": "7-gunfighters-58550877-v0.0.0.0",
+  "title": "7 gunfighters",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "7 gunfighters (Title ID: 58550877, v0.0.0.0).",
+  "title_id": "58550877",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/7%20gunfighters_58550877_v0.0.0.0.zip",
+  "size_bytes": 46969030,
+  "sha1": "67A9E886C21F47598725B9A6C3C95080E5A7C78A",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

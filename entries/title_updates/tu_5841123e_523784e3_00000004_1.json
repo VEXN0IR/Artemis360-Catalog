@@ -1,0 +1,25 @@
+{
+  "id": "tu_5841123e_523784e3_00000004_1",
+  "title": "Far Cry Classic · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "5841123E",
+  "media_id": "523784E3",
+  "base_version": "00000004",
+  "package_type": "raw_tu",
+  "tu_file": "tu00000004_00000000",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=24717",
+  "size_bytes": 864256,
+  "added_date": "2026-12-26",
+  "description": "Official title update 1 for the disc with media ID 523784E3 (base version 00000004), from XboxUnity.",
+  "_unity": {
+    "tuid": "24717",
+    "xboxunity_media": "523784E3",
+    "xboxunity_base": "00000004",
+    "xboxunity_hash": "AC724D766F89E50964180F1460C664A92E2C8AD7",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

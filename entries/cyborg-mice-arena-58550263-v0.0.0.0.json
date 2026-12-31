@@ -1,0 +1,19 @@
+{
+  "id": "cyborg-mice-arena-58550263-v0.0.0.0",
+  "title": "Cyborg Mice Arena",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Cyborg Mice Arena (Title ID: 58550263, v0.0.0.0).",
+  "title_id": "58550263",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Cyborg%20Mice%20Arena_58550263_v0.0.0.0.zip",
+  "size_bytes": 63373510,
+  "sha1": "22FB32440D57415E908E5779B5D344A9B4D51CAB",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

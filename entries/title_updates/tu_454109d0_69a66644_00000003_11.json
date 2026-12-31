@@ -1,0 +1,25 @@
+{
+  "id": "tu_454109d0_69a66644_00000003_11",
+  "title": "Titanfall · Title Update 11",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU11",
+  "title_id": "454109D0",
+  "media_id": "69A66644",
+  "base_version": "00000003",
+  "package_type": "raw_tu",
+  "tu_file": "tu00000003_00000000",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=23923",
+  "size_bytes": 205807616,
+  "added_date": "2014-10-23",
+  "description": "Official title update 11 for the disc with media ID 69A66644 (base version 00000003), from XboxUnity.",
+  "_unity": {
+    "tuid": "23923",
+    "xboxunity_media": "69A66644",
+    "xboxunity_base": "00000003",
+    "xboxunity_hash": "6EA74D741221F8B07DCADC10E9D9339F44836913",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

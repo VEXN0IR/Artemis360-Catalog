@@ -1,0 +1,19 @@
+{
+  "id": "raiden-iv-4d4f07d1-v0.0.0.5",
+  "title": "Raiden IV",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.5",
+  "description": "Raiden IV (Title ID: 4D4F07D1, v0.0.0.5).",
+  "title_id": "4D4F07D1",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_6/Raiden%20IV_4D4F07D1_v0.0.0.5.zip",
+  "size_bytes": 396275910,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "EA93A4205149C676705645437B919B642C96CACF",
+  "requires_auth": false
+}

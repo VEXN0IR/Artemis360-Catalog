@@ -1,0 +1,19 @@
+{
+  "id": "for-glory-585506b5-v0.0.0.0",
+  "title": "For Glory",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "For Glory (Title ID: 585506B5, v0.0.0.0).",
+  "title_id": "585506B5",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/For%20Glory_585506B5_v0.0.0.0.zip",
+  "size_bytes": 11350214,
+  "sha1": "0D49F1B63B43BE05B2AE0F963BDF2083DE1939E9",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,25 @@
+{
+  "id": "tu_555308ce_0594f6a1_00000009_1",
+  "title": "Assassin's Creed® Rogue · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "555308CE",
+  "media_id": "0594F6A1",
+  "base_version": "00000009",
+  "package_type": "raw_tu",
+  "tu_file": "tu00000009_00000000",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=24647",
+  "size_bytes": 6991872,
+  "added_date": "2026-12-11",
+  "description": "Official title update 1 for the disc with media ID 0594F6A1 (base version 00000009), from XboxUnity.",
+  "_unity": {
+    "tuid": "24647",
+    "xboxunity_media": "0594F6A1",
+    "xboxunity_base": "00000009",
+    "xboxunity_hash": "51A7EEBFA792395E1D49BFFA039E78E06BB4EF41",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

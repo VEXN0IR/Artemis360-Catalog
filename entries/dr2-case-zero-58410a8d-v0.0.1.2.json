@@ -1,0 +1,19 @@
+{
+  "id": "dr2-case-zero-58410a8d-v0.0.1.2",
+  "title": "DR2 CASE ZERO",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.1.2",
+  "description": "DR2 CASE ZERO (Title ID: 58410A8D, v0.0.1.2).",
+  "title_id": "58410A8D",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/DR2%20CASE%20ZERO_58410A8D_v0.0.1.2.zip",
+  "size_bytes": 864755910,
+  "sha1": "BDFB8DB9D363EBD10AB0E789D5B53DB2BAD446C7",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

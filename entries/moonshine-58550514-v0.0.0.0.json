@@ -1,0 +1,19 @@
+{
+  "id": "moonshine-58550514-v0.0.0.0",
+  "title": "MoonShine",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "MoonShine (Title ID: 58550514, v0.0.0.0).",
+  "title_id": "58550514",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/MoonShine_58550514_v0.0.0.0.zip",
+  "size_bytes": 46932166,
+  "sha1": "B037F82DDC55C99B31048FD4B95235863E29BCC5",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

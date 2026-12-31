@@ -1,0 +1,15 @@
+{
+  "id": "415707da-blazblue-continuum-shift",
+  "title": "BlazBlue Continuum Shift",
+  "name": "BlazBlue Continuum Shift",
+  "title_id": "415707DA",
+  "game_title": "BLAZBLUE CS",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/BlazBlue%20Continuum%20Shift_415707DA.zip",
+  "size_bytes": 2061228382,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

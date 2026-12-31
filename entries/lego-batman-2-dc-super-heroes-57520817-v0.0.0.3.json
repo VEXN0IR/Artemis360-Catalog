@@ -1,0 +1,19 @@
+{
+  "id": "lego-batman-2-dc-super-heroes-57520817-v0.0.0.3",
+  "title": "LEGO Batman 2 DC Super Heroes",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.3",
+  "description": "LEGO Batman 2 DC Super Heroes (Title ID: 57520817, v0.0.0.3).",
+  "title_id": "57520817",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_5/LEGO%20Batman%202%20DC%20Super%20Heroes_57520817_v0.0.0.3.zip",
+  "size_bytes": 4409643302,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "5DAAC23BC6B45470ED565C8FC2EAFB44CF9ACAE2",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "papercraft-monsters-58550d73-v0.0.0.0",
+  "title": "Papercraft Monsters",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Papercraft Monsters (Title ID: 58550D73, v0.0.0.0).",
+  "title_id": "58550D73",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Papercraft%20Monsters_58550D73_v0.0.0.0.zip",
+  "size_bytes": 32735430,
+  "sha1": "7FA3A63B5F030DED24B10ED7385F763205FFBE80",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "ezmuze-hamst3r-edition-585501fc-v0.0.0.0",
+  "title": "ezmuze+ Hamst3r edition",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "ezmuze+ Hamst3r edition (Title ID: 585501FC, v0.0.0.0).",
+  "title_id": "585501FC",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/ezmuze%2B%20Hamst3r%20edition_585501FC_v0.0.0.0.zip",
+  "size_bytes": 64450758,
+  "sha1": "257FF259A3A5C315E92DB28DE39DC42F07F1F84F",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

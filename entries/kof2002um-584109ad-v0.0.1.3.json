@@ -1,0 +1,19 @@
+{
+  "id": "kof2002um-584109ad-v0.0.1.3",
+  "title": "KOF2002UM",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.1.3",
+  "description": "KOF2002UM (Title ID: 584109AD, v0.0.1.3).",
+  "title_id": "584109AD",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/KOF2002UM_584109AD_v0.0.1.3.zip",
+  "size_bytes": 587145414,
+  "sha1": "F9C37113A7F2294C36096F2252B4707B7B58DE58",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

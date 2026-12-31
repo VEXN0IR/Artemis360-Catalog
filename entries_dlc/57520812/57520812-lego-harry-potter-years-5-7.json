@@ -1,0 +1,15 @@
+{
+  "id": "57520812-lego-harry-potter-years-5-7",
+  "title": "LEGO Harry Potter Years 5-7",
+  "name": "LEGO Harry Potter Years 5-7",
+  "title_id": "57520812",
+  "game_title": "LEGO Harry Potter: Years 5-7",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/LEGO%20Harry%20Potter%20Years%205-7_57520812.zip",
+  "size_bytes": 31314354,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

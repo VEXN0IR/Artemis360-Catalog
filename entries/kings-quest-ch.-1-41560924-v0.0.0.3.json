@@ -1,0 +1,19 @@
+{
+  "id": "kings-quest-ch.-1-41560924-v0.0.0.3",
+  "title": "King’s Quest – Ch. 1",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.3",
+  "description": "King’s Quest – Ch. 1 (Title ID: 41560924, v0.0.0.3).",
+  "title_id": "41560924",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_5/King%E2%80%99s%20Quest%20%E2%80%93%20Ch.%201_41560924_v0.0.0.3.zip",
+  "size_bytes": 3224858918,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "8A0C8AF96E3D59875B91E8ECB14C268B68C1027F",
+  "requires_auth": false
+}

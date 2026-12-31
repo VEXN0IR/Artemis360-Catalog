@@ -1,0 +1,25 @@
+{
+  "id": "tu_465607de_45d6e997_00000003_2",
+  "title": "Phantom Breaker · Title Update 2",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU2",
+  "title_id": "465607DE",
+  "media_id": "45D6E997",
+  "base_version": "00000003",
+  "package_type": "raw_tu",
+  "tu_file": "tu00000003_00000000",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=24580",
+  "size_bytes": 8048640,
+  "added_date": "2026-11-15",
+  "description": "Official title update 2 for the disc with media ID 45D6E997 (base version 00000003), from XboxUnity.",
+  "_unity": {
+    "tuid": "24580",
+    "xboxunity_media": "45D6E997",
+    "xboxunity_base": "00000003",
+    "xboxunity_hash": "33624F7F77B27BC2D4569BAB27B3B7173B83D8A0",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

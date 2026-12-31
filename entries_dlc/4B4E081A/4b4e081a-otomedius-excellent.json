@@ -1,0 +1,15 @@
+{
+  "id": "4b4e081a-otomedius-excellent",
+  "title": "Otomedius Excellent!",
+  "name": "Otomedius Excellent!",
+  "title_id": "4B4E081A",
+  "game_title": "OTOMEDIUS EXCELLENT",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Otomedius%20Excellent%21_4B4E081A.zip",
+  "size_bytes": 5027811406,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

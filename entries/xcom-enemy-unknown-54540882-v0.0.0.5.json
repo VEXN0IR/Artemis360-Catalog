@@ -1,0 +1,19 @@
+{
+  "id": "xcom-enemy-unknown-54540882-v0.0.0.5",
+  "title": "XCOM Enemy Unknown",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.5",
+  "description": "XCOM Enemy Unknown (Title ID: 54540882, v0.0.0.5).",
+  "title_id": "54540882",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_8/XCOM%20Enemy%20Unknown_54540882_v0.0.0.5.zip",
+  "size_bytes": 7250460966,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "A492CB8CF18103A55A4B5F04BD387280C780D532",
+  "requires_auth": false
+}

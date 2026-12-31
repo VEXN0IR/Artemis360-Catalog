@@ -1,0 +1,19 @@
+{
+  "id": "warriors-orochi-4b4f07d9-v0.0.0.7",
+  "title": "Warriors Orochi",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.7",
+  "description": "Warriors Orochi (Title ID: 4B4F07D9, v0.0.0.7).",
+  "title_id": "4B4F07D9",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_8/Warriors%20Orochi_4B4F07D9_v0.0.0.7.zip",
+  "size_bytes": 6094721318,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "1DE74EFA687A92BC53F5E914B67A0639023EB945",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "blocky-58550994-v0.0.0.0",
+  "title": "Blocky",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Blocky (Title ID: 58550994, v0.0.0.0).",
+  "title_id": "58550994",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Blocky_58550994_v0.0.0.0.zip",
+  "size_bytes": 34152646,
+  "sha1": "EC7847B3288A9D66CD57CE27C2D0F85431AD8DA1",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

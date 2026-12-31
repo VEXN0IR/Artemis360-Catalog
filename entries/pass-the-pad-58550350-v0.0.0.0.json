@@ -1,0 +1,19 @@
+{
+  "id": "pass-the-pad-58550350-v0.0.0.0",
+  "title": "Pass The Pad!",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Pass The Pad! (Title ID: 58550350, v0.0.0.0).",
+  "title_id": "58550350",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Pass%20The%20Pad%21_58550350_v0.0.0.0.zip",
+  "size_bytes": 6795462,
+  "sha1": "370A45351453F7EDEE06C96ED4024266A98E05FD",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "red-faction-guerrilla-5451080d-v0.0.0.12",
+  "title": "Red Faction Guerrilla",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.12",
+  "description": "Red Faction Guerrilla (Title ID: 5451080D, v0.0.0.12).",
+  "title_id": "5451080D",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_6/Red%20Faction%20Guerrilla_5451080D_v0.0.0.12.zip",
+  "size_bytes": 6877065510,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "14B8115EAF53EB56C50DAF921D9B6BFE393F0F1E",
+  "requires_auth": false
+}

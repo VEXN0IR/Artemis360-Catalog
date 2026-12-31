@@ -1,0 +1,25 @@
+{
+  "id": "tu_4b4e083c_5609aa43_0000000b_3",
+  "title": "MGS PW HD · Title Update 3",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU3",
+  "title_id": "4B4E083C",
+  "media_id": "5609AA43",
+  "base_version": "0000000B",
+  "package_type": "raw_tu",
+  "tu_file": "TU_15KS21S_000001C000000.00000000000OB",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=23103",
+  "size_bytes": 1216512,
+  "added_date": "2013-07-15",
+  "description": "Official title update 3 for the disc with media ID 5609AA43 (base version 0000000B), from XboxUnity.",
+  "_unity": {
+    "tuid": "23103",
+    "xboxunity_media": "5609AA43",
+    "xboxunity_base": "0000000B",
+    "xboxunity_hash": "EA794E8FF5C7D1E22AA0E7072A5A4608CFE75764",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

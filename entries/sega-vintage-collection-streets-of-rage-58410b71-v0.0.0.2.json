@@ -1,0 +1,19 @@
+{
+  "id": "sega-vintage-collection-streets-of-rage-58410b71-v0.0.0.2",
+  "title": "Sega Vintage Collection Streets of Rage",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.2",
+  "description": "Sega Vintage Collection Streets of Rage (Title ID: 58410B71, v0.0.0.2).",
+  "title_id": "58410B71",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Sega%20Vintage%20Collection%20Streets%20of%20Rage_58410B71_v0.0.0.2.zip",
+  "size_bytes": 299684038,
+  "sha1": "D99131AEB930C9B993D66D3CEF0FF507D604273D",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

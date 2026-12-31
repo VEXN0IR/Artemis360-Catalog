@@ -1,0 +1,19 @@
+{
+  "id": "avatar-paintball-58550532-v0.0.0.0",
+  "title": "Avatar Paintball",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Avatar Paintball (Title ID: 58550532, v0.0.0.0).",
+  "title_id": "58550532",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Avatar%20Paintball_58550532_v0.0.0.0.zip",
+  "size_bytes": 38445254,
+  "sha1": "C48607BD2E8033AF778AAADDD1080F0F64BF7C10",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

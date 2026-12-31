@@ -1,0 +1,19 @@
+{
+  "id": "krisotron-58550346-v0.0.0.0",
+  "title": "Krisotron",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Krisotron (Title ID: 58550346, v0.0.0.0).",
+  "title_id": "58550346",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Krisotron_58550346_v0.0.0.0.zip",
+  "size_bytes": 25612486,
+  "sha1": "D900BB872212E1D3CD151D67C417F8A3538B8C72",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

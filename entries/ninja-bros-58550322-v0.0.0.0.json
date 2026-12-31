@@ -1,0 +1,19 @@
+{
+  "id": "ninja-bros-58550322-v0.0.0.0",
+  "title": "NINJA BROS. 忍者ブラザーズ",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "NINJA BROS. 忍者ブラザーズ (Title ID: 58550322, v0.0.0.0).",
+  "title_id": "58550322",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/NINJA%20BROS.%20%E5%BF%8D%E8%80%85%E3%83%96%E3%83%A9%E3%82%B6%E3%83%BC%E3%82%BA_58550322_v0.0.0.0.zip",
+  "size_bytes": 34476230,
+  "sha1": "FDD392655DBA7C790D35814D8D312660E19A5083",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "left-4-dead-45410830-v0.0.0.11",
+  "title": "Left 4 Dead",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.11",
+  "description": "Left 4 Dead (Title ID: 45410830, v0.0.0.11).",
+  "title_id": "45410830",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_5/Left%204%20Dead_45410830_v0.0.0.11.zip",
+  "size_bytes": 4060471590,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "2D99CD15FF82D68A33C647C479E71D9EC1E0A2B0",
+  "requires_auth": false
+}

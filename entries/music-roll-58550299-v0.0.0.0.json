@@ -1,0 +1,19 @@
+{
+  "id": "music-roll-58550299-v0.0.0.0",
+  "title": "Music Roll",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Music Roll (Title ID: 58550299, v0.0.0.0).",
+  "title_id": "58550299",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Music%20Roll_58550299_v0.0.0.0.zip",
+  "size_bytes": 1274054,
+  "sha1": "7E84F323A3A077CF7386F919015C668FA7A316EC",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

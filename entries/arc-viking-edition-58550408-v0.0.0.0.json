@@ -1,0 +1,19 @@
+{
+  "id": "arc-viking-edition-58550408-v0.0.0.0",
+  "title": "ARC Viking Edition",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "ARC Viking Edition (Title ID: 58550408, v0.0.0.0).",
+  "title_id": "58550408",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/ARC%20Viking%20Edition_58550408_v0.0.0.0.zip",
+  "size_bytes": 53641414,
+  "sha1": "0DB0EA86691F542CEC41DDD4D27F9331AB9B8A0C",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

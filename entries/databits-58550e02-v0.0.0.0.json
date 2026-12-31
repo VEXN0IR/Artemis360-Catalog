@@ -1,0 +1,19 @@
+{
+  "id": "databits-58550e02-v0.0.0.0",
+  "title": "DATABITS",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "DATABITS (Title ID: 58550E02, v0.0.0.0).",
+  "title_id": "58550E02",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/DATABITS_58550E02_v0.0.0.0.zip",
+  "size_bytes": 815302,
+  "sha1": "D94F05DEABD97460FA811C9CC986683DE6CB2A19",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

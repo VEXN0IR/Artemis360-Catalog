@@ -1,0 +1,15 @@
+{
+  "id": "445007fd-chikyuu-boueigun-4",
+  "title": "Chikyuu Boueigun 4",
+  "name": "Chikyuu Boueigun 4",
+  "title_id": "445007FD",
+  "game_title": "地球防衛軍４",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Chikyuu%20Boueigun%204_445007FD.zip",
+  "size_bytes": 49746732,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "4343080f-street-fighter-x-tekken",
+  "title": "Street Fighter X Tekken",
+  "name": "Street Fighter X Tekken",
+  "title_id": "4343080F",
+  "game_title": "STREET FIGHTER X TEKKEN",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Street%20Fighter%20X%20Tekken_4343080F.zip",
+  "size_bytes": 690696,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

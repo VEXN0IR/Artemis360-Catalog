@@ -1,0 +1,15 @@
+{
+  "id": "5454086b-max-payne-3",
+  "title": "Max Payne 3",
+  "name": "Max Payne 3",
+  "title_id": "5454086B",
+  "game_title": "Max Payne 3",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Max%20Payne%203_5454086B.zip",
+  "size_bytes": 5286266430,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "juggler-585504d2-v0.0.0.0",
+  "title": "Juggler",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Juggler (Title ID: 585504D2, v0.0.0.0).",
+  "title_id": "585504D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Juggler_585504D2_v0.0.0.0.zip",
+  "size_bytes": 2916550,
+  "sha1": "72DD79EA0B75AD6108CE00A5D4C2121141D8B1B7",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

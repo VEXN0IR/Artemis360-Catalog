@@ -1,0 +1,25 @@
+{
+  "id": "tu_4541095d_0091d7e2_0000000d_5",
+  "title": "Mass Effect 3 · Title Update 5",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU5",
+  "title_id": "4541095D",
+  "media_id": "0091D7E2",
+  "base_version": "0000000D",
+  "package_type": "raw_tu",
+  "tu_file": "tu0000000d_00000000",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=22818",
+  "size_bytes": 11501568,
+  "added_date": "2013-02-03",
+  "description": "Official title update 5 for the disc with media ID 0091D7E2 (base version 0000000D), from XboxUnity.",
+  "_unity": {
+    "tuid": "22818",
+    "xboxunity_media": "0091D7E2",
+    "xboxunity_base": "0000000D",
+    "xboxunity_hash": "19231D93EEB77E88C1F10BA5DF5A22B29557DE47",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

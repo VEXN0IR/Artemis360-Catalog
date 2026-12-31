@@ -1,0 +1,19 @@
+{
+  "id": "block-shift-58550dbe-v0.0.0.0",
+  "title": "Block Shift",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Block Shift (Title ID: 58550DBE, v0.0.0.0).",
+  "title_id": "58550DBE",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Block%20Shift_58550DBE_v0.0.0.0.zip",
+  "size_bytes": 38916294,
+  "sha1": "B5FA9AB980D54B5D6FC44DECA6E20334E03FFA34",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

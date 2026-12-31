@@ -1,0 +1,19 @@
+{
+  "id": "little-ninjas-58550b6f-v0.0.0.0",
+  "title": "Little Ninjas",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Little Ninjas (Title ID: 58550B6F, v0.0.0.0).",
+  "title_id": "58550B6F",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Little%20Ninjas_58550B6F_v0.0.0.0.zip",
+  "size_bytes": 16543942,
+  "sha1": "8EAB1117DF1127625CE68A38159ACB34B9FF92CB",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

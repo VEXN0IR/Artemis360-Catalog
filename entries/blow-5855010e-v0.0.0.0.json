@@ -1,0 +1,19 @@
+{
+  "id": "blow-5855010e-v0.0.0.0",
+  "title": "Blow",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Blow (Title ID: 5855010E, v0.0.0.0).",
+  "title_id": "5855010E",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Blow_5855010E_v0.0.0.0.zip",
+  "size_bytes": 29663430,
+  "sha1": "CCC434B1FC17D89CAA0E9934F1F7F23872E9FE1A",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

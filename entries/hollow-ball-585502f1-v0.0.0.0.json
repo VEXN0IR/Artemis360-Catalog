@@ -1,0 +1,19 @@
+{
+  "id": "hollow-ball-585502f1-v0.0.0.0",
+  "title": "Hollow Ball",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Hollow Ball (Title ID: 585502F1, v0.0.0.0).",
+  "title_id": "585502F1",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Hollow%20Ball_585502F1_v0.0.0.0.zip",
+  "size_bytes": 9257158,
+  "sha1": "51B05D448096000E73C45F4C7289B6D8A26BAC2C",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

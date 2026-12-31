@@ -1,0 +1,15 @@
+{
+  "id": "42560803-disney-universe",
+  "title": "Disney Universe",
+  "name": "Disney Universe",
+  "title_id": "42560803",
+  "game_title": "Disney Universe",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Disney%20Universe_42560803.zip",
+  "size_bytes": 1575055674,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "4e4d0816-majin-to-ushinawareta-oukoku",
+  "title": "Majin to Ushinawareta Oukoku",
+  "name": "Majin to Ushinawareta Oukoku",
+  "title_id": "4E4D0816",
+  "game_title": "Majin and the Forsaken Kingdom",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Majin%20to%20Ushinawareta%20Oukoku_4E4D0816.zip",
+  "size_bytes": 179782560,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

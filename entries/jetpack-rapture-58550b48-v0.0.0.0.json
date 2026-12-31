@@ -1,0 +1,19 @@
+{
+  "id": "jetpack-rapture-58550b48-v0.0.0.0",
+  "title": "Jetpack Rapture",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Jetpack Rapture (Title ID: 58550B48, v0.0.0.0).",
+  "title_id": "58550B48",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Jetpack%20Rapture_58550B48_v0.0.0.0.zip",
+  "size_bytes": 13308102,
+  "sha1": "F52A0E6479A88F0E085209936F96D0B8E466C059",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

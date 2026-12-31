@@ -1,0 +1,15 @@
+{
+  "id": "49470804-test-drive-unlimited-2",
+  "title": "Test Drive Unlimited 2",
+  "name": "Test Drive Unlimited 2",
+  "title_id": "49470804",
+  "game_title": "Test Drive Unlimited 2",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Test%20Drive%20Unlimited%202_49470804.zip",
+  "size_bytes": 1432042898,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

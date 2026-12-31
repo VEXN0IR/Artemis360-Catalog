@@ -1,0 +1,19 @@
+{
+  "id": "dungeons-dragons-chronicles-of-mystara-584113c3-v0.0.0.2",
+  "title": "Dungeons & Dragons Chronicles of Mystara",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.2",
+  "description": "Dungeons & Dragons Chronicles of Mystara (Title ID: 584113C3, v0.0.0.2).",
+  "title_id": "584113C3",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Dungeons%20%26%20Dragons%20Chronicles%20of%20Mystara_584113C3_v0.0.0.2.zip",
+  "size_bytes": 267137222,
+  "sha1": "A98677CC82BE12A431F57D749F6E821123A01B52",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

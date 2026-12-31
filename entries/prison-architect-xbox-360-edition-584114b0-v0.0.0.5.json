@@ -1,0 +1,19 @@
+{
+  "id": "prison-architect-xbox-360-edition-584114b0-v0.0.0.5",
+  "title": "Prison Architect Xbox 360 Edition",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.5",
+  "description": "Prison Architect Xbox 360 Edition (Title ID: 584114B0, v0.0.0.5).",
+  "title_id": "584114B0",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Prison%20Architect%20Xbox%20360%20Edition_584114B0_v0.0.0.5.zip",
+  "size_bytes": 212459718,
+  "sha1": "7E60571F054B97CC6AE5291CC2F553B464E6A1DD",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

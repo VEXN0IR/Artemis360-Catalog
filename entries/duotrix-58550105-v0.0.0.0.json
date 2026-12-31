@@ -1,0 +1,19 @@
+{
+  "id": "duotrix-58550105-v0.0.0.0",
+  "title": "DUOtrix",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "DUOtrix (Title ID: 58550105, v0.0.0.0).",
+  "title_id": "58550105",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/DUOtrix_58550105_v0.0.0.0.zip",
+  "size_bytes": 5685446,
+  "sha1": "E490B4BA26B15170DFA74C95CB79D2512C6E0732",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

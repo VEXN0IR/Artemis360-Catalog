@@ -1,0 +1,19 @@
+{
+  "id": "mars-rover-landing-58480836-v0.0.0.3",
+  "title": "Mars Rover Landing",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.3",
+  "description": "Mars Rover Landing (Title ID: 58480836, v0.0.0.3).",
+  "title_id": "58480836",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_5/Mars%20Rover%20Landing_58480836_v0.0.0.3.zip",
+  "size_bytes": 520216774,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "78CB57447301ADA2D3AAD2C737AFAB2E8634B533",
+  "requires_auth": false
+}

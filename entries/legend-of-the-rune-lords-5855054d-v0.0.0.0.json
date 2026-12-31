@@ -1,0 +1,19 @@
+{
+  "id": "legend-of-the-rune-lords-5855054d-v0.0.0.0",
+  "title": "Legend of the Rune Lords",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Legend of the Rune Lords (Title ID: 5855054D, v0.0.0.0).",
+  "title_id": "5855054D",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Legend%20of%20the%20Rune%20Lords_5855054D_v0.0.0.0.zip",
+  "size_bytes": 26300614,
+  "sha1": "F11571F4B30BFFFABA80DD1DEECC5BF86A9258E5",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

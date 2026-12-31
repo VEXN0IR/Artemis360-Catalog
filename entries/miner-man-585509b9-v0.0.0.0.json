@@ -1,0 +1,19 @@
+{
+  "id": "miner-man-585509b9-v0.0.0.0",
+  "title": "Miner Man",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Miner Man (Title ID: 585509B9, v0.0.0.0).",
+  "title_id": "585509B9",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Miner%20Man_585509B9_v0.0.0.0.zip",
+  "size_bytes": 19411142,
+  "sha1": "66706FD759464BD5C15C4B59D488CE9241D67A69",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

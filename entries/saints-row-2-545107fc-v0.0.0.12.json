@@ -1,0 +1,19 @@
+{
+  "id": "saints-row-2-545107fc-v0.0.0.12",
+  "title": "Saints Row 2",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.12",
+  "description": "Saints Row 2 (Title ID: 545107FC, v0.0.0.12).",
+  "title_id": "545107FC",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_7/Saints%20Row%202_545107FC_v0.0.0.12.zip",
+  "size_bytes": 7254659366,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "F865A3CC7F94F8AC7B1871498DA5F6BEF467EA47",
+  "requires_auth": false
+}

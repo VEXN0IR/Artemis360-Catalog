@@ -1,0 +1,19 @@
+{
+  "id": "chopper-storm-58550ba1-v0.0.0.0",
+  "title": "Chopper Storm",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Chopper Storm (Title ID: 58550BA1, v0.0.0.0).",
+  "title_id": "58550BA1",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Chopper%20Storm_58550BA1_v0.0.0.0.zip",
+  "size_bytes": 20185286,
+  "sha1": "3AEF9F9E1D6959D90436095C8E1EAF7CF441E281",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

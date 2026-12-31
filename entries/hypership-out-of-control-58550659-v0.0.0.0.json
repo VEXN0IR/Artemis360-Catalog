@@ -1,0 +1,19 @@
+{
+  "id": "hypership-out-of-control-58550659-v0.0.0.0",
+  "title": "Hypership Out of Control",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Hypership Out of Control (Title ID: 58550659, v0.0.0.0).",
+  "title_id": "58550659",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Hypership%20Out%20of%20Control_58550659_v0.0.0.0.zip",
+  "size_bytes": 13525190,
+  "sha1": "FB4218E753E59711BBB088E3815C1D7968808608",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

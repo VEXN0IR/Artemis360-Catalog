@@ -1,0 +1,15 @@
+{
+  "id": "54540882-xcom-enemy-unknown",
+  "title": "XCOM Enemy Unknown",
+  "name": "XCOM Enemy Unknown",
+  "title_id": "54540882",
+  "game_title": "XCOM: Enemy Unknown",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/XCOM%20Enemy%20Unknown_54540882.zip",
+  "size_bytes": 521868158,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

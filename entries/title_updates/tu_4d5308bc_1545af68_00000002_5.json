@@ -1,0 +1,25 @@
+{
+  "id": "tu_4d5308bc_1545af68_00000002_5",
+  "title": "Crackdown 2 · Title Update 5",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU5",
+  "title_id": "4D5308BC",
+  "media_id": "1545AF68",
+  "base_version": "00000002",
+  "package_type": "raw_tu",
+  "tu_file": "tu00000002_00000000",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=24665",
+  "size_bytes": 638685184,
+  "added_date": "2026-12-12",
+  "description": "Official title update 5 for the disc with media ID 1545AF68 (base version 00000002), from XboxUnity.",
+  "_unity": {
+    "tuid": "24665",
+    "xboxunity_media": "1545AF68",
+    "xboxunity_base": "00000002",
+    "xboxunity_hash": "3FDA72D01B9E7FB188347F42B874A184D5C57AAA",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

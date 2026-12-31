@@ -1,0 +1,19 @@
+{
+  "id": "i-want-it-58550db9-v0.0.0.0",
+  "title": "I Want It!",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "I Want It! (Title ID: 58550DB9, v0.0.0.0).",
+  "title_id": "58550DB9",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/I%20Want%20It%21_58550DB9_v0.0.0.0.zip",
+  "size_bytes": 35643590,
+  "sha1": "A676B7B92D4C3A6762350B6BE0FD4463BB351041",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

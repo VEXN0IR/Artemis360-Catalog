@@ -1,0 +1,15 @@
+{
+  "id": "494707ee-the-chronicles-of-riddick-assault-on-dar",
+  "title": "The Chronicles of Riddick Assault on Dark Athena",
+  "name": "The Chronicles of Riddick Assault on Dark Athena",
+  "title_id": "494707EE",
+  "game_title": "Assault on Dark Athena",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/The%20Chronicles%20of%20Riddick%20Assault%20on%20Dark%20Athena_494707EE.zip",
+  "size_bytes": 1755620614,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

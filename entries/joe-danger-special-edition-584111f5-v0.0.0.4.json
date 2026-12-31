@@ -1,0 +1,19 @@
+{
+  "id": "joe-danger-special-edition-584111f5-v0.0.0.4",
+  "title": "Joe Danger Special Edition",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.4",
+  "description": "Joe Danger Special Edition (Title ID: 584111F5, v0.0.0.4).",
+  "title_id": "584111F5",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Joe%20Danger%20Special%20Edition_584111F5_v0.0.0.4.zip",
+  "size_bytes": 1719136454,
+  "sha1": "F782FDE54FABABEE7F53045535B49C036070B458",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

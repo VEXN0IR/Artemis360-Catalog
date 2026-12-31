@@ -1,0 +1,19 @@
+{
+  "id": "bloodycheckers-585508ba-v0.0.0.0",
+  "title": "BloodyCheckers",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "BloodyCheckers (Title ID: 585508BA, v0.0.0.0).",
+  "title_id": "585508BA",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/BloodyCheckers_585508BA_v0.0.0.0.zip",
+  "size_bytes": 98873542,
+  "sha1": "058891E3E94DC48048AE2D4D87D1126224C39230",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "craftimals-build-to-the-sun-58550aad-v0.0.0.0",
+  "title": "Craftimals Build to the Sun",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Craftimals Build to the Sun (Title ID: 58550AAD, v0.0.0.0).",
+  "title_id": "58550AAD",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Craftimals%20Build%20to%20the%20Sun_58550AAD_v0.0.0.0.zip",
+  "size_bytes": 15896774,
+  "sha1": "5CF1088107975382478CF7175E1B5174B05C8176",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

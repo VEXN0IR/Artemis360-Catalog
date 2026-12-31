@@ -1,0 +1,25 @@
+{
+  "id": "tu_415608e4_1a15da04_00000002_2",
+  "title": "Angry Birds Trilogy · Title Update 2",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU2",
+  "title_id": "415608E4",
+  "media_id": "1A15DA04",
+  "base_version": "00000002",
+  "package_type": "raw_tu",
+  "tu_file": "tu00000002_00000000",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=23208",
+  "size_bytes": 4104192,
+  "added_date": "2013-09-20",
+  "description": "Official title update 2 for the disc with media ID 1A15DA04 (base version 00000002), from XboxUnity.",
+  "_unity": {
+    "tuid": "23208",
+    "xboxunity_media": "1A15DA04",
+    "xboxunity_base": "00000002",
+    "xboxunity_hash": "37CF448D80089935428D01E96F5C250AB421CA4D",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

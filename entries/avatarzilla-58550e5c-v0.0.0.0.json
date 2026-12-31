@@ -1,0 +1,19 @@
+{
+  "id": "avatarzilla-58550e5c-v0.0.0.0",
+  "title": "Avatarzilla",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Avatarzilla (Title ID: 58550E5C, v0.0.0.0).",
+  "title_id": "58550E5C",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Avatarzilla_58550E5C_v0.0.0.0.zip",
+  "size_bytes": 14176454,
+  "sha1": "0EB7A367772C521F29EFDCDD132E1DAE07D40288",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "pig-bullet-58550b55-v0.0.0.0",
+  "title": "Pig & Bullet",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Pig & Bullet (Title ID: 58550B55, v0.0.0.0).",
+  "title_id": "58550B55",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Pig%20%26%20Bullet_58550B55_v0.0.0.0.zip",
+  "size_bytes": 9031878,
+  "sha1": "EBBA4A53B92A5BAA4E17CDE8A93DAC7B6B3FC49C",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

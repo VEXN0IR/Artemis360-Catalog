@@ -1,0 +1,19 @@
+{
+  "id": "bubble-buster-360-585508a6-v0.0.0.0",
+  "title": "Bubble Buster 360",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Bubble Buster 360 (Title ID: 585508A6, v0.0.0.0).",
+  "title_id": "585508A6",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Bubble%20Buster%20360_585508A6_v0.0.0.0.zip",
+  "size_bytes": 34992326,
+  "sha1": "9C60B6E6614D4BE45FA9473A62F542A488EFB348",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

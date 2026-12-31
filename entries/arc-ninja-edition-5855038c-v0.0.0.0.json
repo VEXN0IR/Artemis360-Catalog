@@ -1,0 +1,19 @@
+{
+  "id": "arc-ninja-edition-5855038c-v0.0.0.0",
+  "title": "ARC Ninja Edition",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "ARC Ninja Edition (Title ID: 5855038C, v0.0.0.0).",
+  "title_id": "5855038C",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/ARC%20Ninja%20Edition_5855038C_v0.0.0.0.zip",
+  "size_bytes": 47567046,
+  "sha1": "9BC03A3D126C2D13C7C4710E41A7345F89BACBC5",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

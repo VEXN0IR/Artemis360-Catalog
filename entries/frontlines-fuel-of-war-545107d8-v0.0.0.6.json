@@ -1,0 +1,19 @@
+{
+  "id": "frontlines-fuel-of-war-545107d8-v0.0.0.6",
+  "title": "Frontlines Fuel of War",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.6",
+  "description": "Frontlines Fuel of War (Title ID: 545107D8, v0.0.0.6).",
+  "title_id": "545107D8",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_4/Frontlines%20Fuel%20of%20War_545107D8_v0.0.0.6.zip",
+  "size_bytes": 6492746022,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "371494F152AA1C514A5D6ADF50C24CE65571A889",
+  "requires_auth": false
+}

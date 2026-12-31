@@ -1,0 +1,19 @@
+{
+  "id": "fifa-soccer-09-4541085b-v0.0.0.10",
+  "title": "FIFA Soccer 09",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.10",
+  "description": "FIFA Soccer 09 (Title ID: 4541085B, v0.0.0.10).",
+  "title_id": "4541085B",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_4/FIFA%20Soccer%2009_4541085B_v0.0.0.10.zip",
+  "size_bytes": 5809991974,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "AF248C40AD6DFF6C2018F5385B480E63CE3D230E",
+  "requires_auth": false
+}

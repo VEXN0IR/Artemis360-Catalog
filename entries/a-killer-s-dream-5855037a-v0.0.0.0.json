@@ -1,0 +1,19 @@
+{
+  "id": "a-killer-s-dream-5855037a-v0.0.0.0",
+  "title": "A Killer's Dream",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "A Killer's Dream (Title ID: 5855037A, v0.0.0.0).",
+  "title_id": "5855037A",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/A%20Killer%27s%20Dream_5855037A_v0.0.0.0.zip",
+  "size_bytes": 43348166,
+  "sha1": "8D08D6F0DA2D538E4589C8721A6052A1B5358C53",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

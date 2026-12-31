@@ -1,0 +1,19 @@
+{
+  "id": "dozer-s-gem-jam-58550e76-v0.0.0.0",
+  "title": "Dozer's Gem Jam",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Dozer's Gem Jam (Title ID: 58550E76, v0.0.0.0).",
+  "title_id": "58550E76",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Dozer%27s%20Gem%20Jam_58550E76_v0.0.0.0.zip",
+  "size_bytes": 46100678,
+  "sha1": "EA3C8FEF24D6D376064E556F69097B30011F4FA2",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

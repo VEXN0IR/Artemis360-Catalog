@@ -1,0 +1,15 @@
+{
+  "id": "545107fc-saints-row-2",
+  "title": "Saints Row 2",
+  "name": "Saints Row 2",
+  "title_id": "545107FC",
+  "game_title": "Saints Row 2",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Saints%20Row%202_545107FC.zip",
+  "size_bytes": 352850654,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

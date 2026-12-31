@@ -1,0 +1,25 @@
+{
+  "id": "tu_454108d8_44388cf4_00000002_3",
+  "title": "Army of TWO: TFD · Title Update 3",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU3",
+  "title_id": "454108D8",
+  "media_id": "44388CF4",
+  "base_version": "00000002",
+  "package_type": "raw_tu",
+  "tu_file": "TU_12K226O_0000008000000.00000000000O2",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=21011",
+  "size_bytes": 3985408,
+  "added_date": "2011-06-08",
+  "description": "Official title update 3 for the disc with media ID 44388CF4 (base version 00000002), from XboxUnity.",
+  "_unity": {
+    "tuid": "21011",
+    "xboxunity_media": "44388CF4",
+    "xboxunity_base": "00000002",
+    "xboxunity_hash": "859A7B19EB86B5F7ACBC511493A51ABC863F08DC",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "days-of-thunder-arcade-58410a0f-v0.0.0.3",
+  "title": "Days of Thunder Arcade",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.3",
+  "description": "Days of Thunder Arcade (Title ID: 58410A0F, v0.0.0.3).",
+  "title_id": "58410A0F",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Days%20of%20Thunder%20Arcade_58410A0F_v0.0.0.3.zip",
+  "size_bytes": 999514310,
+  "sha1": "4D5E204AE2F91CD76D67FC35E77343AF09DBBEFF",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

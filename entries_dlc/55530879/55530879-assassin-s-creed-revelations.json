@@ -1,0 +1,15 @@
+{
+  "id": "55530879-assassin-s-creed-revelations",
+  "title": "Assassin's Creed Revelations",
+  "name": "Assassin's Creed Revelations",
+  "title_id": "55530879",
+  "game_title": "Assassin's Creed Revelations",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Assassin%27s%20Creed%20Revelations_55530879.zip",
+  "size_bytes": 1218671276,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

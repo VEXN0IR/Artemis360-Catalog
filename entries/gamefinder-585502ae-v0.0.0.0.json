@@ -1,0 +1,19 @@
+{
+  "id": "gamefinder-585502ae-v0.0.0.0",
+  "title": "GameFinder",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "GameFinder (Title ID: 585502AE, v0.0.0.0).",
+  "title_id": "585502AE",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/GameFinder_585502AE_v0.0.0.0.zip",
+  "size_bytes": 22634694,
+  "sha1": "94511767C0B89EF3CF70D56A4184B4877653CEAA",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

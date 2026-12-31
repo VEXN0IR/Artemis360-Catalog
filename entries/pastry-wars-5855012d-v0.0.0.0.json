@@ -1,0 +1,19 @@
+{
+  "id": "pastry-wars-5855012d-v0.0.0.0",
+  "title": "Pastry Wars",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Pastry Wars (Title ID: 5855012D, v0.0.0.0).",
+  "title_id": "5855012D",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Pastry%20Wars_5855012D_v0.0.0.0.zip",
+  "size_bytes": 13672646,
+  "sha1": "3DDC196407C56755C9CF2FC0228AD668BE27DF1D",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

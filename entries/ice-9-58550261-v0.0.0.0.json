@@ -1,0 +1,19 @@
+{
+  "id": "ice-9-58550261-v0.0.0.0",
+  "title": "Ice 9",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Ice 9 (Title ID: 58550261, v0.0.0.0).",
+  "title_id": "58550261",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Ice%209_58550261_v0.0.0.0.zip",
+  "size_bytes": 29302982,
+  "sha1": "1E36C1698A78ED521CE8080785AA44B7F51FA78F",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

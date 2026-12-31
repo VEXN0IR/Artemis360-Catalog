@@ -1,0 +1,15 @@
+{
+  "id": "584107d7-marble-blast-ultra",
+  "title": "Marble Blast Ultra",
+  "name": "Marble Blast Ultra",
+  "title_id": "584107D7",
+  "game_title": "Marble Blast Ultra",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Marble%20Blast%20Ultra_584107D7.zip",
+  "size_bytes": 729770,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

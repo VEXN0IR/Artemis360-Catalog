@@ -1,0 +1,19 @@
+{
+  "id": "tom-clancy-s-ghost-recon-advanced-warfighter-2-555307f-d87ffc",
+  "title": "Tom Clancy's Ghost Recon Advanced Warfighter 2",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.5",
+  "description": "Tom Clancy's Ghost Recon Advanced Warfighter 2 (Title ID: 555307F0, v0.0.0.5).",
+  "title_id": "555307F0",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_8/Tom%20Clancy%27s%20Ghost%20Recon%20Advanced%20Warfighter%202_555307F0_v0.0.0.5.zip",
+  "size_bytes": 7018500390,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "543B56A2B89B23F598F64D6D33DC8B4C67E7E14F",
+  "requires_auth": false
+}

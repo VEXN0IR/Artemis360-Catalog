@@ -1,0 +1,19 @@
+{
+  "id": "house-of-spice-585504a0-v0.0.0.0",
+  "title": "House of Spice",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "House of Spice (Title ID: 585504A0, v0.0.0.0).",
+  "title_id": "585504A0",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/House%20of%20Spice_585504A0_v0.0.0.0.zip",
+  "size_bytes": 45539526,
+  "sha1": "3AF4B0BDDB5D6A0BD7945DAC318DC03B318EE585",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

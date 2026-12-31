@@ -1,0 +1,19 @@
+{
+  "id": "press-x-to-not-die-58550edd-v0.0.0.0",
+  "title": "Press X to Not Die",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Press X to Not Die (Title ID: 58550EDD, v0.0.0.0).",
+  "title_id": "58550EDD",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Press%20X%20to%20Not%20Die_58550EDD_v0.0.0.0.zip",
+  "size_bytes": 539721926,
+  "sha1": "6B8D29D93BD6A7F4DF355DFCC6333B4E0E59462F",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

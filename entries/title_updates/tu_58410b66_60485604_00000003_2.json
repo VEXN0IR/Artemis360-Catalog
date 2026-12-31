@@ -1,0 +1,25 @@
+{
+  "id": "tu_58410b66_60485604_00000003_2",
+  "title": "Bastion · Title Update 2",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU2",
+  "title_id": "58410B66",
+  "media_id": "60485604",
+  "base_version": "00000003",
+  "package_type": "raw_tu",
+  "tu_file": "TU_1C422R6_000000C000000.00000000000G3",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=22317",
+  "size_bytes": 3825664,
+  "added_date": "2012-04-27",
+  "description": "Official title update 2 for the disc with media ID 60485604 (base version 00000003), from XboxUnity.",
+  "_unity": {
+    "tuid": "22317",
+    "xboxunity_media": "60485604",
+    "xboxunity_base": "00000003",
+    "xboxunity_hash": "4AE09C8D8291473D08DF651AC4E8D363379C9B7D",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

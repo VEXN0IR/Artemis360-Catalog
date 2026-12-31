@@ -1,0 +1,19 @@
+{
+  "id": "decimation-x-5855040a-v0.0.0.0",
+  "title": "Decimation X",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Decimation X (Title ID: 5855040A, v0.0.0.0).",
+  "title_id": "5855040A",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Decimation%20X_5855040A_v0.0.0.0.zip",
+  "size_bytes": 9773254,
+  "sha1": "80F1439D1069E7CA98A51C888667337D42E6C250",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

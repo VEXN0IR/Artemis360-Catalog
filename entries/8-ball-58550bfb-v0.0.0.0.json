@@ -1,0 +1,19 @@
+{
+  "id": "8-ball-58550bfb-v0.0.0.0",
+  "title": "8 Ball",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "8 Ball (Title ID: 58550BFB, v0.0.0.0).",
+  "title_id": "58550BFB",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/8%20Ball_58550BFB_v0.0.0.0.zip",
+  "size_bytes": 18063558,
+  "sha1": "B2EC2416EC64F4BE658D70795071F0DF254F6A71",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

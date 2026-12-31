@@ -1,0 +1,19 @@
+{
+  "id": "soul-584e07d2-v0.0.0.0",
+  "title": "Soul",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Soul (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Soul_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 42602694,
+  "sha1": "FF9159E4746421B24E97553E5089C5B5F22D52DC",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

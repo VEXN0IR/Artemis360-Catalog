@@ -1,0 +1,15 @@
+{
+  "id": "584807f7-huluplus-on-xbox-360",
+  "title": "HuluPlus on Xbox 360",
+  "name": "HuluPlus on Xbox 360",
+  "title_id": "584807F7",
+  "game_title": "HuluPlus on Xbox 360",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/HuluPlus%20on%20Xbox%20360_584807F7.zip",
+  "size_bytes": 45052146,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

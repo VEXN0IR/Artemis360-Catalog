@@ -1,0 +1,19 @@
+{
+  "id": "hybrid-584109e9-v0.0.0.4",
+  "title": "Hybrid",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.4",
+  "description": "Hybrid (Title ID: 584109E9, v0.0.0.4).",
+  "title_id": "584109E9",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Hybrid_584109E9_v0.0.0.4.zip",
+  "size_bytes": 1710207174,
+  "sha1": "95B5DE2AFDA3F52DF339EC57C868C42131889432",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

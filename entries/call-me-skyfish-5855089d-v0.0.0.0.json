@@ -1,0 +1,19 @@
+{
+  "id": "call-me-skyfish-5855089d-v0.0.0.0",
+  "title": "Call Me Skyfish",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Call Me Skyfish (Title ID: 5855089D, v0.0.0.0).",
+  "title_id": "5855089D",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Call%20Me%20Skyfish_5855089D_v0.0.0.0.zip",
+  "size_bytes": 30548166,
+  "sha1": "73140DEA99F404A31EAEF547CC9032F30C787D59",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

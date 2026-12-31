@@ -1,0 +1,19 @@
+{
+  "id": "avatar-onslaught-blizzard-58550720-v0.0.0.0",
+  "title": "Avatar Onslaught - BLIZZARD",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Avatar Onslaught - BLIZZARD (Title ID: 58550720, v0.0.0.0).",
+  "title_id": "58550720",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Avatar%20Onslaught%20-%20BLIZZARD_58550720_v0.0.0.0.zip",
+  "size_bytes": 40788166,
+  "sha1": "BD17A309D7571133B41429AFB7C2ECF9FFDD5184",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

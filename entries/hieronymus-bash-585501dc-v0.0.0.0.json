@@ -1,0 +1,19 @@
+{
+  "id": "hieronymus-bash-585501dc-v0.0.0.0",
+  "title": "Hieronymus Bash",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Hieronymus Bash (Title ID: 585501DC, v0.0.0.0).",
+  "title_id": "585501DC",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Hieronymus%20Bash_585501DC_v0.0.0.0.zip",
+  "size_bytes": 37716166,
+  "sha1": "270FC5A4579C6B7679EE72EBF41E59E9F36283DF",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

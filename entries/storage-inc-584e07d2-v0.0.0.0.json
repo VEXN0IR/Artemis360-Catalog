@@ -1,0 +1,19 @@
+{
+  "id": "storage-inc-584e07d2-v0.0.0.0",
+  "title": "Storage Inc",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Storage Inc (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Storage%20Inc_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 7520454,
+  "sha1": "8F09D261BE4D45FFC66CA08EDD42ACBA7DE3A1EA",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

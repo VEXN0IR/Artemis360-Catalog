@@ -1,0 +1,15 @@
+{
+  "id": "43430819-resident-evil-6-biohazard-6",
+  "title": "Resident Evil 6 ~ Biohazard 6",
+  "name": "Resident Evil 6 ~ Biohazard 6",
+  "title_id": "43430819",
+  "game_title": "RESIDENT EVIL 6",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Resident%20Evil%206%20~%20Biohazard%206_43430819.zip",
+  "size_bytes": 5754648430,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

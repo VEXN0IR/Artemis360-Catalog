@@ -1,0 +1,19 @@
+{
+  "id": "avatar-air-wars-58550b04-v0.0.0.0",
+  "title": "Avatar Air Wars",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Avatar Air Wars (Title ID: 58550B04, v0.0.0.0).",
+  "title_id": "58550B04",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Avatar%20Air%20Wars_58550B04_v0.0.0.0.zip",
+  "size_bytes": 67207366,
+  "sha1": "07E10586474018A304B20A8EEA4321BB21C15CE2",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

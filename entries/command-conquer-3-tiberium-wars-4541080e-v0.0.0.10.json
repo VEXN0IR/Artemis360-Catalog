@@ -1,0 +1,19 @@
+{
+  "id": "command-conquer-3-tiberium-wars-4541080e-v0.0.0.10",
+  "title": "Command & Conquer 3 Tiberium Wars",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.10",
+  "description": "Command & Conquer 3 Tiberium Wars (Title ID: 4541080E, v0.0.0.10).",
+  "title_id": "4541080E",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_2/Command%20%26%20Conquer%203%20Tiberium%20Wars_4541080E_v0.0.0.10.zip",
+  "size_bytes": 5792723238,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "84D972AA62E0B9561CD07C1429705366AE345B05",
+  "requires_auth": false
+}

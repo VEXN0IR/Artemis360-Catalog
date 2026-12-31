@@ -1,0 +1,19 @@
+{
+  "id": "croc-s-world-3-58550eeb-v0.0.0.0",
+  "title": "Croc's World 3",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Croc's World 3 (Title ID: 58550EEB, v0.0.0.0).",
+  "title_id": "58550EEB",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Croc%27s%20World%203_58550EEB_v0.0.0.0.zip",
+  "size_bytes": 35913926,
+  "sha1": "1E2E7DED0539A4E34109FD5A78D6D03F67C9C7C8",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

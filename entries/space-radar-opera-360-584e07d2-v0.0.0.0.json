@@ -1,0 +1,19 @@
+{
+  "id": "space-radar-opera-360-584e07d2-v0.0.0.0",
+  "title": "SPACE RADAR OPERA 360",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "SPACE RADAR OPERA 360 (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/SPACE%20RADAR%20OPERA%20360_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 22024390,
+  "sha1": "12BB89FDC0A82F5C1A9DE8B252D6CAE11CA9AFA7",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

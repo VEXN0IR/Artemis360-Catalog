@@ -1,0 +1,19 @@
+{
+  "id": "learn-basic-french-58550b53-v0.0.0.0",
+  "title": "Learn Basic French",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Learn Basic French (Title ID: 58550B53, v0.0.0.0).",
+  "title_id": "58550B53",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Learn%20Basic%20French_58550B53_v0.0.0.0.zip",
+  "size_bytes": 100196550,
+  "sha1": "A3757532F01A3D1162852D3BF320BEB74FFB6269",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

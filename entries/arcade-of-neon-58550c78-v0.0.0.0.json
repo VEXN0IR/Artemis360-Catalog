@@ -1,0 +1,19 @@
+{
+  "id": "arcade-of-neon-58550c78-v0.0.0.0",
+  "title": "Arcade of Neon",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Arcade of Neon (Title ID: 58550C78, v0.0.0.0).",
+  "title_id": "58550C78",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Arcade%20of%20Neon_58550C78_v0.0.0.0.zip",
+  "size_bytes": 19931334,
+  "sha1": "D2186E288805948F13B3ACC353805FE874C5F84F",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

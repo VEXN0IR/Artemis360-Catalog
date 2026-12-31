@@ -1,0 +1,25 @@
+{
+  "id": "tu_565507d9_33fbcd0b_00000001_1",
+  "title": "F.E.A.R. · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "565507D9",
+  "media_id": "33FBCD0B",
+  "base_version": "00000001",
+  "package_type": "raw_tu",
+  "tu_file": "TU_1B5A1UP_0000004000000.0000000000081",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=24552",
+  "size_bytes": 3485696,
+  "added_date": "2026-06-02",
+  "description": "Official title update 1 for the disc with media ID 33FBCD0B (base version 00000001), from XboxUnity.",
+  "_unity": {
+    "tuid": "24552",
+    "xboxunity_media": "33FBCD0B",
+    "xboxunity_base": "00000001",
+    "xboxunity_hash": "E7F8A350072929714D6FCD02E44FB0D0F8E3EF23",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

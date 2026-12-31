@@ -1,0 +1,25 @@
+{
+  "id": "tu_454108f7_48f6638f_0000000a_1",
+  "title": "Medal of Honor · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "454108F7",
+  "media_id": "48F6638F",
+  "base_version": "0000000A",
+  "package_type": "raw_tu",
+  "tu_file": "TU_12K227N_0000018000000.000000000008A",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=22385",
+  "size_bytes": 3674112,
+  "added_date": "2012-06-18",
+  "description": "Official title update 1 for the disc with media ID 48F6638F (base version 0000000A), from XboxUnity.",
+  "_unity": {
+    "tuid": "22385",
+    "xboxunity_media": "48F6638F",
+    "xboxunity_base": "0000000A",
+    "xboxunity_hash": "6029101980449BB8B85B33365834B5FA78BA053E",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

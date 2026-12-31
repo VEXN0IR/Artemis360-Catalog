@@ -1,0 +1,25 @@
+{
+  "id": "tu_4b4e0840_34c740c3_00000004_2",
+  "title": "MGS 2 AND 3 · Title Update 2",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU2",
+  "title_id": "4B4E0840",
+  "media_id": "34C740C3",
+  "base_version": "00000004",
+  "package_type": "raw_tu",
+  "tu_file": "TU_15KS220_000000G000000.00000000000G4",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=23191",
+  "size_bytes": 2564096,
+  "added_date": "2013-09-06",
+  "description": "Official title update 2 for the disc with media ID 34C740C3 (base version 00000004), from XboxUnity.",
+  "_unity": {
+    "tuid": "23191",
+    "xboxunity_media": "34C740C3",
+    "xboxunity_base": "00000004",
+    "xboxunity_hash": "73DF6B767701A98E3A5FB0387E4BFAE19F1094C5",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "dead-meat-585502f6-v0.0.0.0",
+  "title": "Dead Meat",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Dead Meat (Title ID: 585502F6, v0.0.0.0).",
+  "title_id": "585502F6",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Dead%20Meat_585502F6_v0.0.0.0.zip",
+  "size_bytes": 5673158,
+  "sha1": "C239CCCF6F801F0342D8D747F25A136380850737",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

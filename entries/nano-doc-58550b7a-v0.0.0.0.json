@@ -1,0 +1,19 @@
+{
+  "id": "nano-doc-58550b7a-v0.0.0.0",
+  "title": "Nano Doc",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Nano Doc (Title ID: 58550B7A, v0.0.0.0).",
+  "title_id": "58550B7A",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Nano%20Doc_58550B7A_v0.0.0.0.zip",
+  "size_bytes": 29044934,
+  "sha1": "89A1E55C04A06D686AC802D3D570EFD2EB629547",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "mechfish-58550490-v0.0.0.0",
+  "title": "MechFish",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "MechFish (Title ID: 58550490, v0.0.0.0).",
+  "title_id": "58550490",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/MechFish_58550490_v0.0.0.0.zip",
+  "size_bytes": 20529350,
+  "sha1": "521CE0B44F5F981EE0A74F44AEC897D6B87BC104",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

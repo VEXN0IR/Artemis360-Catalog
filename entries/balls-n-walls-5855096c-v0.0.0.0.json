@@ -1,0 +1,19 @@
+{
+  "id": "balls-n-walls-5855096c-v0.0.0.0",
+  "title": "Balls N Walls",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Balls N Walls (Title ID: 5855096C, v0.0.0.0).",
+  "title_id": "5855096C",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Balls%20N%20Walls_5855096C_v0.0.0.0.zip",
+  "size_bytes": 23744710,
+  "sha1": "9CD23F11273C4903F7FE9F98984A09CB408F9CC8",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

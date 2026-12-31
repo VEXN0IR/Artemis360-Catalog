@@ -1,0 +1,19 @@
+{
+  "id": "kinect-sports-season-two-4d5309d6-v0.0.0.5",
+  "title": "Kinect Sports Season Two",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.5",
+  "description": "Kinect Sports Season Two (Title ID: 4D5309D6, v0.0.0.5).",
+  "title_id": "4D5309D6",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_5/Kinect%20Sports%20Season%20Two_4D5309D6_v0.0.0.5.zip",
+  "size_bytes": 6019191078,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "C146EBA7339E9C82AB19041DA1F166D59A80C137",
+  "requires_auth": false
+}

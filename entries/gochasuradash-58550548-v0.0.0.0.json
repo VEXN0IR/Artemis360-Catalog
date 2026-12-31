@@ -1,0 +1,19 @@
+{
+  "id": "gochasuradash-58550548-v0.0.0.0",
+  "title": "GochaSuraDash",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "GochaSuraDash (Title ID: 58550548, v0.0.0.0).",
+  "title_id": "58550548",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/GochaSuraDash_58550548_v0.0.0.0.zip",
+  "size_bytes": 23937222,
+  "sha1": "B0F5F5A2E11C8E3B584BAAFEFFE3D7F6DCB1F465",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

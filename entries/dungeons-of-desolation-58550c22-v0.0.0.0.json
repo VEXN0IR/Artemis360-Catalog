@@ -1,0 +1,19 @@
+{
+  "id": "dungeons-of-desolation-58550c22-v0.0.0.0",
+  "title": "Dungeons of Desolation",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Dungeons of Desolation (Title ID: 58550C22, v0.0.0.0).",
+  "title_id": "58550C22",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Dungeons%20of%20Desolation_58550C22_v0.0.0.0.zip",
+  "size_bytes": 7561414,
+  "sha1": "72DB2CCABE05C46570E0CCBFF0D6E49A54A222A7",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

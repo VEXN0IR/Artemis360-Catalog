@@ -1,0 +1,19 @@
+{
+  "id": "akujin-585503dc-v0.0.0.0",
+  "title": "Akujin",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Akujin (Title ID: 585503DC, v0.0.0.0).",
+  "title_id": "585503DC",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Akujin_585503DC_v0.0.0.0.zip",
+  "size_bytes": 46825670,
+  "sha1": "108B27BBF96978E213BB12F15D12ED16DB33F94C",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

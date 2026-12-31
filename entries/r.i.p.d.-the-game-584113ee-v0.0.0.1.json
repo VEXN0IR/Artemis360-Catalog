@@ -1,0 +1,19 @@
+{
+  "id": "r.i.p.d.-the-game-584113ee-v0.0.0.1",
+  "title": "R.I.P.D. The Game",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.1",
+  "description": "R.I.P.D. The Game (Title ID: 584113EE, v0.0.0.1).",
+  "title_id": "584113EE",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/R.I.P.D.%20The%20Game_584113EE_v0.0.0.1.zip",
+  "size_bytes": 1289404614,
+  "sha1": "50F191BDBDB97C6D5AE966FCF5F5741C11E51B4A",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

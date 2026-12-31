@@ -1,0 +1,12 @@
+# tu_titles.txt - the games pull_tus.bat gets official title updates for (from XboxUnity).
+# One title ID per line. Add disc media IDs after it to get only the updates for those discs;
+# with none, every disc version XboxUnity knows gets its newest update.
+# '#' starts a comment.
+#
+# Remove the # at the start of a line below to use it:
+#
+#415608C3              # Call of Duty: Black Ops II, every disc version
+#415608C3 05C7492A     # Black Ops II, just the disc with media ID 05C7492A
+#
+# Your game's media ID: Artemis shows it next to each title update on the game's page
+# ("disc ..."), and Aurora shows it under the game's details.

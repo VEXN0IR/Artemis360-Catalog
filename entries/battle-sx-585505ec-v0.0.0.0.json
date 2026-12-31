@@ -1,0 +1,19 @@
+{
+  "id": "battle-sx-585505ec-v0.0.0.0",
+  "title": "Battle-SX",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Battle-SX (Title ID: 585505EC, v0.0.0.0).",
+  "title_id": "585505EC",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Battle-SX_585505EC_v0.0.0.0.zip",
+  "size_bytes": 157606086,
+  "sha1": "847166EBC995984A7EFFE20FCE784A8B82BF60A5",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

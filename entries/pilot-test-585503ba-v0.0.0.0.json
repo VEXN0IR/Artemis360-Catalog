@@ -1,0 +1,19 @@
+{
+  "id": "pilot-test-585503ba-v0.0.0.0",
+  "title": "Pilot Test",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Pilot Test (Title ID: 585503BA, v0.0.0.0).",
+  "title_id": "585503BA",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Pilot%20Test_585503BA_v0.0.0.0.zip",
+  "size_bytes": 3907782,
+  "sha1": "E768CF872CAC14818E1703A202631C1A93E1590B",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

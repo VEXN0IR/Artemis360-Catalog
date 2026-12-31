@@ -1,0 +1,25 @@
+{
+  "id": "tu_5345080c_4fb3c8b1_00000003_6",
+  "title": "Aliens: Colonial Marines · Title Update 6",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU6",
+  "title_id": "5345080C",
+  "media_id": "4FB3C8B1",
+  "base_version": "00000003",
+  "package_type": "raw_tu",
+  "tu_file": "TU_19KA20C_000000C000000.00000000001G3",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=23119",
+  "size_bytes": 4632576,
+  "added_date": "2013-07-29",
+  "description": "Official title update 6 for the disc with media ID 4FB3C8B1 (base version 00000003), from XboxUnity.",
+  "_unity": {
+    "tuid": "23119",
+    "xboxunity_media": "4FB3C8B1",
+    "xboxunity_base": "00000003",
+    "xboxunity_hash": "A491840386A8C00A3657FD1CA7EA1FB36EE449B0",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "parasitus-ninja-zero-5855090a-v0.0.0.0",
+  "title": "Parasitus Ninja Zero",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Parasitus Ninja Zero (Title ID: 5855090A, v0.0.0.0).",
+  "title_id": "5855090A",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Parasitus%20Ninja%20Zero_5855090A_v0.0.0.0.zip",
+  "size_bytes": 82493638,
+  "sha1": "E9853D5B584C9A57D4AE8A47C4A519B81215BD9F",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

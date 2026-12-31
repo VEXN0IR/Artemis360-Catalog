@@ -1,0 +1,19 @@
+{
+  "id": "who-wants-to-be-a-millionaire-584113e3-v0.0.0.2",
+  "title": "Who Wants To Be A Millionaire",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.2",
+  "description": "Who Wants To Be A Millionaire (Title ID: 584113E3, v0.0.0.2).",
+  "title_id": "584113E3",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Who%20Wants%20To%20Be%20A%20Millionaire_584113E3_v0.0.0.2.zip",
+  "size_bytes": 112558278,
+  "sha1": "49823153CF2FBAF40724613EC9C2A2B4F8CA92D7",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "g.o.r.k-5855085e-v0.0.0.0",
+  "title": "G.O.R.K",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "G.O.R.K (Title ID: 5855085E, v0.0.0.0).",
+  "title_id": "5855085E",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/G.O.R.K_5855085E_v0.0.0.0.zip",
+  "size_bytes": 55115974,
+  "sha1": "A840091E4597A9AA7BD34800E7304F009BF25145",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

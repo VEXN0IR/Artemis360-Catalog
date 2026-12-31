@@ -1,0 +1,19 @@
+{
+  "id": "sonic-adventure-2-58411202-v0.0.0.3",
+  "title": "Sonic Adventure™ 2",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.3",
+  "description": "Sonic Adventure™ 2 (Title ID: 58411202, v0.0.0.3).",
+  "title_id": "58411202",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Sonic%20Adventure%E2%84%A2%202_58411202_v0.0.0.3.zip",
+  "size_bytes": 2541113638,
+  "sha1": "8D70D478692F606358838D84DA1D36C03679E82B",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

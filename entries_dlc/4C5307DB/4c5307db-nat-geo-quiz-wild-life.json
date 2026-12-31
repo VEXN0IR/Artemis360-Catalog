@@ -1,0 +1,15 @@
+{
+  "id": "4c5307db-nat-geo-quiz-wild-life",
+  "title": "Nat Geo Quiz! Wild Life",
+  "name": "Nat Geo Quiz! Wild Life",
+  "title_id": "4C5307DB",
+  "game_title": "NGQ! Wild Life",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Nat%20Geo%20Quiz%21%20Wild%20Life_4C5307DB.zip",
+  "size_bytes": 3145988,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

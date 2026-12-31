@@ -1,0 +1,25 @@
+{
+  "id": "tu_53510823_0a657b25_00000003_6",
+  "title": "Rise of the Tomb Raider · Title Update 6",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU6",
+  "title_id": "53510823",
+  "media_id": "0A657B25",
+  "base_version": "00000003",
+  "package_type": "raw_tu",
+  "tu_file": "tu00000003_00000000",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=24574",
+  "size_bytes": 688193536,
+  "added_date": "2026-09-17",
+  "description": "Official title update 6 for the disc with media ID 0A657B25 (base version 00000003), from XboxUnity.",
+  "_unity": {
+    "tuid": "24574",
+    "xboxunity_media": "0A657B25",
+    "xboxunity_base": "00000003",
+    "xboxunity_hash": "50E4A7C179AF6516F56A9A12F30A47B0A2D9E88B",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

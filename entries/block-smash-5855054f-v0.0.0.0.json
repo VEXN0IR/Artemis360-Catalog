@@ -1,0 +1,19 @@
+{
+  "id": "block-smash-5855054f-v0.0.0.0",
+  "title": "Block Smash",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Block Smash (Title ID: 5855054F, v0.0.0.0).",
+  "title_id": "5855054F",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Block%20Smash_5855054F_v0.0.0.0.zip",
+  "size_bytes": 9756870,
+  "sha1": "CC14C9FE6FA02CD9E8746CC9A009728F26D957E9",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

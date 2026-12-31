@@ -1,0 +1,19 @@
+{
+  "id": "avatar-alarm-clock-58550428-v0.0.0.0",
+  "title": "Avatar Alarm Clock",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Avatar Alarm Clock (Title ID: 58550428, v0.0.0.0).",
+  "title_id": "58550428",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Avatar%20Alarm%20Clock_58550428_v0.0.0.0.zip",
+  "size_bytes": 45101254,
+  "sha1": "D36E216A38269B2059672783CE3EBF70E7CEA92E",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

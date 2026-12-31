@@ -1,0 +1,19 @@
+{
+  "id": "37-days-to-die-58550b4b-v0.0.0.0",
+  "title": "37 Days to Die",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "37 Days to Die (Title ID: 58550B4B, v0.0.0.0).",
+  "title_id": "58550B4B",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/37%20Days%20to%20Die_58550B4B_v0.0.0.0.zip",
+  "size_bytes": 92594374,
+  "sha1": "C3395644DB99958EBEC7A424B2E87BEB522E27C0",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

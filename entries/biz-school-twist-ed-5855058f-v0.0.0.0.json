@@ -1,0 +1,19 @@
+{
+  "id": "biz-school-twist-ed-5855058f-v0.0.0.0",
+  "title": "Biz School - Twist-Ed",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Biz School - Twist-Ed (Title ID: 5855058F, v0.0.0.0).",
+  "title_id": "5855058F",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Biz%20School%20-%20Twist-Ed_5855058F_v0.0.0.0.zip",
+  "size_bytes": 149409990,
+  "sha1": "A9D4390F430023694BE98193870183B3F7400FD9",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

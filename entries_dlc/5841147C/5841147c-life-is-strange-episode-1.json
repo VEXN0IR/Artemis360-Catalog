@@ -1,0 +1,15 @@
+{
+  "id": "5841147c-life-is-strange-episode-1",
+  "title": "Life Is Strange Episode 1",
+  "name": "Life Is Strange Episode 1",
+  "title_id": "5841147C",
+  "game_title": "Life Is Strange Episode 1",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Life%20Is%20Strange%20Episode%201_5841147C.zip",
+  "size_bytes": 8047080982,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

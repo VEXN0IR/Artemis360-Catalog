@@ -1,0 +1,19 @@
+{
+  "id": "the-walking-dead-season-two-58411413-v0.0.0.1",
+  "title": "The Walking Dead Season Two",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.1",
+  "description": "The Walking Dead Season Two (Title ID: 58411413, v0.0.0.1).",
+  "title_id": "58411413",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/The%20Walking%20Dead%20Season%20Two_58411413_v0.0.0.1.zip",
+  "size_bytes": 880390342,
+  "sha1": "C26AA507BFACEF157860BE296F525994FDF3F0E5",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

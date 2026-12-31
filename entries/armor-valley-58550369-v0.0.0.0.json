@@ -1,0 +1,19 @@
+{
+  "id": "armor-valley-58550369-v0.0.0.0",
+  "title": "Armor Valley",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Armor Valley (Title ID: 58550369, v0.0.0.0).",
+  "title_id": "58550369",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Armor%20Valley_58550369_v0.0.0.0.zip",
+  "size_bytes": 90996934,
+  "sha1": "6E9AD0DA23E21B84E5312469087B52D303EED533",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

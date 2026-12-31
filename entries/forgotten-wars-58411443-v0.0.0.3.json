@@ -1,0 +1,19 @@
+{
+  "id": "forgotten-wars-58411443-v0.0.0.3",
+  "title": "Forgotten Wars",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.3",
+  "description": "Forgotten Wars (Title ID: 58411443, v0.0.0.3).",
+  "title_id": "58411443",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Forgotten%20Wars_58411443_v0.0.0.3.zip",
+  "size_bytes": 385261766,
+  "sha1": "02335558FB9F4587F6211E953F12E0C69D79913D",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

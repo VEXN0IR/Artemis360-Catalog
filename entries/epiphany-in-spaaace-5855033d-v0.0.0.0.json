@@ -1,0 +1,19 @@
+{
+  "id": "epiphany-in-spaaace-5855033d-v0.0.0.0",
+  "title": "Epiphany in Spaaace!",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Epiphany in Spaaace! (Title ID: 5855033D, v0.0.0.0).",
+  "title_id": "5855033D",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Epiphany%20in%20Spaaace%21_5855033D_v0.0.0.0.zip",
+  "size_bytes": 35586246,
+  "sha1": "04158B3D4DCE1DCA7899A684188C4EFF37E07B7B",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

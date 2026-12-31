@@ -1,0 +1,19 @@
+{
+  "id": "avatar-tennis-58550d60-v0.0.0.0",
+  "title": "Avatar Tennis!",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Avatar Tennis! (Title ID: 58550D60, v0.0.0.0).",
+  "title_id": "58550D60",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Avatar%20Tennis%21_58550D60_v0.0.0.0.zip",
+  "size_bytes": 71098566,
+  "sha1": "5E584602C58F7D41B6666024AA7D1491C5E849AF",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

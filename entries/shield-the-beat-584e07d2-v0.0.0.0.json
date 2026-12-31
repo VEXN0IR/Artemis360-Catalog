@@ -1,0 +1,19 @@
+{
+  "id": "shield-the-beat-584e07d2-v0.0.0.0",
+  "title": "Shield the Beat",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Shield the Beat (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Shield%20the%20Beat_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 91541702,
+  "sha1": "CBBE354E5A2CC5182E3708AD622844ADFBC1492F",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

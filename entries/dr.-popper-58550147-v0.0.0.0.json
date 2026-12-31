@@ -1,0 +1,19 @@
+{
+  "id": "dr.-popper-58550147-v0.0.0.0",
+  "title": "Dr. Popper",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Dr. Popper (Title ID: 58550147, v0.0.0.0).",
+  "title_id": "58550147",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Dr.%20Popper_58550147_v0.0.0.0.zip",
+  "size_bytes": 6140102,
+  "sha1": "933370EC7D1A63B8728022F4B99AFD37A2863FA9",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

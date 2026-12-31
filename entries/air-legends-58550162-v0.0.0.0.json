@@ -1,0 +1,19 @@
+{
+  "id": "air-legends-58550162-v0.0.0.0",
+  "title": "Air Legends",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Air Legends (Title ID: 58550162, v0.0.0.0).",
+  "title_id": "58550162",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Air%20Legends_58550162_v0.0.0.0.zip",
+  "size_bytes": 19017926,
+  "sha1": "5D36657914CB50480750FEB115D9681DE11EFDC0",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

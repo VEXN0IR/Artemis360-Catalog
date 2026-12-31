@@ -1,0 +1,15 @@
+{
+  "id": "58411216-the-wolf-among-us",
+  "title": "The Wolf Among Us",
+  "name": "The Wolf Among Us",
+  "title_id": "58411216",
+  "game_title": "The Wolf Among Us",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/The%20Wolf%20Among%20Us_58411216.zip",
+  "size_bytes": 2891715834,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

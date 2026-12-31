@@ -1,0 +1,19 @@
+{
+  "id": "remote-masseuse-584e07d2-v0.0.0.0",
+  "title": "Remote Masseuse",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Remote Masseuse (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Remote%20Masseuse_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 852166,
+  "sha1": "E896060BDEC11D6D134A5168EDB3F21077F09DD3",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

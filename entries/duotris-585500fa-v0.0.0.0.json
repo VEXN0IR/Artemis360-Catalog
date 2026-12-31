@@ -1,0 +1,19 @@
+{
+  "id": "duotris-585500fa-v0.0.0.0",
+  "title": "DUOtris+",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "DUOtris+ (Title ID: 585500FA, v0.0.0.0).",
+  "title_id": "585500FA",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/DUOtris%2B_585500FA_v0.0.0.0.zip",
+  "size_bytes": 5685446,
+  "sha1": "8A79A419A2DA35DEC9F358FA2BDFDACC687494A8",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

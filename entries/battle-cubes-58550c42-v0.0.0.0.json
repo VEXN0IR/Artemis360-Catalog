@@ -1,0 +1,19 @@
+{
+  "id": "battle-cubes-58550c42-v0.0.0.0",
+  "title": "Battle Cubes",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Battle Cubes (Title ID: 58550C42, v0.0.0.0).",
+  "title_id": "58550C42",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Battle%20Cubes_58550C42_v0.0.0.0.zip",
+  "size_bytes": 43901126,
+  "sha1": "093BFF92390B3E870FC35F8308B24DACAB0075EC",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

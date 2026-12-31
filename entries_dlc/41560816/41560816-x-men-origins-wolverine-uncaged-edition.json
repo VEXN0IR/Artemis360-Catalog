@@ -1,0 +1,15 @@
+{
+  "id": "41560816-x-men-origins-wolverine-uncaged-edition",
+  "title": "X-Men Origins Wolverine Uncaged Edition",
+  "name": "X-Men Origins Wolverine Uncaged Edition",
+  "title_id": "41560816",
+  "game_title": "XMen Origins Wolverine",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/X-Men%20Origins%20Wolverine%20Uncaged%20Edition_41560816.zip",
+  "size_bytes": 57572,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

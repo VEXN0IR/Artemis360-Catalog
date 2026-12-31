@@ -1,0 +1,19 @@
+{
+  "id": "juggle-58550641-v0.0.0.0",
+  "title": "Juggle!",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Juggle! (Title ID: 58550641, v0.0.0.0).",
+  "title_id": "58550641",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Juggle%21_58550641_v0.0.0.0.zip",
+  "size_bytes": 2277574,
+  "sha1": "49BA854502A7AB19FFE1573FF66CECD4592CB05E",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

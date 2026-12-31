@@ -1,0 +1,19 @@
+{
+  "id": "commander-world-1-585506e7-v0.0.0.0",
+  "title": "Commander - World 1",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Commander - World 1 (Title ID: 585506E7, v0.0.0.0).",
+  "title_id": "585506E7",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Commander%20-%20World%201_585506E7_v0.0.0.0.zip",
+  "size_bytes": 36978886,
+  "sha1": "AAA3A1CA4E53308A2A39B43A6FEC055AC5D174FC",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

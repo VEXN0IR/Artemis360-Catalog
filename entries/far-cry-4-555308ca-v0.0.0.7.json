@@ -1,0 +1,19 @@
+{
+  "id": "far-cry-4-555308ca-v0.0.0.7",
+  "title": "Far Cry 4",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.7",
+  "description": "Far Cry 4 (Title ID: 555308CA, v0.0.0.7).",
+  "title_id": "555308CA",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_4/Far%20Cry%204_555308CA_v0.0.0.7.zip",
+  "size_bytes": 7176593702,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "C9F71686BADA3CF567CAA5D013C1E49C096EFC6B",
+  "requires_auth": false
+}

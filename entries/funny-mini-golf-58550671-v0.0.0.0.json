@@ -1,0 +1,19 @@
+{
+  "id": "funny-mini-golf-58550671-v0.0.0.0",
+  "title": "FUNNY MINI GOLF",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "FUNNY MINI GOLF (Title ID: 58550671, v0.0.0.0).",
+  "title_id": "58550671",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/FUNNY%20MINI%20GOLF_58550671_v0.0.0.0.zip",
+  "size_bytes": 107499718,
+  "sha1": "F546E606CC79A241739AB8F6E685D59129DA8FF5",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

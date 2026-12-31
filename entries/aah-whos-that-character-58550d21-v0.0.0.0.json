@@ -1,0 +1,19 @@
+{
+  "id": "aah-whos-that-character-58550d21-v0.0.0.0",
+  "title": "Aah! Who’s that Character",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Aah! Who’s that Character (Title ID: 58550D21, v0.0.0.0).",
+  "title_id": "58550D21",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Aah%21%20Who%E2%80%99s%20that%20Character_58550D21_v0.0.0.0.zip",
+  "size_bytes": 84349126,
+  "sha1": "1DA8FED69227B36A51E986B407C6D4DBEDC097C3",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

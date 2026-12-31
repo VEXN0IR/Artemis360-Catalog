@@ -1,0 +1,25 @@
+{
+  "id": "tu_4a3007d1_089116e0_00000012_3",
+  "title": "PES 2017 · Title Update 3",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU3",
+  "title_id": "4A3007D1",
+  "media_id": "089116E0",
+  "base_version": "00000012",
+  "package_type": "raw_tu",
+  "tu_file": "TU_15301UH_0000028000000.00000000000OI",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=24528",
+  "size_bytes": 3538944,
+  "added_date": "2016-11-26",
+  "description": "Official title update 3 for the disc with media ID 089116E0 (base version 00000012), from XboxUnity.",
+  "_unity": {
+    "tuid": "24528",
+    "xboxunity_media": "089116E0",
+    "xboxunity_base": "00000012",
+    "xboxunity_hash": "E2D996F8EA765FC0A4951CCAABD614BEEC0B4ACE",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

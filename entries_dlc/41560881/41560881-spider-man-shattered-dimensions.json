@@ -1,0 +1,15 @@
+{
+  "id": "41560881-spider-man-shattered-dimensions",
+  "title": "Spider-Man Shattered Dimensions",
+  "name": "Spider-Man Shattered Dimensions",
+  "title_id": "41560881",
+  "game_title": "Spider-Man:Dimensions",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Spider-Man%20Shattered%20Dimensions_41560881.zip",
+  "size_bytes": 57176322,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

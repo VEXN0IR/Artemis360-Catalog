@@ -1,0 +1,19 @@
+{
+  "id": "drum-studio-platinum-edition-58550727-v0.0.0.0",
+  "title": "Drum Studio Platinum Edition",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Drum Studio Platinum Edition (Title ID: 58550727, v0.0.0.0).",
+  "title_id": "58550727",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Drum%20Studio%20Platinum%20Edition_58550727_v0.0.0.0.zip",
+  "size_bytes": 56811718,
+  "sha1": "8B129CAC7CAC852C6093CB92562A9940E9B6DFBC",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

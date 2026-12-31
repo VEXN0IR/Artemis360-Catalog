@@ -1,0 +1,15 @@
+{
+  "id": "534307ec-tomb-raider-underworld",
+  "title": "Tomb Raider Underworld",
+  "name": "Tomb Raider Underworld",
+  "title_id": "534307EC",
+  "game_title": "Tomb Raider Underworld",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Tomb%20Raider%20Underworld_534307EC.zip",
+  "size_bytes": 2463454542,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

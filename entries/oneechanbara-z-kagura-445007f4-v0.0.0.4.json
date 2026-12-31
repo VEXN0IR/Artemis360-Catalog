@@ -1,0 +1,19 @@
+{
+  "id": "oneechanbara-z-kagura-445007f4-v0.0.0.4",
+  "title": "Oneechanbara Z Kagura",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.4",
+  "description": "Oneechanbara Z Kagura (Title ID: 445007F4, v0.0.0.4).",
+  "title_id": "445007F4",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_6/Oneechanbara%20Z%20Kagura_445007F4_v0.0.0.4.zip",
+  "size_bytes": 1107767494,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "D0124E7AE2270FF4BCB79866305B9858B28CB8AD",
+  "requires_auth": false
+}

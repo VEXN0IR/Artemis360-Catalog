@@ -1,0 +1,19 @@
+{
+  "id": "mashapocolypse-58550e66-v0.0.0.0",
+  "title": "Mashapocolypse",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Mashapocolypse (Title ID: 58550E66, v0.0.0.0).",
+  "title_id": "58550E66",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Mashapocolypse_58550E66_v0.0.0.0.zip",
+  "size_bytes": 577734,
+  "sha1": "A9871C87FDAFEC3D628CBAE1A5C065EEEF9DB78E",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "xcross-584e07d2-v0.0.0.0",
+  "title": "XCross",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "XCross (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/XCross_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 78397638,
+  "sha1": "A6E5C151CCBFF6FCF34FA3F12A5799AA446D7C93",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

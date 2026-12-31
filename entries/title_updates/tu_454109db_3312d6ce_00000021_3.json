@@ -1,0 +1,25 @@
+{
+  "id": "tu_454109db_3312d6ce_00000021_3",
+  "title": "FIFA 15 · Title Update 3",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU3",
+  "title_id": "454109DB",
+  "media_id": "3312D6CE",
+  "base_version": "00000021",
+  "package_type": "raw_tu",
+  "tu_file": "tu00000021_00000000",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=24019",
+  "size_bytes": 50847744,
+  "added_date": "2014-11-28",
+  "description": "Official title update 3 for the disc with media ID 3312D6CE (base version 00000021), from XboxUnity.",
+  "_unity": {
+    "tuid": "24019",
+    "xboxunity_media": "3312D6CE",
+    "xboxunity_base": "00000021",
+    "xboxunity_hash": "12411E8A1D1979126B94000E50AD3031A0C867AF",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

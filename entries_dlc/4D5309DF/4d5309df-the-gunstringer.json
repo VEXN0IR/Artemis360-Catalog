@@ -1,0 +1,15 @@
+{
+  "id": "4d5309df-the-gunstringer",
+  "title": "The Gunstringer",
+  "name": "The Gunstringer",
+  "title_id": "4D5309DF",
+  "game_title": "The Gunstringer",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/The%20Gunstringer_4D5309DF.zip",
+  "size_bytes": 3714216718,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

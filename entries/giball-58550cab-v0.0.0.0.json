@@ -1,0 +1,19 @@
+{
+  "id": "giball-58550cab-v0.0.0.0",
+  "title": "Giball",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Giball (Title ID: 58550CAB, v0.0.0.0).",
+  "title_id": "58550CAB",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Giball_58550CAB_v0.0.0.0.zip",
+  "size_bytes": 13521094,
+  "sha1": "BE8B54D6B03F19C43E9475EB39F150311C6BF6D3",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

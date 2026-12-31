@@ -1,0 +1,19 @@
+{
+  "id": "bat-l-blocks-5855016e-v0.0.0.0",
+  "title": "Bat-L-Blocks",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Bat-L-Blocks (Title ID: 5855016E, v0.0.0.0).",
+  "title_id": "5855016E",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Bat-L-Blocks_5855016E_v0.0.0.0.zip",
+  "size_bytes": 42610886,
+  "sha1": "1B2EE559C9AE5A45136F7685EACE738BBE8F26F5",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

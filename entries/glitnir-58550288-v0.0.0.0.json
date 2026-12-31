@@ -1,0 +1,19 @@
+{
+  "id": "glitnir-58550288-v0.0.0.0",
+  "title": "GLITNIR",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "GLITNIR (Title ID: 58550288, v0.0.0.0).",
+  "title_id": "58550288",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/GLITNIR_58550288_v0.0.0.0.zip",
+  "size_bytes": 10068166,
+  "sha1": "1766F50EB1695C328DFDF8907A53BA9B1FD875CB",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

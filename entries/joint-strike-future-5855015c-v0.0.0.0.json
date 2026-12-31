@@ -1,0 +1,19 @@
+{
+  "id": "joint-strike-future-5855015c-v0.0.0.0",
+  "title": "Joint Strike Future",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Joint Strike Future (Title ID: 5855015C, v0.0.0.0).",
+  "title_id": "5855015C",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Joint%20Strike%20Future_5855015C_v0.0.0.0.zip",
+  "size_bytes": 21463238,
+  "sha1": "666741F96125F7E939A9C9FFF9186AFC0BA03642",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

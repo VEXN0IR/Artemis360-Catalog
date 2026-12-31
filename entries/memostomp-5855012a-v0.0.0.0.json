@@ -1,0 +1,19 @@
+{
+  "id": "memostomp-5855012a-v0.0.0.0",
+  "title": "MemoStomp",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "MemoStomp (Title ID: 5855012A, v0.0.0.0).",
+  "title_id": "5855012A",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/MemoStomp_5855012A_v0.0.0.0.zip",
+  "size_bytes": 6389958,
+  "sha1": "A29AFB1BD865D47F4B86AAF4F3FEF5675D55694B",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "doublevision-585501b7-v0.0.0.0",
+  "title": "DoubleVision",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "DoubleVision (Title ID: 585501B7, v0.0.0.0).",
+  "title_id": "585501B7",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/DoubleVision_585501B7_v0.0.0.0.zip",
+  "size_bytes": 36384966,
+  "sha1": "1AB26C1B6D40D294ACDC407B56BC3CC22001A392",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

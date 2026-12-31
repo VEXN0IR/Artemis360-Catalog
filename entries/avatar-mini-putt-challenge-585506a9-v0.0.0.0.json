@@ -1,0 +1,19 @@
+{
+  "id": "avatar-mini-putt-challenge-585506a9-v0.0.0.0",
+  "title": "Avatar Mini-Putt Challenge",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Avatar Mini-Putt Challenge (Title ID: 585506A9, v0.0.0.0).",
+  "title_id": "585506A9",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Avatar%20Mini-Putt%20Challenge_585506A9_v0.0.0.0.zip",
+  "size_bytes": 101667014,
+  "sha1": "060A191C863F8FCB844CC22BB67AB1676885FA84",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

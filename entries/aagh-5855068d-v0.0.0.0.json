@@ -1,0 +1,19 @@
+{
+  "id": "aagh-5855068d-v0.0.0.0",
+  "title": "Aagh!",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Aagh! (Title ID: 5855068D, v0.0.0.0).",
+  "title_id": "5855068D",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Aagh%21_5855068D_v0.0.0.0.zip",
+  "size_bytes": 6365382,
+  "sha1": "93E2257A99DEA6046E528CBAFCF5FAB901AF48F7",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

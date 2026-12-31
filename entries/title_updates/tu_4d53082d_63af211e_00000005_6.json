@@ -1,0 +1,25 @@
+{
+  "id": "tu_4d53082d_63af211e_00000005_6",
+  "title": "Gears of War 2 · Title Update 6",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU6",
+  "title_id": "4D53082D",
+  "media_id": "63AF211E",
+  "base_version": "00000005",
+  "package_type": "raw_tu",
+  "tu_file": "TU_16L621D_000000K000000.00000000001G5",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=21790",
+  "size_bytes": 2846720,
+  "added_date": "2011-07-28",
+  "description": "Official title update 6 for the disc with media ID 63AF211E (base version 00000005), from XboxUnity.",
+  "_unity": {
+    "tuid": "21790",
+    "xboxunity_media": "63AF211E",
+    "xboxunity_base": "00000005",
+    "xboxunity_hash": "F07BB141B289E533AD9F63E129E672709F9A10E1",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

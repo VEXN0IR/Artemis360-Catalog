@@ -1,0 +1,15 @@
+{
+  "id": "434d0802-overlord-jp",
+  "title": "Overlord (JP",
+  "name": "Overlord (JP",
+  "title_id": "434D0802",
+  "game_title": "Overlord (JP",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Overlord%20%28JP%29_434D0802.zip",
+  "size_bytes": 662626968,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

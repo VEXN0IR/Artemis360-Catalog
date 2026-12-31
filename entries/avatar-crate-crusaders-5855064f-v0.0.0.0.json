@@ -1,0 +1,19 @@
+{
+  "id": "avatar-crate-crusaders-5855064f-v0.0.0.0",
+  "title": "Avatar Crate Crusaders",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Avatar Crate Crusaders (Title ID: 5855064F, v0.0.0.0).",
+  "title_id": "5855064F",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Avatar%20Crate%20Crusaders_5855064F_v0.0.0.0.zip",
+  "size_bytes": 9375942,
+  "sha1": "19223773C542AD42D97697DB1B66DA74B85680D9",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "the-war-of-the-worlds-58410b64-v0.0.0.5",
+  "title": "The War of the Worlds",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Demos",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.5",
+  "description": "The War of the Worlds (Title ID: 58410B64, v0.0.0.5).",
+  "title_id": "58410B64",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_game_trials/The%20War%20of%20the%20Worlds_58410B64_v0.0.0.5.zip",
+  "size_bytes": 1573617862,
+  "sha1": "D660EDF84B88BD5D9A356151B8366D1BE1F84F39",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

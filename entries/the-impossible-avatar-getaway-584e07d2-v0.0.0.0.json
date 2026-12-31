@@ -1,0 +1,19 @@
+{
+  "id": "the-impossible-avatar-getaway-584e07d2-v0.0.0.0",
+  "title": "The Impossible Avatar Getaway",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "The Impossible Avatar Getaway (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/The%20Impossible%20Avatar%20Getaway_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 3363014,
+  "sha1": "136541D9E4050FC9B3AC4668955C9A1327DDEC8E",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

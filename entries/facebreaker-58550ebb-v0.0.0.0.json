@@ -1,0 +1,19 @@
+{
+  "id": "facebreaker-58550ebb-v0.0.0.0",
+  "title": "FaceBreaker",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "FaceBreaker (Title ID: 58550EBB, v0.0.0.0).",
+  "title_id": "58550EBB",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/FaceBreaker_58550EBB_v0.0.0.0.zip",
+  "size_bytes": 30032070,
+  "sha1": "67D94B3AD9766D3A7612B3B724C88BDC3C8FA655",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

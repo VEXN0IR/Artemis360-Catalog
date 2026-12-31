@@ -1,0 +1,19 @@
+{
+  "id": "brittle-58550aac-v0.0.0.0",
+  "title": "Brittle",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Brittle (Title ID: 58550AAC, v0.0.0.0).",
+  "title_id": "58550AAC",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Brittle_58550AAC_v0.0.0.0.zip",
+  "size_bytes": 1335494,
+  "sha1": "02692960DC8C9B25EF56BD5F2539F6418D6EBECF",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

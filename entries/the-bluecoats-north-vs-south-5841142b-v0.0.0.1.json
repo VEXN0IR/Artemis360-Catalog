@@ -1,0 +1,19 @@
+{
+  "id": "the-bluecoats-north-vs-south-5841142b-v0.0.0.1",
+  "title": "The Bluecoats - North vs South",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.1",
+  "description": "The Bluecoats - North vs South (Title ID: 5841142B, v0.0.0.1).",
+  "title_id": "5841142B",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/The%20Bluecoats%20-%20North%20vs%20South_5841142B_v0.0.0.1.zip",
+  "size_bytes": 367415494,
+  "sha1": "AB1F81802FF41F7153C50089A0709C0610A5EAE4",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

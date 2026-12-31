@@ -1,0 +1,15 @@
+{
+  "id": "545408b4-borderlands-the-pre-sequel",
+  "title": "Borderlands The Pre-Sequel!",
+  "name": "Borderlands The Pre-Sequel!",
+  "title_id": "545408B4",
+  "game_title": "Borderlands: The Pre-Sequel",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Borderlands%20The%20Pre-Sequel%21_545408B4.zip",
+  "size_bytes": 4519995698,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

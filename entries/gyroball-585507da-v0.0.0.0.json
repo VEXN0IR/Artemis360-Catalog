@@ -1,0 +1,19 @@
+{
+  "id": "gyroball-585507da-v0.0.0.0",
+  "title": "Gyroball",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Gyroball (Title ID: 585507DA, v0.0.0.0).",
+  "title_id": "585507DA",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Gyroball_585507DA_v0.0.0.0.zip",
+  "size_bytes": 5124294,
+  "sha1": "40E2AC07A3DCD19DFA7FD89E32DD63A0D180121D",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

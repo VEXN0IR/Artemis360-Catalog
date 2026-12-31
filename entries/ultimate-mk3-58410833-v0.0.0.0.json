@@ -1,0 +1,19 @@
+{
+  "id": "ultimate-mk3-58410833-v0.0.0.0",
+  "title": "Ultimate MK3",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Demos",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Ultimate MK3 (Title ID: 58410833, v0.0.0.0).",
+  "title_id": "58410833",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_game_trials/Ultimate%20MK3_58410833_v0.0.0.0.zip",
+  "size_bytes": 45686982,
+  "sha1": "2F28C3537765104C4BD14235A713EFA03D079CDC",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

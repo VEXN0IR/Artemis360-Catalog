@@ -1,0 +1,19 @@
+{
+  "id": "angry-brainless-bovines-5855067f-v0.0.0.0",
+  "title": "Angry Brainless Bovines",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Angry Brainless Bovines (Title ID: 5855067F, v0.0.0.0).",
+  "title_id": "5855067F",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Angry%20Brainless%20Bovines_5855067F_v0.0.0.0.zip",
+  "size_bytes": 13484230,
+  "sha1": "3DC049A6E726FAA0751D6DF83DD26E628724C204",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

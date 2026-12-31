@@ -1,0 +1,19 @@
+{
+  "id": "rocksmith-all-new-2014-edition-555308c0-v0.0.0.7",
+  "title": "Rocksmith All-New 2014 Edition",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.7",
+  "description": "Rocksmith All-New 2014 Edition (Title ID: 555308C0, v0.0.0.7).",
+  "title_id": "555308C0",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_7/Rocksmith%20All-New%202014%20Edition_555308C0_v0.0.0.7.zip",
+  "size_bytes": 6565802278,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "F546FF4272ED346A31B4B4C16D9E415CE6B179ED",
+  "requires_auth": false
+}

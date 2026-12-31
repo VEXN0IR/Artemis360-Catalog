@@ -1,0 +1,15 @@
+{
+  "id": "4d5707d6-wheelman",
+  "title": "Wheelman",
+  "name": "Wheelman",
+  "title_id": "4D5707D6",
+  "game_title": "Wheelman",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Wheelman_4D5707D6.zip",
+  "size_bytes": 25379290,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

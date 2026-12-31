@@ -1,0 +1,19 @@
+{
+  "id": "plucky-s-3d-adventure-5855040c-v0.0.0.0",
+  "title": "Plucky's 3D Adventure",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Plucky's 3D Adventure (Title ID: 5855040C, v0.0.0.0).",
+  "title_id": "5855040C",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Plucky%27s%203D%20Adventure_5855040C_v0.0.0.0.zip",
+  "size_bytes": 36294854,
+  "sha1": "7B43B0187357481AA6B6E860E3CD509676942F71",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,25 @@
+{
+  "id": "tu_434d084f_08c4f4f2_0000000b_3",
+  "title": "F1 2013 · Title Update 3",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU3",
+  "title_id": "434D084F",
+  "media_id": "08C4F4F2",
+  "base_version": "0000000B",
+  "package_type": "raw_tu",
+  "tu_file": "TU_11KQ22F_000001C000000.00000000000OB",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=23594",
+  "size_bytes": 4177920,
+  "added_date": "2014-03-21",
+  "description": "Official title update 3 for the disc with media ID 08C4F4F2 (base version 0000000B), from XboxUnity.",
+  "_unity": {
+    "tuid": "23594",
+    "xboxunity_media": "08C4F4F2",
+    "xboxunity_base": "0000000B",
+    "xboxunity_hash": "333ECFECDFD5291A4A8CC50FE061C203896F6736",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

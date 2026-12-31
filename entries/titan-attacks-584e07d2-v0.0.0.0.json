@@ -1,0 +1,19 @@
+{
+  "id": "titan-attacks-584e07d2-v0.0.0.0",
+  "title": "Titan Attacks",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Titan Attacks (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Titan%20Attacks_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 19529926,
+  "sha1": "7D2A9B3879D8BE3FCC41C69424C5F9CAB7E393BE",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

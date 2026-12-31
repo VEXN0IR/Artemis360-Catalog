@@ -1,0 +1,19 @@
+{
+  "id": "584e07d2-v0.0.0.0-9c56af",
+  "title": "ゆっくりの迷宮",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "ゆっくりの迷宮 (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/%E3%82%86%E3%81%A3%E3%81%8F%E3%82%8A%E3%81%AE%E8%BF%B7%E5%AE%AE_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 52916422,
+  "sha1": "D7F41A787CB3166B6B58D2A7A8C3AA1B16FE5F57",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

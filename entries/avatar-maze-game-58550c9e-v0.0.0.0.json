@@ -1,0 +1,19 @@
+{
+  "id": "avatar-maze-game-58550c9e-v0.0.0.0",
+  "title": "Avatar Maze Game",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Avatar Maze Game (Title ID: 58550C9E, v0.0.0.0).",
+  "title_id": "58550C9E",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Avatar%20Maze%20Game_58550C9E_v0.0.0.0.zip",
+  "size_bytes": 52113606,
+  "sha1": "D9A990A0AD43B99652478643D8E552432F636A72",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

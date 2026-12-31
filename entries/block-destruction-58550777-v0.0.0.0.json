@@ -1,0 +1,19 @@
+{
+  "id": "block-destruction-58550777-v0.0.0.0",
+  "title": "Block Destruction",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Block Destruction (Title ID: 58550777, v0.0.0.0).",
+  "title_id": "58550777",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Block%20Destruction_58550777_v0.0.0.0.zip",
+  "size_bytes": 15720646,
+  "sha1": "499C3D469C248EB08544E5E689FF8E7F288FDB93",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

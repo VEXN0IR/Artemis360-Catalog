@@ -1,0 +1,15 @@
+{
+  "id": "5841098f-splosion-man",
+  "title": "Splosion Man",
+  "name": "Splosion Man",
+  "title_id": "5841098F",
+  "game_title": "Splosion Man",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Splosion%20Man_5841098F.zip",
+  "size_bytes": 897280,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

@@ -1,0 +1,25 @@
+{
+  "id": "tu_4b4e0837_3c89b39f_00000008_3",
+  "title": "PES 2012 · Title Update 3",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU3",
+  "title_id": "4B4E0837",
+  "media_id": "3C89B39F",
+  "base_version": "00000008",
+  "package_type": "raw_tu",
+  "tu_file": "TU_15KS21N_0000010000000.00000000000O8",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=22088",
+  "size_bytes": 1937408,
+  "added_date": "2012-01-10",
+  "description": "Official title update 3 for the disc with media ID 3C89B39F (base version 00000008), from XboxUnity.",
+  "_unity": {
+    "tuid": "22088",
+    "xboxunity_media": "3C89B39F",
+    "xboxunity_base": "00000008",
+    "xboxunity_hash": "11D8A1D6D9C0ECC8C152C53752BF2BAA60AF0208",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

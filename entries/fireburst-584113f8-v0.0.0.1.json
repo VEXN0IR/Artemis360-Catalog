@@ -1,0 +1,19 @@
+{
+  "id": "fireburst-584113f8-v0.0.0.1",
+  "title": "Fireburst",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.1",
+  "description": "Fireburst (Title ID: 584113F8, v0.0.0.1).",
+  "title_id": "584113F8",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Fireburst_584113F8_v0.0.0.1.zip",
+  "size_bytes": 815968454,
+  "sha1": "8E82F9A90A237694F5FC5B11B70B0DE61162A5AC",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "sine-mora-58411234-v0.0.0.1",
+  "title": "SINE MORA™",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.1",
+  "description": "SINE MORA™ (Title ID: 58411234, v0.0.0.1).",
+  "title_id": "58411234",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/SINE%20MORA%E2%84%A2_58411234_v0.0.0.1.zip",
+  "size_bytes": 943976646,
+  "sha1": "EFD6C5FF1239D04810BFDF2978EF8C6F825BAFD2",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

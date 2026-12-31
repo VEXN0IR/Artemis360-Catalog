@@ -1,0 +1,19 @@
+{
+  "id": "blokz-rokz-585506fc-v0.0.0.0",
+  "title": "Blokz Rokz",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Blokz Rokz (Title ID: 585506FC, v0.0.0.0).",
+  "title_id": "585506FC",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Blokz%20Rokz_585506FC_v0.0.0.0.zip",
+  "size_bytes": 11157702,
+  "sha1": "4CD8E2273A783E59684ED52938EE2255F48D0107",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

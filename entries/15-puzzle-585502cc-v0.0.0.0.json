@@ -1,0 +1,19 @@
+{
+  "id": "15-puzzle-585502cc-v0.0.0.0",
+  "title": "15 Puzzle",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "15 Puzzle (Title ID: 585502CC, v0.0.0.0).",
+  "title_id": "585502CC",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/15%20Puzzle_585502CC_v0.0.0.0.zip",
+  "size_bytes": 38650054,
+  "sha1": "4C0DAB8C227659DBFDBE312DD62BDDA72BF55F27",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

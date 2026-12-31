@@ -1,0 +1,15 @@
+{
+  "id": "584e07d1-xna-creators-club",
+  "title": "XNA Creators Club",
+  "name": "XNA Creators Club",
+  "title_id": "584E07D1",
+  "game_title": "XNA Creators Club",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/XNA%20Creators%20Club_584E07D1.zip",
+  "size_bytes": 83706550,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

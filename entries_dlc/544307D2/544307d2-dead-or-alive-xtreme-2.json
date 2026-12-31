@@ -1,0 +1,15 @@
+{
+  "id": "544307d2-dead-or-alive-xtreme-2",
+  "title": "Dead or Alive Xtreme 2",
+  "name": "Dead or Alive Xtreme 2",
+  "title_id": "544307D2",
+  "game_title": "DEAD OR ALIVE Xtreme 2",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Dead%20or%20Alive%20Xtreme%202_544307D2.zip",
+  "size_bytes": 7253678,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

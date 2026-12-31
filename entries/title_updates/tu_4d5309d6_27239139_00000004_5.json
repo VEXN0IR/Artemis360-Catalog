@@ -1,0 +1,25 @@
+{
+  "id": "tu_4d5309d6_27239139_00000004_5",
+  "title": "Kinect Sports: Season Two · Title Update 5",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU5",
+  "title_id": "4D5309D6",
+  "media_id": "27239139",
+  "base_version": "00000004",
+  "package_type": "raw_tu",
+  "tu_file": "tu00000004_00000000",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=23592",
+  "size_bytes": 14303232,
+  "added_date": "2014-03-21",
+  "description": "Official title update 5 for the disc with media ID 27239139 (base version 00000004), from XboxUnity.",
+  "_unity": {
+    "tuid": "23592",
+    "xboxunity_media": "27239139",
+    "xboxunity_base": "00000004",
+    "xboxunity_hash": "6CEF4D703C9BBE66A8E1BB12F55A74B5D18CDC5D",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

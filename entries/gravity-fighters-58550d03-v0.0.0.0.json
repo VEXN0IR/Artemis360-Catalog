@@ -1,0 +1,19 @@
+{
+  "id": "gravity-fighters-58550d03-v0.0.0.0",
+  "title": "Gravity Fighters",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Gravity Fighters (Title ID: 58550D03, v0.0.0.0).",
+  "title_id": "58550D03",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Gravity%20Fighters_58550D03_v0.0.0.0.zip",
+  "size_bytes": 65425606,
+  "sha1": "C2808170FFED9CF627965F37B72F3B499A838BBF",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

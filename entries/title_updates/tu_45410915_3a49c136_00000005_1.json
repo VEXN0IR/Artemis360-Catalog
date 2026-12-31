@@ -1,0 +1,25 @@
+{
+  "id": "tu_45410915_3a49c136_00000005_1",
+  "title": "FIGHT NIGHT CHAMPION · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "45410915",
+  "media_id": "3A49C136",
+  "base_version": "00000005",
+  "package_type": "raw_tu",
+  "tu_file": "TU_12K228L_000000K000000.0000000000085",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=24643",
+  "size_bytes": 409600,
+  "added_date": "2026-12-11",
+  "description": "Official title update 1 for the disc with media ID 3A49C136 (base version 00000005), from XboxUnity.",
+  "_unity": {
+    "tuid": "24643",
+    "xboxunity_media": "3A49C136",
+    "xboxunity_base": "00000005",
+    "xboxunity_hash": "16E168D8F6A9AA7439A368D2656F733C1BAA1844",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

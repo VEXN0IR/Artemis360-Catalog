@@ -1,0 +1,19 @@
+{
+  "id": "exploding-imp-58550c94-v0.0.0.0",
+  "title": "Exploding Imp",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Exploding Imp (Title ID: 58550C94, v0.0.0.0).",
+  "title_id": "58550C94",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Exploding%20Imp_58550C94_v0.0.0.0.zip",
+  "size_bytes": 96202950,
+  "sha1": "C9FFBF6C88AD370B7AF5CE7FD5B4602879440E99",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

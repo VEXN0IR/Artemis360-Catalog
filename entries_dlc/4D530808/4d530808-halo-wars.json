@@ -1,0 +1,15 @@
+{
+  "id": "4d530808-halo-wars",
+  "title": "Halo Wars",
+  "name": "Halo Wars",
+  "title_id": "4D530808",
+  "game_title": "Halo Wars",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Halo%20Wars_4D530808.zip",
+  "size_bytes": 196015094,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

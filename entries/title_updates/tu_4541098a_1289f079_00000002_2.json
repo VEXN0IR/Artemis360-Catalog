@@ -1,0 +1,25 @@
+{
+  "id": "tu_4541098a_1289f079_00000002_2",
+  "title": "NCAA Football 13 · Title Update 2",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU2",
+  "title_id": "4541098A",
+  "media_id": "1289F079",
+  "base_version": "00000002",
+  "package_type": "raw_tu",
+  "tu_file": "tu00000003_00000000",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=22489",
+  "size_bytes": 5326848,
+  "added_date": "2012-08-30",
+  "description": "Official title update 2 for the disc with media ID 1289F079 (base version 00000002), from XboxUnity.",
+  "_unity": {
+    "tuid": "22489",
+    "xboxunity_media": "1289F079",
+    "xboxunity_base": "00000002",
+    "xboxunity_hash": "8E03F1FA0D7744466CD91B5F86B158B487EDBE64",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

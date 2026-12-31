@@ -1,0 +1,19 @@
+{
+  "id": "overscan-sniper-hd-585503fc-v0.0.0.0",
+  "title": "Overscan Sniper HD",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Overscan Sniper HD (Title ID: 585503FC, v0.0.0.0).",
+  "title_id": "585503FC",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Overscan%20Sniper%20HD_585503FC_v0.0.0.0.zip",
+  "size_bytes": 19857606,
+  "sha1": "2A183EAE5E3C367EFDA3F8E3C495CB552E78B17F",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

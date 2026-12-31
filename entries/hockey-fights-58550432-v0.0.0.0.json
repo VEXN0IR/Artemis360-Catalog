@@ -1,0 +1,19 @@
+{
+  "id": "hockey-fights-58550432-v0.0.0.0",
+  "title": "Hockey Fights",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Hockey Fights (Title ID: 58550432, v0.0.0.0).",
+  "title_id": "58550432",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Hockey%20Fights_58550432_v0.0.0.0.zip",
+  "size_bytes": 27566278,
+  "sha1": "7729131E675FF53B7B2A8537E21BBF2495B2E158",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

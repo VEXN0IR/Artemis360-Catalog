@@ -1,0 +1,19 @@
+{
+  "id": "null-divide-585506cd-v0.0.0.0",
+  "title": "Null Divide",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Null Divide (Title ID: 585506CD, v0.0.0.0).",
+  "title_id": "585506CD",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Null%20Divide_585506CD_v0.0.0.0.zip",
+  "size_bytes": 10698950,
+  "sha1": "D393F973CF8C5CA88AF31E7A86254004A87E8FFE",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

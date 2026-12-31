@@ -1,0 +1,19 @@
+{
+  "id": "senkou-no-ronde-duo-475207f9-v0.0.0.2",
+  "title": "Senkou no Ronde Duo",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.2",
+  "description": "Senkou no Ronde Duo (Title ID: 475207F9, v0.0.0.2).",
+  "title_id": "475207F9",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_7/Senkou%20no%20Ronde%20Duo_475207F9_v0.0.0.2.zip",
+  "size_bytes": 2468737318,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "B5234A84E9DFA5F21C8E2C982DE26DD1D26FC024",
+  "requires_auth": false
+}

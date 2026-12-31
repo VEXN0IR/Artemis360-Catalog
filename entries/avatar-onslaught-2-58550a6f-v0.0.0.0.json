@@ -1,0 +1,19 @@
+{
+  "id": "avatar-onslaught-2-58550a6f-v0.0.0.0",
+  "title": "Avatar Onslaught 2",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Avatar Onslaught 2 (Title ID: 58550A6F, v0.0.0.0).",
+  "title_id": "58550A6F",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Avatar%20Onslaught%202_58550A6F_v0.0.0.0.zip",
+  "size_bytes": 76607686,
+  "sha1": "43B56F054B4A72FE62AB6D6414043AD72E2F8F03",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

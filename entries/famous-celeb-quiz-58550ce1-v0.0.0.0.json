@@ -1,0 +1,19 @@
+{
+  "id": "famous-celeb-quiz-58550ce1-v0.0.0.0",
+  "title": "Famous Celeb Quiz",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Famous Celeb Quiz (Title ID: 58550CE1, v0.0.0.0).",
+  "title_id": "58550CE1",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Famous%20Celeb%20Quiz_58550CE1_v0.0.0.0.zip",
+  "size_bytes": 81830086,
+  "sha1": "9ECF64EEEA2C2FC484BB7BE0829F92C268488C50",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "amazing-8bit-ball-5855050e-v0.0.0.0",
+  "title": "Amazing 8bit Ball",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Amazing 8bit Ball (Title ID: 5855050E, v0.0.0.0).",
+  "title_id": "5855050E",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Amazing%208bit%20Ball_5855050E_v0.0.0.0.zip",
+  "size_bytes": 1884358,
+  "sha1": "3E58B46E5FABA4C1974348D780D80D7DF24D6D21",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

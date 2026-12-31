@@ -1,0 +1,19 @@
+{
+  "id": "a-fading-melody-585501c8-v0.0.0.0",
+  "title": "A Fading Melody",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "A Fading Melody (Title ID: 585501C8, v0.0.0.0).",
+  "title_id": "585501C8",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/A%20Fading%20Melody_585501C8_v0.0.0.0.zip",
+  "size_bytes": 31731910,
+  "sha1": "02D07146708A2C0E23AADBCDB8121C05ACC635F7",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

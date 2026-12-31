@@ -1,0 +1,19 @@
+{
+  "id": "need-for-speed-most-wanted-454107d9-v0.0.0.17",
+  "title": "Need for Speed Most Wanted",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.17",
+  "description": "Need for Speed Most Wanted (Title ID: 454107D9, v0.0.0.17).",
+  "title_id": "454107D9",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_6/Need%20for%20Speed%20Most%20Wanted_454107D9_v0.0.0.17.zip",
+  "size_bytes": 7054639398,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "CC41038718854381FF3BFD854DB560CC9E1B2DFF",
+  "requires_auth": false
+}

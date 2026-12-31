@@ -1,0 +1,25 @@
+{
+  "id": "tu_53450815_1bd509b8_00000001_2",
+  "title": "Sonic & SEGA Racing · Title Update 2",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU2",
+  "title_id": "53450815",
+  "media_id": "1BD509B8",
+  "base_version": "00000001",
+  "package_type": "raw_tu",
+  "tu_file": "TU_19KA20L_0000004000000.00000000000G1",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=21295",
+  "size_bytes": 3375104,
+  "added_date": "2011-06-08",
+  "description": "Official title update 2 for the disc with media ID 1BD509B8 (base version 00000001), from XboxUnity.",
+  "_unity": {
+    "tuid": "21295",
+    "xboxunity_media": "1BD509B8",
+    "xboxunity_base": "00000001",
+    "xboxunity_hash": "2EDBABEE361B2FB39FEED45B6E79017A3362524A",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

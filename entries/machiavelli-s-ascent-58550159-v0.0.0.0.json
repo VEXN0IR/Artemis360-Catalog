@@ -1,0 +1,19 @@
+{
+  "id": "machiavelli-s-ascent-58550159-v0.0.0.0",
+  "title": "Machiavelli's Ascent",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Machiavelli's Ascent (Title ID: 58550159, v0.0.0.0).",
+  "title_id": "58550159",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Machiavelli%27s%20Ascent_58550159_v0.0.0.0.zip",
+  "size_bytes": 15544518,
+  "sha1": "0A5CB3C889DE8F938AF6F042C0DD73F7994ACBAA",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

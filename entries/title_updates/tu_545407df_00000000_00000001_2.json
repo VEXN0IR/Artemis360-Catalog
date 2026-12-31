@@ -1,0 +1,25 @@
+{
+  "id": "tu_545407df_00000000_00000001_2",
+  "title": "Rockstar Table Tennis · Title Update 2",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU2",
+  "title_id": "545407DF",
+  "media_id": "00000000",
+  "base_version": "00000001",
+  "package_type": "raw_tu",
+  "tu_file": "TU_1A581UV_0000004000000.00000000000G1",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=21185",
+  "size_bytes": 544768,
+  "added_date": "2011-06-08",
+  "description": "Official title update 2 for the disc with media ID 00000000 (base version 00000001), from XboxUnity.",
+  "_unity": {
+    "tuid": "21185",
+    "xboxunity_media": "434C4803",
+    "xboxunity_base": "00000001",
+    "xboxunity_hash": "A1D5CC1420C2634283E58378E7C757857D073CDB",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

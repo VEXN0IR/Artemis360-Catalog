@@ -1,0 +1,19 @@
+{
+  "id": "disney-pixar-cars-2-425607fe-v0.0.0.14",
+  "title": "Disney Pixar Cars 2",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.14",
+  "description": "Disney Pixar Cars 2 (Title ID: 425607FE, v0.0.0.14).",
+  "title_id": "425607FE",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_3/Disney%20Pixar%20Cars%202_425607FE_v0.0.0.14.zip",
+  "size_bytes": 2596696358,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "1898B405E11060BE9463456F761CB4A2B7F19C9C",
+  "requires_auth": false
+}

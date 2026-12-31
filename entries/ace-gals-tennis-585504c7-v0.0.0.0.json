@@ -1,0 +1,19 @@
+{
+  "id": "ace-gals-tennis-585504c7-v0.0.0.0",
+  "title": "Ace Gals Tennis",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Ace Gals Tennis (Title ID: 585504C7, v0.0.0.0).",
+  "title_id": "585504C7",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Ace%20Gals%20Tennis_585504C7_v0.0.0.0.zip",
+  "size_bytes": 36118726,
+  "sha1": "D3F05589191A8D03FCB516C7E9DD49A4E0B48938",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

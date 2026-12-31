@@ -1,0 +1,15 @@
+{
+  "id": "58410a25-sonic-adventure",
+  "title": "Sonic Adventure",
+  "name": "Sonic Adventure",
+  "title_id": "58410A25",
+  "game_title": "Sonic Adventure",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Sonic%20Adventure_58410A25.zip",
+  "size_bytes": 181879030,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

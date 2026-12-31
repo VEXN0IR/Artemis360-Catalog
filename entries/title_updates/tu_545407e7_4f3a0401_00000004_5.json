@@ -1,0 +1,25 @@
+{
+  "id": "tu_545407e7_4f3a0401_00000004_5",
+  "title": "Borderlands · Title Update 5",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU5",
+  "title_id": "545407E7",
+  "media_id": "4F3A0401",
+  "base_version": "00000004",
+  "package_type": "raw_tu",
+  "tu_file": "TU_1A581V7_000000G000000.0000000000184",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=24289",
+  "size_bytes": 4042752,
+  "added_date": "2015-04-22",
+  "description": "Official title update 5 for the disc with media ID 4F3A0401 (base version 00000004), from XboxUnity.",
+  "_unity": {
+    "tuid": "24289",
+    "xboxunity_media": "4F3A0401",
+    "xboxunity_base": "00000004",
+    "xboxunity_hash": "BD9ABF0498DA618B6976BBF239559921F25BE081",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

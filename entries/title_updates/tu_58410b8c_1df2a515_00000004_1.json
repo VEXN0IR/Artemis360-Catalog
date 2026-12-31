@@ -1,0 +1,25 @@
+{
+  "id": "tu_58410b8c_1df2a515_00000004_1",
+  "title": "Wreckateer · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "58410B8C",
+  "media_id": "1DF2A515",
+  "base_version": "00000004",
+  "package_type": "raw_tu",
+  "tu_file": "tu00000004_00000000",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=24757",
+  "size_bytes": 4079616,
+  "added_date": "2026-12-26",
+  "description": "Official title update 1 for the disc with media ID 1DF2A515 (base version 00000004), from XboxUnity.",
+  "_unity": {
+    "tuid": "24757",
+    "xboxunity_media": "1DF2A515",
+    "xboxunity_base": "00000004",
+    "xboxunity_hash": "CA0F388DDEF319CDA9C13D9D8987A6E5DB98B49A",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

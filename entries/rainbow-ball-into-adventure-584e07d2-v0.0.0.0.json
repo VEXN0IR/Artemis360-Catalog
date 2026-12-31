@@ -1,0 +1,19 @@
+{
+  "id": "rainbow-ball-into-adventure-584e07d2-v0.0.0.0",
+  "title": "Rainbow Ball into Adventure",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Rainbow Ball into Adventure (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Rainbow%20Ball%20into%20Adventure_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 15270086,
+  "sha1": "396170EE4ECA2172D98247463CEFB94D271075BF",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

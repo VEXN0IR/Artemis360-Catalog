@@ -1,0 +1,25 @@
+{
+  "id": "tu_584111dd_6962e2f6_00000003_1",
+  "title": "Guilty Gear XX A Core Plus · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "584111DD",
+  "media_id": "6962E2F6",
+  "base_version": "00000003",
+  "package_type": "raw_tu",
+  "tu_file": "TU_1C424ET_000000CG41680.0000000000083",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=23247",
+  "size_bytes": 1089536,
+  "added_date": "2013-10-14",
+  "description": "Official title update 1 for the disc with media ID 6962E2F6 (base version 00000003), from XboxUnity.",
+  "_unity": {
+    "tuid": "23247",
+    "xboxunity_media": "6962E2F6",
+    "xboxunity_base": "00000003",
+    "xboxunity_hash": "3C6734C392EEABAB6F953E4D46D6B619D2C5E83A",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

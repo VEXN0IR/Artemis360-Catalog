@@ -1,0 +1,19 @@
+{
+  "id": "that-wacky-fish-game-584e07d2-v0.0.0.0",
+  "title": "That Wacky Fish Game",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "That Wacky Fish Game (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/That%20Wacky%20Fish%20Game_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 21397702,
+  "sha1": "E784F5DD193D824CC1C7C5E6494D28239EC5C264",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

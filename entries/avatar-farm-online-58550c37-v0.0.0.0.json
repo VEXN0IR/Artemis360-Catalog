@@ -1,0 +1,19 @@
+{
+  "id": "avatar-farm-online-58550c37-v0.0.0.0",
+  "title": "Avatar Farm Online",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Avatar Farm Online (Title ID: 58550C37, v0.0.0.0).",
+  "title_id": "58550C37",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Avatar%20Farm%20Online_58550C37_v0.0.0.0.zip",
+  "size_bytes": 81105094,
+  "sha1": "4D839A87EFA8DD9958D829C9E74014ED2677DA28",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

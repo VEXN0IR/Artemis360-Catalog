@@ -1,0 +1,19 @@
+{
+  "id": "vexis-buckshot-games-584e07d2-v0.0.0.0",
+  "title": "VEXIS (Buckshot Games)",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "VEXIS (Buckshot Games) (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/VEXIS%20%28Buckshot%20Games%29_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 5841094,
+  "sha1": "7BF8E111BC437BBBFA1C7B863C67D020318D75C7",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

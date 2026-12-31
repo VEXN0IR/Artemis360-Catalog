@@ -1,0 +1,15 @@
+{
+  "id": "454108ef-bulletstorm",
+  "title": "Bulletstorm",
+  "name": "Bulletstorm",
+  "title_id": "454108EF",
+  "game_title": "Bulletstorm",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Bulletstorm_454108EF.zip",
+  "size_bytes": 964227956,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

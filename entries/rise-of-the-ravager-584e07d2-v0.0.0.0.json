@@ -1,0 +1,19 @@
+{
+  "id": "rise-of-the-ravager-584e07d2-v0.0.0.0",
+  "title": "Rise of the Ravager",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Rise of the Ravager (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Rise%20of%20the%20Ravager_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 119713990,
+  "sha1": "C26000F7C3C307D39A37A66177049BFA3891E1BF",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

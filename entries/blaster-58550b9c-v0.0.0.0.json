@@ -1,0 +1,19 @@
+{
+  "id": "blaster-58550b9c-v0.0.0.0",
+  "title": "Blaster",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Blaster (Title ID: 58550B9C, v0.0.0.0).",
+  "title_id": "58550B9C",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Blaster_58550B9C_v0.0.0.0.zip",
+  "size_bytes": 49131718,
+  "sha1": "F2ECECB19B10938B084E515A2D7FC877D063F6D5",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

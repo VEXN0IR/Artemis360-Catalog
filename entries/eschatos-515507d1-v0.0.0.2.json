@@ -1,0 +1,19 @@
+{
+  "id": "eschatos-515507d1-v0.0.0.2",
+  "title": "Eschatos",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.2",
+  "description": "Eschatos (Title ID: 515507D1, v0.0.0.2).",
+  "title_id": "515507D1",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_3/Eschatos_515507D1_v0.0.0.2.zip",
+  "size_bytes": 208437446,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "F88BF793624E5F95DAEAD3E26124BE1A7D2E5E24",
+  "requires_auth": false
+}

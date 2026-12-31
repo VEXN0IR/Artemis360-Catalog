@@ -1,0 +1,25 @@
+{
+  "id": "tu_5454084e_634bfda4_00000003_3",
+  "title": "Duke Nukem Forever · Title Update 3",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU3",
+  "title_id": "5454084E",
+  "media_id": "634BFDA4",
+  "base_version": "00000003",
+  "package_type": "raw_tu",
+  "tu_file": "TU_1A5822E_000000C000000.00000000000O3",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=22048",
+  "size_bytes": 3219456,
+  "added_date": "2011-12-15",
+  "description": "Official title update 3 for the disc with media ID 634BFDA4 (base version 00000003), from XboxUnity.",
+  "_unity": {
+    "tuid": "22048",
+    "xboxunity_media": "634BFDA4",
+    "xboxunity_base": "00000003",
+    "xboxunity_hash": "6AA65EB7AFE9CE68D0FCA64024AB90CC62F9C7B6",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

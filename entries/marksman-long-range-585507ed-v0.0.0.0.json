@@ -1,0 +1,19 @@
+{
+  "id": "marksman-long-range-585507ed-v0.0.0.0",
+  "title": "Marksman Long Range",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Marksman Long Range (Title ID: 585507ED, v0.0.0.0).",
+  "title_id": "585507ED",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Marksman%20Long%20Range_585507ED_v0.0.0.0.zip",
+  "size_bytes": 12816582,
+  "sha1": "CE4E8FA500F64BE6FC503E7FD9AC4B60B98903CB",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,15 @@
+{
+  "id": "584108a8-vigilante-8-arcade",
+  "title": "Vigilante 8 Arcade",
+  "name": "Vigilante 8 Arcade",
+  "title_id": "584108A8",
+  "game_title": "Vigilante 8 Arcade",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Vigilante%208%20Arcade_584108A8.zip",
+  "size_bytes": 43430120,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

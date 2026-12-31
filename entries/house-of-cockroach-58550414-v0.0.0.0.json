@@ -1,0 +1,19 @@
+{
+  "id": "house-of-cockroach-58550414-v0.0.0.0",
+  "title": "House Of Cockroach",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "House Of Cockroach (Title ID: 58550414, v0.0.0.0).",
+  "title_id": "58550414",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/House%20Of%20Cockroach_58550414_v0.0.0.0.zip",
+  "size_bytes": 155525318,
+  "sha1": "7B86544B33F10096E15CEBF529E842F4F9C2553B",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

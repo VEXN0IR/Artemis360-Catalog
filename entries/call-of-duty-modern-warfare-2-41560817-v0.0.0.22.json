@@ -1,0 +1,19 @@
+{
+  "id": "call-of-duty-modern-warfare-2-41560817-v0.0.0.22",
+  "title": "Call of Duty Modern Warfare 2",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.22",
+  "description": "Call of Duty Modern Warfare 2 (Title ID: 41560817, v0.0.0.22).",
+  "title_id": "41560817",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_2/Call%20of%20Duty%20Modern%20Warfare%202_41560817_v0.0.0.22.zip",
+  "size_bytes": 7320613158,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "7DCCAE71C4F5717C0642F0C5C2F358A13767F7F7",
+  "requires_auth": false
+}

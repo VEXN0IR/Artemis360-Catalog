@@ -1,0 +1,19 @@
+{
+  "id": "resident-evil-43430841-v0.0.0.7",
+  "title": "Resident Evil",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.7",
+  "description": "Resident Evil (Title ID: 43430841, v0.0.0.7).",
+  "title_id": "43430841",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_6/Resident%20Evil_43430841_v0.0.0.7.zip",
+  "size_bytes": 5812039974,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "325E73BFC34B94E6FC452ED865999A2AFFA6B0C6",
+  "requires_auth": false
+}

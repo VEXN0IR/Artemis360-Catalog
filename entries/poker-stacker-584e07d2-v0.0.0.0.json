@@ -1,0 +1,19 @@
+{
+  "id": "poker-stacker-584e07d2-v0.0.0.0",
+  "title": "Poker Stacker",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Poker Stacker (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Poker%20Stacker_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 5222598,
+  "sha1": "9D02A141C3D4E8547F29904E1936B11BEBE4EBB0",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

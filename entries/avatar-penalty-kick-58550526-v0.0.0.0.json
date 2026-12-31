@@ -1,0 +1,19 @@
+{
+  "id": "avatar-penalty-kick-58550526-v0.0.0.0",
+  "title": "Avatar Penalty Kick",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Avatar Penalty Kick (Title ID: 58550526, v0.0.0.0).",
+  "title_id": "58550526",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Avatar%20Penalty%20Kick_58550526_v0.0.0.0.zip",
+  "size_bytes": 30949574,
+  "sha1": "DCCB6516235C951265C856A770E138D1CF5583F9",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

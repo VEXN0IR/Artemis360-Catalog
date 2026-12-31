@@ -1,0 +1,25 @@
+{
+  "id": "tu_4541080f_651a85da_00000004_5",
+  "title": "The Orange Box · Title Update 5",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU5",
+  "title_id": "4541080F",
+  "media_id": "651A85DA",
+  "base_version": "00000004",
+  "package_type": "raw_tu",
+  "tu_file": "TU_12K220F_000000G000000.0000000000184",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=21230",
+  "size_bytes": 3149824,
+  "added_date": "2011-06-08",
+  "description": "Official title update 5 for the disc with media ID 651A85DA (base version 00000004), from XboxUnity.",
+  "_unity": {
+    "tuid": "21230",
+    "xboxunity_media": "651A85DA",
+    "xboxunity_base": "00000004",
+    "xboxunity_hash": "37835B89DA4448E3590DBFFE1018F55D9844C1DB",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

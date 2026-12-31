@@ -1,0 +1,25 @@
+{
+  "id": "tu_4b4e085f_77215ea1_00000011_3",
+  "title": "PES 2015 · Title Update 3",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU3",
+  "title_id": "4B4E085F",
+  "media_id": "77215EA1",
+  "base_version": "00000011",
+  "package_type": "raw_tu",
+  "tu_file": "TU_15KS22V_0000024000000.00000000000OH",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=24291",
+  "size_bytes": 3493888,
+  "added_date": "2015-04-23",
+  "description": "Official title update 3 for the disc with media ID 77215EA1 (base version 00000011), from XboxUnity.",
+  "_unity": {
+    "tuid": "24291",
+    "xboxunity_media": "77215EA1",
+    "xboxunity_base": "00000011",
+    "xboxunity_hash": "E02C8C91B3E0BECDC766158B3F139E1AA571FD46",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

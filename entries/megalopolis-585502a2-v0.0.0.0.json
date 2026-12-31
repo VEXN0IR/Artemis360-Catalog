@@ -1,0 +1,19 @@
+{
+  "id": "megalopolis-585502a2-v0.0.0.0",
+  "title": "Megalopolis",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Megalopolis (Title ID: 585502A2, v0.0.0.0).",
+  "title_id": "585502A2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Megalopolis_585502A2_v0.0.0.0.zip",
+  "size_bytes": 62808262,
+  "sha1": "64CD1F651B1BC37B7FB17A5CCA0045DDFAB2E6D8",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

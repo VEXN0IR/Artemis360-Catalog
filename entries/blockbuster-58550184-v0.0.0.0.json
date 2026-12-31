@@ -1,0 +1,19 @@
+{
+  "id": "blockbuster-58550184-v0.0.0.0",
+  "title": "BlockBUSTER",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "BlockBUSTER (Title ID: 58550184, v0.0.0.0).",
+  "title_id": "58550184",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/BlockBUSTER_58550184_v0.0.0.0.zip",
+  "size_bytes": 42627270,
+  "sha1": "49F4CDAA19DAF9291D8E3E89CBF106E5AB844913",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

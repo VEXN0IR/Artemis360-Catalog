@@ -1,0 +1,19 @@
+{
+  "id": "avatar-miner-paintball-58550d28-v0.0.0.0",
+  "title": "Avatar Miner Paintball",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Avatar Miner Paintball (Title ID: 58550D28, v0.0.0.0).",
+  "title_id": "58550D28",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Avatar%20Miner%20Paintball_58550D28_v0.0.0.0.zip",
+  "size_bytes": 54870214,
+  "sha1": "729FCE13DB44F607161B96D757FAF376231C29C4",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

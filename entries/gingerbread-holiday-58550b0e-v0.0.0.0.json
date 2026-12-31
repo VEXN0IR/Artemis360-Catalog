@@ -1,0 +1,19 @@
+{
+  "id": "gingerbread-holiday-58550b0e-v0.0.0.0",
+  "title": "Gingerbread Holiday",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Gingerbread Holiday (Title ID: 58550B0E, v0.0.0.0).",
+  "title_id": "58550B0E",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Gingerbread%20Holiday_58550B0E_v0.0.0.0.zip",
+  "size_bytes": 48369862,
+  "sha1": "3F24CEECF75E97DA107ADD76C832E0F189CA094C",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

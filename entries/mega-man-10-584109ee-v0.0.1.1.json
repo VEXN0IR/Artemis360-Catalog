@@ -1,0 +1,19 @@
+{
+  "id": "mega-man-10-584109ee-v0.0.1.1",
+  "title": "MEGA MAN 10",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.1.1",
+  "description": "MEGA MAN 10 (Title ID: 584109EE, v0.0.1.1).",
+  "title_id": "584109EE",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/MEGA%20MAN%2010_584109EE_v0.0.1.1.zip",
+  "size_bytes": 203362502,
+  "sha1": "F13F29E568D0CDC3DE288E9C3476C036D7F00D59",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

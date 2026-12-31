@@ -1,0 +1,19 @@
+{
+  "id": "rock-paper-scissors-xtreme-584e07d2-v0.0.0.0",
+  "title": "Rock Paper Scissors Xtreme!",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Rock Paper Scissors Xtreme! (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Rock%20Paper%20Scissors%20Xtreme%21_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 24146118,
+  "sha1": "5828FA3884DBED763D8985D2F734FFF7B6D8E537",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

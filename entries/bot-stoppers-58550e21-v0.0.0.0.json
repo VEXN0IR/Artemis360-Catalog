@@ -1,0 +1,19 @@
+{
+  "id": "bot-stoppers-58550e21-v0.0.0.0",
+  "title": "Bot Stoppers",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Bot Stoppers (Title ID: 58550E21, v0.0.0.0).",
+  "title_id": "58550E21",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Bot%20Stoppers_58550E21_v0.0.0.0.zip",
+  "size_bytes": 60436678,
+  "sha1": "2B2537C5BA2DF193236B3D895A003618D9D47E91",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

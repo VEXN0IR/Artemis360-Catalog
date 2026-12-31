@@ -1,0 +1,19 @@
+{
+  "id": "disney-pixar-cars-3-driven-to-win-57520855-v0.0.0.2",
+  "title": "Disney Pixar Cars 3 Driven to Win",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.2",
+  "description": "Disney Pixar Cars 3 Driven to Win (Title ID: 57520855, v0.0.0.2).",
+  "title_id": "57520855",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_3/Disney%20Pixar%20Cars%203%20Driven%20to%20Win_57520855_v0.0.0.2.zip",
+  "size_bytes": 2867847462,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "679AFED69BBAFC50745CC876FA3793313E9D4A5D",
+  "requires_auth": false
+}

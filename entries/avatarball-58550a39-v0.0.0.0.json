@@ -1,0 +1,19 @@
+{
+  "id": "avatarball-58550a39-v0.0.0.0",
+  "title": "AvatarBall弾き",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "AvatarBall弾き (Title ID: 58550A39, v0.0.0.0).",
+  "title_id": "58550A39",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/AvatarBall%E5%BC%BE%E3%81%8D_58550A39_v0.0.0.0.zip",
+  "size_bytes": 3539142,
+  "sha1": "D3BA4D31A3A66A53560E4384F9E73F4B9A862E91",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

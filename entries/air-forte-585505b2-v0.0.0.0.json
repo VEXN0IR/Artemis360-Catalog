@@ -1,0 +1,19 @@
+{
+  "id": "air-forte-585505b2-v0.0.0.0",
+  "title": "Air Forte",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Air Forte (Title ID: 585505B2, v0.0.0.0).",
+  "title_id": "585505B2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Air%20Forte_585505B2_v0.0.0.0.zip",
+  "size_bytes": 32723142,
+  "sha1": "9952C8628FDCF1B45163E8C02B9D4370B52C2AC2",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,15 @@
+{
+  "id": "4541090b-dragon-age-ii",
+  "title": "Dragon Age II",
+  "name": "Dragon Age II",
+  "title_id": "4541090B",
+  "game_title": "Dragon Age 2",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Dragon%20Age%20II_4541090B.zip",
+  "size_bytes": 2020121092,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

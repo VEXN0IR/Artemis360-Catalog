@@ -1,0 +1,19 @@
+{
+  "id": "rumble-roses-xx-4b4e07d1-v0.0.0.6",
+  "title": "Rumble Roses XX",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.6",
+  "description": "Rumble Roses XX (Title ID: 4B4E07D1, v0.0.0.6).",
+  "title_id": "4B4E07D1",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_7/Rumble%20Roses%20XX_4B4E07D1_v0.0.0.6.zip",
+  "size_bytes": 4296155430,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "1B811E9244D118DB3B6E22839A46CC8843DCC63D",
+  "requires_auth": false
+}

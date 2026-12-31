@@ -1,0 +1,19 @@
+{
+  "id": "charlie-cat-s-hot-air-balloon-585502ec-v0.0.0.0",
+  "title": "Charlie Cat's Hot Air Balloon",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Charlie Cat's Hot Air Balloon (Title ID: 585502EC, v0.0.0.0).",
+  "title_id": "585502EC",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Charlie%20Cat%27s%20Hot%20Air%20Balloon_585502EC_v0.0.0.0.zip",
+  "size_bytes": 9576646,
+  "sha1": "DAEE0814A022A1AB7D3A9AAE472FB219BF3AAF3E",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,15 @@
+{
+  "id": "4d5307dc-crackdown-riot-act",
+  "title": "Crackdown ~ Riot Act",
+  "name": "Crackdown ~ Riot Act",
+  "title_id": "4D5307DC",
+  "game_title": "Crackdown",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Crackdown%20~%20Riot%20Act_4D5307DC.zip",
+  "size_bytes": 1057440432,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

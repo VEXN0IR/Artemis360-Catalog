@@ -1,0 +1,19 @@
+{
+  "id": "gyruss-58410817-v0.0.1.2",
+  "title": "Gyruss",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.1.2",
+  "description": "Gyruss (Title ID: 58410817, v0.0.1.2).",
+  "title_id": "58410817",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Gyruss_58410817_v0.0.1.2.zip",
+  "size_bytes": 33288390,
+  "sha1": "4562701FCF908DE85679B03984A47CE768360746",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

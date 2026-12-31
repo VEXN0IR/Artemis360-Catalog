@@ -1,0 +1,15 @@
+{
+  "id": "354807d5-deadfall-adventures",
+  "title": "Deadfall Adventures",
+  "name": "Deadfall Adventures",
+  "title_id": "354807D5",
+  "game_title": "Deadfall Adventures",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Deadfall%20Adventures_354807D5.zip",
+  "size_bytes": 61670,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "naughty-bear-panic-in-paradise-5841127d-v0.0.0.2",
+  "title": "Naughty Bear Panic in Paradise",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.2",
+  "description": "Naughty Bear Panic in Paradise (Title ID: 5841127D, v0.0.0.2).",
+  "title_id": "5841127D",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Naughty%20Bear%20Panic%20in%20Paradise_5841127D_v0.0.0.2.zip",
+  "size_bytes": 1073381574,
+  "sha1": "AFB560EA1666B84C4A52BDF799D30AA889A98407",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

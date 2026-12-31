@@ -1,0 +1,19 @@
+{
+  "id": "super-sequence-2-584e07d2-v0.0.0.0",
+  "title": "Super Sequence 2",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Super Sequence 2 (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Super%20Sequence%202_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 12034246,
+  "sha1": "37747C93C59A706498C11A1F71B1A5CBE105FBEE",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

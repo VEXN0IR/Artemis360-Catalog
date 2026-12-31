@@ -1,0 +1,19 @@
+{
+  "id": "a-lot-of-balls-585507c0-v0.0.0.0",
+  "title": "A lot of balls",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "A lot of balls (Title ID: 585507C0, v0.0.0.0).",
+  "title_id": "585507C0",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/A%20lot%20of%20balls_585507C0_v0.0.0.0.zip",
+  "size_bytes": 7286982,
+  "sha1": "D548BC4B1DB5654B520527E39312BF2BEFD37C35",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

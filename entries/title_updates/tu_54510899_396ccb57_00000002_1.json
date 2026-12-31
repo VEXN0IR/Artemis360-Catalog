@@ -1,0 +1,25 @@
+{
+  "id": "tu_54510899_396ccb57_00000002_1",
+  "title": "uDraw Studio: Instant Artist · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "54510899",
+  "media_id": "396CCB57",
+  "base_version": "00000002",
+  "package_type": "raw_tu",
+  "tu_file": "TU_1A5224P_0000008000000.0000000000082",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=24629",
+  "size_bytes": 221184,
+  "added_date": "2026-12-11",
+  "description": "Official title update 1 for the disc with media ID 396CCB57 (base version 00000002), from XboxUnity.",
+  "_unity": {
+    "tuid": "24629",
+    "xboxunity_media": "396CCB57",
+    "xboxunity_base": "00000002",
+    "xboxunity_hash": "2F487A62F9E302BFA8EC35BA204B0145B64E0695",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

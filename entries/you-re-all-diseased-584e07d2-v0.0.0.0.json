@@ -1,0 +1,19 @@
+{
+  "id": "you-re-all-diseased-584e07d2-v0.0.0.0",
+  "title": "You're All Diseased!",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "You're All Diseased! (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/You%27re%20All%20Diseased%21_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 26321094,
+  "sha1": "99EB711DACCC93D66972A326AF214251C26F9303",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

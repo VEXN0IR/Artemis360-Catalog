@@ -1,0 +1,19 @@
+{
+  "id": "ask-my-avatar-58550ea5-v0.0.0.0",
+  "title": "Ask My Avatar",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Ask My Avatar (Title ID: 58550EA5, v0.0.0.0).",
+  "title_id": "58550EA5",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Ask%20My%20Avatar_58550EA5_v0.0.0.0.zip",
+  "size_bytes": 23670982,
+  "sha1": "ACF52F45C5B42F6744302AD40EEE4ABFCA694740",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "war-ships-584e07d2-v0.0.0.0",
+  "title": "War Ships",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "War Ships (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/War%20Ships_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 22487238,
+  "sha1": "A6EFC58B0CE677F3A23FD245E14ACCBE1F8E9402",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

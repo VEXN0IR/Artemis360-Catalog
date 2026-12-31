@@ -1,0 +1,19 @@
+{
+  "id": "chus-dynasty-5855071d-v0.0.0.0",
+  "title": "Chus Dynasty",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Chus Dynasty (Title ID: 5855071D, v0.0.0.0).",
+  "title_id": "5855071D",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Chus%20Dynasty_5855071D_v0.0.0.0.zip",
+  "size_bytes": 103698630,
+  "sha1": "7E7E62CB22D4B29A8BECEDF0855AC9FCB37C901C",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

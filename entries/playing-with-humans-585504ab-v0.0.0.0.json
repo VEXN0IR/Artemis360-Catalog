@@ -1,0 +1,19 @@
+{
+  "id": "playing-with-humans-585504ab-v0.0.0.0",
+  "title": "Playing With Humans",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Playing With Humans (Title ID: 585504AB, v0.0.0.0).",
+  "title_id": "585504AB",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Playing%20With%20Humans_585504AB_v0.0.0.0.zip",
+  "size_bytes": 28463302,
+  "sha1": "B43B6ECB14C258A38FB95453A92EE78F2EAAA9FA",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

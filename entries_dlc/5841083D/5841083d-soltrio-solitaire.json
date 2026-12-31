@@ -1,0 +1,15 @@
+{
+  "id": "5841083d-soltrio-solitaire",
+  "title": "Soltrio Solitaire",
+  "name": "Soltrio Solitaire",
+  "title_id": "5841083D",
+  "game_title": "Soltrio Solitaire",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Soltrio%20Solitaire_5841083D.zip",
+  "size_bytes": 2148126,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

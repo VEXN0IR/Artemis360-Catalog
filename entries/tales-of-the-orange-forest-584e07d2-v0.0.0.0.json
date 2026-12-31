@@ -1,0 +1,19 @@
+{
+  "id": "tales-of-the-orange-forest-584e07d2-v0.0.0.0",
+  "title": "Tales of The Orange Forest",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Tales of The Orange Forest (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Tales%20of%20The%20Orange%20Forest_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 30642374,
+  "sha1": "7B80B48224877D27CFD3EB883BA118B40B66285F",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

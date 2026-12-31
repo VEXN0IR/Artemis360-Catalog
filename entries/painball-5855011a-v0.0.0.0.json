@@ -1,0 +1,19 @@
+{
+  "id": "painball-5855011a-v0.0.0.0",
+  "title": "painball",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "painball (Title ID: 5855011A, v0.0.0.0).",
+  "title_id": "5855011A",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/painball_5855011A_v0.0.0.0.zip",
+  "size_bytes": 6099142,
+  "sha1": "11502F2D7D1D442643A970F3C3668AE5DB69FB0F",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

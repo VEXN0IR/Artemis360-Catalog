@@ -1,0 +1,15 @@
+{
+  "id": "584108cb-defense-grid",
+  "title": "Defense Grid",
+  "name": "Defense Grid",
+  "title_id": "584108CB",
+  "game_title": "Defense Grid",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Defense%20Grid_584108CB.zip",
+  "size_bytes": 297694432,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

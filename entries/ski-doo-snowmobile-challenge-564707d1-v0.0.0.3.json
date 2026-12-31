@@ -1,0 +1,19 @@
+{
+  "id": "ski-doo-snowmobile-challenge-564707d1-v0.0.0.3",
+  "title": "Ski-Doo Snowmobile Challenge",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.3",
+  "description": "Ski-Doo Snowmobile Challenge (Title ID: 564707D1, v0.0.0.3).",
+  "title_id": "564707D1",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_7/Ski-Doo%20Snowmobile%20Challenge_564707D1_v0.0.0.3.zip",
+  "size_bytes": 2690883878,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "8A8ADEFE92BC5BB35CF035170137B2B3FD617E06",
+  "requires_auth": false
+}

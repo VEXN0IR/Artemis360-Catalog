@@ -1,0 +1,15 @@
+{
+  "id": "534307f6-batman-arkham-asylum",
+  "title": "Batman Arkham Asylum",
+  "name": "Batman Arkham Asylum",
+  "title_id": "534307F6",
+  "game_title": "Batman: Arkham Asylum",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Batman%20Arkham%20Asylum_534307F6.zip",
+  "size_bytes": 361452662,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

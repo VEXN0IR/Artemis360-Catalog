@@ -1,0 +1,25 @@
+{
+  "id": "tu_4d5707d7_686320e3_00000003_1",
+  "title": "Blacksite · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "4D5707D7",
+  "media_id": "686320E3",
+  "base_version": "00000003",
+  "package_type": "raw_tu",
+  "tu_file": "TU_16LE1UN_000000C000000.0000000000083",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=20971",
+  "size_bytes": 2129920,
+  "added_date": "2011-06-08",
+  "description": "Official title update 1 for the disc with media ID 686320E3 (base version 00000003), from XboxUnity.",
+  "_unity": {
+    "tuid": "20971",
+    "xboxunity_media": "686320E3",
+    "xboxunity_base": "00000003",
+    "xboxunity_hash": "8CA16F0D2E03B347B876CFC682D936E26FD5BC03",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

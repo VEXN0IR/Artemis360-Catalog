@@ -1,0 +1,19 @@
+{
+  "id": "katana-land-58550a77-v0.0.0.0",
+  "title": "Katana Land",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Katana Land (Title ID: 58550A77, v0.0.0.0).",
+  "title_id": "58550A77",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Katana%20Land_58550A77_v0.0.0.0.zip",
+  "size_bytes": 33530054,
+  "sha1": "619EE3665A67D92692363CB11CC4E3EF6C399760",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

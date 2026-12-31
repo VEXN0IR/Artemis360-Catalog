@@ -1,0 +1,15 @@
+{
+  "id": "584807e0-foot",
+  "title": "FOOT+",
+  "name": "FOOT+",
+  "title_id": "584807E0",
+  "game_title": "FOOT+",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/FOOT%2B_584807E0.zip",
+  "size_bytes": 28668114,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

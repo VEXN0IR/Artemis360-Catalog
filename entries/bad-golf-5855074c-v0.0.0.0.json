@@ -1,0 +1,19 @@
+{
+  "id": "bad-golf-5855074c-v0.0.0.0",
+  "title": "Bad Golf",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Bad Golf (Title ID: 5855074C, v0.0.0.0).",
+  "title_id": "5855074C",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Bad%20Golf_5855074C_v0.0.0.0.zip",
+  "size_bytes": 19550406,
+  "sha1": "91CD430FCEB6CC7814151FFE367E2E0485260CF5",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "karsus-58550eba-v0.0.0.0",
+  "title": "Karsus",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Karsus (Title ID: 58550EBA, v0.0.0.0).",
+  "title_id": "58550EBA",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Karsus_58550EBA_v0.0.0.0.zip",
+  "size_bytes": 12812486,
+  "sha1": "2FBBDAC3191BE7990DF1AD28A227EE197A47642C",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

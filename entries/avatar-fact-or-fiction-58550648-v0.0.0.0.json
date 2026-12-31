@@ -1,0 +1,19 @@
+{
+  "id": "avatar-fact-or-fiction-58550648-v0.0.0.0",
+  "title": "Avatar Fact or Fiction",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Avatar Fact or Fiction (Title ID: 58550648, v0.0.0.0).",
+  "title_id": "58550648",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Avatar%20Fact%20or%20Fiction_58550648_v0.0.0.0.zip",
+  "size_bytes": 7270598,
+  "sha1": "1B38DDB9A95821375F3F2CB44958CA9C4295481D",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

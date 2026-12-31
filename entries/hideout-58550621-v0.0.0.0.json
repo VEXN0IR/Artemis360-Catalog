@@ -1,0 +1,19 @@
+{
+  "id": "hideout-58550621-v0.0.0.0",
+  "title": "Hideout!",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Hideout! (Title ID: 58550621, v0.0.0.0).",
+  "title_id": "58550621",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Hideout%21_58550621_v0.0.0.0.zip",
+  "size_bytes": 44835014,
+  "sha1": "8B4BE683655CD162CFE337CAEF9CE50F63AE1F6D",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

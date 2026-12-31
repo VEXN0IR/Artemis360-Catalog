@@ -1,0 +1,19 @@
+{
+  "id": "action-arcade-wrestling-58550652-v0.0.0.0",
+  "title": "Action Arcade Wrestling",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Action Arcade Wrestling (Title ID: 58550652, v0.0.0.0).",
+  "title_id": "58550652",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Action%20Arcade%20Wrestling_58550652_v0.0.0.0.zip",
+  "size_bytes": 43925702,
+  "sha1": "7F45F579E001B199D5566CC4D6B1F34745BBF6A9",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

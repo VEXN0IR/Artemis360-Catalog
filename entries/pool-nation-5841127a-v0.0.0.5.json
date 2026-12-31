@@ -1,0 +1,19 @@
+{
+  "id": "pool-nation-5841127a-v0.0.0.5",
+  "title": "Pool Nation",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Demos",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.5",
+  "description": "Pool Nation (Title ID: 5841127A, v0.0.0.5).",
+  "title_id": "5841127A",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_game_trials/Pool%20Nation_5841127A_v0.0.0.5.zip",
+  "size_bytes": 1200357574,
+  "sha1": "AB97648F435D85BFC4B7644ADC27F8CDEB9B72F1",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

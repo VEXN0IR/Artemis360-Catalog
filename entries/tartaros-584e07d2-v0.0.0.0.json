@@ -1,0 +1,19 @@
+{
+  "id": "tartaros-584e07d2-v0.0.0.0",
+  "title": "Tartaros",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Tartaros (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Tartaros_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 68927686,
+  "sha1": "141B6568631E23F329AF7308AA988C53BC82BE42",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

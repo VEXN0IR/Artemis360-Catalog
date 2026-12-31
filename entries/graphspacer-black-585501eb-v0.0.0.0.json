@@ -1,0 +1,19 @@
+{
+  "id": "graphspacer-black-585501eb-v0.0.0.0",
+  "title": "GraphSpacer Black",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "GraphSpacer Black (Title ID: 585501EB, v0.0.0.0).",
+  "title_id": "585501EB",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/GraphSpacer%20Black_585501EB_v0.0.0.0.zip",
+  "size_bytes": 44953798,
+  "sha1": "E38F3A859D8E4B73B153D59A1D9D4467ACB53043",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

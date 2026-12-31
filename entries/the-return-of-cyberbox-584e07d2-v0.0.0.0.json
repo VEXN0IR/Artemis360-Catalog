@@ -1,0 +1,19 @@
+{
+  "id": "the-return-of-cyberbox-584e07d2-v0.0.0.0",
+  "title": "The Return of CyberBox",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "The Return of CyberBox (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/The%20Return%20of%20CyberBox_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 20279494,
+  "sha1": "DDA740DE6D5890E2E1023D41A91FA395FDDD7D14",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

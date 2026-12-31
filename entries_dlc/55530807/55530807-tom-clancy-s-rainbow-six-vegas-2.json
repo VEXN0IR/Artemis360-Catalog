@@ -1,0 +1,15 @@
+{
+  "id": "55530807-tom-clancy-s-rainbow-six-vegas-2",
+  "title": "Tom Clancy's Rainbow Six Vegas 2",
+  "name": "Tom Clancy's Rainbow Six Vegas 2",
+  "title_id": "55530807",
+  "game_title": "TC's RainbowSix Vegas2",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Tom%20Clancy%27s%20Rainbow%20Six%20Vegas%202_55530807.zip",
+  "size_bytes": 717599414,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "the-legend-of-spyro-dawn-of-the-dragon-565507f9-v0.0.0.3",
+  "title": "The Legend of Spyro Dawn of the Dragon",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.3",
+  "description": "The Legend of Spyro Dawn of the Dragon (Title ID: 565507F9, v0.0.0.3).",
+  "title_id": "565507F9",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_8/The%20Legend%20of%20Spyro%20Dawn%20of%20the%20Dragon_565507F9_v0.0.0.3.zip",
+  "size_bytes": 7232106790,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "609A34987615B55E87AB2828BA39A663EB80D0DA",
+  "requires_auth": false
+}

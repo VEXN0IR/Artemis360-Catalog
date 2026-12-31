@@ -1,0 +1,19 @@
+{
+  "id": "bizzy-bee-585504c6-v0.0.0.0",
+  "title": "Bizzy Bee",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Bizzy Bee (Title ID: 585504C6, v0.0.0.0).",
+  "title_id": "585504C6",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Bizzy%20Bee_585504C6_v0.0.0.0.zip",
+  "size_bytes": 10875078,
+  "sha1": "192EA09B6D42521AFC8C4F4B8E1DF10E64B4B855",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

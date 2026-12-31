@@ -1,0 +1,19 @@
+{
+  "id": "mahjong-moves-mini-58550eef-v0.0.0.0",
+  "title": "Mahjong Moves Mini",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Mahjong Moves Mini (Title ID: 58550EEF, v0.0.0.0).",
+  "title_id": "58550EEF",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Mahjong%20Moves%20Mini_58550EEF_v0.0.0.0.zip",
+  "size_bytes": 152522950,
+  "sha1": "A6A7C52CE19D031E42D7F73294D78C8328E11628",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

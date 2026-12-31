@@ -1,0 +1,19 @@
+{
+  "id": "kof-neowave-534e07de-v0.0.0.0",
+  "title": "KOF NEOWAVE",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "KOF NEOWAVE (Title ID: 534E07DE, v0.0.0.0).",
+  "title_id": "534E07DE",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbox_original_games/KOF%20NEOWAVE_534E07DE_v0.0.0.0.zip",
+  "size_bytes": 1510117574,
+  "sha1": "8C23A01E1225CB939625CC921A55EE72AFC8C003",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

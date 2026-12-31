@@ -1,0 +1,19 @@
+{
+  "id": "killa-hurtz-585505d2-v0.0.0.0",
+  "title": "Killa Hurtz",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Killa Hurtz (Title ID: 585505D2, v0.0.0.0).",
+  "title_id": "585505D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Killa%20Hurtz_585505D2_v0.0.0.0.zip",
+  "size_bytes": 131391686,
+  "sha1": "87C575CCFDEB7C3F89B015A8BC87ED9BF656CC65",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

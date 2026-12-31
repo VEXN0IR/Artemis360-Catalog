@@ -1,0 +1,19 @@
+{
+  "id": "persona-4-the-ultimate-in-mayonaka-arena-453907d2-v0.0.0.8",
+  "title": "Persona 4 The Ultimate in Mayonaka Arena",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.8",
+  "description": "Persona 4 The Ultimate in Mayonaka Arena (Title ID: 453907D2, v0.0.0.8).",
+  "title_id": "453907D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_6/Persona%204%20The%20Ultimate%20in%20Mayonaka%20Arena_453907D2_v0.0.0.8.zip",
+  "size_bytes": 4265939238,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "5AF4F2D942B973FAEE7F44D9CA473F1ACD1F7955",
+  "requires_auth": false
+}

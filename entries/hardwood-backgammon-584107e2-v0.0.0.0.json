@@ -1,0 +1,19 @@
+{
+  "id": "hardwood-backgammon-584107e2-v0.0.0.0",
+  "title": "Hardwood Backgammon",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Hardwood Backgammon (Title ID: 584107E2, v0.0.0.0).",
+  "title_id": "584107E2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Hardwood%20Backgammon_584107E2_v0.0.0.0.zip",
+  "size_bytes": 19644614,
+  "sha1": "EBF1F77A0F99A6D971342D56749661FE5488D3F0",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

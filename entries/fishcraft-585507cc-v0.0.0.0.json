@@ -1,0 +1,19 @@
+{
+  "id": "fishcraft-585507cc-v0.0.0.0",
+  "title": "FishCraft",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "FishCraft (Title ID: 585507CC, v0.0.0.0).",
+  "title_id": "585507CC",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/FishCraft_585507CC_v0.0.0.0.zip",
+  "size_bytes": 66572486,
+  "sha1": "7BD3838B537AA301FF82B5E168CEFB4A5840EF13",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

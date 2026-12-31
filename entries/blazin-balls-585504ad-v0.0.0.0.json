@@ -1,0 +1,19 @@
+{
+  "id": "blazin-balls-585504ad-v0.0.0.0",
+  "title": "Blazin' Balls",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Blazin' Balls (Title ID: 585504AD, v0.0.0.0).",
+  "title_id": "585504AD",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Blazin%27%20Balls_585504AD_v0.0.0.0.zip",
+  "size_bytes": 4452550,
+  "sha1": "793BE9C30D495F94C480EA8654AB68D1F92F6049",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

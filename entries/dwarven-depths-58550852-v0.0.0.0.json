@@ -1,0 +1,19 @@
+{
+  "id": "dwarven-depths-58550852-v0.0.0.0",
+  "title": "Dwarven Depths",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Dwarven Depths (Title ID: 58550852, v0.0.0.0).",
+  "title_id": "58550852",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Dwarven%20Depths_58550852_v0.0.0.0.zip",
+  "size_bytes": 27959494,
+  "sha1": "28AA0BFA39B6E6B96049A7260E359C8F62453245",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

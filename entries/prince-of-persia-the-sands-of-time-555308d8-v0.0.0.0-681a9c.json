@@ -1,0 +1,19 @@
+{
+  "id": "prince-of-persia-the-sands-of-time-555308d8-v0.0.0.0-681a9c",
+  "title": "Prince of Persia The Sands of Time",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Prince of Persia The Sands of Time (Title ID: 555308D8, v0.0.0.0).",
+  "title_id": "555308D8",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbox_original_games/Prince%20of%20Persia%20The%20Sands%20of%20Time_555308D8_v0.0.0.0_8579A465D78CD95FC53E03F990CA4DB050B8CE1B.zip",
+  "size_bytes": 3407618342,
+  "sha1": "B8EA65A3E82547EA311432997EEA69A022B76124",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

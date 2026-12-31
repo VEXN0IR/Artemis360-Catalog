@@ -1,0 +1,19 @@
+{
+  "id": "earth-shaker-58550436-v0.0.0.0",
+  "title": "Earth Shaker",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Earth Shaker (Title ID: 58550436, v0.0.0.0).",
+  "title_id": "58550436",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Earth%20Shaker_58550436_v0.0.0.0.zip",
+  "size_bytes": 6484166,
+  "sha1": "2F0497FBA61F457930672A76492ACBF0C509C547",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

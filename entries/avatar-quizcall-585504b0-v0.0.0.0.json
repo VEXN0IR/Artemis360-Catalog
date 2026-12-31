@@ -1,0 +1,19 @@
+{
+  "id": "avatar-quizcall-585504b0-v0.0.0.0",
+  "title": "Avatar QuizCall",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Avatar QuizCall (Title ID: 585504B0, v0.0.0.0).",
+  "title_id": "585504B0",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Avatar%20QuizCall_585504B0_v0.0.0.0.zip",
+  "size_bytes": 52007110,
+  "sha1": "4AB8711ACB00B8B5C5D5F23E132CF213BB6A37F8",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

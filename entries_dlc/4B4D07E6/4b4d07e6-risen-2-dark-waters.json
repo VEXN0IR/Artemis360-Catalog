@@ -1,0 +1,15 @@
+{
+  "id": "4b4d07e6-risen-2-dark-waters",
+  "title": "Risen 2 Dark Waters",
+  "name": "Risen 2 Dark Waters",
+  "title_id": "4B4D07E6",
+  "game_title": "Risen 2: Dark Waters",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Risen%202%20Dark%20Waters_4B4D07E6.zip",
+  "size_bytes": 1704582,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

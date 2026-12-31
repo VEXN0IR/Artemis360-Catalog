@@ -1,0 +1,15 @@
+{
+  "id": "5553083b-assassin-s-creed-ii-special-edition",
+  "title": "Assassin's Creed II Special Edition",
+  "name": "Assassin's Creed II Special Edition",
+  "title_id": "5553083B",
+  "game_title": "Assassin's Creed II",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Assassin%27s%20Creed%20II%20Special%20Edition_5553083B.zip",
+  "size_bytes": 3050836666,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

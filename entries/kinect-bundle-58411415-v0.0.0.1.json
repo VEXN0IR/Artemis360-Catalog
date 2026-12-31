@@ -1,0 +1,19 @@
+{
+  "id": "kinect-bundle-58411415-v0.0.0.1",
+  "title": "Kinect Bundle",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.1",
+  "description": "Kinect Bundle (Title ID: 58411415, v0.0.0.1).",
+  "title_id": "58411415",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Kinect%20Bundle_58411415_v0.0.0.1.zip",
+  "size_bytes": 10170566,
+  "sha1": "527FD5DE59E526927D87380311CC6ECFC5CA19B0",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

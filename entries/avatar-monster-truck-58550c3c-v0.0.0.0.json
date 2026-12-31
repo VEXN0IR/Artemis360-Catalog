@@ -1,0 +1,19 @@
+{
+  "id": "avatar-monster-truck-58550c3c-v0.0.0.0",
+  "title": "Avatar Monster Truck",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Avatar Monster Truck (Title ID: 58550C3C, v0.0.0.0).",
+  "title_id": "58550C3C",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Avatar%20Monster%20Truck_58550C3C_v0.0.0.0.zip",
+  "size_bytes": 55939270,
+  "sha1": "89E53C057D44F6989CB967EA5E173F44FA66AC68",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

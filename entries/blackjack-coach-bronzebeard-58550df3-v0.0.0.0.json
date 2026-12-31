@@ -1,0 +1,19 @@
+{
+  "id": "blackjack-coach-bronzebeard-58550df3-v0.0.0.0",
+  "title": "Blackjack - Coach Bronzebeard",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Blackjack - Coach Bronzebeard (Title ID: 58550DF3, v0.0.0.0).",
+  "title_id": "58550DF3",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Blackjack%20-%20Coach%20Bronzebeard_58550DF3_v0.0.0.0.zip",
+  "size_bytes": 20308166,
+  "sha1": "7ED8EC401769C4187A8F493D70508229C1A47E5F",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

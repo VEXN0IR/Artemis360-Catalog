@@ -1,0 +1,19 @@
+{
+  "id": "apple-jack-58550530-v0.0.0.0",
+  "title": "Apple Jack",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Apple Jack (Title ID: 58550530, v0.0.0.0).",
+  "title_id": "58550530",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Apple%20Jack_58550530_v0.0.0.0.zip",
+  "size_bytes": 44609734,
+  "sha1": "583CAEF1C9CFC085DB775B2BD1AAFD8221E459F2",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

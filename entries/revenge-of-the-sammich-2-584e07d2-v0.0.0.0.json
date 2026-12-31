@@ -1,0 +1,19 @@
+{
+  "id": "revenge-of-the-sammich-2-584e07d2-v0.0.0.0",
+  "title": "Revenge of the Sammich 2",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Revenge of the Sammich 2 (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Revenge%20of%20the%20Sammich%202_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 3813574,
+  "sha1": "CB41576220F142B022CC22D510494791F926E8AE",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "nickelodeon-spongebob-s-truth-or-square-54510850-v0.0.0.6",
+  "title": "Nickelodeon SpongeBob's Truth or Square",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.6",
+  "description": "Nickelodeon SpongeBob's Truth or Square (Title ID: 54510850, v0.0.0.6).",
+  "title_id": "54510850",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_6/Nickelodeon%20SpongeBob%27s%20Truth%20or%20Square_54510850_v0.0.0.6.zip",
+  "size_bytes": 4174512422,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "53F318EC0475D8983113362FC1E28CB8C284C576",
+  "requires_auth": false
+}

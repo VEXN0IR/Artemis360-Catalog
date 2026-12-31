@@ -1,0 +1,25 @@
+{
+  "id": "tu_5451082a_4be0a7f8_00000002_1",
+  "title": "UFC 2009 Undisputed · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "5451082A",
+  "media_id": "4BE0A7F8",
+  "base_version": "00000002",
+  "package_type": "raw_tu",
+  "tu_file": "TU_1A5221A_0000008000000.0000000000082",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=21299",
+  "size_bytes": 2052096,
+  "added_date": "2011-06-08",
+  "description": "Official title update 1 for the disc with media ID 4BE0A7F8 (base version 00000002), from XboxUnity.",
+  "_unity": {
+    "tuid": "21299",
+    "xboxunity_media": "4BE0A7F8",
+    "xboxunity_base": "00000002",
+    "xboxunity_hash": "8A4FCC45AF475CDD3C1BC3E4377BCAD804CB82E5",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

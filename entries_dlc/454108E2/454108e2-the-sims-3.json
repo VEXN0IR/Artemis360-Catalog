@@ -1,0 +1,15 @@
+{
+  "id": "454108e2-the-sims-3",
+  "title": "The Sims 3",
+  "name": "The Sims 3",
+  "title_id": "454108E2",
+  "game_title": "The Sims 3",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/The%20Sims%203_454108E2.zip",
+  "size_bytes": 57566,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

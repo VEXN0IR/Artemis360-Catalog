@@ -1,0 +1,15 @@
+{
+  "id": "464f0800-payday-2",
+  "title": "Payday 2",
+  "name": "Payday 2",
+  "title_id": "464F0800",
+  "game_title": "PAYDAY 2",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Payday%202_464F0800.zip",
+  "size_bytes": 1485673986,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

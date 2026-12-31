@@ -1,0 +1,19 @@
+{
+  "id": "firing-range-585509e1-v0.0.0.0",
+  "title": "Firing Range",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Firing Range (Title ID: 585509E1, v0.0.0.0).",
+  "title_id": "585509E1",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Firing%20Range_585509E1_v0.0.0.0.zip",
+  "size_bytes": 25866438,
+  "sha1": "488398542DB2FDA63B29D77B4F9A8A0AD3E87704",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

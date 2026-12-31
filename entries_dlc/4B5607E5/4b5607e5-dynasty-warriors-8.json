@@ -1,0 +1,15 @@
+{
+  "id": "4b5607e5-dynasty-warriors-8",
+  "title": "Dynasty Warriors 8",
+  "name": "Dynasty Warriors 8",
+  "title_id": "4B5607E5",
+  "game_title": "Dynasty Warriors 8",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Dynasty%20Warriors%208_4B5607E5.zip",
+  "size_bytes": 5159991068,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

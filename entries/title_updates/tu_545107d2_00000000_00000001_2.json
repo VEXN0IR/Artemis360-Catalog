@@ -1,0 +1,25 @@
+{
+  "id": "tu_545107d2_00000000_00000001_2",
+  "title": "The Outfit · Title Update 2",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU2",
+  "title_id": "545107D2",
+  "media_id": "00000000",
+  "base_version": "00000001",
+  "package_type": "raw_tu",
+  "tu_file": "TU_1A521UI_0000004000000.00000000000G1",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=21107",
+  "size_bytes": 1245184,
+  "added_date": "2011-06-08",
+  "description": "Official title update 2 for the disc with media ID 00000000 (base version 00000001), from XboxUnity.",
+  "_unity": {
+    "tuid": "21107",
+    "xboxunity_media": "56356074",
+    "xboxunity_base": "00000001",
+    "xboxunity_hash": "650C20766AC13B6DE22D2326CAC61127481C9878",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

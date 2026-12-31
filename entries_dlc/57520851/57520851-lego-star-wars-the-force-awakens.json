@@ -1,0 +1,15 @@
+{
+  "id": "57520851-lego-star-wars-the-force-awakens",
+  "title": "LEGO Star Wars The Force Awakens",
+  "name": "LEGO Star Wars The Force Awakens",
+  "title_id": "57520851",
+  "game_title": "LEGO® Star Wars™: The Force Awakens",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/LEGO%20Star%20Wars%20The%20Force%20Awakens_57520851.zip",
+  "size_bytes": 751749462,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

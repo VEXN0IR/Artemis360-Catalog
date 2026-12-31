@@ -1,0 +1,19 @@
+{
+  "id": "nfl-tour-45410835-v0.0.0.4",
+  "title": "NFL Tour",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.4",
+  "description": "NFL Tour (Title ID: 45410835, v0.0.0.4).",
+  "title_id": "45410835",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_6/NFL%20Tour_45410835_v0.0.0.4.zip",
+  "size_bytes": 3521958182,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "844C7FBA4EE7F8A591C7014970D035400785921D",
+  "requires_auth": false
+}

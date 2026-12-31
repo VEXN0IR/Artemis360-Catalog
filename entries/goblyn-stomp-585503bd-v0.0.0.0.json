@@ -1,0 +1,19 @@
+{
+  "id": "goblyn-stomp-585503bd-v0.0.0.0",
+  "title": "Goblyn Stomp",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Goblyn Stomp (Title ID: 585503BD, v0.0.0.0).",
+  "title_id": "585503BD",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Goblyn%20Stomp_585503BD_v0.0.0.0.zip",
+  "size_bytes": 20861126,
+  "sha1": "A6A4AC26D9BF2F550DD6BF838464DBC2D01E4A72",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

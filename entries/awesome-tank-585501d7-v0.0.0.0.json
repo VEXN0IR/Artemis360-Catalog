@@ -1,0 +1,19 @@
+{
+  "id": "awesome-tank-585501d7-v0.0.0.0",
+  "title": "Awesome Tank",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Awesome Tank (Title ID: 585501D7, v0.0.0.0).",
+  "title_id": "585501D7",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Awesome%20Tank_585501D7_v0.0.0.0.zip",
+  "size_bytes": 46727366,
+  "sha1": "7F89F4585E317DDB3009E3BCA718ADDCBDA63152",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "powa-volley-584e07d2-v0.0.0.0",
+  "title": "Powa Volley",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Powa Volley (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Powa%20Volley_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 68284614,
+  "sha1": "BC0C88C3024C2EA40AC860AEDCF62591F252F0C5",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

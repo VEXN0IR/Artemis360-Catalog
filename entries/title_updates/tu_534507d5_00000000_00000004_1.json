@@ -1,0 +1,25 @@
+{
+  "id": "tu_534507d5_00000000_00000004_1",
+  "title": "Full Auto · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "534507D5",
+  "media_id": "00000000",
+  "base_version": "00000004",
+  "package_type": "raw_tu",
+  "tu_file": "TU_19KA1UL_000000G000000.0000000000084",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=21496",
+  "size_bytes": 774144,
+  "added_date": "2011-06-08",
+  "description": "Official title update 1 for the disc with media ID 00000000 (base version 00000004), from XboxUnity.",
+  "_unity": {
+    "tuid": "21496",
+    "xboxunity_media": "1D5F3880",
+    "xboxunity_base": "00000004",
+    "xboxunity_hash": "7A6FCEC9B431DE421F8C57CB7444D8563067F13B",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

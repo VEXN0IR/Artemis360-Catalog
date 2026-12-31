@@ -1,0 +1,19 @@
+{
+  "id": "war-world-58410857-v0.0.1.4",
+  "title": "War World",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.1.4",
+  "description": "War World (Title ID: 58410857, v0.0.1.4).",
+  "title_id": "58410857",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/War%20World_58410857_v0.0.1.4.zip",
+  "size_bytes": 148369606,
+  "sha1": "AA5DCCFE22CFB9FEBD885BCA9AE532F66EDDDCAD",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

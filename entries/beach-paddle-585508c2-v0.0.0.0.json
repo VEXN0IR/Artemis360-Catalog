@@ -1,0 +1,19 @@
+{
+  "id": "beach-paddle-585508c2-v0.0.0.0",
+  "title": "Beach Paddle",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Beach Paddle (Title ID: 585508C2, v0.0.0.0).",
+  "title_id": "585508C2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Beach%20Paddle_585508C2_v0.0.0.0.zip",
+  "size_bytes": 29683910,
+  "sha1": "AE516AB58DF44A76CA1B233E273DE0E88C8A5004",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

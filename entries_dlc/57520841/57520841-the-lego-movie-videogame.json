@@ -1,0 +1,15 @@
+{
+  "id": "57520841-the-lego-movie-videogame",
+  "title": "The LEGO Movie Videogame",
+  "name": "The LEGO Movie Videogame",
+  "title_id": "57520841",
+  "game_title": "LEGO Movie Videogame",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/The%20LEGO%20Movie%20Videogame_57520841.zip",
+  "size_bytes": 159972,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

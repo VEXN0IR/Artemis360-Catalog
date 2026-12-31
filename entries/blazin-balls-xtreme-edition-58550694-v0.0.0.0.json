@@ -1,0 +1,19 @@
+{
+  "id": "blazin-balls-xtreme-edition-58550694-v0.0.0.0",
+  "title": "Blazin' Balls Xtreme Edition",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Blazin' Balls Xtreme Edition (Title ID: 58550694, v0.0.0.0).",
+  "title_id": "58550694",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Blazin%27%20Balls%20Xtreme%20Edition_58550694_v0.0.0.0.zip",
+  "size_bytes": 48750790,
+  "sha1": "CF5E1D06987200B4804BCB24E551E4FE9E1A35B7",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,15 @@
+{
+  "id": "584108b7-castle-crashers",
+  "title": "Castle Crashers",
+  "name": "Castle Crashers",
+  "title_id": "584108B7",
+  "game_title": "Castle Crashers",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Castle%20Crashers_584108B7.zip",
+  "size_bytes": 431054,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

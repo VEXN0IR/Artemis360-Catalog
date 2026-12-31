@@ -1,0 +1,19 @@
+{
+  "id": "amniotic-58550349-v0.0.0.0",
+  "title": "Amniotic",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Amniotic (Title ID: 58550349, v0.0.0.0).",
+  "title_id": "58550349",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Amniotic_58550349_v0.0.0.0.zip",
+  "size_bytes": 10219718,
+  "sha1": "C1103ED2BA82E5806ADFC4355A590B6194B5A49B",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

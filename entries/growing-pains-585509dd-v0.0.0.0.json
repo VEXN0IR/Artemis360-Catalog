@@ -1,0 +1,19 @@
+{
+  "id": "growing-pains-585509dd-v0.0.0.0",
+  "title": "Growing Pains",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Growing Pains (Title ID: 585509DD, v0.0.0.0).",
+  "title_id": "585509DD",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Growing%20Pains_585509DD_v0.0.0.0.zip",
+  "size_bytes": 25895110,
+  "sha1": "524138F3F8811D620469D958AB3E10A832B30937",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

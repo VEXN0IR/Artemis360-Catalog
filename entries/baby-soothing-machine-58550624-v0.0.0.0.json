@@ -1,0 +1,19 @@
+{
+  "id": "baby-soothing-machine-58550624-v0.0.0.0",
+  "title": "Baby Soothing Machine",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Baby Soothing Machine (Title ID: 58550624, v0.0.0.0).",
+  "title_id": "58550624",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Baby%20Soothing%20Machine_58550624_v0.0.0.0.zip",
+  "size_bytes": 50430150,
+  "sha1": "EC62E28AE76A79B0CB2CC0076E5D6338244EBA68",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

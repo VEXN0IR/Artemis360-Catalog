@@ -1,0 +1,25 @@
+{
+  "id": "tu_484507d8_7960d7e6_00000005_4",
+  "title": "Don Bradman Cricket 14 · Title Update 4",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU4",
+  "title_id": "484507D8",
+  "media_id": "7960D7E6",
+  "base_version": "00000005",
+  "package_type": "raw_tu",
+  "tu_file": "tu00000005_00000000",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=23867",
+  "size_bytes": 36708352,
+  "added_date": "2014-09-18",
+  "description": "Official title update 4 for the disc with media ID 7960D7E6 (base version 00000005), from XboxUnity.",
+  "_unity": {
+    "tuid": "23867",
+    "xboxunity_media": "7960D7E6",
+    "xboxunity_base": "00000005",
+    "xboxunity_hash": "9FFE79556AE5D313D22C53D2820259AF701C8C19",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

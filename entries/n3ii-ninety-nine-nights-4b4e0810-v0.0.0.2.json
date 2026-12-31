@@ -1,0 +1,19 @@
+{
+  "id": "n3ii-ninety-nine-nights-4b4e0810-v0.0.0.2",
+  "title": "N3II Ninety-Nine Nights",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.2",
+  "description": "N3II Ninety-Nine Nights (Title ID: 4B4E0810, v0.0.0.2).",
+  "title_id": "4B4E0810",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_6/N3II%20Ninety-Nine%20Nights_4B4E0810_v0.0.0.2.zip",
+  "size_bytes": 4069945638,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "A5922A26849548A66A0DEC2BB526933B0D6990BA",
+  "requires_auth": false
+}

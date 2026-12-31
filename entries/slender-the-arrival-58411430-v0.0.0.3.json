@@ -1,0 +1,19 @@
+{
+  "id": "slender-the-arrival-58411430-v0.0.0.3",
+  "title": "Slender The Arrival",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.3",
+  "description": "Slender The Arrival (Title ID: 58411430, v0.0.0.3).",
+  "title_id": "58411430",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Slender%20The%20Arrival_58411430_v0.0.0.3.zip",
+  "size_bytes": 650121414,
+  "sha1": "B107A6849FE9054E737DE75642F6D8A46FFA3C16",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,25 @@
+{
+  "id": "tu_4e4d0855_6feb834a_00000002_1",
+  "title": "The Witcher 2 · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "4E4D0855",
+  "media_id": "6FEB834A",
+  "base_version": "00000002",
+  "package_type": "raw_tu",
+  "tu_file": "TU_174Q22L_0000008000000.0000000000082",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=22274",
+  "size_bytes": 4083712,
+  "added_date": "2012-04-06",
+  "description": "Official title update 1 for the disc with media ID 6FEB834A (base version 00000002), from XboxUnity.",
+  "_unity": {
+    "tuid": "22274",
+    "xboxunity_media": "6FEB834A",
+    "xboxunity_base": "00000002",
+    "xboxunity_hash": "97E1707AF267FA1C1802675DEC6B92C701030ED7",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

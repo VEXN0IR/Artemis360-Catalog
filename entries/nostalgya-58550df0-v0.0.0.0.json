@@ -1,0 +1,19 @@
+{
+  "id": "nostalgya-58550df0-v0.0.0.0",
+  "title": "Nostalgya",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Nostalgya (Title ID: 58550DF0, v0.0.0.0).",
+  "title_id": "58550DF0",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Nostalgya_58550DF0_v0.0.0.0.zip",
+  "size_bytes": 31154374,
+  "sha1": "A4ABA3A5A4B459114E2F9EE38653F7F0C03350DC",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "battlesweeper-5855018b-v0.0.0.0",
+  "title": "BattleSweeper",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "BattleSweeper (Title ID: 5855018B, v0.0.0.0).",
+  "title_id": "5855018B",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/BattleSweeper_5855018B_v0.0.0.0.zip",
+  "size_bytes": 11526342,
+  "sha1": "6D23E0F96FB3F6B726E9035B5777BA52455C3A49",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

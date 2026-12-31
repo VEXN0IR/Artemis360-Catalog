@@ -1,0 +1,19 @@
+{
+  "id": "deathspank-58410a6f-v0.0.1.4",
+  "title": "DeathSpank",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.1.4",
+  "description": "DeathSpank (Title ID: 58410A6F, v0.0.1.4).",
+  "title_id": "58410A6F",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/DeathSpank_58410A6F_v0.0.1.4.zip",
+  "size_bytes": 1074229446,
+  "sha1": "B066F0691D2EF9BCAC2DF550BFCBD85908AADA76",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

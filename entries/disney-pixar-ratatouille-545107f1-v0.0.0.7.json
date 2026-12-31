@@ -1,0 +1,19 @@
+{
+  "id": "disney-pixar-ratatouille-545107f1-v0.0.0.7",
+  "title": "Disney Pixar Ratatouille",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.7",
+  "description": "Disney Pixar Ratatouille (Title ID: 545107F1, v0.0.0.7).",
+  "title_id": "545107F1",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_3/Disney%20Pixar%20Ratatouille_545107F1_v0.0.0.7.zip",
+  "size_bytes": 6192165158,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "E628F63C1E271A3BFE6BEA5A25C58394D76D21A9",
+  "requires_auth": false
+}

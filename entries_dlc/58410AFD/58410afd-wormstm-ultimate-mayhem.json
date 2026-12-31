@@ -1,0 +1,15 @@
+{
+  "id": "58410afd-wormstm-ultimate-mayhem",
+  "title": "Worms™ Ultimate Mayhem",
+  "name": "Worms™ Ultimate Mayhem",
+  "title_id": "58410AFD",
+  "game_title": "Worms: Ultimate Mayhem",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Worms%E2%84%A2%20Ultimate%20Mayhem_58410AFD.zip",
+  "size_bytes": 1237652,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

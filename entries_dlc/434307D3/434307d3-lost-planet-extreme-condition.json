@@ -1,0 +1,15 @@
+{
+  "id": "434307d3-lost-planet-extreme-condition",
+  "title": "Lost Planet Extreme Condition",
+  "name": "Lost Planet Extreme Condition",
+  "title_id": "434307D3",
+  "game_title": "LOST PLANET",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Lost%20Planet%20Extreme%20Condition_434307D3.zip",
+  "size_bytes": 660407254,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

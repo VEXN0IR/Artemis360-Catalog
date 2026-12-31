@@ -1,0 +1,15 @@
+{
+  "id": "58480831-i-am-super",
+  "title": "I Am Super!",
+  "name": "I Am Super!",
+  "title_id": "58480831",
+  "game_title": "I Am Super!",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/I%20Am%20Super%21_58480831.zip",
+  "size_bytes": 173195486,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

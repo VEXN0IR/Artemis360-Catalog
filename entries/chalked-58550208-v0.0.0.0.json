@@ -1,0 +1,19 @@
+{
+  "id": "chalked-58550208-v0.0.0.0",
+  "title": "Chalked",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Chalked (Title ID: 58550208, v0.0.0.0).",
+  "title_id": "58550208",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Chalked_58550208_v0.0.0.0.zip",
+  "size_bytes": 139309254,
+  "sha1": "D52F56C6D0DFD271AFD0C33049103D4E5E160AED",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

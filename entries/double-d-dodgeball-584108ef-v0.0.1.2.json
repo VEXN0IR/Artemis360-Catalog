@@ -1,0 +1,19 @@
+{
+  "id": "double-d-dodgeball-584108ef-v0.0.1.2",
+  "title": "Double D Dodgeball",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Demos",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.1.2",
+  "description": "Double D Dodgeball (Title ID: 584108EF, v0.0.1.2).",
+  "title_id": "584108EF",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_game_trials/Double%20D%20Dodgeball_584108EF_v0.0.1.2.zip",
+  "size_bytes": 17944774,
+  "sha1": "4CC8EBB6A3045BD5CC4EC2F34F0C050217381554",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

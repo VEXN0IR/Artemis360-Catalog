@@ -1,0 +1,19 @@
+{
+  "id": "lootfest-585508d8-v0.0.0.0",
+  "title": "Lootfest",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Lootfest (Title ID: 585508D8, v0.0.0.0).",
+  "title_id": "585508D8",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Lootfest_585508D8_v0.0.0.0.zip",
+  "size_bytes": 44548294,
+  "sha1": "B592AB54D3F010D7876BB687E50D02DA5BC14C58",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

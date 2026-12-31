@@ -1,0 +1,15 @@
+{
+  "id": "58480812-build-a-buddy",
+  "title": "Build A Buddy",
+  "name": "Build A Buddy",
+  "title_id": "58480812",
+  "game_title": "Build A Buddy",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Build%20A%20Buddy_58480812.zip",
+  "size_bytes": 259735778,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

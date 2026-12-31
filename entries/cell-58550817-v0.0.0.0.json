@@ -1,0 +1,19 @@
+{
+  "id": "cell-58550817-v0.0.0.0",
+  "title": "Cell",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Cell (Title ID: 58550817, v0.0.0.0).",
+  "title_id": "58550817",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Cell_58550817_v0.0.0.0.zip",
+  "size_bytes": 12275910,
+  "sha1": "3830DD5DDBF6AC598E48AB194D42EA3775839D0B",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

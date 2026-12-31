@@ -1,0 +1,19 @@
+{
+  "id": "disney-infinity-2.0-play-without-limits-4256082c-v0.0.0.26",
+  "title": "Disney Infinity 2.0 Play Without Limits",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.26",
+  "description": "Disney Infinity 2.0 Play Without Limits (Title ID: 4256082C, v0.0.0.26).",
+  "title_id": "4256082C",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_3/Disney%20Infinity%202.0%20Play%20Without%20Limits_4256082C_v0.0.0.26.zip",
+  "size_bytes": 6853550374,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "D82108A633E62E2A28BEF832C61FCC0005769972",
+  "requires_auth": false
+}

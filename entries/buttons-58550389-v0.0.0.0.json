@@ -1,0 +1,19 @@
+{
+  "id": "buttons-58550389-v0.0.0.0",
+  "title": "Buttons",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Buttons (Title ID: 58550389, v0.0.0.0).",
+  "title_id": "58550389",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Buttons_58550389_v0.0.0.0.zip",
+  "size_bytes": 24457414,
+  "sha1": "5E5DB05F3AE1656ED0935941955919BB92CE674B",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "larry-s-loot-58550cf9-v0.0.0.0",
+  "title": "Larry's Loot",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Larry's Loot (Title ID: 58550CF9, v0.0.0.0).",
+  "title_id": "58550CF9",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Larry%27s%20Loot_58550CF9_v0.0.0.0.zip",
+  "size_bytes": 19534022,
+  "sha1": "F5022E8E4AABC4CEAAD42C716796631E41425C49",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

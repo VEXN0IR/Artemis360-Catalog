@@ -1,0 +1,15 @@
+{
+  "id": "4b5907d8-the-first-templar",
+  "title": "The First Templar",
+  "name": "The First Templar",
+  "title_id": "4B5907D8",
+  "game_title": "The First Templar",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/The%20First%20Templar_4B5907D8.zip",
+  "size_bytes": 565458,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

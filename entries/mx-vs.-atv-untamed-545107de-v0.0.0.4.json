@@ -1,0 +1,19 @@
+{
+  "id": "mx-vs.-atv-untamed-545107de-v0.0.0.4",
+  "title": "MX vs. ATV Untamed",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.4",
+  "description": "MX vs. ATV Untamed (Title ID: 545107DE, v0.0.0.4).",
+  "title_id": "545107DE",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_6/MX%20vs.%20ATV%20Untamed_545107DE_v0.0.0.4.zip",
+  "size_bytes": 2945745190,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "8FA583B006931BD897B0CC288F44E596E6810BF0",
+  "requires_auth": false
+}

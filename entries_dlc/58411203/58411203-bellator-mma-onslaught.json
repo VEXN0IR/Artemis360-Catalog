@@ -1,0 +1,15 @@
+{
+  "id": "58411203-bellator-mma-onslaught",
+  "title": "Bellator MMA Onslaught",
+  "name": "Bellator MMA Onslaught",
+  "title_id": "58411203",
+  "game_title": "Bellator: MMA Onslaught",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Bellator%20MMA%20Onslaught_58411203.zip",
+  "size_bytes": 239937120,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

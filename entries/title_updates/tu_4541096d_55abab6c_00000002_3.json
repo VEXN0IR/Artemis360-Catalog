@@ -1,0 +1,25 @@
+{
+  "id": "tu_4541096d_55abab6c_00000002_3",
+  "title": "SSX · Title Update 3",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU3",
+  "title_id": "4541096D",
+  "media_id": "55ABAB6C",
+  "base_version": "00000002",
+  "package_type": "raw_tu",
+  "tu_file": "tu00000002_00000000",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=22466",
+  "size_bytes": 9318400,
+  "added_date": "2012-08-07",
+  "description": "Official title update 3 for the disc with media ID 55ABAB6C (base version 00000002), from XboxUnity.",
+  "_unity": {
+    "tuid": "22466",
+    "xboxunity_media": "55ABAB6C",
+    "xboxunity_base": "00000002",
+    "xboxunity_hash": "17773861C4813B19E6D66CACC25BBF9C795E5D98",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

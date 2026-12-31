@@ -1,0 +1,25 @@
+{
+  "id": "tu_57520845_319397fa_00000002_3",
+  "title": "BEYOND GOTHAM · Title Update 3",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU3",
+  "title_id": "57520845",
+  "media_id": "319397FA",
+  "base_version": "00000002",
+  "package_type": "raw_tu",
+  "tu_file": "tu00000002_00000000",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=24204",
+  "size_bytes": 62717952,
+  "added_date": "2015-02-11",
+  "description": "Official title update 3 for the disc with media ID 319397FA (base version 00000002), from XboxUnity.",
+  "_unity": {
+    "tuid": "24204",
+    "xboxunity_media": "319397FA",
+    "xboxunity_base": "00000002",
+    "xboxunity_hash": "62CF8E785676D405D5BC87AA9A110A1314221244",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

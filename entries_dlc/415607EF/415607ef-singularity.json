@@ -1,0 +1,15 @@
+{
+  "id": "415607ef-singularity",
+  "title": "Singularity",
+  "name": "Singularity",
+  "title_id": "415607EF",
+  "game_title": "Singularity",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Singularity_415607EF.zip",
+  "size_bytes": 57574,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "poker-night-2-584113dd-v0.0.0.2",
+  "title": "Poker Night 2",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.2",
+  "description": "Poker Night 2 (Title ID: 584113DD, v0.0.0.2).",
+  "title_id": "584113DD",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Poker%20Night%202_584113DD_v0.0.0.2.zip",
+  "size_bytes": 465699014,
+  "sha1": "BD5ED5056E420842243DA4C51FF6A4F5D8C6EFB6",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

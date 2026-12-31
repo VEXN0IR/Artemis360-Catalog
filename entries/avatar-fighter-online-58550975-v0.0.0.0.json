@@ -1,0 +1,19 @@
+{
+  "id": "avatar-fighter-online-58550975-v0.0.0.0",
+  "title": "Avatar Fighter Online",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Avatar Fighter Online (Title ID: 58550975, v0.0.0.0).",
+  "title_id": "58550975",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Avatar%20Fighter%20Online_58550975_v0.0.0.0.zip",
+  "size_bytes": 33108166,
+  "sha1": "A15C142223605F1A05AD85B4FB899526BFB966E1",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

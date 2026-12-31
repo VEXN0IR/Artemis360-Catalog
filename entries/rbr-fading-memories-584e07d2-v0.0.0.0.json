@@ -1,0 +1,19 @@
+{
+  "id": "rbr-fading-memories-584e07d2-v0.0.0.0",
+  "title": "RBR - Fading Memories",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "RBR - Fading Memories (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/RBR%20-%20Fading%20Memories_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 12832966,
+  "sha1": "A4936EB56E4A5117722967D2FF4B7630FD39D5C5",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

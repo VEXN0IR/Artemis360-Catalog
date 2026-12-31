@@ -1,0 +1,19 @@
+{
+  "id": "avatar-deathmatch-58550abb-v0.0.0.0",
+  "title": "Avatar Deathmatch",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Avatar Deathmatch (Title ID: 58550ABB, v0.0.0.0).",
+  "title_id": "58550ABB",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Avatar%20Deathmatch_58550ABB_v0.0.0.0.zip",
+  "size_bytes": 59482310,
+  "sha1": "6499A0A7F4F3BA53D281C408B8CA9EA824A9BD1C",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

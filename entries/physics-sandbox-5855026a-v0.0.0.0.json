@@ -1,0 +1,19 @@
+{
+  "id": "physics-sandbox-5855026a-v0.0.0.0",
+  "title": "Physics Sandbox",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Physics Sandbox (Title ID: 5855026A, v0.0.0.0).",
+  "title_id": "5855026A",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Physics%20Sandbox_5855026A_v0.0.0.0.zip",
+  "size_bytes": 38015174,
+  "sha1": "6F01027C4373A06D433C8475FE29ED433E4FCA06",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

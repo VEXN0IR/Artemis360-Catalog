@@ -1,0 +1,19 @@
+{
+  "id": "atom-58550a83-v0.0.0.0",
+  "title": "Atom",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Atom (Title ID: 58550A83, v0.0.0.0).",
+  "title_id": "58550A83",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Atom_58550A83_v0.0.0.0.zip",
+  "size_bytes": 13684934,
+  "sha1": "8B42E8C369E0EC9DA79370F03D6B33D323CEBCB0",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "miner-warfare-58550aeb-v0.0.0.0",
+  "title": "Miner Warfare",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Miner Warfare (Title ID: 58550AEB, v0.0.0.0).",
+  "title_id": "58550AEB",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Miner%20Warfare_58550AEB_v0.0.0.0.zip",
+  "size_bytes": 17256646,
+  "sha1": "D689F532AE50DD4E8245197C749154CDC76CA963",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,15 @@
+{
+  "id": "454108b1-the-beatles-rock-band",
+  "title": "The Beatles Rock Band",
+  "name": "The Beatles Rock Band",
+  "title_id": "454108B1",
+  "game_title": "The Beatles: Rock Band",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/The%20Beatles%20Rock%20Band_454108B1.zip",
+  "size_bytes": 955401882,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

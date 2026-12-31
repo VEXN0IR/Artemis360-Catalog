@@ -1,0 +1,19 @@
+{
+  "id": "warlock-584e07d2-v0.0.0.0",
+  "title": "Warlock",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Warlock (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Warlock_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 44826822,
+  "sha1": "4C5D947D8E9CAF3379927250183C2A9F6439C073",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,15 @@
+{
+  "id": "58410a71-doritos-crash-course",
+  "title": "Doritos Crash Course",
+  "name": "Doritos Crash Course",
+  "title_id": "58410A71",
+  "game_title": "Doritos Crash Course",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Doritos%20Crash%20Course_58410A71.zip",
+  "size_bytes": 5792008,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "2012-58550bb0-v0.0.0.0",
+  "title": "2012",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "2012 (Title ID: 58550BB0, v0.0.0.0).",
+  "title_id": "58550BB0",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/2012_58550BB0_v0.0.0.0.zip",
+  "size_bytes": 27443398,
+  "sha1": "40AA3910AB79592602AB5A2007818F45628B53B8",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,15 @@
+{
+  "id": "4b4e0805-pes-2010-pro-evolution-soccer",
+  "title": "PES 2010 Pro Evolution Soccer",
+  "name": "PES 2010 Pro Evolution Soccer",
+  "title_id": "4B4E0805",
+  "game_title": "PES 2010",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/PES%202010%20Pro%20Evolution%20Soccer_4B4E0805.zip",
+  "size_bytes": 166347874,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

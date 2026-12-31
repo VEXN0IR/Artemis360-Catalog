@@ -1,0 +1,19 @@
+{
+  "id": "rise-of-the-tomb-raider-53510823-v0.0.0.4",
+  "title": "Rise of the Tomb Raider",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.4",
+  "description": "Rise of the Tomb Raider (Title ID: 53510823, v0.0.0.4).",
+  "title_id": "53510823",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_7/Rise%20of%20the%20Tomb%20Raider_53510823_v0.0.0.4.zip",
+  "size_bytes": 6691287334,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "F8CFDBC0DBE5716925C1081F36B200F3B20FB3D0",
+  "requires_auth": false
+}

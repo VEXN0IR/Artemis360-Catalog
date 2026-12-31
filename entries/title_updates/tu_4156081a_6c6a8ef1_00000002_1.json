@@ -1,0 +1,25 @@
+{
+  "id": "tu_4156081a_6c6a8ef1_00000002_1",
+  "title": "Guitar Hero World Tour · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "4156081A",
+  "media_id": "6C6A8EF1",
+  "base_version": "00000002",
+  "package_type": "raw_tu",
+  "tu_file": "TU_10LC20Q_0000008000000.0000000000082",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=21466",
+  "size_bytes": 1413120,
+  "added_date": "2011-06-08",
+  "description": "Official title update 1 for the disc with media ID 6C6A8EF1 (base version 00000002), from XboxUnity.",
+  "_unity": {
+    "tuid": "21466",
+    "xboxunity_media": "6C6A8EF1",
+    "xboxunity_base": "00000002",
+    "xboxunity_hash": "E6CEDCE1BCD01797805CA875723121D8CE749BF8",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

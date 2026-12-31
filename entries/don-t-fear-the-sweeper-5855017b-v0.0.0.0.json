@@ -1,0 +1,19 @@
+{
+  "id": "don-t-fear-the-sweeper-5855017b-v0.0.0.0",
+  "title": "Don't Fear The Sweeper",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Don't Fear The Sweeper (Title ID: 5855017B, v0.0.0.0).",
+  "title_id": "5855017B",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Don%27t%20Fear%20The%20Sweeper_5855017B_v0.0.0.0.zip",
+  "size_bytes": 12808390,
+  "sha1": "7CFF9FC8C9A075FA609473B306AAD9A41A7496E2",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

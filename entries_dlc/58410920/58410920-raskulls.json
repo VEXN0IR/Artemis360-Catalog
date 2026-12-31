@@ -1,0 +1,15 @@
+{
+  "id": "58410920-raskulls",
+  "title": "Raskulls",
+  "name": "Raskulls",
+  "title_id": "58410920",
+  "game_title": "Raskulls",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Raskulls_58410920.zip",
+  "size_bytes": 803294,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

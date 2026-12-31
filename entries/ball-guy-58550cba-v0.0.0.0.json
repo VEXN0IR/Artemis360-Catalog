@@ -1,0 +1,19 @@
+{
+  "id": "ball-guy-58550cba-v0.0.0.0",
+  "title": "Ball Guy",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Ball Guy (Title ID: 58550CBA, v0.0.0.0).",
+  "title_id": "58550CBA",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Ball%20Guy_58550CBA_v0.0.0.0.zip",
+  "size_bytes": 124788934,
+  "sha1": "32E65C599E015CBAACAC51F80760522F5F70F953",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

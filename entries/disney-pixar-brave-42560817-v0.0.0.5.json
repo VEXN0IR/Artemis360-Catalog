@@ -1,0 +1,19 @@
+{
+  "id": "disney-pixar-brave-42560817-v0.0.0.5",
+  "title": "Disney Pixar Brave",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.5",
+  "description": "Disney Pixar Brave (Title ID: 42560817, v0.0.0.5).",
+  "title_id": "42560817",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_3/Disney%20Pixar%20Brave_42560817_v0.0.0.5.zip",
+  "size_bytes": 2531565862,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "3AF31E6ADD9925E4B6B82B7D504FFB3EBD0761AF",
+  "requires_auth": false
+}

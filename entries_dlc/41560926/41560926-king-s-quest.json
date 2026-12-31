@@ -1,0 +1,15 @@
+{
+  "id": "41560926-king-s-quest",
+  "title": "King's Quest",
+  "name": "King's Quest",
+  "title_id": "41560926",
+  "game_title": "King's Quest",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/King%27s%20Quest_41560926.zip",
+  "size_bytes": 3382481654,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

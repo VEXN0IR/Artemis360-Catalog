@@ -1,0 +1,19 @@
+{
+  "id": "dark-skies-messier-58550327-v0.0.0.0",
+  "title": "Dark Skies Messier",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Dark Skies Messier (Title ID: 58550327, v0.0.0.0).",
+  "title_id": "58550327",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Dark%20Skies%20Messier_58550327_v0.0.0.0.zip",
+  "size_bytes": 69132486,
+  "sha1": "972A899E8B13DBBEF5887AB6E65A8E5E4E659920",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

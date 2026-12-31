@@ -1,0 +1,19 @@
+{
+  "id": "magic-soccer-58550dc0-v0.0.0.0",
+  "title": "Magic Soccer",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Magic Soccer (Title ID: 58550DC0, v0.0.0.0).",
+  "title_id": "58550DC0",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Magic%20Soccer_58550DC0_v0.0.0.0.zip",
+  "size_bytes": 52474054,
+  "sha1": "85A9EAC287F7AFB2CF38BD1CDA69FD795D0EE497",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

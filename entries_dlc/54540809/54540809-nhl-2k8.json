@@ -1,0 +1,15 @@
+{
+  "id": "54540809-nhl-2k8",
+  "title": "NHL 2K8",
+  "name": "NHL 2K8",
+  "title_id": "54540809",
+  "game_title": "NHL 2K8",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/NHL%202K8_54540809.zip",
+  "size_bytes": 57592,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "dark-souls-4e4d083a-v0.0.0.10",
+  "title": "Dark Souls",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.10",
+  "description": "Dark Souls (Title ID: 4E4D083A, v0.0.0.10).",
+  "title_id": "4E4D083A",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_2/Dark%20Souls_4E4D083A_v0.0.0.10.zip",
+  "size_bytes": 4086128934,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "2335B7CBF65C4C49A83B3969F80CFD70328DF839",
+  "requires_auth": false
+}

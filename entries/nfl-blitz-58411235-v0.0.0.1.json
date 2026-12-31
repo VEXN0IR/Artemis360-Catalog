@@ -1,0 +1,19 @@
+{
+  "id": "nfl-blitz-58411235-v0.0.0.1",
+  "title": "NFL Blitz",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Demos",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.1",
+  "description": "NFL Blitz (Title ID: 58411235, v0.0.0.1).",
+  "title_id": "58411235",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_game_trials/NFL%20Blitz_58411235_v0.0.0.1.zip",
+  "size_bytes": 1943834822,
+  "sha1": "99F733D0B9F0F2B91D377F438CB3A647BA2F294A",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

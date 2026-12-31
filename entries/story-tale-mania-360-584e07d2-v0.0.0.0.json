@@ -1,0 +1,19 @@
+{
+  "id": "story-tale-mania-360-584e07d2-v0.0.0.0",
+  "title": "Story Tale Mania 360",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Story Tale Mania 360 (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Story%20Tale%20Mania%20360_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 2293958,
+  "sha1": "7D5C7C0F984FA434563CBB9220E34CD868488BD5",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

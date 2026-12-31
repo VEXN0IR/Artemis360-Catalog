@@ -1,0 +1,27 @@
+{
+  "id": "tu_425607d3_720a5866_00000003_1",
+  "title": "Turok · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "425607D3",
+  "media_id": "720A5866",
+  "base_version": "00000003",
+  "package_type": "raw_tu",
+  "tu_file": "TU_115C1UJ_000000C000000.0000000000083",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=24591",
+  "size_bytes": 65536,
+  "added_date": "2026-11-16",
+  "description": "Official title update 1 for the disc with media ID 720A5866 (base version 00000003), from XboxUnity.",
+  "_unity": {
+    "tuid": "24591",
+    "xboxunity_media": "720A5866",
+    "xboxunity_base": "00000003",
+    "xboxunity_hash": "95BD1F108A8AD9FC7F21EA1F7CBA9BE71BC4EB2D",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  },
+  "sha1": "CFC686B2612D636F1532A5DAF0FB4830715C9AE7",
+  "sha256": "35917e246ca3f8aaad972384c3e408fa2d26b05612daa831759d72b5317df57d"
+}

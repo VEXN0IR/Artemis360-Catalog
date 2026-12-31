@@ -1,0 +1,25 @@
+{
+  "id": "tu_5454087a_758fc84b_00000004_3",
+  "title": "NBA 2K11 · Title Update 3",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU3",
+  "title_id": "5454087A",
+  "media_id": "758FC84B",
+  "base_version": "00000004",
+  "package_type": "raw_tu",
+  "tu_file": "TU_1A5823Q_000000G000000.00000000000O4",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=21681",
+  "size_bytes": 3432448,
+  "added_date": "2011-06-08",
+  "description": "Official title update 3 for the disc with media ID 758FC84B (base version 00000004), from XboxUnity.",
+  "_unity": {
+    "tuid": "21681",
+    "xboxunity_media": "758FC84B",
+    "xboxunity_base": "00000004",
+    "xboxunity_hash": "A70534ADFDA24EABEBCF3D25D0D831EAC6CB2B13",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

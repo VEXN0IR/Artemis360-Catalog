@@ -1,0 +1,19 @@
+{
+  "id": "trivial-pursuit-live-5841145b-v0.0.0.2",
+  "title": "Trivial Pursuit Live!",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Demos",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.2",
+  "description": "Trivial Pursuit Live! (Title ID: 5841145B, v0.0.0.2).",
+  "title_id": "5841145B",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_game_trials/Trivial%20Pursuit%20Live%21_5841145B_v0.0.0.2.zip",
+  "size_bytes": 625893574,
+  "sha1": "9A805E155ABE210E31768DAE7E1A30BFCE8229C4",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

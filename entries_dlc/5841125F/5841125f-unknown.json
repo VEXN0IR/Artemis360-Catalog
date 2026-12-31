@@ -1,0 +1,15 @@
+{
+  "id": "5841125f-unknown",
+  "title": "Unknown",
+  "name": "Unknown",
+  "title_id": "5841125F",
+  "game_title": "Unknown",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Unknown_5841125F.zip",
+  "size_bytes": 166068482,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

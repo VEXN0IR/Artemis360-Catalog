@@ -1,0 +1,19 @@
+{
+  "id": "disney-infinity-3.0-play-without-limits-42560832-v0.0.0.19",
+  "title": "Disney Infinity 3.0 Play Without Limits",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.19",
+  "description": "Disney Infinity 3.0 Play Without Limits (Title ID: 42560832, v0.0.0.19).",
+  "title_id": "42560832",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_3/Disney%20Infinity%203.0%20Play%20Without%20Limits_42560832_v0.0.0.19.zip",
+  "size_bytes": 7814021414,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "66DBAF962B0A1FFB83BF8FA8A49B05CD595A3C75",
+  "requires_auth": false
+}

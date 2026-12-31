@@ -1,0 +1,19 @@
+{
+  "id": "capsized-584113f0-v0.0.0.3",
+  "title": "CAPSIZED",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.3",
+  "description": "CAPSIZED (Title ID: 584113F0, v0.0.0.3).",
+  "title_id": "584113F0",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/CAPSIZED_584113F0_v0.0.0.3.zip",
+  "size_bytes": 627118278,
+  "sha1": "2EC87274A758928223EF169CFA279BB4BD6D4835",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

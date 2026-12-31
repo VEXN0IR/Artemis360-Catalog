@@ -1,0 +1,19 @@
+{
+  "id": "hot-potato-online-585502cd-v0.0.0.0",
+  "title": "Hot Potato Online",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Hot Potato Online (Title ID: 585502CD, v0.0.0.0).",
+  "title_id": "585502CD",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Hot%20Potato%20Online_585502CD_v0.0.0.0.zip",
+  "size_bytes": 102166726,
+  "sha1": "817258C6B9A80915DC5228E32E8CE2B62B2AB473",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

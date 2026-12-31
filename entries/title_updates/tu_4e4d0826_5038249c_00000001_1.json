@@ -1,0 +1,25 @@
+{
+  "id": "tu_4e4d0826_5038249c_00000001_1",
+  "title": "DB: Raging Blast 2 · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "4E4D0826",
+  "media_id": "5038249C",
+  "base_version": "00000001",
+  "package_type": "raw_tu",
+  "tu_file": "TU_174Q216_0000004000000.0000000000081",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=23134",
+  "size_bytes": 417792,
+  "added_date": "2013-08-11",
+  "description": "Official title update 1 for the disc with media ID 5038249C (base version 00000001), from XboxUnity.",
+  "_unity": {
+    "tuid": "23134",
+    "xboxunity_media": "5038249C",
+    "xboxunity_base": "00000001",
+    "xboxunity_hash": "371AE86ED3E7B921DBFA7755EA13F64D77423226",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

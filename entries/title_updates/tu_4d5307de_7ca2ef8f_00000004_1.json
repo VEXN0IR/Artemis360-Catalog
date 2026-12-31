@@ -1,0 +1,25 @@
+{
+  "id": "tu_4d5307de_7ca2ef8f_00000004_1",
+  "title": "Too Human · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "4D5307DE",
+  "media_id": "7CA2EF8F",
+  "base_version": "00000004",
+  "package_type": "raw_tu",
+  "tu_file": "TU_16L61UU_000000G000000.0000000000084",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=21119",
+  "size_bytes": 835584,
+  "added_date": "2011-06-08",
+  "description": "Official title update 1 for the disc with media ID 7CA2EF8F (base version 00000004), from XboxUnity.",
+  "_unity": {
+    "tuid": "21119",
+    "xboxunity_media": "7CA2EF8F",
+    "xboxunity_base": "00000004",
+    "xboxunity_hash": "1BF2A28B55253BF289048857F567C018446117D5",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

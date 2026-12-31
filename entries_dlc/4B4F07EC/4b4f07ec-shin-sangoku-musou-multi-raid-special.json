@@ -1,0 +1,15 @@
+{
+  "id": "4b4f07ec-shin-sangoku-musou-multi-raid-special",
+  "title": "Shin Sangoku Musou Multi Raid Special",
+  "name": "Shin Sangoku Musou Multi Raid Special",
+  "title_id": "4B4F07EC",
+  "game_title": "Shin Sangoku Musou Multi Raid Special",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Shin%20Sangoku%20Musou%20Multi%20Raid%20Special_4B4F07EC.zip",
+  "size_bytes": 230246,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

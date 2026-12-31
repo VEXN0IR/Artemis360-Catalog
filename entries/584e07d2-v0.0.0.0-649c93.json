@@ -1,0 +1,19 @@
+{
+  "id": "584e07d2-v0.0.0.0-649c93",
+  "title": "妖精冒険記",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "妖精冒険記 (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/%E5%A6%96%E7%B2%BE%E5%86%92%E9%99%BA%E8%A8%98_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 16298182,
+  "sha1": "06208CFE24A74A2039CD5B6CC5C726179EB4625D",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "solaroids-prologue-58550f0d-v0.0.0.0",
+  "title": "Solaroids Prologue",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Solaroids Prologue (Title ID: 58550F0D, v0.0.0.0).",
+  "title_id": "58550F0D",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Solaroids%20Prologue_58550F0D_v0.0.0.0.zip",
+  "size_bytes": 72732870,
+  "sha1": "0B687B76DA5A58C0CF40EE8C0CAF30AE490DC746",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

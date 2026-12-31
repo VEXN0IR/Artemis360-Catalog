@@ -1,0 +1,15 @@
+{
+  "id": "445007ff-mahjong-dream-c-club",
+  "title": "Mahjong Dream C Club",
+  "name": "Mahjong Dream C Club",
+  "title_id": "445007FF",
+  "game_title": "Mahjong Dream Club (マージャン★ドリームクラブ)",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Mahjong%20Dream%20C%20Club_445007FF.zip",
+  "size_bytes": 18657352,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

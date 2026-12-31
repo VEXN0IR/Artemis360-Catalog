@@ -1,0 +1,25 @@
+{
+  "id": "tu_4b4e080a_6cc18291_00000004_4",
+  "title": "METAL GEAR RISING: REVENGEANCE · Title Update 4",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU4",
+  "title_id": "4B4E080A",
+  "media_id": "6CC18291",
+  "base_version": "00000004",
+  "package_type": "raw_tu",
+  "tu_file": "tu00000004_00000000",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=23033",
+  "size_bytes": 66215936,
+  "added_date": "2013-05-14",
+  "description": "Official title update 4 for the disc with media ID 6CC18291 (base version 00000004), from XboxUnity.",
+  "_unity": {
+    "tuid": "23033",
+    "xboxunity_media": "6CC18291",
+    "xboxunity_base": "00000004",
+    "xboxunity_hash": "7A2625888805C071B827BC1F037EA25544EFEE71",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

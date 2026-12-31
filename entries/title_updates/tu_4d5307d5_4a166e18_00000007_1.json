@@ -1,0 +1,25 @@
+{
+  "id": "tu_4d5307d5_4a166e18_00000007_1",
+  "title": "Gears of War · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "4D5307D5",
+  "media_id": "4A166E18",
+  "base_version": "00000007",
+  "package_type": "raw_tu",
+  "tu_file": "TU_16L61UL_000000S000000.0000000000087",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=24637",
+  "size_bytes": 3756032,
+  "added_date": "2026-12-11",
+  "description": "Official title update 1 for the disc with media ID 4A166E18 (base version 00000007), from XboxUnity.",
+  "_unity": {
+    "tuid": "24637",
+    "xboxunity_media": "4A166E18",
+    "xboxunity_base": "00000007",
+    "xboxunity_hash": "7813BEE4AF641AE7D2B5B2CDB974AD5EEB5D1A53",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

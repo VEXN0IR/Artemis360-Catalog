@@ -1,0 +1,19 @@
+{
+  "id": "learning-can-be-fun-58550ce6-v0.0.0.0",
+  "title": "Learning can be fun",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Learning can be fun (Title ID: 58550CE6, v0.0.0.0).",
+  "title_id": "58550CE6",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Learning%20can%20be%20fun_58550CE6_v0.0.0.0.zip",
+  "size_bytes": 7012550,
+  "sha1": "1AAB5FA436911A8F25CA47FD794C3D8F6D5B82D3",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

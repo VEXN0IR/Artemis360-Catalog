@@ -1,0 +1,15 @@
+{
+  "id": "454109c9-plants-vs.-zombies-garden-warfare",
+  "title": "Plants vs. Zombies Garden Warfare",
+  "name": "Plants vs. Zombies Garden Warfare",
+  "title_id": "454109C9",
+  "game_title": "Plants vs Zombies Garden Warfare",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Plants%20vs.%20Zombies%20Garden%20Warfare_454109C9.zip",
+  "size_bytes": 5564896654,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

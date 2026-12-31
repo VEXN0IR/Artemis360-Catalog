@@ -1,0 +1,19 @@
+{
+  "id": "octogenarian-vip-58550a9d-v0.0.0.0",
+  "title": "Octogenarian VIP",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Octogenarian VIP (Title ID: 58550A9D, v0.0.0.0).",
+  "title_id": "58550A9D",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Octogenarian%20VIP_58550A9D_v0.0.0.0.zip",
+  "size_bytes": 53326022,
+  "sha1": "E90A79A003FC8D5469D4E4AFBB1A413035611D9B",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

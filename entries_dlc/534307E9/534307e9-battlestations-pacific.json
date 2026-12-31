@@ -1,0 +1,15 @@
+{
+  "id": "534307e9-battlestations-pacific",
+  "title": "Battlestations Pacific",
+  "name": "Battlestations Pacific",
+  "title_id": "534307E9",
+  "game_title": "Battlestations Pacific",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Battlestations%20Pacific_534307E9.zip",
+  "size_bytes": 1988433756,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

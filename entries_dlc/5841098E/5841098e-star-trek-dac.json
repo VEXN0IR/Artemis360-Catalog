@@ -1,0 +1,15 @@
+{
+  "id": "5841098e-star-trek-dac",
+  "title": "Star Trek D·A·C",
+  "name": "Star Trek D·A·C",
+  "title_id": "5841098E",
+  "game_title": "Star Trek: D A C",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Star%20Trek%20D%C2%B7A%C2%B7C_5841098E.zip",
+  "size_bytes": 312869136,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

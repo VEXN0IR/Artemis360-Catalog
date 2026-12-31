@@ -1,0 +1,19 @@
+{
+  "id": "mancala-58550751-v0.0.0.0",
+  "title": "Mancala",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Mancala (Title ID: 58550751, v0.0.0.0).",
+  "title_id": "58550751",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Mancala_58550751_v0.0.0.0.zip",
+  "size_bytes": 7549126,
+  "sha1": "C43E13618CD637FEC1868F20CC81AC0E8911F103",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

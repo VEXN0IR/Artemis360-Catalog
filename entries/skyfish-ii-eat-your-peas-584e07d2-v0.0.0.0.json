@@ -1,0 +1,19 @@
+{
+  "id": "skyfish-ii-eat-your-peas-584e07d2-v0.0.0.0",
+  "title": "SKYFISH II EAT YOUR PEAS",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "SKYFISH II EAT YOUR PEAS (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/SKYFISH%20II%20EAT%20YOUR%20PEAS_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 85381318,
+  "sha1": "1FB60DB745E90FBC102C160D9EF875D188EF82B5",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

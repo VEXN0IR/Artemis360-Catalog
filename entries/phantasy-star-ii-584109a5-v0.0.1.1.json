@@ -1,0 +1,19 @@
+{
+  "id": "phantasy-star-ii-584109a5-v0.0.1.1",
+  "title": "Phantasy Star II",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.1.1",
+  "description": "Phantasy Star II (Title ID: 584109A5, v0.0.1.1).",
+  "title_id": "584109A5",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Phantasy%20Star%20II_584109A5_v0.0.1.1.zip",
+  "size_bytes": 17395910,
+  "sha1": "D4FD7BB6FC1698AF6CE1542719626722C797889E",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

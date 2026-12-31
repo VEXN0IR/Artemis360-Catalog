@@ -1,0 +1,19 @@
+{
+  "id": "bureau-kendall-rising-58550e14-v0.0.0.0",
+  "title": "Bureau Kendall Rising",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Bureau Kendall Rising (Title ID: 58550E14, v0.0.0.0).",
+  "title_id": "58550E14",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Bureau%20Kendall%20Rising_58550E14_v0.0.0.0.zip",
+  "size_bytes": 185041094,
+  "sha1": "EDD51D3EDF2B0E5F14870CCEB639EDFA063ABF13",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

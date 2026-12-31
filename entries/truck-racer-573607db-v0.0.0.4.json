@@ -1,0 +1,19 @@
+{
+  "id": "truck-racer-573607db-v0.0.0.4",
+  "title": "Truck Racer",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.4",
+  "description": "Truck Racer (Title ID: 573607DB, v0.0.0.4).",
+  "title_id": "573607DB",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_8/Truck%20Racer_573607DB_v0.0.0.4.zip",
+  "size_bytes": 1099354310,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "92AD0355FE5316573546A8330BC6342FBBE881B4",
+  "requires_auth": false
+}

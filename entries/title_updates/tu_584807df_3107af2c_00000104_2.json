@@ -1,0 +1,25 @@
+{
+  "id": "tu_584807df_3107af2c_00000104_2",
+  "title": "Canal+ à la demande · Title Update 2",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU2",
+  "title_id": "584807DF",
+  "media_id": "3107AF2C",
+  "base_version": "00000104",
+  "package_type": "raw_tu",
+  "tu_file": "TU_1C4G1UV_000010G000000.00000000000G4",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=23319",
+  "size_bytes": 1146880,
+  "added_date": "2013-11-19",
+  "description": "Official title update 2 for the disc with media ID 3107AF2C (base version 00000104), from XboxUnity.",
+  "_unity": {
+    "tuid": "23319",
+    "xboxunity_media": "3107AF2C",
+    "xboxunity_base": "00000104",
+    "xboxunity_hash": "30D0AD942EE3CE532414C5992345A787128E1C9E",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

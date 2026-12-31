@@ -1,0 +1,19 @@
+{
+  "id": "final-exam-584113f3-v0.0.0.2",
+  "title": "Final Exam",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.2",
+  "description": "Final Exam (Title ID: 584113F3, v0.0.0.2).",
+  "title_id": "584113F3",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Final%20Exam_584113F3_v0.0.0.2.zip",
+  "size_bytes": 582963398,
+  "sha1": "49B572EEE39ECF7C048D4A497F22C391CE321540",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

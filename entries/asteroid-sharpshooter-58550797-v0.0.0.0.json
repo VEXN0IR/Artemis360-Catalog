@@ -1,0 +1,19 @@
+{
+  "id": "asteroid-sharpshooter-58550797-v0.0.0.0",
+  "title": "Asteroid Sharpshooter",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Asteroid Sharpshooter (Title ID: 58550797, v0.0.0.0).",
+  "title_id": "58550797",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Asteroid%20Sharpshooter_58550797_v0.0.0.0.zip",
+  "size_bytes": 25858246,
+  "sha1": "9FE50015BC36E3CEB465C48E5C9EA1F40CC4E897",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "odyssey-3011-58550c69-v0.0.0.0",
+  "title": "Odyssey 3011",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Odyssey 3011 (Title ID: 58550C69, v0.0.0.0).",
+  "title_id": "58550C69",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Odyssey%203011_58550C69_v0.0.0.0.zip",
+  "size_bytes": 135098566,
+  "sha1": "DE699EBFF65D5BF0B3220AFF1CC192AB4733CE39",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

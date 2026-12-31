@@ -1,0 +1,19 @@
+{
+  "id": "lazy-raiders-5841095f-v0.0.1.1",
+  "title": "Lazy Raiders",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.1.1",
+  "description": "Lazy Raiders (Title ID: 5841095F, v0.0.1.1).",
+  "title_id": "5841095F",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Lazy%20Raiders_5841095F_v0.0.1.1.zip",
+  "size_bytes": 184197318,
+  "sha1": "170A24B2FCE7275C2D884621088FCAFE7A7ECEF2",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

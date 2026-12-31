@@ -1,0 +1,19 @@
+{
+  "id": "serious-sam-3-bfe-5841127f-v0.0.0.2",
+  "title": "Serious Sam 3 BFE",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Demos",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.2",
+  "description": "Serious Sam 3 BFE (Title ID: 5841127F, v0.0.0.2).",
+  "title_id": "5841127F",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_game_trials/Serious%20Sam%203%20BFE_5841127F_v0.0.0.2.zip",
+  "size_bytes": 1328066758,
+  "sha1": "E8D70D96BBF781A121B19C2226DD6FEDFF8B510C",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "old-school-racer-58550570-v0.0.0.0",
+  "title": "Old School Racer",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Old School Racer (Title ID: 58550570, v0.0.0.0).",
+  "title_id": "58550570",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Old%20School%20Racer_58550570_v0.0.0.0.zip",
+  "size_bytes": 40702150,
+  "sha1": "FB6F51C0EACB414E2AEDD9123A5A09CE0BD08CFE",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

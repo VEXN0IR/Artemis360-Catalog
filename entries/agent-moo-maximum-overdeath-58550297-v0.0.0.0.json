@@ -1,0 +1,19 @@
+{
+  "id": "agent-moo-maximum-overdeath-58550297-v0.0.0.0",
+  "title": "Agent MOO Maximum Overdeath",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Agent MOO Maximum Overdeath (Title ID: 58550297, v0.0.0.0).",
+  "title_id": "58550297",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Agent%20MOO%20Maximum%20Overdeath_58550297_v0.0.0.0.zip",
+  "size_bytes": 37089478,
+  "sha1": "6AD894B281492ECAFCA5ABF84A6EFD63D5FDDABF",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

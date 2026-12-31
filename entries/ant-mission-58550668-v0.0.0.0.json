@@ -1,0 +1,19 @@
+{
+  "id": "ant-mission-58550668-v0.0.0.0",
+  "title": "Ant Mission",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Ant Mission (Title ID: 58550668, v0.0.0.0).",
+  "title_id": "58550668",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Ant%20Mission_58550668_v0.0.0.0.zip",
+  "size_bytes": 13594822,
+  "sha1": "61C0CE9E6EB1F5A84B12A2C18382F58B6ABE8F74",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

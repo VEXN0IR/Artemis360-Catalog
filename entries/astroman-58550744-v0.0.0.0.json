@@ -1,0 +1,19 @@
+{
+  "id": "astroman-58550744-v0.0.0.0",
+  "title": "Astroman",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Astroman (Title ID: 58550744, v0.0.0.0).",
+  "title_id": "58550744",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Astroman_58550744_v0.0.0.0.zip",
+  "size_bytes": 41660614,
+  "sha1": "9DE8D943EE85F32822845C9DD24E335F758B8A27",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

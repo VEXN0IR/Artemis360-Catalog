@@ -1,0 +1,19 @@
+{
+  "id": "avatar-eras-online-58550f08-v0.0.0.0",
+  "title": "Avatar Eras Online",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Avatar Eras Online (Title ID: 58550F08, v0.0.0.0).",
+  "title_id": "58550F08",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Avatar%20Eras%20Online_58550F08_v0.0.0.0.zip",
+  "size_bytes": 279310534,
+  "sha1": "C85DDF5B0F4DA1E17EBCEF681F8D253AFC413770",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

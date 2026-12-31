@@ -1,0 +1,19 @@
+{
+  "id": "zombiemonkeys-out-of-the-trees-584e07d2-v0.0.0.0",
+  "title": "ZombieMonkeys Out of the Trees",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "ZombieMonkeys Out of the Trees (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/ZombieMonkeys%20Out%20of%20the%20Trees_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 5972166,
+  "sha1": "F5B1A1F21F717F7583508804EA1B7082748CF43F",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

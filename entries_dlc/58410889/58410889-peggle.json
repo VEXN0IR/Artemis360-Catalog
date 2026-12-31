@@ -1,0 +1,15 @@
+{
+  "id": "58410889-peggle",
+  "title": "Peggle",
+  "name": "Peggle",
+  "title_id": "58410889",
+  "game_title": "Peggle",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Peggle_58410889.zip",
+  "size_bytes": 23445730,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

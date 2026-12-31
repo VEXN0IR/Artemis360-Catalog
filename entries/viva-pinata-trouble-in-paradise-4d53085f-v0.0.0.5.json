@@ -1,0 +1,19 @@
+{
+  "id": "viva-pinata-trouble-in-paradise-4d53085f-v0.0.0.5",
+  "title": "Viva Piñata Trouble in Paradise",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.5",
+  "description": "Viva Piñata Trouble in Paradise (Title ID: 4D53085F, v0.0.0.5).",
+  "title_id": "4D53085F",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_8/Viva%20Pi%C3%B1ata%20Trouble%20in%20Paradise_4D53085F_v0.0.0.5.zip",
+  "size_bytes": 5306945830,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "20EB6683DB578895C83F4A946101FF4A2B95E6A9",
+  "requires_auth": false
+}

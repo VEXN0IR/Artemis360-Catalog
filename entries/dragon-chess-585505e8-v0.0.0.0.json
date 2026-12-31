@@ -1,0 +1,19 @@
+{
+  "id": "dragon-chess-585505e8-v0.0.0.0",
+  "title": "Dragon Chess",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Dragon Chess (Title ID: 585505E8, v0.0.0.0).",
+  "title_id": "585505E8",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Dragon%20Chess_585505E8_v0.0.0.0.zip",
+  "size_bytes": 46465222,
+  "sha1": "DE12F5FE6A9C8FAB32BC4EF163591D511DD9814B",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

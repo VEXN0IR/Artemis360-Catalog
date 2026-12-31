@@ -1,0 +1,19 @@
+{
+  "id": "death-585506ea-v0.0.0.0",
+  "title": "Death",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Death (Title ID: 585506EA, v0.0.0.0).",
+  "title_id": "585506EA",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Death_585506EA_v0.0.0.0.zip",
+  "size_bytes": 10416326,
+  "sha1": "A9FFDBC2185606DBF57602FFB252F20B8E7DDA85",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

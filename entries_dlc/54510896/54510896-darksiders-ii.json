@@ -1,0 +1,15 @@
+{
+  "id": "54510896-darksiders-ii",
+  "title": "Darksiders II",
+  "name": "Darksiders II",
+  "title_id": "54510896",
+  "game_title": "Darksiders II",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Darksiders%20II_54510896.zip",
+  "size_bytes": 1301154872,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

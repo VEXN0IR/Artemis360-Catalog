@@ -1,0 +1,19 @@
+{
+  "id": "e.y.e.r.i.s-58550e2d-v0.0.0.0",
+  "title": "E.Y.E.R.I.S",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "E.Y.E.R.I.S (Title ID: 58550E2D, v0.0.0.0).",
+  "title_id": "58550E2D",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/E.Y.E.R.I.S_58550E2D_v0.0.0.0.zip",
+  "size_bytes": 2949318,
+  "sha1": "09A8958CE8C12C23F265AEE9A95244C5F33F73CA",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

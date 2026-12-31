@@ -1,0 +1,19 @@
+{
+  "id": "urban-art-gallery-584e07d2-v0.0.0.0",
+  "title": "Urban Art Gallery",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Urban Art Gallery (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Urban%20Art%20Gallery_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 24973510,
+  "sha1": "9BD60031DACA1DDCB91FEB87C05C043BADFB276B",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

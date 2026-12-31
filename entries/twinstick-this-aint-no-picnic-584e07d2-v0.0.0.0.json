@@ -1,0 +1,19 @@
+{
+  "id": "twinstick-this-aint-no-picnic-584e07d2-v0.0.0.0",
+  "title": "TwinStick This Aint No Picnic",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "TwinStick This Aint No Picnic (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/TwinStick%20This%20Aint%20No%20Picnic_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 49049798,
+  "sha1": "B1D47AF4DAEBC619066216E7B59E8500ACBAF481",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

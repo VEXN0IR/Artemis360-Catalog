@@ -1,0 +1,19 @@
+{
+  "id": "hangman-58550330-v0.0.0.0",
+  "title": "Hangman",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Hangman (Title ID: 58550330, v0.0.0.0).",
+  "title_id": "58550330",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Hangman_58550330_v0.0.0.0.zip",
+  "size_bytes": 8650950,
+  "sha1": "567621912CAE1094B841B5D4D6A50C354674CD6A",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

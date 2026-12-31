@@ -1,0 +1,19 @@
+{
+  "id": "star-wars-the-clone-wars-republic-heroes-4c4107e2-v0.0.0.3",
+  "title": "Star Wars The Clone Wars Republic Heroes",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.3",
+  "description": "Star Wars The Clone Wars Republic Heroes (Title ID: 4C4107E2, v0.0.0.3).",
+  "title_id": "4C4107E2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_7/Star%20Wars%20The%20Clone%20Wars%20Republic%20Heroes_4C4107E2_v0.0.0.3.zip",
+  "size_bytes": 7304053030,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "7BA27DECB174B544B68CE79DECC27C529B26F8CE",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "movipas-58550331-v0.0.0.0",
+  "title": "Movipas",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Movipas (Title ID: 58550331, v0.0.0.0).",
+  "title_id": "58550331",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Movipas_58550331_v0.0.0.0.zip",
+  "size_bytes": 11096262,
+  "sha1": "77545E487F5D2BCDE2A96EACE734ACC1770AA1C5",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

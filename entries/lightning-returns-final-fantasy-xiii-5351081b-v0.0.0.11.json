@@ -1,0 +1,19 @@
+{
+  "id": "lightning-returns-final-fantasy-xiii-5351081b-v0.0.0.11",
+  "title": "Lightning Returns Final Fantasy XIII",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.11",
+  "description": "Lightning Returns Final Fantasy XIII (Title ID: 5351081B, v0.0.0.11).",
+  "title_id": "5351081B",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_5/Lightning%20Returns%20Final%20Fantasy%20XIII_5351081B_v0.0.0.11.zip",
+  "size_bytes": 6820819238,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "BE510C5C815BAE7102DF90EDC5D097B4A226D07C",
+  "requires_auth": false
+}

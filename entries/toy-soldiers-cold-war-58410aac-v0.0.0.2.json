@@ -1,0 +1,19 @@
+{
+  "id": "toy-soldiers-cold-war-58410aac-v0.0.0.2",
+  "title": "Toy Soldiers Cold War",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.2",
+  "description": "Toy Soldiers Cold War (Title ID: 58410AAC, v0.0.0.2).",
+  "title_id": "58410AAC",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Toy%20Soldiers%20Cold%20War_58410AAC_v0.0.0.2.zip",
+  "size_bytes": 991015110,
+  "sha1": "EAD2935FC249155ADC4D429F16ACCD77D5568C29",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

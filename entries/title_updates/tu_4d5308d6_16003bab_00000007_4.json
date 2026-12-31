@@ -1,0 +1,25 @@
+{
+  "id": "tu_4d5308d6_16003bab_00000007_4",
+  "title": "Fable III · Title Update 4",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU4",
+  "title_id": "4D5308D6",
+  "media_id": "16003BAB",
+  "base_version": "00000007",
+  "package_type": "raw_tu",
+  "tu_file": "TU_16L626M_000000S000000.0000000000107",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=22376",
+  "size_bytes": 4505600,
+  "added_date": "2012-06-08",
+  "description": "Official title update 4 for the disc with media ID 16003BAB (base version 00000007), from XboxUnity.",
+  "_unity": {
+    "tuid": "22376",
+    "xboxunity_media": "16003BAB",
+    "xboxunity_base": "00000007",
+    "xboxunity_hash": "6BD296CAA54AC7EAADD8631CEF99951327B40588",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

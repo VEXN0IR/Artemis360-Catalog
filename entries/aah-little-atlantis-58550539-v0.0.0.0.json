@@ -1,0 +1,19 @@
+{
+  "id": "aah-little-atlantis-58550539-v0.0.0.0",
+  "title": "Aah Little Atlantis",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Aah Little Atlantis (Title ID: 58550539, v0.0.0.0).",
+  "title_id": "58550539",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Aah%20Little%20Atlantis_58550539_v0.0.0.0.zip",
+  "size_bytes": 13217990,
+  "sha1": "C41531AC250A43304A1E62802A6C5451585D9BAC",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

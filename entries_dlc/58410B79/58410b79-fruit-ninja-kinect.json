@@ -1,0 +1,15 @@
+{
+  "id": "58410b79-fruit-ninja-kinect",
+  "title": "Fruit Ninja Kinect",
+  "name": "Fruit Ninja Kinect",
+  "title_id": "58410B79",
+  "game_title": "Fruit Ninja Kinect",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Fruit%20Ninja%20Kinect_58410B79.zip",
+  "size_bytes": 37590656,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "lunacy-58550731-v0.0.0.0",
+  "title": "Lunacy",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Lunacy (Title ID: 58550731, v0.0.0.0).",
+  "title_id": "58550731",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Lunacy_58550731_v0.0.0.0.zip",
+  "size_bytes": 43385030,
+  "sha1": "2A684D132995257013A7D63FD1F738613726169A",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "chaos-node-58550536-v0.0.0.0",
+  "title": "Chaos Node",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Chaos Node (Title ID: 58550536, v0.0.0.0).",
+  "title_id": "58550536",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Chaos%20Node_58550536_v0.0.0.0.zip",
+  "size_bytes": 11337926,
+  "sha1": "AC48918186148798E3CC958BA2256C8F1ADED6EE",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

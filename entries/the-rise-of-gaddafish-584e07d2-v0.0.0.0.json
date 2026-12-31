@@ -1,0 +1,19 @@
+{
+  "id": "the-rise-of-gaddafish-584e07d2-v0.0.0.0",
+  "title": "The Rise of Gaddafish",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "The Rise of Gaddafish (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/The%20Rise%20of%20Gaddafish_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 57589958,
+  "sha1": "4D3BF2ADC1E6DD55AE59D0662532F0795387D95C",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

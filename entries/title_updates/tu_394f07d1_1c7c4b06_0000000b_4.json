@@ -1,0 +1,25 @@
+{
+  "id": "tu_394f07d1_1c7c4b06_0000000b_4",
+  "title": "Diablo III · Title Update 4",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU4",
+  "title_id": "394F07D1",
+  "media_id": "1C7C4B06",
+  "base_version": "0000000B",
+  "package_type": "raw_tu",
+  "tu_file": "TU_0SKU1UH_000001C000000.000000000010B",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=23838",
+  "size_bytes": 5230592,
+  "added_date": "2014-08-27",
+  "description": "Official title update 4 for the disc with media ID 1C7C4B06 (base version 0000000B), from XboxUnity.",
+  "_unity": {
+    "tuid": "23838",
+    "xboxunity_media": "1C7C4B06",
+    "xboxunity_base": "0000000B",
+    "xboxunity_hash": "A85EF5748B9E4850BAE39B63E019D266A7DC9467",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

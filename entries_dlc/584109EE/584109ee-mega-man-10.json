@@ -1,0 +1,15 @@
+{
+  "id": "584109ee-mega-man-10",
+  "title": "MEGA MAN 10",
+  "name": "MEGA MAN 10",
+  "title_id": "584109EE",
+  "game_title": "MEGA MAN 10",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/MEGA%20MAN%2010_584109EE.zip",
+  "size_bytes": 287768,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

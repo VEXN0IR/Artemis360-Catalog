@@ -1,0 +1,19 @@
+{
+  "id": "labyrinth-x-58550c9d-v0.0.0.0",
+  "title": "Labyrinth X",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Labyrinth X (Title ID: 58550C9D, v0.0.0.0).",
+  "title_id": "58550C9D",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Labyrinth%20X_58550C9D_v0.0.0.0.zip",
+  "size_bytes": 33480902,
+  "sha1": "AD3A6AB2E5D18C1226B42A4F6674BBC5E18FCAB5",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

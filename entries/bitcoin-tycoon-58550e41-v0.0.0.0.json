@@ -1,0 +1,19 @@
+{
+  "id": "bitcoin-tycoon-58550e41-v0.0.0.0",
+  "title": "Bitcoin Tycoon",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Bitcoin Tycoon (Title ID: 58550E41, v0.0.0.0).",
+  "title_id": "58550E41",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Bitcoin%20Tycoon_58550E41_v0.0.0.0.zip",
+  "size_bytes": 27668678,
+  "sha1": "3D7CE909BD1A5FFAD92C4E574E0032BBDCE44EF6",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

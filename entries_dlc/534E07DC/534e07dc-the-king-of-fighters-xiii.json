@@ -1,0 +1,15 @@
+{
+  "id": "534e07dc-the-king-of-fighters-xiii",
+  "title": "The King of Fighters XIII",
+  "name": "The King of Fighters XIII",
+  "title_id": "534E07DC",
+  "game_title": "THE KING OF FIGHTERS XIII",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/The%20King%20of%20Fighters%20XIII_534E07DC.zip",
+  "size_bytes": 460490,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

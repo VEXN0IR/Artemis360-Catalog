@@ -1,0 +1,19 @@
+{
+  "id": "little-acorns-deluxe-58550c86-v0.0.0.0",
+  "title": "Little Acorns Deluxe",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Little Acorns Deluxe (Title ID: 58550C86, v0.0.0.0).",
+  "title_id": "58550C86",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Little%20Acorns%20Deluxe_58550C86_v0.0.0.0.zip",
+  "size_bytes": 22286534,
+  "sha1": "B126ABF4BA2D00BE37A378957A92D74EE0C39769",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

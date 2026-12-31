@@ -1,0 +1,19 @@
+{
+  "id": "head-shot-god-58550957-v0.0.0.0",
+  "title": "Head Shot God",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Head Shot God (Title ID: 58550957, v0.0.0.0).",
+  "title_id": "58550957",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Head%20Shot%20God_58550957_v0.0.0.0.zip",
+  "size_bytes": 22163654,
+  "sha1": "B3C61B2F7A7C9C41B135BAD0BE238BE1D924C210",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

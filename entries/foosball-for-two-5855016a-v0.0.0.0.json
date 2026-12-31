@@ -1,0 +1,19 @@
+{
+  "id": "foosball-for-two-5855016a-v0.0.0.0",
+  "title": "Foosball For Two",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Foosball For Two (Title ID: 5855016A, v0.0.0.0).",
+  "title_id": "5855016A",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Foosball%20For%20Two_5855016A_v0.0.0.0.zip",
+  "size_bytes": 20955334,
+  "sha1": "4347B4C4F5A3937284183114F37BFCCAED6E917A",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

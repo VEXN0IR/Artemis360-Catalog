@@ -1,0 +1,25 @@
+{
+  "id": "tu_4343081f_1462756c_00000002_1",
+  "title": "DEAD RISING 2 OFF THE RECORD · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "4343081F",
+  "media_id": "1462756C",
+  "base_version": "00000002",
+  "package_type": "raw_tu",
+  "tu_file": "TU_11K620V_0000008000000.0000000000082",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=21923",
+  "size_bytes": 1429504,
+  "added_date": "2011-11-02",
+  "description": "Official title update 1 for the disc with media ID 1462756C (base version 00000002), from XboxUnity.",
+  "_unity": {
+    "tuid": "21923",
+    "xboxunity_media": "1462756C",
+    "xboxunity_base": "00000002",
+    "xboxunity_hash": "F46A49050C37907A08D6D09D2CBC9846ADB41C57",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

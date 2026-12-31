@@ -1,0 +1,25 @@
+{
+  "id": "tu_415607e6_3ab3d9da_00000008_1",
+  "title": "Modern Warfare · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "415607E6",
+  "media_id": "3AB3D9DA",
+  "base_version": "00000008",
+  "package_type": "raw_tu",
+  "tu_file": "TU_10LC1V6_0000010000000.0000000000088",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=22067",
+  "size_bytes": 1441792,
+  "added_date": "2011-12-22",
+  "description": "Official title update 1 for the disc with media ID 3AB3D9DA (base version 00000008), from XboxUnity.",
+  "_unity": {
+    "tuid": "22067",
+    "xboxunity_media": "15E8CF88",
+    "xboxunity_base": "00000008",
+    "xboxunity_hash": "9A1EFF16CBFAB071C23C29CCF6D473153E393C27",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

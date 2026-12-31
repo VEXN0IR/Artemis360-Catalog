@@ -1,0 +1,19 @@
+{
+  "id": "death-n-failure-58550794-v0.0.0.0",
+  "title": "Death N' Failure",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Death N' Failure (Title ID: 58550794, v0.0.0.0).",
+  "title_id": "58550794",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Death%20N%27%20Failure_58550794_v0.0.0.0.zip",
+  "size_bytes": 54747334,
+  "sha1": "E167A99C97A623205D9DD02032839A9C8FCD0F84",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

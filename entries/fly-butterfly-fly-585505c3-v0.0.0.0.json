@@ -1,0 +1,19 @@
+{
+  "id": "fly-butterfly-fly-585505c3-v0.0.0.0",
+  "title": "Fly, Butterfly, Fly!",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Fly, Butterfly, Fly! (Title ID: 585505C3, v0.0.0.0).",
+  "title_id": "585505C3",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Fly%2C%20Butterfly%2C%20Fly%21_585505C3_v0.0.0.0.zip",
+  "size_bytes": 19185862,
+  "sha1": "721A5A966EC8789BECB8A5D67FAEA1848DED9E75",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

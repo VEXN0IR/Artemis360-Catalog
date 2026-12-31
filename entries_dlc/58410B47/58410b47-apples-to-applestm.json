@@ -1,0 +1,15 @@
+{
+  "id": "58410b47-apples-to-applestm",
+  "title": "Apples to Apples™",
+  "name": "Apples to Apples™",
+  "title_id": "58410B47",
+  "game_title": "Apples to Apples",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Apples%20to%20Apples%E2%84%A2_58410B47.zip",
+  "size_bytes": 57574,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

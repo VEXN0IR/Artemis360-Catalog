@@ -1,0 +1,15 @@
+{
+  "id": "58410a8c-pac-man-ce-dx",
+  "title": "PAC-MAN CE DX+",
+  "name": "PAC-MAN CE DX+",
+  "title_id": "58410A8C",
+  "game_title": "PAC-MAN CE DX+",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/PAC-MAN%20CE%20DX%2B_58410A8C.zip",
+  "size_bytes": 308856712,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

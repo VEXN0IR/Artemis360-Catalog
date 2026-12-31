@@ -1,0 +1,25 @@
+{
+  "id": "tu_545407dd_2e24d800_00000003_1",
+  "title": "The Bureau · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "545407DD",
+  "media_id": "2E24D800",
+  "base_version": "00000003",
+  "package_type": "raw_tu",
+  "tu_file": "tu00000003_00000000",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=23241",
+  "size_bytes": 6180864,
+  "added_date": "2013-10-10",
+  "description": "Official title update 1 for the disc with media ID 2E24D800 (base version 00000003), from XboxUnity.",
+  "_unity": {
+    "tuid": "23241",
+    "xboxunity_media": "2E24D800",
+    "xboxunity_base": "00000003",
+    "xboxunity_hash": "A38515F65F42B2F629280FED7474B88D250752D1",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

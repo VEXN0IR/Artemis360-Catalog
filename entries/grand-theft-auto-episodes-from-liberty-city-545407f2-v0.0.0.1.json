@@ -1,0 +1,19 @@
+{
+  "id": "grand-theft-auto-episodes-from-liberty-city-545407f2-v0.0.0.1",
+  "title": "Grand Theft Auto Episodes from Liberty City",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.12",
+  "description": "Grand Theft Auto Episodes from Liberty City (Title ID: 545407F2, v0.0.0.12).",
+  "title_id": "545407F2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_4/Grand%20Theft%20Auto%20Episodes%20from%20Liberty%20City_545407F2_v0.0.0.12.zip",
+  "size_bytes": 6991458598,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "2183991D1CAF870943EFC528071C3385C32CD035",
+  "requires_auth": false
+}

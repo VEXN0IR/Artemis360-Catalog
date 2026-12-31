@@ -1,0 +1,19 @@
+{
+  "id": "crash-bandicoot-wrath-of-cortex-565507f2-v0.0.0.0-e98f7a",
+  "title": "Crash Bandicoot Wrath of Cortex",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Crash Bandicoot Wrath of Cortex (Title ID: 565507F2, v0.0.0.0).",
+  "title_id": "565507F2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbox_original_games/Crash%20Bandicoot%20Wrath%20of%20Cortex_565507F2_v0.0.0.0_4058C2F16A70A84155F355917B80896AB3062A14.zip",
+  "size_bytes": 1032868038,
+  "sha1": "76C683CEBED323A4F534A50CA2B9116E5964ED0F",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

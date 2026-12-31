@@ -1,0 +1,19 @@
+{
+  "id": "let-s-get-fiscal-58550a1a-v0.0.0.0",
+  "title": "Let's Get Fiscal",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Let's Get Fiscal (Title ID: 58550A1A, v0.0.0.0).",
+  "title_id": "58550A1A",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Let%27s%20Get%20Fiscal_58550A1A_v0.0.0.0.zip",
+  "size_bytes": 17023174,
+  "sha1": "6FE3CDEEE88EA40EFD2CD2701DD91065DD7D91BA",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

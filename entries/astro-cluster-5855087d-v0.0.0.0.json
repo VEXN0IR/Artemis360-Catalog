@@ -1,0 +1,19 @@
+{
+  "id": "astro-cluster-5855087d-v0.0.0.0",
+  "title": "Astro Cluster",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Astro Cluster (Title ID: 5855087D, v0.0.0.0).",
+  "title_id": "5855087D",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Astro%20Cluster_5855087D_v0.0.0.0.zip",
+  "size_bytes": 16994502,
+  "sha1": "B228BB5EA65F600458348BD120E13741584F5383",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

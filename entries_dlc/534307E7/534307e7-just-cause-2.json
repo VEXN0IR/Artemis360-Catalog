@@ -1,0 +1,15 @@
+{
+  "id": "534307e7-just-cause-2",
+  "title": "Just Cause 2",
+  "name": "Just Cause 2",
+  "title_id": "534307E7",
+  "game_title": "Just Cause 2",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Just%20Cause%202_534307E7.zip",
+  "size_bytes": 17869424,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

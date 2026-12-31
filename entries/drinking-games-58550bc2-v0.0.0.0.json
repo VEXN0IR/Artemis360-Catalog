@@ -1,0 +1,19 @@
+{
+  "id": "drinking-games-58550bc2-v0.0.0.0",
+  "title": "Drinking Games",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Drinking Games (Title ID: 58550BC2, v0.0.0.0).",
+  "title_id": "58550BC2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Drinking%20Games_58550BC2_v0.0.0.0.zip",
+  "size_bytes": 35848390,
+  "sha1": "E49747060D362E17839B3B2E50F22E47148F3595",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

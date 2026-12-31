@@ -1,0 +1,19 @@
+{
+  "id": "lcd-dungeon-system-xl-58550dfd-v0.0.0.0",
+  "title": "LCD Dungeon System XL",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "LCD Dungeon System XL (Title ID: 58550DFD, v0.0.0.0).",
+  "title_id": "58550DFD",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/LCD%20Dungeon%20System%20XL_58550DFD_v0.0.0.0.zip",
+  "size_bytes": 63606982,
+  "sha1": "322FD80C004028A93C32B5206A41248D2CA4EE7B",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

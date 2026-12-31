@@ -1,0 +1,19 @@
+{
+  "id": "sushi-bumper-584e07d2-v0.0.0.0",
+  "title": "Sushi Bumper",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Sushi Bumper (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Sushi%20Bumper_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 61464774,
+  "sha1": "2633A9CE1917F3E4E2F803D62DA5A62D1AFCE712",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

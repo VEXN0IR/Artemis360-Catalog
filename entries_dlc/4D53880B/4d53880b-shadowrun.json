@@ -1,0 +1,15 @@
+{
+  "id": "4d53880b-shadowrun",
+  "title": "Shadowrun",
+  "name": "Shadowrun",
+  "title_id": "4D53880B",
+  "game_title": "Shadowrun",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Shadowrun_4D53880B.zip",
+  "size_bytes": 1363042548,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

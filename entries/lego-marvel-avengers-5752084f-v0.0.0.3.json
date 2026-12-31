@@ -1,0 +1,19 @@
+{
+  "id": "lego-marvel-avengers-5752084f-v0.0.0.3",
+  "title": "LEGO Marvel Avengers",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.3",
+  "description": "LEGO Marvel Avengers (Title ID: 5752084F, v0.0.0.3).",
+  "title_id": "5752084F",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_5/LEGO%20Marvel%20Avengers_5752084F_v0.0.0.3.zip",
+  "size_bytes": 6528987430,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "AA7ADC78A434259322965F5737CD592F0528B78E",
+  "requires_auth": false
+}

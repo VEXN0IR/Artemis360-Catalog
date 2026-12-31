@@ -1,0 +1,19 @@
+{
+  "id": "arrowstorm-ii-585506ff-v0.0.0.0",
+  "title": "ArrowStorm II",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "ArrowStorm II (Title ID: 585506FF, v0.0.0.0).",
+  "title_id": "585506FF",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/ArrowStorm%20II_585506FF_v0.0.0.0.zip",
+  "size_bytes": 14532806,
+  "sha1": "4F9583CC1A85966819109BD80A78EDCD8394AB71",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

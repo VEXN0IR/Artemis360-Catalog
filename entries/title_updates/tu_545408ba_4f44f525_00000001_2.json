@@ -1,0 +1,25 @@
+{
+  "id": "tu_545408ba_4f44f525_00000001_2",
+  "title": "WWE 2K17 · Title Update 2",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU2",
+  "title_id": "545408BA",
+  "media_id": "4F44F525",
+  "base_version": "00000001",
+  "package_type": "raw_tu",
+  "tu_file": "tu00000001_00000000",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=24530",
+  "size_bytes": 28569600,
+  "added_date": "2016-12-01",
+  "description": "Official title update 2 for the disc with media ID 4F44F525 (base version 00000001), from XboxUnity.",
+  "_unity": {
+    "tuid": "24530",
+    "xboxunity_media": "4F44F525",
+    "xboxunity_base": "00000001",
+    "xboxunity_hash": "B7FDD6A2AA19CCB39BEC9DEBCF809612607EC8EC",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

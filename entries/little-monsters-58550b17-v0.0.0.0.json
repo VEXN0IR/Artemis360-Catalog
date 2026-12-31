@@ -1,0 +1,19 @@
+{
+  "id": "little-monsters-58550b17-v0.0.0.0",
+  "title": "Little Monsters",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Little Monsters (Title ID: 58550B17, v0.0.0.0).",
+  "title_id": "58550B17",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Little%20Monsters_58550B17_v0.0.0.0.zip",
+  "size_bytes": 5378246,
+  "sha1": "788B84A0590BE24E37CFC6E414303ACCA461BF5A",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

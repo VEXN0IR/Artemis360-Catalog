@@ -1,0 +1,19 @@
+{
+  "id": "pirate-texas-holdem-defense-585508d5-v0.0.0.0",
+  "title": "Pirate Texas Holdem Defense",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Pirate Texas Holdem Defense (Title ID: 585508D5, v0.0.0.0).",
+  "title_id": "585508D5",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Pirate%20Texas%20Holdem%20Defense_585508D5_v0.0.0.0.zip",
+  "size_bytes": 19644614,
+  "sha1": "E52ED9CA49176031D50E7B58ED8616017B0DE664",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

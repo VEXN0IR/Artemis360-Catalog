@@ -1,0 +1,19 @@
+{
+  "id": "eat-my-shuriken-and-die-58550c24-v0.0.0.0",
+  "title": "Eat my Shuriken and Die!",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Eat my Shuriken and Die! (Title ID: 58550C24, v0.0.0.0).",
+  "title_id": "58550C24",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Eat%20my%20Shuriken%20and%20Die%21_58550C24_v0.0.0.0.zip",
+  "size_bytes": 155418822,
+  "sha1": "50744C003ED4B0F8F94545FC2EF3AE5DAD93D459",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

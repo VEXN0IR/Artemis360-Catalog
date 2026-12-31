@@ -1,0 +1,19 @@
+{
+  "id": "off-balance-5855090e-v0.0.0.0",
+  "title": "Off Balance",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Off Balance (Title ID: 5855090E, v0.0.0.0).",
+  "title_id": "5855090E",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Off%20Balance_5855090E_v0.0.0.0.zip",
+  "size_bytes": 32047302,
+  "sha1": "76CFC8319F1AB46A8177FC8CA5809FE81FD39966",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

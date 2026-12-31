@@ -1,0 +1,19 @@
+{
+  "id": "split-second-velocity-425607e7-v0.0.0.4",
+  "title": "Split Second Velocity",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.4",
+  "description": "Split Second Velocity (Title ID: 425607E7, v0.0.0.4).",
+  "title_id": "425607E7",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_7/Split%20Second%20Velocity_425607E7_v0.0.0.4.zip",
+  "size_bytes": 7101575462,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "4095410B551FA360CA3B0BBCD5BA41270D91F122",
+  "requires_auth": false
+}

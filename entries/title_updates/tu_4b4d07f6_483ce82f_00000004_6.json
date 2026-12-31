@@ -1,0 +1,25 @@
+{
+  "id": "tu_4b4d07f6_483ce82f_00000004_6",
+  "title": "Saints Row IV · Title Update 6",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU6",
+  "title_id": "4B4D07F6",
+  "media_id": "483CE82F",
+  "base_version": "00000004",
+  "package_type": "raw_tu",
+  "tu_file": "TU_15KQ1VM_000000G000000.00000000001G4",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=24535",
+  "size_bytes": 4718592,
+  "added_date": "2016-12-09",
+  "description": "Official title update 6 for the disc with media ID 483CE82F (base version 00000004), from XboxUnity.",
+  "_unity": {
+    "tuid": "24535",
+    "xboxunity_media": "483CE82F",
+    "xboxunity_base": "00000004",
+    "xboxunity_hash": "DF94003DA66489AC93A5AF3F3DEA4446A96B38D6",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

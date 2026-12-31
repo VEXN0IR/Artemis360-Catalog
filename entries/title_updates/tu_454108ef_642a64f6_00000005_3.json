@@ -1,0 +1,25 @@
+{
+  "id": "tu_454108ef_642a64f6_00000005_3",
+  "title": "Bulletstorm · Title Update 3",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU3",
+  "title_id": "454108EF",
+  "media_id": "642A64F6",
+  "base_version": "00000005",
+  "package_type": "raw_tu",
+  "tu_file": "TU_12K227F_000000K000000.00000000000O5",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=23570",
+  "size_bytes": 1781760,
+  "added_date": "2014-03-18",
+  "description": "Official title update 3 for the disc with media ID 642A64F6 (base version 00000005), from XboxUnity.",
+  "_unity": {
+    "tuid": "23570",
+    "xboxunity_media": "642A64F6",
+    "xboxunity_base": "00000005",
+    "xboxunity_hash": "49FBC76CD53D30DC5DE6281C0234E1B85CA91B8A",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

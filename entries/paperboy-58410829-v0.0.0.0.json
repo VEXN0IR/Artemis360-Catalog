@@ -1,0 +1,19 @@
+{
+  "id": "paperboy-58410829-v0.0.0.0",
+  "title": "Paperboy",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Demos",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Paperboy (Title ID: 58410829, v0.0.0.0).",
+  "title_id": "58410829",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_game_trials/Paperboy_58410829_v0.0.0.0.zip",
+  "size_bytes": 51675334,
+  "sha1": "9E2E7C6C9E210F0E950CEC142A7F974C7691C048",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

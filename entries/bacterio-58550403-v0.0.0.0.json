@@ -1,0 +1,19 @@
+{
+  "id": "bacterio-58550403-v0.0.0.0",
+  "title": "BACTERIO",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "BACTERIO (Title ID: 58550403, v0.0.0.0).",
+  "title_id": "58550403",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/BACTERIO_58550403_v0.0.0.0.zip",
+  "size_bytes": 33018054,
+  "sha1": "80B29BFD64A00B47D6F2A04378075721B6D16A14",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

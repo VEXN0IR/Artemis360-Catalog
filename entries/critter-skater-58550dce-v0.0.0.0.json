@@ -1,0 +1,19 @@
+{
+  "id": "critter-skater-58550dce-v0.0.0.0",
+  "title": "Critter Skater",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Critter Skater (Title ID: 58550DCE, v0.0.0.0).",
+  "title_id": "58550DCE",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Critter%20Skater_58550DCE_v0.0.0.0.zip",
+  "size_bytes": 30458054,
+  "sha1": "B7CAE64BA3BB3D0CAF9B5A9901A85B9A33AA2AD9",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,15 @@
+{
+  "id": "454107ef-fifa-soccer-07",
+  "title": "FIFA Soccer 07",
+  "name": "FIFA Soccer 07",
+  "title_id": "454107EF",
+  "game_title": "FIFA 07",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/FIFA%20Soccer%2007_454107EF.zip",
+  "size_bytes": 16449766,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

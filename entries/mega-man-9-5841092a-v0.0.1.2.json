@@ -1,0 +1,19 @@
+{
+  "id": "mega-man-9-5841092a-v0.0.1.2",
+  "title": "MEGA MAN 9",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.1.2",
+  "description": "MEGA MAN 9 (Title ID: 5841092A, v0.0.1.2).",
+  "title_id": "5841092A",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/MEGA%20MAN%209_5841092A_v0.0.1.2.zip",
+  "size_bytes": 92971206,
+  "sha1": "2CFF51059A45A878C55B8FB259105E619A12C395",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

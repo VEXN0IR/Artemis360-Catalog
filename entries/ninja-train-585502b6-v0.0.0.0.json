@@ -1,0 +1,19 @@
+{
+  "id": "ninja-train-585502b6-v0.0.0.0",
+  "title": "NINJA TRAIN",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "NINJA TRAIN (Title ID: 585502B6, v0.0.0.0).",
+  "title_id": "585502B6",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/NINJA%20TRAIN_585502B6_v0.0.0.0.zip",
+  "size_bytes": 18002118,
+  "sha1": "2711226C6F15AAEEC290C99B9EE316DFBC74ABD7",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

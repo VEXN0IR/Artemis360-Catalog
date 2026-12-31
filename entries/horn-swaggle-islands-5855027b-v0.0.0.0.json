@@ -1,0 +1,19 @@
+{
+  "id": "horn-swaggle-islands-5855027b-v0.0.0.0",
+  "title": "Horn Swaggle Islands",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Horn Swaggle Islands (Title ID: 5855027B, v0.0.0.0).",
+  "title_id": "5855027B",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Horn%20Swaggle%20Islands_5855027B_v0.0.0.0.zip",
+  "size_bytes": 33943750,
+  "sha1": "7E81E2340350DA16364208F014CCC6E4C0242A90",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

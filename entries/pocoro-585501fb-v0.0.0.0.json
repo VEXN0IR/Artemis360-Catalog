@@ -1,0 +1,19 @@
+{
+  "id": "pocoro-585501fb-v0.0.0.0",
+  "title": "Pocoro",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Pocoro (Title ID: 585501FB, v0.0.0.0).",
+  "title_id": "585501FB",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Pocoro_585501FB_v0.0.0.0.zip",
+  "size_bytes": 10297542,
+  "sha1": "BA7F275BCA80AD211F7C0B09108F410C6CA77143",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

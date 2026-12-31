@@ -1,0 +1,19 @@
+{
+  "id": "little-racers-street-58550a68-v0.0.0.0",
+  "title": "Little Racers STREET",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Little Racers STREET (Title ID: 58550A68, v0.0.0.0).",
+  "title_id": "58550A68",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Little%20Racers%20STREET_58550A68_v0.0.0.0.zip",
+  "size_bytes": 45965510,
+  "sha1": "9FE9B4D0B75C78B6B292134F5EA9283C2BBC3C98",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

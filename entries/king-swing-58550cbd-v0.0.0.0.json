@@ -1,0 +1,19 @@
+{
+  "id": "king-swing-58550cbd-v0.0.0.0",
+  "title": "King Swing",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "King Swing (Title ID: 58550CBD, v0.0.0.0).",
+  "title_id": "58550CBD",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/King%20Swing_58550CBD_v0.0.0.0.zip",
+  "size_bytes": 17207494,
+  "sha1": "786119D18CB997170428148B8C240B838878B6C5",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

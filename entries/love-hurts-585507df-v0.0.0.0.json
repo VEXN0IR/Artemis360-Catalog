@@ -1,0 +1,19 @@
+{
+  "id": "love-hurts-585507df-v0.0.0.0",
+  "title": "Love Hurts",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Love Hurts (Title ID: 585507DF, v0.0.0.0).",
+  "title_id": "585507DF",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Love%20Hurts_585507DF_v0.0.0.0.zip",
+  "size_bytes": 8724678,
+  "sha1": "405A5B9F83B37966FD1164E3C9510B3A24CD2885",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

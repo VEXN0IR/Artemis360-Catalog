@@ -1,0 +1,19 @@
+{
+  "id": "monsters-elect-585506f0-v0.0.0.0",
+  "title": "Monsters Elect",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Monsters Elect (Title ID: 585506F0, v0.0.0.0).",
+  "title_id": "585506F0",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Monsters%20Elect_585506F0_v0.0.0.0.zip",
+  "size_bytes": 30195910,
+  "sha1": "F7C54710E713EAB2CEA49AC7BB4EDB3C73507A83",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

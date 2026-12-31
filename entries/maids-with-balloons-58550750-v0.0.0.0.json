@@ -1,0 +1,19 @@
+{
+  "id": "maids-with-balloons-58550750-v0.0.0.0",
+  "title": "Maids with Balloons",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Maids with Balloons (Title ID: 58550750, v0.0.0.0).",
+  "title_id": "58550750",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Maids%20with%20Balloons_58550750_v0.0.0.0.zip",
+  "size_bytes": 53465286,
+  "sha1": "EE774D6FCF0F89107D270E972645277CC91718A3",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

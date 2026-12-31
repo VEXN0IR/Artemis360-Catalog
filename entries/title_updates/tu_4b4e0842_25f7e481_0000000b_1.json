@@ -1,0 +1,25 @@
+{
+  "id": "tu_4b4e0842_25f7e481_0000000b_1",
+  "title": "ZOE HD · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "4B4E0842",
+  "media_id": "25F7E481",
+  "base_version": "0000000B",
+  "package_type": "raw_tu",
+  "tu_file": "TU_15KS222_000001C000000.000000000008B",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=23589",
+  "size_bytes": 1191936,
+  "added_date": "2014-03-21",
+  "description": "Official title update 1 for the disc with media ID 25F7E481 (base version 0000000B), from XboxUnity.",
+  "_unity": {
+    "tuid": "23589",
+    "xboxunity_media": "25F7E481",
+    "xboxunity_base": "0000000B",
+    "xboxunity_hash": "AE32015D99EE5B79D9C6A7519AD2AD480DE0D414",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

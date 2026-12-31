@@ -1,0 +1,19 @@
+{
+  "id": "infect-ed-585506a4-v0.0.0.0",
+  "title": "Infect ED",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Infect ED (Title ID: 585506A4, v0.0.0.0).",
+  "title_id": "585506A4",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Infect%20ED_585506A4_v0.0.0.0.zip",
+  "size_bytes": 81776838,
+  "sha1": "4602571ED0D115D68464407E75781462872C7980",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

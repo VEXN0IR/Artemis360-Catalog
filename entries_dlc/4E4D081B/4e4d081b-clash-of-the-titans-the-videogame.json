@@ -1,0 +1,15 @@
+{
+  "id": "4e4d081b-clash-of-the-titans-the-videogame",
+  "title": "Clash of the Titans The Videogame",
+  "name": "Clash of the Titans The Videogame",
+  "title_id": "4E4D081B",
+  "game_title": "CLASH OF THE TITANS",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Clash%20of%20the%20Titans%20The%20Videogame_4E4D081B.zip",
+  "size_bytes": 375412088,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "nomnoms-58550a2e-v0.0.0.0",
+  "title": "NomNoms",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "NomNoms (Title ID: 58550A2E, v0.0.0.0).",
+  "title_id": "58550A2E",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/NomNoms_58550A2E_v0.0.0.0.zip",
+  "size_bytes": 163582150,
+  "sha1": "26617CC854DB75BB56A365FE360672C8FA12475F",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

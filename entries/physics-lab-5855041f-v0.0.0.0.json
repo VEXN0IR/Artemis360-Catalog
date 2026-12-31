@@ -1,0 +1,19 @@
+{
+  "id": "physics-lab-5855041f-v0.0.0.0",
+  "title": "Physics Lab",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Physics Lab (Title ID: 5855041F, v0.0.0.0).",
+  "title_id": "5855041F",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Physics%20Lab_5855041F_v0.0.0.0.zip",
+  "size_bytes": 101347526,
+  "sha1": "96CB549B09674E671E0066788DEB54AF2EDACE20",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

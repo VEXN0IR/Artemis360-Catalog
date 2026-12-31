@@ -1,0 +1,19 @@
+{
+  "id": "chain-reaction-585506ac-v0.0.0.0",
+  "title": "Chain Reaction",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Chain Reaction (Title ID: 585506AC, v0.0.0.0).",
+  "title_id": "585506AC",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Chain%20Reaction_585506AC_v0.0.0.0.zip",
+  "size_bytes": 1282246,
+  "sha1": "95FEDFEE826DEC6804250F6B6F939E0AE8FDFB36",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

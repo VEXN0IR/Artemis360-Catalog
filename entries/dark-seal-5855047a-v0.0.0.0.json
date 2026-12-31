@@ -1,0 +1,19 @@
+{
+  "id": "dark-seal-5855047a-v0.0.0.0",
+  "title": "Dark Seal",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Dark Seal (Title ID: 5855047A, v0.0.0.0).",
+  "title_id": "5855047A",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Dark%20Seal_5855047A_v0.0.0.0.zip",
+  "size_bytes": 8261830,
+  "sha1": "F7F32B4D5CF7337EE92CD71C664DB67352F62FAA",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

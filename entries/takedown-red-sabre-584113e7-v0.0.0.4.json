@@ -1,0 +1,19 @@
+{
+  "id": "takedown-red-sabre-584113e7-v0.0.0.4",
+  "title": "Takedown Red Sabre",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.4",
+  "description": "Takedown Red Sabre (Title ID: 584113E7, v0.0.0.4).",
+  "title_id": "584113E7",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Takedown%20Red%20Sabre_584113E7_v0.0.0.4.zip",
+  "size_bytes": 1574637766,
+  "sha1": "038FDB20008971AE68E45A89710F7CAF2636A913",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

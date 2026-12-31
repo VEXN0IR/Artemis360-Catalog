@@ -1,0 +1,19 @@
+{
+  "id": "dynasty-warriors-7-4b5607d2-v0.0.0.5",
+  "title": "Dynasty Warriors 7",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.5",
+  "description": "Dynasty Warriors 7 (Title ID: 4B5607D2, v0.0.0.5).",
+  "title_id": "4B5607D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_3/Dynasty%20Warriors%207_4B5607D2_v0.0.0.5.zip",
+  "size_bytes": 6242009382,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "5A3088CB0C3724B9C5185D9FA70626602E258485",
+  "requires_auth": false
+}

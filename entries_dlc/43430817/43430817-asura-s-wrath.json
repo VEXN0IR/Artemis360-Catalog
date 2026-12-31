@@ -1,0 +1,15 @@
+{
+  "id": "43430817-asura-s-wrath",
+  "title": "Asura's Wrath",
+  "name": "Asura's Wrath",
+  "title_id": "43430817",
+  "game_title": "ASURA'S WRATH",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Asura%27s%20Wrath_43430817.zip",
+  "size_bytes": 4671718544,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

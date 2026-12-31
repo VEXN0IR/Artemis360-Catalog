@@ -1,0 +1,25 @@
+{
+  "id": "tu_435907d4_079424be_00000004_2",
+  "title": "Sniper Ghost Warrior 2 · Title Update 2",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU2",
+  "title_id": "435907D4",
+  "media_id": "079424BE",
+  "base_version": "00000004",
+  "package_type": "raw_tu",
+  "tu_file": "tu00000004_00000000",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=23055",
+  "size_bytes": 6561792,
+  "added_date": "2013-05-29",
+  "description": "Official title update 2 for the disc with media ID 079424BE (base version 00000004), from XboxUnity.",
+  "_unity": {
+    "tuid": "23055",
+    "xboxunity_media": "079424BE",
+    "xboxunity_base": "00000004",
+    "xboxunity_hash": "56150E134CA2FC18E6FBAC33B9417604881D219D",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

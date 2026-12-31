@@ -1,0 +1,19 @@
+{
+  "id": "beach-bubbles-3-58550cdf-v0.0.0.0",
+  "title": "Beach Bubbles 3",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Beach Bubbles 3 (Title ID: 58550CDF, v0.0.0.0).",
+  "title_id": "58550CDF",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Beach%20Bubbles%203_58550CDF_v0.0.0.0.zip",
+  "size_bytes": 22364358,
+  "sha1": "9D6B3E2FB0FEF1B6E49913AC7236D23CB9144596",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

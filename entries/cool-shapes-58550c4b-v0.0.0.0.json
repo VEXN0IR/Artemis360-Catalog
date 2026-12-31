@@ -1,0 +1,19 @@
+{
+  "id": "cool-shapes-58550c4b-v0.0.0.0",
+  "title": "Cool Shapes",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Cool Shapes (Title ID: 58550C4B, v0.0.0.0).",
+  "title_id": "58550C4B",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Cool%20Shapes_58550C4B_v0.0.0.0.zip",
+  "size_bytes": 106352838,
+  "sha1": "EAD82AD3785BE3967BFDC4F33F2B897AEC730BDA",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

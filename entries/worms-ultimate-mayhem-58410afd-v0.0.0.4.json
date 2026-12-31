@@ -1,0 +1,19 @@
+{
+  "id": "worms-ultimate-mayhem-58410afd-v0.0.0.4",
+  "title": "Worms™ Ultimate Mayhem",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.4",
+  "description": "Worms™ Ultimate Mayhem (Title ID: 58410AFD, v0.0.0.4).",
+  "title_id": "58410AFD",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Worms%E2%84%A2%20Ultimate%20Mayhem_58410AFD_v0.0.0.4.zip",
+  "size_bytes": 871895238,
+  "sha1": "A5C816FD057511B9EDD937FE1DCF618834BABD68",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

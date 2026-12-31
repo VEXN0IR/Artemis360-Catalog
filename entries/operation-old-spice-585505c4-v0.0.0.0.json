@@ -1,0 +1,19 @@
+{
+  "id": "operation-old-spice-585505c4-v0.0.0.0",
+  "title": "Operation Old Spice",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Operation Old Spice (Title ID: 585505C4, v0.0.0.0).",
+  "title_id": "585505C4",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Operation%20Old%20Spice_585505C4_v0.0.0.0.zip",
+  "size_bytes": 21532870,
+  "sha1": "50AA6EB18B754ECBD3924E45472875388C59765A",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "bop-n-pop-58550245-v0.0.0.0",
+  "title": "Bop N' Pop!",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Bop N' Pop! (Title ID: 58550245, v0.0.0.0).",
+  "title_id": "58550245",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Bop%20N%27%20Pop%21_58550245_v0.0.0.0.zip",
+  "size_bytes": 23216326,
+  "sha1": "79AFEEBCCEEF4780F0D4A14D54BD7F8A4E0FBC89",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "zombie-sausages-2-584e07d2-v0.0.0.0",
+  "title": "Zombie Sausages 2",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Zombie Sausages 2 (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Zombie%20Sausages%202_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 14221510,
+  "sha1": "61F763E85CE5F974C1F21FAD76798B4816DE7AEC",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

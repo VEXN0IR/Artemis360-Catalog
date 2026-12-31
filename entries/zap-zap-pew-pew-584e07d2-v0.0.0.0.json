@@ -1,0 +1,19 @@
+{
+  "id": "zap-zap-pew-pew-584e07d2-v0.0.0.0",
+  "title": "Zap Zap Pew Pew",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Zap Zap Pew Pew (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Zap%20Zap%20Pew%20Pew_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 5746886,
+  "sha1": "4C5791B7984010931FDEB38778DBE5BE9FF90CEF",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "valiant-hearts-58411428-v0.0.0.3",
+  "title": "Valiant Hearts",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.3",
+  "description": "Valiant Hearts (Title ID: 58411428, v0.0.0.3).",
+  "title_id": "58411428",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Valiant%20Hearts_58411428_v0.0.0.3.zip",
+  "size_bytes": 1340801222,
+  "sha1": "5E46ED8D3E5B692D812E0BE5357A20E8632DBF5A",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

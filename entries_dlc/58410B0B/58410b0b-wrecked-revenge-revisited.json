@@ -1,0 +1,15 @@
+{
+  "id": "58410b0b-wrecked-revenge-revisited",
+  "title": "Wrecked Revenge Revisited",
+  "name": "Wrecked Revenge Revisited",
+  "title_id": "58410B0B",
+  "game_title": "Wrecked Revenge Revisited",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Wrecked%20Revenge%20Revisited_58410B0B.zip",
+  "size_bytes": 98832600,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

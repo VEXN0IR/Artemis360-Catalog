@@ -1,0 +1,19 @@
+{
+  "id": "might-magic-clash-of-heroes-58410a19-v0.0.0.3",
+  "title": "Might & Magic Clash of Heroes™",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.3",
+  "description": "Might & Magic Clash of Heroes™ (Title ID: 58410A19, v0.0.0.3).",
+  "title_id": "58410A19",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Might%20%26%20Magic%20Clash%20of%20Heroes%E2%84%A2_58410A19_v0.0.0.3.zip",
+  "size_bytes": 1547854022,
+  "sha1": "1C3E139761C2EFAFC12C11921BAAF478D8089B60",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

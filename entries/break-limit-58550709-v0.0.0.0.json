@@ -1,0 +1,19 @@
+{
+  "id": "break-limit-58550709-v0.0.0.0",
+  "title": "Break Limit",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Break Limit (Title ID: 58550709, v0.0.0.0).",
+  "title_id": "58550709",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Break%20Limit_58550709_v0.0.0.0.zip",
+  "size_bytes": 31391942,
+  "sha1": "16366493ECF305CF2BAF339A85E5F23112CA92A4",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

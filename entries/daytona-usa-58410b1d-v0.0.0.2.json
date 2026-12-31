@@ -1,0 +1,19 @@
+{
+  "id": "daytona-usa-58410b1d-v0.0.0.2",
+  "title": "DAYTONA USA",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.2",
+  "description": "DAYTONA USA (Title ID: 58410B1D, v0.0.0.2).",
+  "title_id": "58410B1D",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/DAYTONA%20USA_58410B1D_v0.0.0.2.zip",
+  "size_bytes": 240058566,
+  "sha1": "3B0F0A4498FF359E1306A7DE7E67C6CD4E4EF7B0",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

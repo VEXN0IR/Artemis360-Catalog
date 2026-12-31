@@ -1,0 +1,19 @@
+{
+  "id": "impossiball-58550e7f-v0.0.0.0",
+  "title": "Impossiball",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Impossiball (Title ID: 58550E7F, v0.0.0.0).",
+  "title_id": "58550E7F",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Impossiball_58550E7F_v0.0.0.0.zip",
+  "size_bytes": 17264838,
+  "sha1": "88487CF43F1A21B592BCE2FF9C6254C8DD3E2969",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

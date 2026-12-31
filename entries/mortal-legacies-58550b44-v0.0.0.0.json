@@ -1,0 +1,19 @@
+{
+  "id": "mortal-legacies-58550b44-v0.0.0.0",
+  "title": "Mortal Legacies",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Mortal Legacies (Title ID: 58550B44, v0.0.0.0).",
+  "title_id": "58550B44",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Mortal%20Legacies_58550B44_v0.0.0.0.zip",
+  "size_bytes": 88469702,
+  "sha1": "AFBDFF7651C6A5D590C8A0B20415F9CC0357BF05",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

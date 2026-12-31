@@ -1,0 +1,19 @@
+{
+  "id": "crazy-machines-elements-58410af7-v0.0.0.3",
+  "title": "Crazy Machines Elements",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.3",
+  "description": "Crazy Machines Elements (Title ID: 58410AF7, v0.0.0.3).",
+  "title_id": "58410AF7",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Crazy%20Machines%20Elements_58410AF7_v0.0.0.3.zip",
+  "size_bytes": 343765190,
+  "sha1": "E6CEFE8573955823C05B4D98AFDC68C547866328",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

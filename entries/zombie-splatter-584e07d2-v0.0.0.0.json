@@ -1,0 +1,19 @@
+{
+  "id": "zombie-splatter-584e07d2-v0.0.0.0",
+  "title": "Zombie Splatter",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Zombie Splatter (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Zombie%20Splatter_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 92164294,
+  "sha1": "5341F8CB6A4E57DF93AC7DC9E129871C418A92E4",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

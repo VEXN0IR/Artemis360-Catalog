@@ -1,0 +1,19 @@
+{
+  "id": "call-of-juarez-cartel-55530874-v0.0.0.6",
+  "title": "Call of Juarez Cartel",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.6",
+  "description": "Call of Juarez Cartel (Title ID: 55530874, v0.0.0.6).",
+  "title_id": "55530874",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_2/Call%20of%20Juarez%20Cartel_55530874_v0.0.0.6.zip",
+  "size_bytes": 6551531814,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "1F6B0D74C4A0B33E440DAD0C4D69CBC91C940007",
+  "requires_auth": false
+}

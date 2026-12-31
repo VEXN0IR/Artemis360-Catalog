@@ -1,0 +1,19 @@
+{
+  "id": "karaoke-revolution-presents-american-idol-encore-4b4e07e2-v0",
+  "title": "Karaoke Revolution Presents American Idol Encore",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.2",
+  "description": "Karaoke Revolution Presents American Idol Encore (Title ID: 4B4E07E2, v0.0.0.2).",
+  "title_id": "4B4E07E2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_5/Karaoke%20Revolution%20Presents%20American%20Idol%20Encore_4B4E07E2_v0.0.0.2.zip",
+  "size_bytes": 3972518182,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "557163E7C92174C2CA01743348D42C49600CE029",
+  "requires_auth": false
+}

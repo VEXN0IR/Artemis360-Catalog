@@ -1,0 +1,19 @@
+{
+  "id": "avatar-fear-58550e5e-v0.0.0.0",
+  "title": "Avatar Fear",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Avatar Fear (Title ID: 58550E5E, v0.0.0.0).",
+  "title_id": "58550E5E",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Avatar%20Fear_58550E5E_v0.0.0.0.zip",
+  "size_bytes": 91934918,
+  "sha1": "1472635DC424204C4AC22F3593516FF4C1AC335E",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "burgertime-world-tour-58410b90-v0.0.0.1",
+  "title": "BurgerTime World Tour",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Demos",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.1",
+  "description": "BurgerTime World Tour (Title ID: 58410B90, v0.0.0.1).",
+  "title_id": "58410B90",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_game_trials/BurgerTime%20World%20Tour_58410B90_v0.0.0.1.zip",
+  "size_bytes": 356012230,
+  "sha1": "5A5C84FDD351CC72AD672A64EE9B04810F74107A",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

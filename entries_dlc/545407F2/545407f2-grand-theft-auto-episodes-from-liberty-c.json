@@ -1,0 +1,15 @@
+{
+  "id": "545407f2-grand-theft-auto-episodes-from-liberty-c",
+  "title": "Grand Theft Auto Episodes from Liberty City",
+  "name": "Grand Theft Auto Episodes from Liberty City",
+  "title_id": "545407F2",
+  "game_title": "GTA IV",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Grand%20Theft%20Auto%20Episodes%20from%20Liberty%20City_545407F2.zip",
+  "size_bytes": 7792215014,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

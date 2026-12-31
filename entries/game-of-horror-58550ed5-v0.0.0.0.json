@@ -1,0 +1,19 @@
+{
+  "id": "game-of-horror-58550ed5-v0.0.0.0",
+  "title": "Game of Horror",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Game of Horror (Title ID: 58550ED5, v0.0.0.0).",
+  "title_id": "58550ED5",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Game%20of%20Horror_58550ED5_v0.0.0.0.zip",
+  "size_bytes": 108019910,
+  "sha1": "D24BC6F47455D3E05EF501489171ED8F2FDA9F8F",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

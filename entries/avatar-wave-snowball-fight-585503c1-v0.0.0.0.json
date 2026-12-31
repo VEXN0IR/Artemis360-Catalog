@@ -1,0 +1,19 @@
+{
+  "id": "avatar-wave-snowball-fight-585503c1-v0.0.0.0",
+  "title": "Avatar Wave Snowball Fight",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Avatar Wave Snowball Fight (Title ID: 585503C1, v0.0.0.0).",
+  "title_id": "585503C1",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Avatar%20Wave%20Snowball%20Fight_585503C1_v0.0.0.0.zip",
+  "size_bytes": 51466438,
+  "sha1": "73830C3F9DE1E170BFAC9E0F2DAEF29D7B292EE3",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

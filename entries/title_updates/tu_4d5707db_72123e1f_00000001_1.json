@@ -1,0 +1,25 @@
+{
+  "id": "tu_4d5707db_72123e1f_00000001_1",
+  "title": "Unreal Tournament 3 · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "4D5707DB",
+  "media_id": "72123E1F",
+  "base_version": "00000001",
+  "package_type": "raw_tu",
+  "tu_file": "TU_16LE1UR_0000004000000.0000000000081",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=21653",
+  "size_bytes": 2220032,
+  "added_date": "2011-06-08",
+  "description": "Official title update 1 for the disc with media ID 72123E1F (base version 00000001), from XboxUnity.",
+  "_unity": {
+    "tuid": "21653",
+    "xboxunity_media": "72123E1F",
+    "xboxunity_base": "00000001",
+    "xboxunity_hash": "6BE24979C4668CB746E9A1EC5465F6703C5FAE9F",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

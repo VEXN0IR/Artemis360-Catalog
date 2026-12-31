@@ -1,0 +1,25 @@
+{
+  "id": "tu_54540861_454a0d15_00000009_3",
+  "title": "BioShock 2 · Title Update 3",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU3",
+  "title_id": "54540861",
+  "media_id": "454A0D15",
+  "base_version": "00000009",
+  "package_type": "raw_tu",
+  "tu_file": "TU_1A58231_0000014000000.00000000000O9",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=20967",
+  "size_bytes": 3493888,
+  "added_date": "2011-06-08",
+  "description": "Official title update 3 for the disc with media ID 454A0D15 (base version 00000009), from XboxUnity.",
+  "_unity": {
+    "tuid": "20967",
+    "xboxunity_media": "454A0D15",
+    "xboxunity_base": "00000009",
+    "xboxunity_hash": "00F46586A2C882B1B64FCA100EB914C18CA77306",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

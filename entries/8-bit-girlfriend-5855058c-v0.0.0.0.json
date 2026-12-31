@@ -1,0 +1,19 @@
+{
+  "id": "8-bit-girlfriend-5855058c-v0.0.0.0",
+  "title": "8-bit Girlfriend",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "8-bit Girlfriend (Title ID: 5855058C, v0.0.0.0).",
+  "title_id": "5855058C",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/8-bit%20Girlfriend_5855058C_v0.0.0.0.zip",
+  "size_bytes": 24477894,
+  "sha1": "D9C59EF02A9DCF75A99835326570FA7007FCC64F",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

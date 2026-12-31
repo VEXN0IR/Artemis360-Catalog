@@ -1,0 +1,19 @@
+{
+  "id": "br00t4l-qwest-585506b0-v0.0.0.0",
+  "title": "Br00t4l Qwest",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Br00t4l Qwest (Title ID: 585506B0, v0.0.0.0).",
+  "title_id": "585506B0",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Br00t4l%20Qwest_585506B0_v0.0.0.0.zip",
+  "size_bytes": 51261638,
+  "sha1": "575480A235F73137BE1AD9B240BFDAA97AF5C732",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

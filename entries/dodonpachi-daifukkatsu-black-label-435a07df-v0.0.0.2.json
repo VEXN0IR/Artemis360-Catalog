@@ -1,0 +1,19 @@
+{
+  "id": "dodonpachi-daifukkatsu-black-label-435a07df-v0.0.0.2",
+  "title": "DoDonPachi Daifukkatsu Black Label",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.2",
+  "description": "DoDonPachi Daifukkatsu Black Label (Title ID: 435A07DF, v0.0.0.2).",
+  "title_id": "435A07DF",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_3/DoDonPachi%20Daifukkatsu%20Black%20Label_435A07DF_v0.0.0.2.zip",
+  "size_bytes": 551448774,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "5E9B9414FC7BA64DF425442807BBA6AC1EC529B6",
+  "requires_auth": false
+}

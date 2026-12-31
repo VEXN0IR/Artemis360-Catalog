@@ -1,0 +1,19 @@
+{
+  "id": "fireworks-screensaver-58550306-v0.0.0.0",
+  "title": "Fireworks Screensaver",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Fireworks Screensaver (Title ID: 58550306, v0.0.0.0).",
+  "title_id": "58550306",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Fireworks%20Screensaver_58550306_v0.0.0.0.zip",
+  "size_bytes": 9339078,
+  "sha1": "5C77C487CF540870F511030C18B13B5D41809777",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

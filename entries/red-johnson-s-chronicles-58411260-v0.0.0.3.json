@@ -1,0 +1,19 @@
+{
+  "id": "red-johnson-s-chronicles-58411260-v0.0.0.3",
+  "title": "Red Johnson's Chronicles",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.3",
+  "description": "Red Johnson's Chronicles (Title ID: 58411260, v0.0.0.3).",
+  "title_id": "58411260",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Red%20Johnson%27s%20Chronicles_58411260_v0.0.0.3.zip",
+  "size_bytes": 2879332646,
+  "sha1": "6FDF10326162755CDC8FE29852C45523F0B3C4A9",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

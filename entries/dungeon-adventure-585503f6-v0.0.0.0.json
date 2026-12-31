@@ -1,0 +1,19 @@
+{
+  "id": "dungeon-adventure-585503f6-v0.0.0.0",
+  "title": "Dungeon Adventure",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Dungeon Adventure (Title ID: 585503F6, v0.0.0.0).",
+  "title_id": "585503F6",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Dungeon%20Adventure_585503F6_v0.0.0.0.zip",
+  "size_bytes": 11632838,
+  "sha1": "4F626A17FEDB37228554577179AA2DCAEFEABCE2",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

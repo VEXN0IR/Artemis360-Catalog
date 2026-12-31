@@ -1,0 +1,19 @@
+{
+  "id": "outland-58410a05-v0.0.0.4",
+  "title": "Outland",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.4",
+  "description": "Outland (Title ID: 58410A05, v0.0.0.4).",
+  "title_id": "58410A05",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Outland_58410A05_v0.0.0.4.zip",
+  "size_bytes": 552906950,
+  "sha1": "1662D74F8FF66F276FF391CACB8954256FAEB1FF",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

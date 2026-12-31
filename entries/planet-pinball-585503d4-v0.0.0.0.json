@@ -1,0 +1,19 @@
+{
+  "id": "planet-pinball-585503d4-v0.0.0.0",
+  "title": "Planet Pinball",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Planet Pinball (Title ID: 585503D4, v0.0.0.0).",
+  "title_id": "585503D4",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Planet%20Pinball_585503D4_v0.0.0.0.zip",
+  "size_bytes": 13455558,
+  "sha1": "E62C1A539EAFB1415B72546F085FA2979FD5EF9A",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

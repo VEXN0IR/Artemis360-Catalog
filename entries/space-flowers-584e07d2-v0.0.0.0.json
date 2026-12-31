@@ -1,0 +1,19 @@
+{
+  "id": "space-flowers-584e07d2-v0.0.0.0",
+  "title": "Space Flowers",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Space Flowers (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Space%20Flowers_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 73654470,
+  "sha1": "85266E0A7CDA80384479CE15B429A63E895E3142",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

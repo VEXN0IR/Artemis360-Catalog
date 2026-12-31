@@ -1,0 +1,19 @@
+{
+  "id": "yie-ar-kung-fu-58410816-v0.0.1.4",
+  "title": "Yie Ar Kung-Fu",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.1.4",
+  "description": "Yie Ar Kung-Fu (Title ID: 58410816, v0.0.1.4).",
+  "title_id": "58410816",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Yie%20Ar%20Kung-Fu_58410816_v0.0.1.4.zip",
+  "size_bytes": 35692742,
+  "sha1": "B2CD0A77AB6B420D813F08913EE4BB8DBDB0D6CD",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

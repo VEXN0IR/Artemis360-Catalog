@@ -1,0 +1,19 @@
+{
+  "id": "castleminer-58550900-v0.0.0.0",
+  "title": "CastleMiner",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "CastleMiner (Title ID: 58550900, v0.0.0.0).",
+  "title_id": "58550900",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/CastleMiner_58550900_v0.0.0.0.zip",
+  "size_bytes": 32407750,
+  "sha1": "C0D495B16FA01FC140C09DBF191A287CD2052FBF",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

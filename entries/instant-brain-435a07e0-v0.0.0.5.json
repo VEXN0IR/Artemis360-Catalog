@@ -1,0 +1,19 @@
+{
+  "id": "instant-brain-435a07e0-v0.0.0.5",
+  "title": "Instant Brain",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.5",
+  "description": "Instant Brain (Title ID: 435A07E0, v0.0.0.5).",
+  "title_id": "435A07E0",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_5/Instant%20Brain_435A07E0_v0.0.0.5.zip",
+  "size_bytes": 3676217638,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "09AC7AEC665559A8DDC844A34A35CA01444FBCB9",
+  "requires_auth": false
+}

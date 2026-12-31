@@ -1,0 +1,19 @@
+{
+  "id": "planets-under-attack-58411250-v0.0.0.4",
+  "title": "Planets Under Attack",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.4",
+  "description": "Planets Under Attack (Title ID: 58411250, v0.0.0.4).",
+  "title_id": "58411250",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Planets%20Under%20Attack_58411250_v0.0.0.4.zip",
+  "size_bytes": 397701318,
+  "sha1": "072B449ABB67FCD16269B14BE1E0901061E1511F",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

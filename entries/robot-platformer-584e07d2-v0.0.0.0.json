@@ -1,0 +1,19 @@
+{
+  "id": "robot-platformer-584e07d2-v0.0.0.0",
+  "title": "Robot Platformer",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Robot Platformer (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Robot%20Platformer_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 42328262,
+  "sha1": "C2C932541724DD8CC9BF2B2AA325ED0864345BAD",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

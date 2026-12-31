@@ -1,0 +1,19 @@
+{
+  "id": "classic-works-library-58550ec7-v0.0.0.0",
+  "title": "Classic Works Library",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Classic Works Library (Title ID: 58550EC7, v0.0.0.0).",
+  "title_id": "58550EC7",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Classic%20Works%20Library_58550EC7_v0.0.0.0.zip",
+  "size_bytes": 102215878,
+  "sha1": "B6A5C1808F849187C2A0C6D7DD7026C37F5B9933",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

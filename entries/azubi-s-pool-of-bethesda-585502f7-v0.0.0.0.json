@@ -1,0 +1,19 @@
+{
+  "id": "azubi-s-pool-of-bethesda-585502f7-v0.0.0.0",
+  "title": "Azubi's Pool Of Bethesda",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Azubi's Pool Of Bethesda (Title ID: 585502F7, v0.0.0.0).",
+  "title_id": "585502F7",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Azubi%27s%20Pool%20Of%20Bethesda_585502F7_v0.0.0.0.zip",
+  "size_bytes": 133882054,
+  "sha1": "79692DD3931D14B2F69A8ECA20383D2734C23F55",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

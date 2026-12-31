@@ -1,0 +1,19 @@
+{
+  "id": "i-am-alive-58410b3a-v0.0.0.2",
+  "title": "I Am Alive™",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.2",
+  "description": "I Am Alive™ (Title ID: 58410B3A, v0.0.0.2).",
+  "title_id": "58410B3A",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/I%20Am%20Alive%E2%84%A2_58410B3A_v0.0.0.2.zip",
+  "size_bytes": 1996177606,
+  "sha1": "9FA6ED2F38543613CE7E4663A90131DFE822EB8E",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

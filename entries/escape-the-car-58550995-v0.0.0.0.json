@@ -1,0 +1,19 @@
+{
+  "id": "escape-the-car-58550995-v0.0.0.0",
+  "title": "Escape The Car",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Escape The Car (Title ID: 58550995, v0.0.0.0).",
+  "title_id": "58550995",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Escape%20The%20Car_58550995_v0.0.0.0.zip",
+  "size_bytes": 15638726,
+  "sha1": "F0B4049EC72B456EED93C29F599377DEDEDCCAB3",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

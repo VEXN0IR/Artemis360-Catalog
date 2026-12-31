@@ -1,0 +1,25 @@
+{
+  "id": "tu_4c4107ed_67f14540_00000002_1",
+  "title": "LEGO Indiana Jones 2 · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "4C4107ED",
+  "media_id": "67F14540",
+  "base_version": "00000002",
+  "package_type": "raw_tu",
+  "tu_file": "TU_16421VD_0000008000000.0000000000082",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=24151",
+  "size_bytes": 3317760,
+  "added_date": "2015-01-06",
+  "description": "Official title update 1 for the disc with media ID 67F14540 (base version 00000002), from XboxUnity.",
+  "_unity": {
+    "tuid": "24151",
+    "xboxunity_media": "67F14540",
+    "xboxunity_base": "00000002",
+    "xboxunity_hash": "A2E532DD9BE3F94DC73F80BFB568F51AF3C52B61",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "game-created-by-a-5th-grader-585503bc-v0.0.0.0",
+  "title": "Game Created by a 5th Grader",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Game Created by a 5th Grader (Title ID: 585503BC, v0.0.0.0).",
+  "title_id": "585503BC",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Game%20Created%20by%20a%205th%20Grader_585503BC_v0.0.0.0.zip",
+  "size_bytes": 1028294,
+  "sha1": "DA401A7A6A07AB052503E91466C1BA8CEACC86DA",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

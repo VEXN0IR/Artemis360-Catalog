@@ -1,0 +1,19 @@
+{
+  "id": "the-undergarden-58410a87-v0.0.0.1",
+  "title": "The UnderGarden",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.1",
+  "description": "The UnderGarden (Title ID: 58410A87, v0.0.0.1).",
+  "title_id": "58410A87",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/The%20UnderGarden_58410A87_v0.0.0.1.zip",
+  "size_bytes": 255353030,
+  "sha1": "925FB36EE06A68619DB27A2FC797EAB642525654",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

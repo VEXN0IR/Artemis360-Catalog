@@ -1,0 +1,15 @@
+{
+  "id": "534507e3-phantasy-star-universe",
+  "title": "Phantasy Star Universe",
+  "name": "Phantasy Star Universe",
+  "title_id": "534507E3",
+  "game_title": "Phantasy Star Universe",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Phantasy%20Star%20Universe_534507E3.zip",
+  "size_bytes": 4115767858,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

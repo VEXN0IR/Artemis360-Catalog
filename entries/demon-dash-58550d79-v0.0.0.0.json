@@ -1,0 +1,19 @@
+{
+  "id": "demon-dash-58550d79-v0.0.0.0",
+  "title": "Demon Dash",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Demon Dash (Title ID: 58550D79, v0.0.0.0).",
+  "title_id": "58550D79",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Demon%20Dash_58550D79_v0.0.0.0.zip",
+  "size_bytes": 171831494,
+  "sha1": "F82F3FCB402F6CF64EAC03B45EAD0F18E07D3B44",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

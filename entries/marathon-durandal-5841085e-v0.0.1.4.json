@@ -1,0 +1,19 @@
+{
+  "id": "marathon-durandal-5841085e-v0.0.1.4",
+  "title": "Marathon Durandal",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.1.4",
+  "description": "Marathon Durandal (Title ID: 5841085E, v0.0.1.4).",
+  "title_id": "5841085E",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Marathon%20Durandal_5841085E_v0.0.1.4.zip",
+  "size_bytes": 146825414,
+  "sha1": "FE98F2F0AC21DA3551F6BCD18513DC09FA77827F",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

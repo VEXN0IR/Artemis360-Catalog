@@ -1,0 +1,19 @@
+{
+  "id": "60-seconds-to-park-58550c55-v0.0.0.0",
+  "title": "60 Seconds to Park",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "60 Seconds to Park (Title ID: 58550C55, v0.0.0.0).",
+  "title_id": "58550C55",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/60%20Seconds%20to%20Park_58550C55_v0.0.0.0.zip",
+  "size_bytes": 8327366,
+  "sha1": "2BD020ECB8CA77D9E8048BB056F618EB1C2B580F",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,25 @@
+{
+  "id": "tu_4e4d0842_38c12502_00000007_1",
+  "title": "STORM Generations · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "4E4D0842",
+  "media_id": "38C12502",
+  "base_version": "00000007",
+  "package_type": "raw_tu",
+  "tu_file": "TU_174Q222_000000S000000.0000000000087",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=22419",
+  "size_bytes": 839680,
+  "added_date": "2012-06-27",
+  "description": "Official title update 1 for the disc with media ID 38C12502 (base version 00000007), from XboxUnity.",
+  "_unity": {
+    "tuid": "22419",
+    "xboxunity_media": "38C12502",
+    "xboxunity_base": "00000007",
+    "xboxunity_hash": "636E64328A61254E9DE4B4728E5BE4D648AB5956",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

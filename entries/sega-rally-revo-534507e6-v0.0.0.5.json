@@ -1,0 +1,19 @@
+{
+  "id": "sega-rally-revo-534507e6-v0.0.0.5",
+  "title": "Sega Rally Revo",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.5",
+  "description": "Sega Rally Revo (Title ID: 534507E6, v0.0.0.5).",
+  "title_id": "534507E6",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_7/Sega%20Rally%20Revo_534507E6_v0.0.0.5.zip",
+  "size_bytes": 3828658470,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "E68C5CA6D327484501DD4DF9EF381BD9CDD8FD4C",
+  "requires_auth": false
+}

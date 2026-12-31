@@ -1,0 +1,15 @@
+{
+  "id": "5454087c-borderlands-2",
+  "title": "Borderlands 2",
+  "name": "Borderlands 2",
+  "title_id": "5454087C",
+  "game_title": "Borderlands 2",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Borderlands%202_5454087C.zip",
+  "size_bytes": 10097590572,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

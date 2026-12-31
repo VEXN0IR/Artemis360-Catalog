@@ -1,0 +1,19 @@
+{
+  "id": "spermatozoon-584e07d2-v0.0.0.0",
+  "title": "Spermatozoon",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Spermatozoon (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Spermatozoon_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 10576070,
+  "sha1": "B655602F2088597C0E3732213135E1F07D301D9C",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

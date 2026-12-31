@@ -1,0 +1,19 @@
+{
+  "id": "dead-island-riptide-4b4d07f2-v0.0.0.3",
+  "title": "Dead Island Riptide",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.3",
+  "description": "Dead Island Riptide (Title ID: 4B4D07F2, v0.0.0.3).",
+  "title_id": "4B4D07F2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_2/Dead%20Island%20Riptide_4B4D07F2_v0.0.0.3.zip",
+  "size_bytes": 3682922790,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "4E48DA4CF626F14265AFE2B24C283BE6F6369044",
+  "requires_auth": false
+}

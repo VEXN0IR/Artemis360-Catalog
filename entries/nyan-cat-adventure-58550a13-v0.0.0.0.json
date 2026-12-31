@@ -1,0 +1,19 @@
+{
+  "id": "nyan-cat-adventure-58550a13-v0.0.0.0",
+  "title": "Nyan Cat Adventure",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Nyan Cat Adventure (Title ID: 58550A13, v0.0.0.0).",
+  "title_id": "58550A13",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Nyan%20Cat%20Adventure_58550A13_v0.0.0.0.zip",
+  "size_bytes": 13594822,
+  "sha1": "BAD70F7775436F699B81E22CD6351ED6168C9ABF",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

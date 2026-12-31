@@ -1,0 +1,19 @@
+{
+  "id": "after-dusk-58550934-v0.0.0.0",
+  "title": "After Dusk",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "After Dusk (Title ID: 58550934, v0.0.0.0).",
+  "title_id": "58550934",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/After%20Dusk_58550934_v0.0.0.0.zip",
+  "size_bytes": 22012102,
+  "sha1": "361B79F121D49B227B66046A74CC83AE68C34C94",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

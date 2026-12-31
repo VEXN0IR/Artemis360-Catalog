@@ -1,0 +1,25 @@
+{
+  "id": "tu_4b5607e4_4031304f_00000003_2",
+  "title": "NINJA GAIDEN 3: RE · Title Update 2",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU2",
+  "title_id": "4B5607E4",
+  "media_id": "4031304F",
+  "base_version": "00000003",
+  "package_type": "raw_tu",
+  "tu_file": "TU_15LC1V4_000000C000000.00000000000G3",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=22941",
+  "size_bytes": 1253376,
+  "added_date": "2013-04-04",
+  "description": "Official title update 2 for the disc with media ID 4031304F (base version 00000003), from XboxUnity.",
+  "_unity": {
+    "tuid": "22941",
+    "xboxunity_media": "4031304F",
+    "xboxunity_base": "00000003",
+    "xboxunity_hash": "D66EDF91A160D12AFED1F07F0E77EEFC93687EB8",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

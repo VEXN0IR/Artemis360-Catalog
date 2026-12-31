@@ -1,0 +1,15 @@
+{
+  "id": "58480801-xbox-dashboard",
+  "title": "Xbox Dashboard",
+  "name": "Xbox Dashboard",
+  "title_id": "58480801",
+  "game_title": "Xbox Dashboard",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Xbox%20Dashboard_58480801.zip",
+  "size_bytes": 737186032,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "bejeweled-3-584111d6-v0.0.0.2",
+  "title": "Bejeweled 3",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.2",
+  "description": "Bejeweled 3 (Title ID: 584111D6, v0.0.0.2).",
+  "title_id": "584111D6",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Bejeweled%203_584111D6_v0.0.0.2.zip",
+  "size_bytes": 220893382,
+  "sha1": "D1C22EBE579834F3F8CD85CFB0ADE21CA928D676",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

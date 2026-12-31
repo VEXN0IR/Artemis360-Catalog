@@ -1,0 +1,19 @@
+{
+  "id": "midnight-club-los-angeles-545407f8-v0.0.0.13",
+  "title": "Midnight Club Los Angeles",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.13",
+  "description": "Midnight Club Los Angeles (Title ID: 545407F8, v0.0.0.13).",
+  "title_id": "545407F8",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_6/Midnight%20Club%20Los%20Angeles_545407F8_v0.0.0.13.zip",
+  "size_bytes": 6635192614,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "BE3E0DF15EF14BF19C35E0DFA09AA5532BA212B5",
+  "requires_auth": false
+}

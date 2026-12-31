@@ -1,0 +1,19 @@
+{
+  "id": "pellmell-58550209-v0.0.0.0",
+  "title": "Pellmell",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Pellmell (Title ID: 58550209, v0.0.0.0).",
+  "title_id": "58550209",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Pellmell_58550209_v0.0.0.0.zip",
+  "size_bytes": 57798854,
+  "sha1": "69D0014D52B92C1E3CCAD2149A2B4A9B3C25A65A",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

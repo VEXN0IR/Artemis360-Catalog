@@ -1,0 +1,19 @@
+{
+  "id": "pinball-fx-58410834-v0.0.1.3",
+  "title": "Pinball FX",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Demos",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.1.3",
+  "description": "Pinball FX (Title ID: 58410834, v0.0.1.3).",
+  "title_id": "58410834",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_game_trials/Pinball%20FX_58410834_v0.0.1.3.zip",
+  "size_bytes": 51966150,
+  "sha1": "FE62BCA60201582D2C44416C788A8E0336271F26",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

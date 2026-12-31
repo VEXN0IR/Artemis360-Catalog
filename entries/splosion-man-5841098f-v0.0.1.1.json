@@ -1,0 +1,19 @@
+{
+  "id": "splosion-man-5841098f-v0.0.1.1",
+  "title": "Splosion Man",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.1.1",
+  "description": "Splosion Man (Title ID: 5841098F, v0.0.1.1).",
+  "title_id": "5841098F",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Splosion%20Man_5841098F_v0.0.1.1.zip",
+  "size_bytes": 355492038,
+  "sha1": "97745941378731225E3E6C31BD956470B18725C9",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

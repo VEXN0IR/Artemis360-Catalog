@@ -1,0 +1,19 @@
+{
+  "id": "rick-rescue-584e07d2-v0.0.0.0",
+  "title": "Rick Rescue",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Rick Rescue (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Rick%20Rescue_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 29077702,
+  "sha1": "30A7F01623C313CAD452E134BF859580FCB0EECA",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

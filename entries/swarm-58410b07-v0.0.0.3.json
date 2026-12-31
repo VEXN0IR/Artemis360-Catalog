@@ -1,0 +1,19 @@
+{
+  "id": "swarm-58410b07-v0.0.0.3",
+  "title": "Swarm",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.3",
+  "description": "Swarm (Title ID: 58410B07, v0.0.0.3).",
+  "title_id": "58410B07",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Swarm_58410B07_v0.0.0.3.zip",
+  "size_bytes": 458473670,
+  "sha1": "4D9535A3E4B5E107276E3E20DC63F7F6218DF598",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

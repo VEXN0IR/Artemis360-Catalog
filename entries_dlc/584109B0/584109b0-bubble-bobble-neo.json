@@ -1,0 +1,15 @@
+{
+  "id": "584109b0-bubble-bobble-neo",
+  "title": "BUBBLE BOBBLE Neo!",
+  "name": "BUBBLE BOBBLE Neo!",
+  "title_id": "584109B0",
+  "game_title": "BUBBLE BOBBLE Neo!",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/BUBBLE%20BOBBLE%20Neo%21_584109B0.zip",
+  "size_bytes": 254450,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

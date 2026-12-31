@@ -1,0 +1,25 @@
+{
+  "id": "tu_535007d1_2f6f4fe2_00000002_1",
+  "title": "Monster Madness · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "535007D1",
+  "media_id": "2F6F4FE2",
+  "base_version": "00000002",
+  "package_type": "raw_tu",
+  "tu_file": "TU_19L01UH_0000008000000.0000000000082",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=21045",
+  "size_bytes": 2781184,
+  "added_date": "2011-06-08",
+  "description": "Official title update 1 for the disc with media ID 2F6F4FE2 (base version 00000002), from XboxUnity.",
+  "_unity": {
+    "tuid": "21045",
+    "xboxunity_media": "2F6F4FE2",
+    "xboxunity_base": "00000002",
+    "xboxunity_hash": "7E15E087834867479057A2E022BBE8C2B1CE77D6",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

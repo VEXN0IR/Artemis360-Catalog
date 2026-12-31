@@ -1,0 +1,19 @@
+{
+  "id": "avatar-without-a-chute-585508cc-v0.0.0.0",
+  "title": "Avatar Without a Chute",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Avatar Without a Chute (Title ID: 585508CC, v0.0.0.0).",
+  "title_id": "585508CC",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Avatar%20Without%20a%20Chute_585508CC_v0.0.0.0.zip",
+  "size_bytes": 32190662,
+  "sha1": "EC398EB4199F1B2DA9194613894D3CB81C1DF11A",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

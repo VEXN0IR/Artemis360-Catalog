@@ -1,0 +1,19 @@
+{
+  "id": "lone-gunner-5855050a-v0.0.0.0",
+  "title": "Lone Gunner",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Lone Gunner (Title ID: 5855050A, v0.0.0.0).",
+  "title_id": "5855050A",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Lone%20Gunner_5855050A_v0.0.0.0.zip",
+  "size_bytes": 34816198,
+  "sha1": "A01A641E0991EF146056F0E5DF8298518FD10840",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

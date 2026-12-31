@@ -1,0 +1,25 @@
+{
+  "id": "tu_415707dc_76dc95aa_00000002_1",
+  "title": "Arcana Heart 3 · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "415707DC",
+  "media_id": "76DC95AA",
+  "base_version": "00000002",
+  "package_type": "raw_tu",
+  "tu_file": "TU_10LE1US_0000008000000.0000000000082",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=24597",
+  "size_bytes": 798720,
+  "added_date": "2026-11-18",
+  "description": "Official title update 1 for the disc with media ID 76DC95AA (base version 00000002), from XboxUnity.",
+  "_unity": {
+    "tuid": "24597",
+    "xboxunity_media": "76DC95AA",
+    "xboxunity_base": "00000002",
+    "xboxunity_hash": "93055A3A19BED48610AEF5CAB0B1882321001C3C",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

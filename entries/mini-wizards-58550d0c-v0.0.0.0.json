@@ -1,0 +1,19 @@
+{
+  "id": "mini-wizards-58550d0c-v0.0.0.0",
+  "title": "Mini Wizards",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Mini Wizards (Title ID: 58550D0C, v0.0.0.0).",
+  "title_id": "58550D0C",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Mini%20Wizards_58550D0C_v0.0.0.0.zip",
+  "size_bytes": 80150726,
+  "sha1": "C393D3E8EDC17DF78E8E4C12B935CD89DFDF2F21",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "makiva-585503f7-v0.0.0.0",
+  "title": "MAKIVA",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "MAKIVA (Title ID: 585503F7, v0.0.0.0).",
+  "title_id": "585503F7",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/MAKIVA_585503F7_v0.0.0.0.zip",
+  "size_bytes": 2355398,
+  "sha1": "0925D6A134034632CB8ACF8F9313CFDFF46DB269",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

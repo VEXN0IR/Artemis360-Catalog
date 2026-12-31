@@ -1,0 +1,19 @@
+{
+  "id": "cannon-12-585503aa-v0.0.0.0",
+  "title": "Cannon #12",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Cannon #12 (Title ID: 585503AA, v0.0.0.0).",
+  "title_id": "585503AA",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Cannon%20%2312_585503AA_v0.0.0.0.zip",
+  "size_bytes": 28639430,
+  "sha1": "BFE91A1651E02C25E14F01C678F0D96090D66298",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

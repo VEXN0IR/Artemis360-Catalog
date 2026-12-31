@@ -1,0 +1,19 @@
+{
+  "id": "ridge-racer-6-4e4d07d3-v0.0.0.7",
+  "title": "Ridge Racer 6",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.7",
+  "description": "Ridge Racer 6 (Title ID: 4E4D07D3, v0.0.0.7).",
+  "title_id": "4E4D07D3",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_6/Ridge%20Racer%206_4E4D07D3_v0.0.0.7.zip",
+  "size_bytes": 6526398758,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "123CF5EC54D54ABC82D5EF141742548B1F88EEF3",
+  "requires_auth": false
+}

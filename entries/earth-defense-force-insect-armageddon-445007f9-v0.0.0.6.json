@@ -1,0 +1,19 @@
+{
+  "id": "earth-defense-force-insect-armageddon-445007f9-v0.0.0.6",
+  "title": "Earth Defense Force Insect Armageddon",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.6",
+  "description": "Earth Defense Force Insect Armageddon (Title ID: 445007F9, v0.0.0.6).",
+  "title_id": "445007F9",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_3/Earth%20Defense%20Force%20Insect%20Armageddon_445007F9_v0.0.0.6.zip",
+  "size_bytes": 4875854118,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "8DD2F34D68151485C679A2A41A805C885E57ED26",
+  "requires_auth": false
+}

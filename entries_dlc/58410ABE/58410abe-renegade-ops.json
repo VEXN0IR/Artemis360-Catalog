@@ -1,0 +1,15 @@
+{
+  "id": "58410abe-renegade-ops",
+  "title": "Renegade Ops",
+  "name": "Renegade Ops",
+  "title_id": "58410ABE",
+  "game_title": "Renegade Ops",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Renegade%20Ops_58410ABE.zip",
+  "size_bytes": 1217315802,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

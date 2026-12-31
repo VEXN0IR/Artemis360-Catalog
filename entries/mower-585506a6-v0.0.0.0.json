@@ -1,0 +1,19 @@
+{
+  "id": "mower-585506a6-v0.0.0.0",
+  "title": "Mower",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Mower (Title ID: 585506A6, v0.0.0.0).",
+  "title_id": "585506A6",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Mower_585506A6_v0.0.0.0.zip",
+  "size_bytes": 28451014,
+  "sha1": "40B9BCFB557DA089AE54C1BD2F8604AD64F1E2A1",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "ye-olde-hangman-game-584e07d2-v0.0.0.0",
+  "title": "Ye Olde Hangman Game",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Ye Olde Hangman Game (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Ye%20Olde%20Hangman%20Game_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 56357062,
+  "sha1": "09447F03CD92C3EBECC944F4A863E4E5C6DFC8A3",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

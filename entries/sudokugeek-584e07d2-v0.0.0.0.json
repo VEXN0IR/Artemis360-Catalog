@@ -1,0 +1,19 @@
+{
+  "id": "sudokugeek-584e07d2-v0.0.0.0",
+  "title": "SudokuGeek",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "SudokuGeek (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/SudokuGeek_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 18051270,
+  "sha1": "E65D56C1C2F9B9327B3531988864F10AEDCA676E",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

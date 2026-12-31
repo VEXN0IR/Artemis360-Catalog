@@ -1,0 +1,25 @@
+{
+  "id": "tu_41560855_4d18c76a_0000000a_11",
+  "title": "Call of Duty: Black Ops · Title Update 11",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU11",
+  "title_id": "41560855",
+  "media_id": "4D18C76A",
+  "base_version": "0000000A",
+  "package_type": "raw_tu",
+  "tu_file": "tu0000000a_00000000",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=22372",
+  "size_bytes": 19419136,
+  "added_date": "2012-05-31",
+  "description": "Official title update 11 for the disc with media ID 4D18C76A (base version 0000000A), from XboxUnity.",
+  "_unity": {
+    "tuid": "22372",
+    "xboxunity_media": "4D18C76A",
+    "xboxunity_base": "0000000A",
+    "xboxunity_hash": "D6FB0B7E2D545E683927BA039889E5320A97320B",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

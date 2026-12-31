@@ -1,0 +1,25 @@
+{
+  "id": "tu_5351081b_01fa63bf_0000000a_1",
+  "title": "LIGHTNING RETURNS FFXIII · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "5351081B",
+  "media_id": "01FA63BF",
+  "base_version": "0000000A",
+  "package_type": "raw_tu",
+  "tu_file": "tu0000000a_00000000",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=24762",
+  "size_bytes": 5201920,
+  "added_date": "2026-12-26",
+  "description": "Official title update 1 for the disc with media ID 01FA63BF (base version 0000000A), from XboxUnity.",
+  "_unity": {
+    "tuid": "24762",
+    "xboxunity_media": "01FA63BF",
+    "xboxunity_base": "0000000A",
+    "xboxunity_hash": "1C984A66DC67D77DFBEE268E72372B0FBEDC6775",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

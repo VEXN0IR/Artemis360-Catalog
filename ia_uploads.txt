@@ -1,0 +1,12 @@
+# Artemis 360 - the Internet Archive uploads the store lists (8 at most).
+# One per line:   <identifier>   [kind]        # starts a comment
+#   identifier = the part after archive.org/details/ in the upload's address
+#   kind       = app  (Apps & homebrew folder, Xbox 360 tab)       - the default
+#                game (Games folder, Xbox 360 tab)
+#                og   (Games folder, Original Xbox tab)
+# Every top-level folder of an upload becomes one app in the store.
+# Your own uploads, or community uploads that may be shared.
+#
+#my-homebrew-collection     app
+#my-emulators-and-tools     app
+#my-og-disc-backups         og

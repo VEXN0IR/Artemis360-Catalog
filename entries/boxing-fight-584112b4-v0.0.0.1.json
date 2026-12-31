@@ -1,0 +1,19 @@
+{
+  "id": "boxing-fight-584112b4-v0.0.0.1",
+  "title": "Boxing Fight",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.1",
+  "description": "Boxing Fight (Title ID: 584112B4, v0.0.0.1).",
+  "title_id": "584112B4",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Boxing%20Fight_584112B4_v0.0.0.1.zip",
+  "size_bytes": 316342470,
+  "sha1": "ED562889CEC8F7C1982708038EAFC807B091A6AD",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

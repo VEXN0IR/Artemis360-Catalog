@@ -1,0 +1,19 @@
+{
+  "id": "global-hawk-58550e35-v0.0.0.0",
+  "title": "GLOBAL HAWK",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "GLOBAL HAWK (Title ID: 58550E35, v0.0.0.0).",
+  "title_id": "58550E35",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/GLOBAL%20HAWK_58550E35_v0.0.0.0.zip",
+  "size_bytes": 127049926,
+  "sha1": "805BD2A9CCE3C606A917EB32CF960F1F0A0CD943",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

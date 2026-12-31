@@ -1,0 +1,19 @@
+{
+  "id": "hopper-58550ad9-v0.0.0.0",
+  "title": "Hopper",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Hopper (Title ID: 58550AD9, v0.0.0.0).",
+  "title_id": "58550AD9",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Hopper_58550AD9_v0.0.0.0.zip",
+  "size_bytes": 10920134,
+  "sha1": "B391483C87FD66C04D4C9EE95C268E32AC9EEDD2",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

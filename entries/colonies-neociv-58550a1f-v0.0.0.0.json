@@ -1,0 +1,19 @@
+{
+  "id": "colonies-neociv-58550a1f-v0.0.0.0",
+  "title": "Colonies Neociv",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Colonies Neociv (Title ID: 58550A1F, v0.0.0.0).",
+  "title_id": "58550A1F",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Colonies%20Neociv_58550A1F_v0.0.0.0.zip",
+  "size_bytes": 164102342,
+  "sha1": "6E557936DD702A53DD063B7D92925F233DAC2C9D",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "mercenaries-42560835-v0.0.0.0",
+  "title": "Mercenaries",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Mercenaries (Title ID: 42560835, v0.0.0.0).",
+  "title_id": "42560835",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbox_original_games/Mercenaries_42560835_v0.0.0.0_5217F478B044F3D44B9199B5517664D8BE88B626.zip",
+  "size_bytes": 2427642150,
+  "sha1": "F6CE75175DC4BE33560C57314FE025CE8C11BB66",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

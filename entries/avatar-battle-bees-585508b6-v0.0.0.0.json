@@ -1,0 +1,19 @@
+{
+  "id": "avatar-battle-bees-585508b6-v0.0.0.0",
+  "title": "Avatar Battle Bees",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Avatar Battle Bees (Title ID: 585508B6, v0.0.0.0).",
+  "title_id": "585508B6",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Avatar%20Battle%20Bees_585508B6_v0.0.0.0.zip",
+  "size_bytes": 42799302,
+  "sha1": "141DEBE5552F6751071DBD27DDC88B49E24E3BF0",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "block-the-laser-585508ae-v0.0.0.0",
+  "title": "Block the Laser",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Block the Laser (Title ID: 585508AE, v0.0.0.0).",
+  "title_id": "585508AE",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Block%20the%20Laser_585508AE_v0.0.0.0.zip",
+  "size_bytes": 7246022,
+  "sha1": "B8939350E73D3CB123993B4F420BC2248875FBF8",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "investigate-this-scarecrow-58550cc1-v0.0.0.0",
+  "title": "Investigate This Scarecrow!",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Investigate This Scarecrow! (Title ID: 58550CC1, v0.0.0.0).",
+  "title_id": "58550CC1",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Investigate%20This%20Scarecrow%21_58550CC1_v0.0.0.0.zip",
+  "size_bytes": 470159558,
+  "sha1": "8FA295CC3044832B0B923B9F52297E4889E93D75",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

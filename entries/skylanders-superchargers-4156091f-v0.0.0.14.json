@@ -1,0 +1,19 @@
+{
+  "id": "skylanders-superchargers-4156091f-v0.0.0.14",
+  "title": "Skylanders SuperChargers",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.14",
+  "description": "Skylanders SuperChargers (Title ID: 4156091F, v0.0.0.14).",
+  "title_id": "4156091F",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_7/Skylanders%20SuperChargers_4156091F_v0.0.0.14.zip",
+  "size_bytes": 7699247398,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "35EC9745EF23CFAA13E6621259696DA341E9D9F8",
+  "requires_auth": false
+}

@@ -1,0 +1,25 @@
+{
+  "id": "tu_4b4d07f5_654e69e5_00000003_2",
+  "title": "Metro: Last Light · Title Update 2",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU2",
+  "title_id": "4B4D07F5",
+  "media_id": "654E69E5",
+  "base_version": "00000003",
+  "package_type": "raw_tu",
+  "tu_file": "TU_15KQ1VL_000000C000000.00000000000G3",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=23184",
+  "size_bytes": 1257472,
+  "added_date": "2013-09-02",
+  "description": "Official title update 2 for the disc with media ID 654E69E5 (base version 00000003), from XboxUnity.",
+  "_unity": {
+    "tuid": "23184",
+    "xboxunity_media": "654E69E5",
+    "xboxunity_base": "00000003",
+    "xboxunity_hash": "2D8B32B2E7DB5A0658CD42D828B4991674513C56",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "wartech-senko-no-ronde-475207d1-v0.0.0.3",
+  "title": "WarTech Senko no Ronde",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.3",
+  "description": "WarTech Senko no Ronde (Title ID: 475207D1, v0.0.0.3).",
+  "title_id": "475207D1",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_8/WarTech%20Senko%20no%20Ronde_475207D1_v0.0.0.3.zip",
+  "size_bytes": 1227509958,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "F045D7DF5AD51823C644D96391F33F5D4107A311",
+  "requires_auth": false
+}

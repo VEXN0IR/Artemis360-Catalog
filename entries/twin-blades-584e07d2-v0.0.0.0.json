@@ -1,0 +1,19 @@
+{
+  "id": "twin-blades-584e07d2-v0.0.0.0",
+  "title": "Twin Blades",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Twin Blades (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Twin%20Blades_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 147165382,
+  "sha1": "4AC6BF6E397FF51A9D69F8FAF17293AC6E66EF91",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

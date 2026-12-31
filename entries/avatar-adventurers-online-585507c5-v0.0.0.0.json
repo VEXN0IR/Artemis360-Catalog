@@ -1,0 +1,19 @@
+{
+  "id": "avatar-adventurers-online-585507c5-v0.0.0.0",
+  "title": "Avatar Adventurers Online",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Avatar Adventurers Online (Title ID: 585507C5, v0.0.0.0).",
+  "title_id": "585507C5",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Avatar%20Adventurers%20Online_585507C5_v0.0.0.0.zip",
+  "size_bytes": 165408966,
+  "sha1": "2B707CEB9169F085B32090DE7C799820BFE2F096",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

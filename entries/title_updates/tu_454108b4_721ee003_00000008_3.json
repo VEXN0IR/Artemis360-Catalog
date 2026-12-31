@@ -1,0 +1,25 @@
+{
+  "id": "tu_454108b4_721ee003_00000008_3",
+  "title": "Need for Speed SHIFT · Title Update 3",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU3",
+  "title_id": "454108B4",
+  "media_id": "721EE003",
+  "base_version": "00000008",
+  "package_type": "raw_tu",
+  "tu_file": "TU_12K225K_0000010000000.00000000000O8",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=22794",
+  "size_bytes": 3989504,
+  "added_date": "2013-01-21",
+  "description": "Official title update 3 for the disc with media ID 721EE003 (base version 00000008), from XboxUnity.",
+  "_unity": {
+    "tuid": "22794",
+    "xboxunity_media": "721EE003",
+    "xboxunity_base": "00000008",
+    "xboxunity_hash": "DB3515E1B6A0B6F6C2ABC8717F0BF3EDD878B3ED",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

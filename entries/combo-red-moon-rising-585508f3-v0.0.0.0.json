@@ -1,0 +1,19 @@
+{
+  "id": "combo-red-moon-rising-585508f3-v0.0.0.0",
+  "title": "Combo - red moon rising",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Combo - red moon rising (Title ID: 585508F3, v0.0.0.0).",
+  "title_id": "585508F3",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Combo%20-%20red%20moon%20rising_585508F3_v0.0.0.0.zip",
+  "size_bytes": 49959110,
+  "sha1": "DC45837555471B1492203717C3EAF9335E561EED",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

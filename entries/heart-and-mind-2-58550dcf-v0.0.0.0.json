@@ -1,0 +1,19 @@
+{
+  "id": "heart-and-mind-2-58550dcf-v0.0.0.0",
+  "title": "Heart and Mind 2",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Heart and Mind 2 (Title ID: 58550DCF, v0.0.0.0).",
+  "title_id": "58550DCF",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Heart%20and%20Mind%202_58550DCF_v0.0.0.0.zip",
+  "size_bytes": 62656710,
+  "sha1": "A8973499F6AB5212FB905563CF74AD04B69F712F",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

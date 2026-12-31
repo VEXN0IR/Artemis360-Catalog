@@ -1,0 +1,19 @@
+{
+  "id": "one-night-you-re-crazy-58550ed2-v0.0.0.0",
+  "title": "One Night You're Crazy",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "One Night You're Crazy (Title ID: 58550ED2, v0.0.0.0).",
+  "title_id": "58550ED2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/One%20Night%20You%27re%20Crazy_58550ED2_v0.0.0.0.zip",
+  "size_bytes": 78143686,
+  "sha1": "D9D95D0F7D2EE1DFBEE3EAEA91E6911FD054B2BE",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

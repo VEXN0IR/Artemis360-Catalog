@@ -1,0 +1,19 @@
+{
+  "id": "invasion-one-58550a34-v0.0.0.0",
+  "title": "Invasion One",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Invasion One (Title ID: 58550A34, v0.0.0.0).",
+  "title_id": "58550A34",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Invasion%20One_58550A34_v0.0.0.0.zip",
+  "size_bytes": 13635782,
+  "sha1": "FC62F6F2073624411D87E0C962BDB13503618139",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

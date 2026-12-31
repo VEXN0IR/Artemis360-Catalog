@@ -1,0 +1,19 @@
+{
+  "id": "without-escape-584e07d2-v0.0.0.0",
+  "title": "Without Escape",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Without Escape (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Without%20Escape_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 67633350,
+  "sha1": "0696C94D1AAA5D032E58429D934A6233E229A6BD",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

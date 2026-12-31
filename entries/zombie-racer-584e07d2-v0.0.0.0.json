@@ -1,0 +1,19 @@
+{
+  "id": "zombie-racer-584e07d2-v0.0.0.0",
+  "title": "Zombie Racer",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Zombie Racer (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Zombie%20Racer_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 145813702,
+  "sha1": "19C6D855F607867B5F8E89DF58F66C403221F4FF",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

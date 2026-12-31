@@ -1,0 +1,19 @@
+{
+  "id": "defy-gravity-585507af-v0.0.0.0",
+  "title": "Defy Gravity",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Defy Gravity (Title ID: 585507AF, v0.0.0.0).",
+  "title_id": "585507AF",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Defy%20Gravity_585507AF_v0.0.0.0.zip",
+  "size_bytes": 45650118,
+  "sha1": "9366B58B3409844915C4C71F78CB2061B8844828",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

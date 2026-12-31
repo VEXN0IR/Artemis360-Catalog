@@ -1,0 +1,15 @@
+{
+  "id": "4541099d-dead-space-3",
+  "title": "Dead Space 3",
+  "name": "Dead Space 3",
+  "title_id": "4541099D",
+  "game_title": "Dead Space 3",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Dead%20Space%203_4541099D.zip",
+  "size_bytes": 1227254436,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

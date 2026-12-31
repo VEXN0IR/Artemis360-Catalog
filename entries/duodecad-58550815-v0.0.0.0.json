@@ -1,0 +1,19 @@
+{
+  "id": "duodecad-58550815-v0.0.0.0",
+  "title": "Duodecad",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Duodecad (Title ID: 58550815, v0.0.0.0).",
+  "title_id": "58550815",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Duodecad_58550815_v0.0.0.0.zip",
+  "size_bytes": 48275654,
+  "sha1": "C31CFBECE1E8A16D90BE8921F399A096B5F99F9E",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

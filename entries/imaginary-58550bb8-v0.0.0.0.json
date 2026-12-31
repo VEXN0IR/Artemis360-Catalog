@@ -1,0 +1,19 @@
+{
+  "id": "imaginary-58550bb8-v0.0.0.0",
+  "title": "Imaginary",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Imaginary (Title ID: 58550BB8, v0.0.0.0).",
+  "title_id": "58550BB8",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Imaginary_58550BB8_v0.0.0.0.zip",
+  "size_bytes": 22200518,
+  "sha1": "2E684DCD1F23B5BA759FF77484F8B648643B7ED4",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

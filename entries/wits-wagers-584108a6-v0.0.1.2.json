@@ -1,0 +1,19 @@
+{
+  "id": "wits-wagers-584108a6-v0.0.1.2",
+  "title": "Wits & Wagers",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.1.2",
+  "description": "Wits & Wagers (Title ID: 584108A6, v0.0.1.2).",
+  "title_id": "584108A6",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Wits%20%26%20Wagers_584108A6_v0.0.1.2.zip",
+  "size_bytes": 97484998,
+  "sha1": "B243F18982E73CB4CB8C1E569644AEB785E468F6",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

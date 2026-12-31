@@ -1,0 +1,15 @@
+{
+  "id": "58410b45-section-8-prejudicetm",
+  "title": "Section 8® Prejudice™",
+  "name": "Section 8® Prejudice™",
+  "title_id": "58410B45",
+  "game_title": "Section 8: Prejudice",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Section%208%C2%AE%20Prejudice%E2%84%A2_58410B45.zip",
+  "size_bytes": 446604038,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

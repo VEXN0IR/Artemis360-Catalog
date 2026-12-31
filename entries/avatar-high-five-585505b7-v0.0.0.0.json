@@ -1,0 +1,19 @@
+{
+  "id": "avatar-high-five-585505b7-v0.0.0.0",
+  "title": "Avatar High Five",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Avatar High Five (Title ID: 585505B7, v0.0.0.0).",
+  "title_id": "585505B7",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Avatar%20High%20Five_585505B7_v0.0.0.0.zip",
+  "size_bytes": 33792198,
+  "sha1": "D3FAD28957424AC94DB5E092D9C751181846CD22",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

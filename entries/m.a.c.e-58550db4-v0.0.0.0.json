@@ -1,0 +1,19 @@
+{
+  "id": "m.a.c.e-58550db4-v0.0.0.0",
+  "title": "M.A.C.E",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "M.A.C.E (Title ID: 58550DB4, v0.0.0.0).",
+  "title_id": "58550DB4",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/M.A.C.E_58550DB4_v0.0.0.0.zip",
+  "size_bytes": 118108358,
+  "sha1": "28CACE97B7123BE2023B19540C0F797BBC6698F1",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

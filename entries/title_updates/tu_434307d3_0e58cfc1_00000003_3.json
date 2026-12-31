@@ -1,0 +1,25 @@
+{
+  "id": "tu_434307d3_0e58cfc1_00000003_3",
+  "title": "LOST PLANET · Title Update 3",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU3",
+  "title_id": "434307D3",
+  "media_id": "0E58CFC1",
+  "base_version": "00000003",
+  "package_type": "raw_tu",
+  "tu_file": "TU_11K61UJ_000000C000000.00000000000O3",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=24145",
+  "size_bytes": 839680,
+  "added_date": "2015-01-05",
+  "description": "Official title update 3 for the disc with media ID 0E58CFC1 (base version 00000003), from XboxUnity.",
+  "_unity": {
+    "tuid": "24145",
+    "xboxunity_media": "0E58CFC1",
+    "xboxunity_base": "00000003",
+    "xboxunity_hash": "7B9BAE931FD2BEDEA5D77B405BCC981F211CE311",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

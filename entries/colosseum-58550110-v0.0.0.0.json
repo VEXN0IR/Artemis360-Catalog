@@ -1,0 +1,19 @@
+{
+  "id": "colosseum-58550110-v0.0.0.0",
+  "title": "Colosseum",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Colosseum (Title ID: 58550110, v0.0.0.0).",
+  "title_id": "58550110",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Colosseum_58550110_v0.0.0.0.zip",
+  "size_bytes": 190881990,
+  "sha1": "E0B6059606F0F4DC4E0A06A97910BBF0F9E51AC5",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

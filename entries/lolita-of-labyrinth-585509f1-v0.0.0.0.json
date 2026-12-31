@@ -1,0 +1,19 @@
+{
+  "id": "lolita-of-labyrinth-585509f1-v0.0.0.0",
+  "title": "Lolita of Labyrinth",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Lolita of Labyrinth (Title ID: 585509F1, v0.0.0.0).",
+  "title_id": "585509F1",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Lolita%20of%20Labyrinth_585509F1_v0.0.0.0.zip",
+  "size_bytes": 36028614,
+  "sha1": "ACF3D28EB6601D20F14F4933202557CD018B78FB",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

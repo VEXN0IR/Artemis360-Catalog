@@ -1,0 +1,19 @@
+{
+  "id": "dlc-quest-live-freemium-or-die-58550cd3-v0.0.0.0",
+  "title": "DLC Quest Live Freemium or Die",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "DLC Quest Live Freemium or Die (Title ID: 58550CD3, v0.0.0.0).",
+  "title_id": "58550CD3",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/DLC%20Quest%20Live%20Freemium%20or%20Die_58550CD3_v0.0.0.0.zip",
+  "size_bytes": 19144902,
+  "sha1": "D999DE1BD0BC507991ABA49A73E1E58D159011CC",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

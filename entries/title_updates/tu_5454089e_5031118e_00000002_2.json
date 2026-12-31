@@ -1,0 +1,25 @@
+{
+  "id": "tu_5454089e_5031118e_00000002_2",
+  "title": "MLB 2K12 · Title Update 2",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU2",
+  "title_id": "5454089E",
+  "media_id": "5031118E",
+  "base_version": "00000002",
+  "package_type": "raw_tu",
+  "tu_file": "TU_1A5824U_0000008000000.00000000000G2",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=22394",
+  "size_bytes": 2527232,
+  "added_date": "2012-06-21",
+  "description": "Official title update 2 for the disc with media ID 5031118E (base version 00000002), from XboxUnity.",
+  "_unity": {
+    "tuid": "22394",
+    "xboxunity_media": "5031118E",
+    "xboxunity_base": "00000002",
+    "xboxunity_hash": "F55115D4313BE68647A20C738FC0599A30F7661C",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

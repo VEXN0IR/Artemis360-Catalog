@@ -1,0 +1,19 @@
+{
+  "id": "insane-bash-58550813-v0.0.0.0",
+  "title": "Insane Bash",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Insane Bash (Title ID: 58550813, v0.0.0.0).",
+  "title_id": "58550813",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Insane%20Bash_58550813_v0.0.0.0.zip",
+  "size_bytes": 6971590,
+  "sha1": "5EE6AAC161C2FFE557EF51C333FC23B03FBF6319",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

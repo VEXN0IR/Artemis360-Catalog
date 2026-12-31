@@ -1,0 +1,19 @@
+{
+  "id": "pac-man-58410811-v0.0.0.0",
+  "title": "PAC-MAN",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "PAC-MAN (Title ID: 58410811, v0.0.0.0).",
+  "title_id": "58410811",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/PAC-MAN_58410811_v0.0.0.0.zip",
+  "size_bytes": 15892678,
+  "sha1": "847894336E527A0018B968D0480D39EBA65ACBC1",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

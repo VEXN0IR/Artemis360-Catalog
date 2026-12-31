@@ -1,0 +1,19 @@
+{
+  "id": "atomic-sound-58550795-v0.0.0.0",
+  "title": "Atomic Sound",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Atomic Sound (Title ID: 58550795, v0.0.0.0).",
+  "title_id": "58550795",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Atomic%20Sound_58550795_v0.0.0.0.zip",
+  "size_bytes": 44863686,
+  "sha1": "2D5F8C25C7728AAB1AEFDEAB882560B7EA374821",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

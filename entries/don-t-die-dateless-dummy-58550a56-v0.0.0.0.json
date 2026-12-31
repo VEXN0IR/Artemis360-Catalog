@@ -1,0 +1,19 @@
+{
+  "id": "don-t-die-dateless-dummy-58550a56-v0.0.0.0",
+  "title": "Don't Die Dateless, Dummy!",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Don't Die Dateless, Dummy! (Title ID: 58550A56, v0.0.0.0).",
+  "title_id": "58550A56",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Don%27t%20Die%20Dateless%2C%20Dummy%21_58550A56_v0.0.0.0.zip",
+  "size_bytes": 45023430,
+  "sha1": "78D9FEA8EDA78AE5FD77F8B17611D0D1472A30B4",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

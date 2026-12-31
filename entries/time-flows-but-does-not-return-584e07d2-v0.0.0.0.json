@@ -1,0 +1,19 @@
+{
+  "id": "time-flows-but-does-not-return-584e07d2-v0.0.0.0",
+  "title": "Time Flows But Does Not Return",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Time Flows But Does Not Return (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Time%20Flows%20But%20Does%20Not%20Return_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 16904390,
+  "sha1": "174C07E24AEA72222792E78ED84F3C1E9427CBAD",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

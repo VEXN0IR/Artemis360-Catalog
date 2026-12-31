@@ -1,0 +1,25 @@
+{
+  "id": "tu_54540843_0cb45510_0000000a_2",
+  "title": "Spec Ops: The Line · Title Update 2",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU2",
+  "title_id": "54540843",
+  "media_id": "0CB45510",
+  "base_version": "0000000A",
+  "package_type": "raw_tu",
+  "tu_file": "TU_1A58223_0000018000000.00000000000GA",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=24099",
+  "size_bytes": 2277376,
+  "added_date": "2014-12-22",
+  "description": "Official title update 2 for the disc with media ID 0CB45510 (base version 0000000A), from XboxUnity.",
+  "_unity": {
+    "tuid": "24099",
+    "xboxunity_media": "0CB45510",
+    "xboxunity_base": "0000000A",
+    "xboxunity_hash": "9CD3ECF89C7A9808C6227E4909DA40939274932E",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

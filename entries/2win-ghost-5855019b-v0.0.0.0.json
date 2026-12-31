@@ -1,0 +1,19 @@
+{
+  "id": "2win-ghost-5855019b-v0.0.0.0",
+  "title": "2win Ghost",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "2win Ghost (Title ID: 5855019B, v0.0.0.0).",
+  "title_id": "5855019B",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/2win%20Ghost_5855019B_v0.0.0.0.zip",
+  "size_bytes": 19083462,
+  "sha1": "F7AEB14B356383F5104C5D3C4F878E8AEB26BDAC",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

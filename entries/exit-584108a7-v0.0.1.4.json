@@ -1,0 +1,19 @@
+{
+  "id": "exit-584108a7-v0.0.1.4",
+  "title": "EXIT",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.1.4",
+  "description": "EXIT (Title ID: 584108A7, v0.0.1.4).",
+  "title_id": "584108A7",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/EXIT_584108A7_v0.0.1.4.zip",
+  "size_bytes": 54472902,
+  "sha1": "6B42F687ABFCB7BA4C2F091423C31A521B62A8EB",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,25 @@
+{
+  "id": "tu_4b4d07fe_3d77a3f4_00000005_2",
+  "title": "Escape Dead Island · Title Update 2",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU2",
+  "title_id": "4B4D07FE",
+  "media_id": "3D77A3F4",
+  "base_version": "00000005",
+  "package_type": "raw_tu",
+  "tu_file": "tu00000005_00000000",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=24191",
+  "size_bytes": 40824832,
+  "added_date": "2015-02-02",
+  "description": "Official title update 2 for the disc with media ID 3D77A3F4 (base version 00000005), from XboxUnity.",
+  "_unity": {
+    "tuid": "24191",
+    "xboxunity_media": "3D77A3F4",
+    "xboxunity_base": "00000005",
+    "xboxunity_hash": "EA60663E1A2B9534011A1FD78C6AC9865AFF8D20",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

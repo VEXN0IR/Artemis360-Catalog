@@ -1,0 +1,19 @@
+{
+  "id": "xevious-58410894-v0.0.1.4",
+  "title": "XEVIOUS",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Demos",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.1.4",
+  "description": "XEVIOUS (Title ID: 58410894, v0.0.1.4).",
+  "title_id": "58410894",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_game_trials/XEVIOUS_58410894_v0.0.1.4.zip",
+  "size_bytes": 17977542,
+  "sha1": "FE05E796A9FF5B271F321B3638162852C4FD6B45",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

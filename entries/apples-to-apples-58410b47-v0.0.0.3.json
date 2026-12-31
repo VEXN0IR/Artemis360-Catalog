@@ -1,0 +1,19 @@
+{
+  "id": "apples-to-apples-58410b47-v0.0.0.3",
+  "title": "Apples to Apples™",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.3",
+  "description": "Apples to Apples™ (Title ID: 58410B47, v0.0.0.3).",
+  "title_id": "58410B47",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Apples%20to%20Apples%E2%84%A2_58410B47_v0.0.0.3.zip",
+  "size_bytes": 94126278,
+  "sha1": "91A223B379626B6950DAF853818F5D214AA022A6",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

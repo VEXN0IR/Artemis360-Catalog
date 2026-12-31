@@ -1,0 +1,25 @@
+{
+  "id": "tu_4b4d07d1_4b7323d7_00000002_2",
+  "title": "Sacred 2 Fallen Angel · Title Update 2",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU2",
+  "title_id": "4B4D07D1",
+  "media_id": "4B7323D7",
+  "base_version": "00000002",
+  "package_type": "raw_tu",
+  "tu_file": "TU_15KQ1UH_0000008000000.00000000000G2",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=22110",
+  "size_bytes": 2457600,
+  "added_date": "2012-01-27",
+  "description": "Official title update 2 for the disc with media ID 4B7323D7 (base version 00000002), from XboxUnity.",
+  "_unity": {
+    "tuid": "22110",
+    "xboxunity_media": "4B7323D7",
+    "xboxunity_base": "00000002",
+    "xboxunity_hash": "90779577304775053A8D82B83E980D4928D99354",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "metal-gear-solid-v-the-phantom-pain-4b4e085e-v0.0.0.15",
+  "title": "Metal Gear Solid V The Phantom Pain",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.15",
+  "description": "Metal Gear Solid V The Phantom Pain (Title ID: 4B4E085E, v0.0.0.15).",
+  "title_id": "4B4E085E",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_5/Metal%20Gear%20Solid%20V%20The%20Phantom%20Pain_4B4E085E_v0.0.0.15.zip",
+  "size_bytes": 7134056742,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "F48F9700CD10EE25FF25F74962FD25E0EFFA3F75",
+  "requires_auth": false
+}

@@ -1,0 +1,15 @@
+{
+  "id": "54540845-civilization-revolution",
+  "title": "Civilization Revolution",
+  "name": "Civilization Revolution",
+  "title_id": "54540845",
+  "game_title": "Civilization Revolution",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Civilization%20Revolution_54540845.zip",
+  "size_bytes": 220321752,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

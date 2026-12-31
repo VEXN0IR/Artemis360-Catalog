@@ -1,0 +1,15 @@
+{
+  "id": "4e4d0805-tales-of-vesperia",
+  "title": "Tales of Vesperia",
+  "name": "Tales of Vesperia",
+  "title_id": "4E4D0805",
+  "game_title": "Tales of Vesperia",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Tales%20of%20Vesperia_4E4D0805.zip",
+  "size_bytes": 2014596,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

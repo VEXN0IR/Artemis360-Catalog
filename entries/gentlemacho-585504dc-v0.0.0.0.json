@@ -1,0 +1,19 @@
+{
+  "id": "gentlemacho-585504dc-v0.0.0.0",
+  "title": "Gentlemacho",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Gentlemacho (Title ID: 585504DC, v0.0.0.0).",
+  "title_id": "585504DC",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Gentlemacho_585504DC_v0.0.0.0.zip",
+  "size_bytes": 30462150,
+  "sha1": "4AC134044AE7D467E3AEABCABFEE8EA230E06E10",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

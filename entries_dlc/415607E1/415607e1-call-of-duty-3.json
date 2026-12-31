@@ -1,0 +1,15 @@
+{
+  "id": "415607e1-call-of-duty-3",
+  "title": "Call of Duty 3",
+  "name": "Call of Duty 3",
+  "title_id": "415607E1",
+  "game_title": "Call of Duty 3",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Call%20of%20Duty%203_415607E1.zip",
+  "size_bytes": 2067952354,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

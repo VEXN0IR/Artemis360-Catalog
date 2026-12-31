@@ -1,0 +1,15 @@
+{
+  "id": "4e4d080c-magna-carta-ii",
+  "title": "Magna Carta II",
+  "name": "Magna Carta II",
+  "title_id": "4E4D080C",
+  "game_title": "Magnacarta2",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Magna%20Carta%20II_4E4D080C.zip",
+  "size_bytes": 87216372,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

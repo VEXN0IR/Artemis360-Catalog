@@ -1,0 +1,19 @@
+{
+  "id": "snakez-gunz-ladderz-584e07d2-v0.0.0.0",
+  "title": "Snakez Gunz & Ladderz",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Snakez Gunz & Ladderz (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Snakez%20Gunz%20%26%20Ladderz_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 18518214,
+  "sha1": "3A63791FF7C2A5555396B9FDAA4BC6E25B66377E",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

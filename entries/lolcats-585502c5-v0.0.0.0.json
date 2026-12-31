@@ -1,0 +1,19 @@
+{
+  "id": "lolcats-585502c5-v0.0.0.0",
+  "title": "LOLCats",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "LOLCats (Title ID: 585502C5, v0.0.0.0).",
+  "title_id": "585502C5",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/LOLCats_585502C5_v0.0.0.0.zip",
+  "size_bytes": 52682950,
+  "sha1": "6420625E93F5F3E75EE572517968126984E3E09C",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

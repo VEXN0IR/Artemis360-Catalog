@@ -1,0 +1,19 @@
+{
+  "id": "equationfinder-58550ecf-v0.0.0.0",
+  "title": "EquationFinder",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "EquationFinder (Title ID: 58550ECF, v0.0.0.0).",
+  "title_id": "58550ECF",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/EquationFinder_58550ECF_v0.0.0.0.zip",
+  "size_bytes": 8343750,
+  "sha1": "33489F27D7D4CBBC7FE41A28A77C85A3AD48971A",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

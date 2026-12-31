@@ -1,0 +1,19 @@
+{
+  "id": "comet-turn-58550d4f-v0.0.0.0",
+  "title": "comet turn",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "comet turn (Title ID: 58550D4F, v0.0.0.0).",
+  "title_id": "58550D4F",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/comet%20turn_58550D4F_v0.0.0.0.zip",
+  "size_bytes": 6959302,
+  "sha1": "03578A7A14C59C9C6F47D3186B620E44DCF32945",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

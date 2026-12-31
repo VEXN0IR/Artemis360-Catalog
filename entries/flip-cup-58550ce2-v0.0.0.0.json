@@ -1,0 +1,19 @@
+{
+  "id": "flip-cup-58550ce2-v0.0.0.0",
+  "title": "Flip Cup",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Flip Cup (Title ID: 58550CE2, v0.0.0.0).",
+  "title_id": "58550CE2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Flip%20Cup_58550CE2_v0.0.0.0.zip",
+  "size_bytes": 46870726,
+  "sha1": "F51F3A93A5895C3A86AF85F52B7647F8615F7CD4",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

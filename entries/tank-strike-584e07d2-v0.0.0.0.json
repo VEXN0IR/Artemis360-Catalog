@@ -1,0 +1,19 @@
+{
+  "id": "tank-strike-584e07d2-v0.0.0.0",
+  "title": "Tank Strike",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Tank Strike (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Tank%20Strike_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 38162630,
+  "sha1": "3A28B6B31DD72A776A521B49CF5FF5BB2BB6604A",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,25 @@
+{
+  "id": "tu_584114c6_1f183fb2_00000001_2",
+  "title": "Minecraft: Story Mode - Season Two · Title Update 2",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU2",
+  "title_id": "584114C6",
+  "media_id": "1F183FB2",
+  "base_version": "00000001",
+  "package_type": "raw_tu",
+  "tu_file": "tu00000001_00000000",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=24810",
+  "size_bytes": 1347608576,
+  "added_date": "2026-12-27",
+  "description": "Official title update 2 for the disc with media ID 1F183FB2 (base version 00000001), from XboxUnity.",
+  "_unity": {
+    "tuid": "24810",
+    "xboxunity_media": "1F183FB2",
+    "xboxunity_base": "00000001",
+    "xboxunity_hash": "314129F1DF3D393C23C4E51CEC02BBC18B4A14C2",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

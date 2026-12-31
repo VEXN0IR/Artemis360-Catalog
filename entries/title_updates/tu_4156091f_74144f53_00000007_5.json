@@ -1,0 +1,25 @@
+{
+  "id": "tu_4156091f_74144f53_00000007_5",
+  "title": "Skylanders SuperChargers · Title Update 5",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU5",
+  "title_id": "4156091F",
+  "media_id": "74144F53",
+  "base_version": "00000007",
+  "package_type": "raw_tu",
+  "tu_file": "tu00000007_00000000",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=24650",
+  "size_bytes": 160698368,
+  "added_date": "2026-12-11",
+  "description": "Official title update 5 for the disc with media ID 74144F53 (base version 00000007), from XboxUnity.",
+  "_unity": {
+    "tuid": "24650",
+    "xboxunity_media": "74144F53",
+    "xboxunity_base": "00000007",
+    "xboxunity_hash": "1A2E78B01FBDB42656F5BE32E465EA8D6EA2D0AB",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

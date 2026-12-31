@@ -1,0 +1,19 @@
+{
+  "id": "full-game-indigo-prophecy-494707df-v0.0.0.0",
+  "title": "Full Game - Indigo Prophecy",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Full Game - Indigo Prophecy (Title ID: 494707DF, v0.0.0.0).",
+  "title_id": "494707DF",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbox_original_games/Full%20Game%20-%20Indigo%20Prophecy_494707DF_v0.0.0.0.zip",
+  "size_bytes": 2034925766,
+  "sha1": "B6EC84D0026FF594A2C5E01F3241F4E60868DA36",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

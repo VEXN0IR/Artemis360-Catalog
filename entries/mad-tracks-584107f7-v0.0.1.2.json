@@ -1,0 +1,19 @@
+{
+  "id": "mad-tracks-584107f7-v0.0.1.2",
+  "title": "Mad Tracks",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Demos",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.1.2",
+  "description": "Mad Tracks (Title ID: 584107F7, v0.0.1.2).",
+  "title_id": "584107F7",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_game_trials/Mad%20Tracks_584107F7_v0.0.1.2.zip",
+  "size_bytes": 47132870,
+  "sha1": "6C15A1E2B196B757D80E99D8153754FA791B8BA0",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

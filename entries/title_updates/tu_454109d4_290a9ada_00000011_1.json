@@ -1,0 +1,25 @@
+{
+  "id": "tu_454109d4_290a9ada_00000011_1",
+  "title": "EA SPORTS 2014 FIFA World Cup Brazil · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "454109D4",
+  "media_id": "290A9ADA",
+  "base_version": "00000011",
+  "package_type": "raw_tu",
+  "tu_file": "TU_12K22EK_0000024000000.000000000008H",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=23651",
+  "size_bytes": 3391488,
+  "added_date": "2014-04-14",
+  "description": "Official title update 1 for the disc with media ID 290A9ADA (base version 00000011), from XboxUnity.",
+  "_unity": {
+    "tuid": "23651",
+    "xboxunity_media": "290A9ADA",
+    "xboxunity_base": "00000011",
+    "xboxunity_hash": "F26AC1FA9DD86F548BA396DA448A80FB0C7F0F5E",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "sega-bass-fishing-58410a83-v0.0.0.2",
+  "title": "SEGA Bass Fishing",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.2",
+  "description": "SEGA Bass Fishing (Title ID: 58410A83, v0.0.0.2).",
+  "title_id": "58410A83",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/SEGA%20Bass%20Fishing_58410A83_v0.0.0.2.zip",
+  "size_bytes": 308781254,
+  "sha1": "8EDC86873475AC58852D7FA6A54C4EAC804B0A11",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

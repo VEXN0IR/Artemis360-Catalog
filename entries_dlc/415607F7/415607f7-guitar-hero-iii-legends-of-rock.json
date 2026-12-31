@@ -1,0 +1,15 @@
+{
+  "id": "415607f7-guitar-hero-iii-legends-of-rock",
+  "title": "Guitar Hero III Legends of Rock",
+  "name": "Guitar Hero III Legends of Rock",
+  "title_id": "415607F7",
+  "game_title": "Guitar Hero III",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Guitar%20Hero%20III%20Legends%20of%20Rock_415607F7.zip",
+  "size_bytes": 2694551244,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

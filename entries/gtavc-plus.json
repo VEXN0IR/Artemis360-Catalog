@@ -1,0 +1,18 @@
+{
+  "id": "gtavc-plus",
+  "title": "360 GTA VC+",
+  "section": "og_xbox",
+  "kind": "patch",
+  "category": "Action",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-27",
+  "description": "The San Andreas patches ported to original Xbox Vice City on the Xbox 360.",
+  "title_id": "54540073",
+  "needs_title_id": "54540073",
+  "package_type": "zip",
+  "archive_url": "https://github.com/VEXN0IR/Artemis360-Catalog/releases/download/gtavc-plus/gtavc-plus.zip",
+  "size_bytes": 1048576,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

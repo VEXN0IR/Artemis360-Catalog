@@ -1,0 +1,19 @@
+{
+  "id": "avatar-superstar-58550883-v0.0.0.0",
+  "title": "Avatar Superstar",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Avatar Superstar (Title ID: 58550883, v0.0.0.0).",
+  "title_id": "58550883",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Avatar%20Superstar_58550883_v0.0.0.0.zip",
+  "size_bytes": 12894406,
+  "sha1": "F7725E03436F0D4FD3B98B0064A7A0DD9D65F21A",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

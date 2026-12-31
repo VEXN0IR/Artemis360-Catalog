@@ -1,0 +1,15 @@
+{
+  "id": "454109ba-battlefield-4",
+  "title": "Battlefield 4",
+  "name": "Battlefield 4",
+  "title_id": "454109BA",
+  "game_title": "Battlefield 4",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Battlefield%204_454109BA.zip",
+  "size_bytes": 8626033898,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

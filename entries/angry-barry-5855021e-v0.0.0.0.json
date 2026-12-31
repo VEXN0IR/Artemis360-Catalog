@@ -1,0 +1,19 @@
+{
+  "id": "angry-barry-5855021e-v0.0.0.0",
+  "title": "Angry Barry",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Angry Barry (Title ID: 5855021E, v0.0.0.0).",
+  "title_id": "5855021E",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Angry%20Barry_5855021E_v0.0.0.0.zip",
+  "size_bytes": 110248134,
+  "sha1": "1055DC0B43AA54BE94D925CAFB04860A1AE06977",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

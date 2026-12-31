@@ -1,0 +1,19 @@
+{
+  "id": "itano-alpha-flight-58550d01-v0.0.0.0",
+  "title": "Itano Alpha Flight",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Itano Alpha Flight (Title ID: 58550D01, v0.0.0.0).",
+  "title_id": "58550D01",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Itano%20Alpha%20Flight_58550D01_v0.0.0.0.zip",
+  "size_bytes": 23244998,
+  "sha1": "E4E4334C29BEEEC31935DBB3C615FAC539AC71DE",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

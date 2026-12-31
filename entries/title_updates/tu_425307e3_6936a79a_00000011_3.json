@@ -1,0 +1,25 @@
+{
+  "id": "tu_425307e3_6936a79a_00000011_3",
+  "title": "Dishonored · Title Update 3",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU3",
+  "title_id": "425307E3",
+  "media_id": "6936A79A",
+  "base_version": "00000011",
+  "package_type": "raw_tu",
+  "tu_file": "TU_11561V3_0000024000000.00000000000OH",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=23140",
+  "size_bytes": 4603904,
+  "added_date": "2013-08-15",
+  "description": "Official title update 3 for the disc with media ID 6936A79A (base version 00000011), from XboxUnity.",
+  "_unity": {
+    "tuid": "23140",
+    "xboxunity_media": "6936A79A",
+    "xboxunity_base": "00000011",
+    "xboxunity_hash": "F5396B56F7475F9E1AC69C9BE9B0549E8785C30A",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

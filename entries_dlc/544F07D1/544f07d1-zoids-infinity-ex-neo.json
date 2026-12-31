@@ -1,0 +1,15 @@
+{
+  "id": "544f07d1-zoids-infinity-ex-neo",
+  "title": "Zoids Infinity EX Neo",
+  "name": "Zoids Infinity EX Neo",
+  "title_id": "544F07D1",
+  "game_title": "Zoids Infinity EX Neo (ゾイドインフィニティEX NEO)",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Zoids%20Infinity%20EX%20Neo_544F07D1.zip",
+  "size_bytes": 654262,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "gum-drop-celestial-frontier-5855026f-v0.0.0.0",
+  "title": "Gum Drop Celestial Frontier",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Gum Drop Celestial Frontier (Title ID: 5855026F, v0.0.0.0).",
+  "title_id": "5855026F",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Gum%20Drop%20Celestial%20Frontier_5855026F_v0.0.0.0.zip",
+  "size_bytes": 51937478,
+  "sha1": "65AF6465C4193D162F1419B5EDDC1BA116DA017C",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

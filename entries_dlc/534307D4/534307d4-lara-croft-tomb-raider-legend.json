@@ -1,0 +1,15 @@
+{
+  "id": "534307d4-lara-croft-tomb-raider-legend",
+  "title": "Lara Croft Tomb Raider Legend",
+  "name": "Lara Croft Tomb Raider Legend",
+  "title_id": "534307D4",
+  "game_title": "Tomb Raider:Legend",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Lara%20Croft%20Tomb%20Raider%20Legend_534307D4.zip",
+  "size_bytes": 3328217578,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

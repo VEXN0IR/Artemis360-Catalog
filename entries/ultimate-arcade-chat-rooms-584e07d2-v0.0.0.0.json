@@ -1,0 +1,19 @@
+{
+  "id": "ultimate-arcade-chat-rooms-584e07d2-v0.0.0.0",
+  "title": "Ultimate Arcade Chat Rooms",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Ultimate Arcade Chat Rooms (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Ultimate%20Arcade%20Chat%20Rooms_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 29012166,
+  "sha1": "6D3E3B8693472E969B4B426F34BA36E6EB0C2210",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "curling-2010-5855044a-v0.0.0.0",
+  "title": "Curling 2010",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Curling 2010 (Title ID: 5855044A, v0.0.0.0).",
+  "title_id": "5855044A",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Curling%202010_5855044A_v0.0.0.0.zip",
+  "size_bytes": 27820230,
+  "sha1": "982CAE05443C8DFFCF2F3525587EE78E198E76AA",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

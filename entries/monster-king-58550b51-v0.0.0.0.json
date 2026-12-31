@@ -1,0 +1,19 @@
+{
+  "id": "monster-king-58550b51-v0.0.0.0",
+  "title": "Monster King",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Monster King (Title ID: 58550B51, v0.0.0.0).",
+  "title_id": "58550B51",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Monster%20King_58550B51_v0.0.0.0.zip",
+  "size_bytes": 24670406,
+  "sha1": "DD0DC19D8FBED275D4473628B2DD516E6DD3D76A",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

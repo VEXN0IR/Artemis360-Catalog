@@ -1,0 +1,19 @@
+{
+  "id": "mychristmas-5855039b-v0.0.0.0",
+  "title": "myChristmas",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "myChristmas (Title ID: 5855039B, v0.0.0.0).",
+  "title_id": "5855039B",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/myChristmas_5855039B_v0.0.0.0.zip",
+  "size_bytes": 89080006,
+  "sha1": "E61372F6D8F1FB604511EEE31AFDE32AEFAE77D9",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

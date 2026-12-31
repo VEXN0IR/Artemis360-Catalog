@@ -1,0 +1,19 @@
+{
+  "id": "zomp-3-the-quest-for-z-s-584e07d2-v0.0.0.0",
+  "title": "Zomp 3 The Quest for Z's",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Zomp 3 The Quest for Z's (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Zomp%203%20The%20Quest%20for%20Z%27s_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 54747334,
+  "sha1": "9326CAA9CF81BAB0B80399A588A0B718D859E534",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

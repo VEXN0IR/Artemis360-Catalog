@@ -1,0 +1,19 @@
+{
+  "id": "cow-catch-58550819-v0.0.0.0",
+  "title": "Cow Catch",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Cow Catch (Title ID: 58550819, v0.0.0.0).",
+  "title_id": "58550819",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Cow%20Catch_58550819_v0.0.0.0.zip",
+  "size_bytes": 12452038,
+  "sha1": "7342858BB6EBD77D8BA36C8436797941F81122BA",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

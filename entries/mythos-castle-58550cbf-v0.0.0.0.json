@@ -1,0 +1,19 @@
+{
+  "id": "mythos-castle-58550cbf-v0.0.0.0",
+  "title": "Mythos Castle",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Mythos Castle (Title ID: 58550CBF, v0.0.0.0).",
+  "title_id": "58550CBF",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Mythos%20Castle_58550CBF_v0.0.0.0.zip",
+  "size_bytes": 73744582,
+  "sha1": "456C602C8E58CC71D5A5416B29F113D2C023864E",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

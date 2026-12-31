@@ -1,0 +1,19 @@
+{
+  "id": "puzzlelights-584e07d2-v0.0.0.0",
+  "title": "PuzzleLights",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "PuzzleLights (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/PuzzleLights_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 51663046,
+  "sha1": "2DB72FA4BFF5EDDB4E358B14C4D086235425E065",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

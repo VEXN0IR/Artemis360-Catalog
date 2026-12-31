@@ -1,0 +1,19 @@
+{
+  "id": "cromo-dynamix-58550ea4-v0.0.0.0",
+  "title": "Cromo Dynamix",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Cromo Dynamix (Title ID: 58550EA4, v0.0.0.0).",
+  "title_id": "58550EA4",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Cromo%20Dynamix_58550EA4_v0.0.0.0.zip",
+  "size_bytes": 148635846,
+  "sha1": "1F196CF8E80CE0BE30AD3DDAE126ED93C8FA439F",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

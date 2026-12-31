@@ -1,0 +1,19 @@
+{
+  "id": "soltrio-solitaire-5841083d-v0.0.1.2",
+  "title": "Soltrio Solitaire",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.1.2",
+  "description": "Soltrio Solitaire (Title ID: 5841083D, v0.0.1.2).",
+  "title_id": "5841083D",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Soltrio%20Solitaire_5841083D_v0.0.1.2.zip",
+  "size_bytes": 31371462,
+  "sha1": "7D4F1238AF94B82D34077C65926A859A927A489C",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

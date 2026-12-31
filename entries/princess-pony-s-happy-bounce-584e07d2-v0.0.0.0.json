@@ -1,0 +1,19 @@
+{
+  "id": "princess-pony-s-happy-bounce-584e07d2-v0.0.0.0",
+  "title": "Princess Pony's Happy Bounce",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Princess Pony's Happy Bounce (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Princess%20Pony%27s%20Happy%20Bounce_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 123498694,
+  "sha1": "6EBE5CCA1DE6E3691830CD40D6F1745132FF24C4",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

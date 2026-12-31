@@ -1,0 +1,19 @@
+{
+  "id": "deathspank-the-baconing-584111e5-v0.0.0.2",
+  "title": "DeathSpank The Baconing",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Demos",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.2",
+  "description": "DeathSpank The Baconing (Title ID: 584111E5, v0.0.0.2).",
+  "title_id": "584111E5",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_game_trials/DeathSpank%20The%20Baconing_584111E5_v0.0.0.2.zip",
+  "size_bytes": 1012752582,
+  "sha1": "F547EE331CC06A49E0C629DBD75327855A91250A",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

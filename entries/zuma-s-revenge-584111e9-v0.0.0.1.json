@@ -1,0 +1,19 @@
+{
+  "id": "zuma-s-revenge-584111e9-v0.0.0.1",
+  "title": "Zuma's Revenge!",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.1",
+  "description": "Zuma's Revenge! (Title ID: 584111E9, v0.0.0.1).",
+  "title_id": "584111E9",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Zuma%27s%20Revenge%21_584111E9_v0.0.0.1.zip",
+  "size_bytes": 392622278,
+  "sha1": "5D56830A386F1E32E92CB7F8FDFAA47C7279072D",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

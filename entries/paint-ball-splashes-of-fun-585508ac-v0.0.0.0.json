@@ -1,0 +1,19 @@
+{
+  "id": "paint-ball-splashes-of-fun-585508ac-v0.0.0.0",
+  "title": "Paint Ball - Splashes of Fun",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Paint Ball - Splashes of Fun (Title ID: 585508AC, v0.0.0.0).",
+  "title_id": "585508AC",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Paint%20Ball%20-%20Splashes%20of%20Fun_585508AC_v0.0.0.0.zip",
+  "size_bytes": 24084678,
+  "sha1": "04BE1D2577C813AF4088E62159868EC4D890D927",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

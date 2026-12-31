@@ -1,0 +1,15 @@
+{
+  "id": "4b4f07f1-dw-strikeforce-tc",
+  "title": "DW Strikeforce(Tc",
+  "name": "DW Strikeforce(Tc",
+  "title_id": "4B4F07F1",
+  "game_title": "DW Strikeforce(Tc)",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/DW%20Strikeforce%28Tc%29_4B4F07F1.zip",
+  "size_bytes": 230414,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

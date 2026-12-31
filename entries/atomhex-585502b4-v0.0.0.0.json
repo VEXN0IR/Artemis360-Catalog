@@ -1,0 +1,19 @@
+{
+  "id": "atomhex-585502b4-v0.0.0.0",
+  "title": "Atomhex",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Atomhex (Title ID: 585502B4, v0.0.0.0).",
+  "title_id": "585502B4",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Atomhex_585502B4_v0.0.0.0.zip",
+  "size_bytes": 24064198,
+  "sha1": "8E22125DE2395C64C33F2C7E7D603D5319F46D62",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

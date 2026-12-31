@@ -1,0 +1,25 @@
+{
+  "id": "tu_58410abe_2fda09c4_00000003_2",
+  "title": "Renegade Ops · Title Update 2",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU2",
+  "title_id": "58410ABE",
+  "media_id": "2FDA09C4",
+  "base_version": "00000003",
+  "package_type": "raw_tu",
+  "tu_file": "TU_1C422LU_000000C000000.00000000000G3",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=22065",
+  "size_bytes": 2969600,
+  "added_date": "2011-12-22",
+  "description": "Official title update 2 for the disc with media ID 2FDA09C4 (base version 00000003), from XboxUnity.",
+  "_unity": {
+    "tuid": "22065",
+    "xboxunity_media": "2FDA09C4",
+    "xboxunity_base": "00000003",
+    "xboxunity_hash": "665166CD183A7FA3AE64C289BC338DDB074A6769",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

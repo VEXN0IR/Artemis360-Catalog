@@ -1,0 +1,15 @@
+{
+  "id": "575207e9-green-lantern-rise-of-the-manhunters",
+  "title": "Green Lantern Rise of the Manhunters",
+  "name": "Green Lantern Rise of the Manhunters",
+  "title_id": "575207E9",
+  "game_title": "Green Lantern",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Green%20Lantern%20Rise%20of%20the%20Manhunters_575207E9.zip",
+  "size_bytes": 57588,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

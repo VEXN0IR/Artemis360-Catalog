@@ -1,0 +1,19 @@
+{
+  "id": "herman-585503ae-v0.0.0.0",
+  "title": "Herman",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Herman (Title ID: 585503AE, v0.0.0.0).",
+  "title_id": "585503AE",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Herman_585503AE_v0.0.0.0.zip",
+  "size_bytes": 133292230,
+  "sha1": "58F6186F02C74A5016149D436C274DD27644831D",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "arcade-snake-585503ce-v0.0.0.0",
+  "title": "Arcade Snake",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Arcade Snake (Title ID: 585503CE, v0.0.0.0).",
+  "title_id": "585503CE",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Arcade%20Snake_585503CE_v0.0.0.0.zip",
+  "size_bytes": 5370054,
+  "sha1": "603C7B1C1B4792C34E9A2DB0D13CF5C94709B64F",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

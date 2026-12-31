@@ -1,0 +1,15 @@
+{
+  "id": "454108c5-brutal-legend",
+  "title": "Brütal Legend",
+  "name": "Brütal Legend",
+  "title_id": "454108C5",
+  "game_title": "Brutal Legend",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Br%C3%BCtal%20Legend_454108C5.zip",
+  "size_bytes": 149332692,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

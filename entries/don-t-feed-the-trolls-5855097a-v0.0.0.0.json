@@ -1,0 +1,19 @@
+{
+  "id": "don-t-feed-the-trolls-5855097a-v0.0.0.0",
+  "title": "Don't Feed the Trolls",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Don't Feed the Trolls (Title ID: 5855097A, v0.0.0.0).",
+  "title_id": "5855097A",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Don%27t%20Feed%20the%20Trolls_5855097A_v0.0.0.0.zip",
+  "size_bytes": 16748742,
+  "sha1": "566A5E0F39E3D86D0F7CF413C348A36CA7C9C448",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

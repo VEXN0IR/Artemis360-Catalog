@@ -1,0 +1,25 @@
+{
+  "id": "tu_41560845_01c784d3_00000001_2",
+  "title": "Blur · Title Update 2",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU2",
+  "title_id": "41560845",
+  "media_id": "01C784D3",
+  "base_version": "00000001",
+  "package_type": "raw_tu",
+  "tu_file": "TU_10LC225_0000004000000.00000000000G1",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=21114",
+  "size_bytes": 3694592,
+  "added_date": "2011-06-08",
+  "description": "Official title update 2 for the disc with media ID 01C784D3 (base version 00000001), from XboxUnity.",
+  "_unity": {
+    "tuid": "21114",
+    "xboxunity_media": "01C784D3",
+    "xboxunity_base": "00000001",
+    "xboxunity_hash": "0B457929C4F991354BCBCA0334FFCA64A75B800A",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

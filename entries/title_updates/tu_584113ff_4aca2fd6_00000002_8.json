@@ -1,0 +1,25 @@
+{
+  "id": "tu_584113ff_4aca2fd6_00000002_8",
+  "title": "Ironclad · Title Update 8",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU8",
+  "title_id": "584113FF",
+  "media_id": "4ACA2FD6",
+  "base_version": "00000002",
+  "package_type": "raw_tu",
+  "tu_file": "tu00000002_00000000",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=24805",
+  "size_bytes": 646303744,
+  "added_date": "2026-12-27",
+  "description": "Official title update 8 for the disc with media ID 4ACA2FD6 (base version 00000002), from XboxUnity.",
+  "_unity": {
+    "tuid": "24805",
+    "xboxunity_media": "4ACA2FD6",
+    "xboxunity_base": "00000002",
+    "xboxunity_hash": "91AF0154671FDC8F2D443E3C46B4FD15C0DD9B20",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

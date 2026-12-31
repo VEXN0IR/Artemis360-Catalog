@@ -1,0 +1,19 @@
+{
+  "id": "die-pad-die-585509bc-v0.0.0.0",
+  "title": "Die Pad Die",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Die Pad Die (Title ID: 585509BC, v0.0.0.0).",
+  "title_id": "585509BC",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Die%20Pad%20Die_585509BC_v0.0.0.0.zip",
+  "size_bytes": 2158790,
+  "sha1": "B1816C0EF4853E7427A712938EC210AB0EC61363",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

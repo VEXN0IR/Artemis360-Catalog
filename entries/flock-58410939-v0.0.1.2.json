@@ -1,0 +1,19 @@
+{
+  "id": "flock-58410939-v0.0.1.2",
+  "title": "FLOCK!",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.1.2",
+  "description": "FLOCK! (Title ID: 58410939, v0.0.1.2).",
+  "title_id": "58410939",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/FLOCK%21_58410939_v0.0.1.2.zip",
+  "size_bytes": 105554118,
+  "sha1": "100C4C415A9C66859BFA4BBF0D9726DA5DD472EE",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

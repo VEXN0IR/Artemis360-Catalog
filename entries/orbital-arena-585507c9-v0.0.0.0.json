@@ -1,0 +1,19 @@
+{
+  "id": "orbital-arena-585507c9-v0.0.0.0",
+  "title": "Orbital Arena",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Orbital Arena (Title ID: 585507C9, v0.0.0.0).",
+  "title_id": "585507C9",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Orbital%20Arena_585507C9_v0.0.0.0.zip",
+  "size_bytes": 11649222,
+  "sha1": "5283219BCFEF040E0DBB29EA7100690BA2DF90EF",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

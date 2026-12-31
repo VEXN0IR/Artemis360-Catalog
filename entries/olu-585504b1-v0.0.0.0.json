@@ -1,0 +1,19 @@
+{
+  "id": "olu-585504b1-v0.0.0.0",
+  "title": "Olu",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Olu (Title ID: 585504B1, v0.0.0.0).",
+  "title_id": "585504B1",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Olu_585504B1_v0.0.0.0.zip",
+  "size_bytes": 40792262,
+  "sha1": "F7160693BE5194E5D9C895FB51AE2AA1EFF47DBF",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

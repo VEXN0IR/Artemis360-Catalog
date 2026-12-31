@@ -1,0 +1,19 @@
+{
+  "id": "oh-snap-5855012b-v0.0.0.0",
+  "title": "Oh Snap",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Oh Snap (Title ID: 5855012B, v0.0.0.0).",
+  "title_id": "5855012B",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Oh%20Snap_5855012B_v0.0.0.0.zip",
+  "size_bytes": 22732998,
+  "sha1": "7A339C2D17E5B69F5EF9DAB3CFEF5696288BBA92",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,25 @@
+{
+  "id": "tu_465307d6_63c015cc_00000002_1",
+  "title": "ARMORED CORE4 · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "465307D6",
+  "media_id": "63C015CC",
+  "base_version": "00000002",
+  "package_type": "raw_tu",
+  "tu_file": "TU_13561UM_0000008000000.0000000000082",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=23464",
+  "size_bytes": 3792896,
+  "added_date": "2014-02-04",
+  "description": "Official title update 1 for the disc with media ID 63C015CC (base version 00000002), from XboxUnity.",
+  "_unity": {
+    "tuid": "23464",
+    "xboxunity_media": "63C015CC",
+    "xboxunity_base": "00000002",
+    "xboxunity_hash": "AD670B6EC8B046BAE5AD4EB8057354B6CBEE402B",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

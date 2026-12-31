@@ -1,0 +1,19 @@
+{
+  "id": "avatar-field-goal-58550e04-v0.0.0.0",
+  "title": "Avatar Field Goal",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Avatar Field Goal (Title ID: 58550E04, v0.0.0.0).",
+  "title_id": "58550E04",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Avatar%20Field%20Goal_58550E04_v0.0.0.0.zip",
+  "size_bytes": 22167750,
+  "sha1": "490C91C867D2C006C492D38ED99FF809DDE17CE3",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

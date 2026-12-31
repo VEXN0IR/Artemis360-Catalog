@@ -1,0 +1,15 @@
+{
+  "id": "534307e0-kane-lynch-dead-men",
+  "title": "Kane & Lynch Dead Men",
+  "name": "Kane & Lynch Dead Men",
+  "title_id": "534307E0",
+  "game_title": "Kane and Lynch:DeadMen",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Kane%20%26%20Lynch%20Dead%20Men_534307E0.zip",
+  "size_bytes": 463560928,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

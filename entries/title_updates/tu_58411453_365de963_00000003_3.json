@@ -1,0 +1,25 @@
+{
+  "id": "tu_58411453_365de963_00000003_3",
+  "title": "Geometry Wars™ 3 · Title Update 3",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU3",
+  "title_id": "58411453",
+  "media_id": "365DE963",
+  "base_version": "00000003",
+  "package_type": "raw_tu",
+  "tu_file": "tu00000003_00000000",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=24298",
+  "size_bytes": 40050688,
+  "added_date": "2015-05-06",
+  "description": "Official title update 3 for the disc with media ID 365DE963 (base version 00000003), from XboxUnity.",
+  "_unity": {
+    "tuid": "24298",
+    "xboxunity_media": "365DE963",
+    "xboxunity_base": "00000003",
+    "xboxunity_hash": "A869EA6E0915E829614F37A54119748042DCA6C8",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

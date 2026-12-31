@@ -1,0 +1,19 @@
+{
+  "id": "tmnt-training-lair-58411459-v0.0.0.2",
+  "title": "TMNT Training Lair",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.2",
+  "description": "TMNT Training Lair (Title ID: 58411459, v0.0.0.2).",
+  "title_id": "58411459",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/TMNT%20Training%20Lair_58411459_v0.0.0.2.zip",
+  "size_bytes": 158417094,
+  "sha1": "14FA3B203E651D9850395E636AB143C2E5A815A4",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

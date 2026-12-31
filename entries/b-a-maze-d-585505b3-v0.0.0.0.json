@@ -1,0 +1,19 @@
+{
+  "id": "b-a-maze-d-585505b3-v0.0.0.0",
+  "title": "B-A-Maze'd",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "B-A-Maze'd (Title ID: 585505B3, v0.0.0.0).",
+  "title_id": "585505B3",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/B-A-Maze%27d_585505B3_v0.0.0.0.zip",
+  "size_bytes": 38314182,
+  "sha1": "15DF1D1B4C72AEFC747DC53F21DBDED0A0A9F5A8",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "bulbs-58550d2b-v0.0.0.0",
+  "title": "Bulbs",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Bulbs (Title ID: 58550D2B, v0.0.0.0).",
+  "title_id": "58550D2B",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Bulbs_58550D2B_v0.0.0.0.zip",
+  "size_bytes": 22483142,
+  "sha1": "1B0474BDFE48DC24AA07BC1C5766DAAA4550F03B",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

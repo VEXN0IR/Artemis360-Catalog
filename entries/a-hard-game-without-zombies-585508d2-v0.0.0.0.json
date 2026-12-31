@@ -1,0 +1,19 @@
+{
+  "id": "a-hard-game-without-zombies-585508d2-v0.0.0.0",
+  "title": "A Hard Game Without Zombies",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "A Hard Game Without Zombies (Title ID: 585508D2, v0.0.0.0).",
+  "title_id": "585508D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/A%20Hard%20Game%20Without%20Zombies_585508D2_v0.0.0.0.zip",
+  "size_bytes": 21512390,
+  "sha1": "56F9A6778B5A163698F3529E7DE5F88CF3A28130",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

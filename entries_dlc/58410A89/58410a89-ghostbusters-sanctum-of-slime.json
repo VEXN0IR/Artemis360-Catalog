@@ -1,0 +1,15 @@
+{
+  "id": "58410a89-ghostbusters-sanctum-of-slime",
+  "title": "Ghostbusters Sanctum of Slime",
+  "name": "Ghostbusters Sanctum of Slime",
+  "title_id": "58410A89",
+  "game_title": "Ghostbusters: Sanctum of Slime",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Ghostbusters%20Sanctum%20of%20Slime_58410A89.zip",
+  "size_bytes": 336118,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

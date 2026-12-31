@@ -1,0 +1,15 @@
+{
+  "id": "534407ff-sacred-2-fallen-angel",
+  "title": "Sacred 2 Fallen Angel",
+  "name": "Sacred 2 Fallen Angel",
+  "title_id": "534407FF",
+  "game_title": "Sacred 2 Fallen Angel",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Sacred%202%20Fallen%20Angel_534407FF.zip",
+  "size_bytes": 61670,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

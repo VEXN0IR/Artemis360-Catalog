@@ -1,0 +1,19 @@
+{
+  "id": "arp-halloween-edition-5855099d-v0.0.0.0",
+  "title": "ARP Halloween Edition",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "ARP Halloween Edition (Title ID: 5855099D, v0.0.0.0).",
+  "title_id": "5855099D",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/ARP%20Halloween%20Edition_5855099D_v0.0.0.0.zip",
+  "size_bytes": 41668806,
+  "sha1": "EC4E9EC9E4FFF1DE9582C2B5608F4E503D902175",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

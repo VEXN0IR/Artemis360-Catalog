@@ -1,0 +1,19 @@
+{
+  "id": "tropico-3-4b5907d6-v0.0.0.6",
+  "title": "Tropico 3",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.6",
+  "description": "Tropico 3 (Title ID: 4B5907D6, v0.0.0.6).",
+  "title_id": "4B5907D6",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_8/Tropico%203_4B5907D6_v0.0.0.6.zip",
+  "size_bytes": 2244333862,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "DC3437E22CDFC20CC45BDDD5D381F1CD214CC1F0",
+  "requires_auth": false
+}

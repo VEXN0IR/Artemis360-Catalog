@@ -1,0 +1,25 @@
+{
+  "id": "tu_464507da_342be137_00000003_1",
+  "title": "Tour de France 2012 · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "464507DA",
+  "media_id": "342BE137",
+  "base_version": "00000003",
+  "package_type": "raw_tu",
+  "tu_file": "TU_134A1UQ_000000C000000.0000000000083",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=24616",
+  "size_bytes": 2486272,
+  "added_date": "2026-12-10",
+  "description": "Official title update 1 for the disc with media ID 342BE137 (base version 00000003), from XboxUnity.",
+  "_unity": {
+    "tuid": "24616",
+    "xboxunity_media": "342BE137",
+    "xboxunity_base": "00000003",
+    "xboxunity_hash": "69A69BD2762D35484B375613A54EC35C5465238A",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

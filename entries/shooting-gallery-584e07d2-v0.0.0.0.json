@@ -1,0 +1,19 @@
+{
+  "id": "shooting-gallery-584e07d2-v0.0.0.0",
+  "title": "Shooting Gallery",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Shooting Gallery (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Shooting%20Gallery_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 26431686,
+  "sha1": "47F2D3C1BCA67D83926CF482CB36194F08F610F6",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

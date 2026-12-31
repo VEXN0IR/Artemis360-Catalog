@@ -1,0 +1,15 @@
+{
+  "id": "53440801-dragon-age-origins-awakening",
+  "title": "Dragon Age Origins Awakening",
+  "name": "Dragon Age Origins Awakening",
+  "title_id": "53440801",
+  "game_title": "Dragon Age Origins Awakening",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Dragon%20Age%20Origins%20Awakening_53440801.zip",
+  "size_bytes": 2486768648,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "t.e.c.-3001-584e07d2-v0.0.0.0",
+  "title": "T.E.C. 3001",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "T.E.C. 3001 (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/T.E.C.%203001_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 83108038,
+  "sha1": "8B98C9495E78C8A3A03BFAE77791C4B4CB1661FD",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

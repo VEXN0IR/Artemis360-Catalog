@@ -1,0 +1,19 @@
+{
+  "id": "ninjas-and-priestess-58550bb7-v0.0.0.0",
+  "title": "Ninjas and Priestess",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Ninjas and Priestess (Title ID: 58550BB7, v0.0.0.0).",
+  "title_id": "58550BB7",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Ninjas%20and%20Priestess_58550BB7_v0.0.0.0.zip",
+  "size_bytes": 146383046,
+  "sha1": "88259C6215E269F3387CD866EE435B8A00F7BE6F",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

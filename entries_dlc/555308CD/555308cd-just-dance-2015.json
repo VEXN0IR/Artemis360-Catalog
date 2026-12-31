@@ -1,0 +1,15 @@
+{
+  "id": "555308cd-just-dance-2015",
+  "title": "Just Dance 2015",
+  "name": "Just Dance 2015",
+  "title_id": "555308CD",
+  "game_title": "Just Dance 2015",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Just%20Dance%202015_555308CD.zip",
+  "size_bytes": 3472176506,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

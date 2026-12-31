@@ -1,0 +1,19 @@
+{
+  "id": "bugrace-5855039e-v0.0.0.0",
+  "title": "BugRace",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "BugRace (Title ID: 5855039E, v0.0.0.0).",
+  "title_id": "5855039E",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/BugRace_5855039E_v0.0.0.0.zip",
+  "size_bytes": 17957062,
+  "sha1": "BBFA711462DC7F75F6A457F1A90A16B9B1ED621D",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "dungeon-defenders-58410b6d-v0.0.0.4",
+  "title": "Dungeon Defenders",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.4",
+  "description": "Dungeon Defenders (Title ID: 58410B6D, v0.0.0.4).",
+  "title_id": "58410B6D",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Dungeon%20Defenders_58410B6D_v0.0.0.4.zip",
+  "size_bytes": 1489776838,
+  "sha1": "0B4A0F3DAC5CA5BBF2F7FDE941B4F2F97DFCC67C",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

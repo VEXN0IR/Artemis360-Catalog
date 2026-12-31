@@ -1,0 +1,19 @@
+{
+  "id": "can-you-handle-2-at-once-5855080a-v0.0.0.0",
+  "title": "Can You Handle 2 At Once",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Can You Handle 2 At Once (Title ID: 5855080A, v0.0.0.0).",
+  "title_id": "5855080A",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Can%20You%20Handle%202%20At%20Once_5855080A_v0.0.0.0.zip",
+  "size_bytes": 33059014,
+  "sha1": "B8B032FFB1050C9C06C3B1B9079412B38FA88304",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

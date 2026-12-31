@@ -1,0 +1,19 @@
+{
+  "id": "snow-day-584e07d2-v0.0.0.0",
+  "title": "Snow Day",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Snow Day (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Snow%20Day_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 12898502,
+  "sha1": "F0D108D0DDEA8876605A436D21815AB0285A0098",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

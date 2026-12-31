@@ -1,0 +1,19 @@
+{
+  "id": "peg-solitaire-58550b74-v0.0.0.0",
+  "title": "Peg Solitaire",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Peg Solitaire (Title ID: 58550B74, v0.0.0.0).",
+  "title_id": "58550B74",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Peg%20Solitaire_58550B74_v0.0.0.0.zip",
+  "size_bytes": 598214,
+  "sha1": "87ECAB0FD6E2C432C6D7CBBF3FB9A72E271B1D70",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

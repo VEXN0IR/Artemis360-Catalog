@@ -1,0 +1,25 @@
+{
+  "id": "tu_58411253_39a3c9f5_00000002_1",
+  "title": "Red Bull Crashed Ice Kinect · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "58411253",
+  "media_id": "39A3C9F5",
+  "base_version": "00000002",
+  "package_type": "raw_tu",
+  "tu_file": "tu00000002_00000000",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=24743",
+  "size_bytes": 2445312,
+  "added_date": "2026-12-26",
+  "description": "Official title update 1 for the disc with media ID 39A3C9F5 (base version 00000002), from XboxUnity.",
+  "_unity": {
+    "tuid": "24743",
+    "xboxunity_media": "39A3C9F5",
+    "xboxunity_base": "00000002",
+    "xboxunity_hash": "D49A4B951B252747868BA6AB6B61B3E9CC7EA895",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

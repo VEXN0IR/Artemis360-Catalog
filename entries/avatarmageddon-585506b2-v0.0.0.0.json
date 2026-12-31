@@ -1,0 +1,19 @@
+{
+  "id": "avatarmageddon-585506b2-v0.0.0.0",
+  "title": "Avatarmageddon",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Avatarmageddon (Title ID: 585506B2, v0.0.0.0).",
+  "title_id": "585506B2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Avatarmageddon_585506B2_v0.0.0.0.zip",
+  "size_bytes": 39649478,
+  "sha1": "13F609DABD82E04FC6A8FC73640EC53D16993E5B",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

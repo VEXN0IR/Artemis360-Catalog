@@ -1,0 +1,19 @@
+{
+  "id": "20-games-58550acd-v0.0.0.0",
+  "title": "20 Games",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "20 Games (Title ID: 58550ACD, v0.0.0.0).",
+  "title_id": "58550ACD",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/20%20Games_58550ACD_v0.0.0.0.zip",
+  "size_bytes": 42410182,
+  "sha1": "589DE5E9EC0A7B6237C167EE4C157D0B5A638ED1",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

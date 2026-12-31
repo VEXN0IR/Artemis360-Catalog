@@ -1,0 +1,19 @@
+{
+  "id": "chaos-head-noah-465607d3-v0.0.0.3",
+  "title": "Chaos;Head Noah",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.3",
+  "description": "Chaos;Head Noah (Title ID: 465607D3, v0.0.0.3).",
+  "title_id": "465607D3",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_2/Chaos%3BHead%20Noah_465607D3_v0.0.0.3.zip",
+  "size_bytes": 4793286950,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "EC1F00FFB766D893CDE64252B7ADC38BDDDA5D5C",
+  "requires_auth": false
+}

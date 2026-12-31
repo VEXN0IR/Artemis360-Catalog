@@ -1,0 +1,15 @@
+{
+  "id": "55530888-just-dance-3",
+  "title": "Just Dance 3",
+  "name": "Just Dance 3",
+  "title_id": "55530888",
+  "game_title": "Just Dance 3",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Just%20Dance%203_55530888.zip",
+  "size_bytes": 6267222690,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

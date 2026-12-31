@@ -1,0 +1,19 @@
+{
+  "id": "servo-series-i-overclockers-584e07d2-v0.0.0.0",
+  "title": "Servo Series I Overclockers",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Servo Series I Overclockers (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Servo%20Series%20I%20Overclockers_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 146698438,
+  "sha1": "F4F8233EBBDB11EF102E98F5D6B20B8D7DEA53F3",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

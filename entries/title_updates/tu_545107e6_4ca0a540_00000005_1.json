@@ -1,0 +1,25 @@
+{
+  "id": "tu_545107e6_4ca0a540_00000005_1",
+  "title": "Darksiders · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "545107E6",
+  "media_id": "4CA0A540",
+  "base_version": "00000005",
+  "package_type": "raw_tu",
+  "tu_file": "TU_1A521V6_000000K000000.0000000000085",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=24606",
+  "size_bytes": 1593344,
+  "added_date": "2026-12-10",
+  "description": "Official title update 1 for the disc with media ID 4CA0A540 (base version 00000005), from XboxUnity.",
+  "_unity": {
+    "tuid": "24606",
+    "xboxunity_media": "4CA0A540",
+    "xboxunity_base": "00000005",
+    "xboxunity_hash": "6E9552DC218F087982F777360C0EF138142D2FB4",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

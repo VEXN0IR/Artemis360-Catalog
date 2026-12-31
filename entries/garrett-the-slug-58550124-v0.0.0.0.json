@@ -1,0 +1,19 @@
+{
+  "id": "garrett-the-slug-58550124-v0.0.0.0",
+  "title": "Garrett the Slug",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Garrett the Slug (Title ID: 58550124, v0.0.0.0).",
+  "title_id": "58550124",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Garrett%20the%20Slug_58550124_v0.0.0.0.zip",
+  "size_bytes": 4497606,
+  "sha1": "73B233E899F921AFA4C3E0AC000671BF6400AC09",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

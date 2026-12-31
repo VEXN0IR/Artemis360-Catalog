@@ -1,0 +1,19 @@
+{
+  "id": "paipa-58550509-v0.0.0.0",
+  "title": "Paipa",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Paipa (Title ID: 58550509, v0.0.0.0).",
+  "title_id": "58550509",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Paipa_58550509_v0.0.0.0.zip",
+  "size_bytes": 15048902,
+  "sha1": "531AC4CA4714B9BD1AFA67A5D3E7C4283F71F755",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

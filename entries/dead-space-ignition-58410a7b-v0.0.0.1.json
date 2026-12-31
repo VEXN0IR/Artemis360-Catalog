@@ -1,0 +1,19 @@
+{
+  "id": "dead-space-ignition-58410a7b-v0.0.0.1",
+  "title": "Dead Space™ Ignition",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.1",
+  "description": "Dead Space™ Ignition (Title ID: 58410A7B, v0.0.0.1).",
+  "title_id": "58410A7B",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Dead%20Space%E2%84%A2%20Ignition_58410A7B_v0.0.0.1.zip",
+  "size_bytes": 1756344518,
+  "sha1": "763683DC7A29BCDB3BD2387A387ECA0E1A124B88",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

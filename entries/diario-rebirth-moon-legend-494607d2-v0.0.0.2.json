@@ -1,0 +1,19 @@
+{
+  "id": "diario-rebirth-moon-legend-494607d2-v0.0.0.2",
+  "title": "Diario Rebirth Moon Legend",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.2",
+  "description": "Diario Rebirth Moon Legend (Title ID: 494607D2, v0.0.0.2).",
+  "title_id": "494607D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_3/Diario%20Rebirth%20Moon%20Legend_494607D2_v0.0.0.2.zip",
+  "size_bytes": 2150551846,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "C9D1DCD00D986BD43790EC62867F740B1508F586",
+  "requires_auth": false
+}

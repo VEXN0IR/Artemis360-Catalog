@@ -1,0 +1,19 @@
+{
+  "id": "time-leap-505407d2-v0.0.0.2",
+  "title": "Time Leap",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.2",
+  "description": "Time Leap (Title ID: 505407D2, v0.0.0.2).",
+  "title_id": "505407D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_8/Time%20Leap_505407D2_v0.0.0.2.zip",
+  "size_bytes": 2751476006,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "4DDA302066C21542F80ECA7F23018C68937216F9",
+  "requires_auth": false
+}

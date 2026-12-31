@@ -1,0 +1,19 @@
+{
+  "id": "beep-brrp-bing-bang-bosh-58550b22-v0.0.0.0",
+  "title": "Beep Brrp Bing Bang Bosh",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Beep Brrp Bing Bang Bosh (Title ID: 58550B22, v0.0.0.0).",
+  "title_id": "58550B22",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Beep%20Brrp%20Bing%20Bang%20Bosh_58550B22_v0.0.0.0.zip",
+  "size_bytes": 19808454,
+  "sha1": "111D7501C3EB29588E8DFEBC176630F160CE0E41",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "ezmuze-2-58550bda-v0.0.0.0",
+  "title": "ezmuze+ 2",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "ezmuze+ 2 (Title ID: 58550BDA, v0.0.0.0).",
+  "title_id": "58550BDA",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/ezmuze%2B%202_58550BDA_v0.0.0.0.zip",
+  "size_bytes": 179450054,
+  "sha1": "52DEA878FD3439FD4B316529C419E5EA59A92FBF",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

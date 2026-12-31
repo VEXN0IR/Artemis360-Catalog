@@ -1,0 +1,19 @@
+{
+  "id": "cloudberry-kingdom-584113c8-v0.0.0.2",
+  "title": "Cloudberry Kingdom",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.2",
+  "description": "Cloudberry Kingdom (Title ID: 584113C8, v0.0.0.2).",
+  "title_id": "584113C8",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Cloudberry%20Kingdom_584113C8_v0.0.0.2.zip",
+  "size_bytes": 457380038,
+  "sha1": "5C16CEC6873B3064F3F247ED50284FB58A1B130E",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "anna-extended-edition-584113dc-v0.0.0.3",
+  "title": "Anna - Extended Edition",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.3",
+  "description": "Anna - Extended Edition (Title ID: 584113DC, v0.0.0.3).",
+  "title_id": "584113DC",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Anna%20-%20Extended%20Edition_584113DC_v0.0.0.3.zip",
+  "size_bytes": 1164128454,
+  "sha1": "B77E5539B9664E6CE8B5E24386F8C975B0311007",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

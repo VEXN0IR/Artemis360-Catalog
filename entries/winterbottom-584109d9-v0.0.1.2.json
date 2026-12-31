@@ -1,0 +1,19 @@
+{
+  "id": "winterbottom-584109d9-v0.0.1.2",
+  "title": "Winterbottom",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.1.2",
+  "description": "Winterbottom (Title ID: 584109D9, v0.0.1.2).",
+  "title_id": "584109D9",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Winterbottom_584109D9_v0.0.1.2.zip",
+  "size_bytes": 296087750,
+  "sha1": "9B9BBE64F35C6055A30798030C9A4EAA097B4500",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

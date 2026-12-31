@@ -1,0 +1,17 @@
+{
+  "id": "kaos-byte",
+  "title": "Project Kaos-Byte",
+  "section": "homebrew",
+  "category": "Tools & apps",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-27",
+  "description": "A virtual Skylanders portal for the Xbox 360.",
+  "package_type": "zip",
+  "_repo": "Kaos-byte",
+  "_release": "Kaos-Byte*-Peer-Pressure.zip",
+  "archive_url": "https://github.com/VEXN0IR/Artemis360-Catalog/releases/download/kaos-byte/kaos-byte.zip",
+  "size_bytes": 1048576,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

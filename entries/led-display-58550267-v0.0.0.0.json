@@ -1,0 +1,19 @@
+{
+  "id": "led-display-58550267-v0.0.0.0",
+  "title": "LED Display",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "LED Display (Title ID: 58550267, v0.0.0.0).",
+  "title_id": "58550267",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/LED%20Display_58550267_v0.0.0.0.zip",
+  "size_bytes": 716998,
+  "sha1": "45BD2564E90C75980D7326B07B2754F28AF74CE3",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

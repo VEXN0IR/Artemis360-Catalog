@@ -1,0 +1,19 @@
+{
+  "id": "raze-s-hell-4d4a07d3-v0.0.0.0-8d5632",
+  "title": "Raze's Hell™",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Raze's Hell™ (Title ID: 4D4A07D3, v0.0.0.0).",
+  "title_id": "4D4A07D3",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbox_original_games/Raze%27s%20Hell%E2%84%A2_4D4A07D3_v0.0.0.0_E0BCF05D9C9ACB04142EB01ACA6AD7CAC1B3CB33.zip",
+  "size_bytes": 2257490214,
+  "sha1": "ABBA0E7A6A38A30E8ED7E466765EF5E887EBD351",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

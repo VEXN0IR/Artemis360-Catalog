@@ -1,0 +1,19 @@
+{
+  "id": "explosive-gas-5855084c-v0.0.0.0",
+  "title": "Explosive Gas",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Explosive Gas (Title ID: 5855084C, v0.0.0.0).",
+  "title_id": "5855084C",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Explosive%20Gas_5855084C_v0.0.0.0.zip",
+  "size_bytes": 29466822,
+  "sha1": "6C947A20795B89F9F0768CCA71A1C829C2F45EE0",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

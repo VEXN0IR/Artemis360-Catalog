@@ -1,0 +1,15 @@
+{
+  "id": "584807f5-foxtel-on-xbox-360",
+  "title": "FOXTEL on Xbox 360",
+  "name": "FOXTEL on Xbox 360",
+  "title_id": "584807F5",
+  "game_title": "FOXTEL on Xbox 360",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/FOXTEL%20on%20Xbox%20360_584807F5.zip",
+  "size_bytes": 13119724,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

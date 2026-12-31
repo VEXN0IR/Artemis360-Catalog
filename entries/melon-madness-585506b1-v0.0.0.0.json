@@ -1,0 +1,19 @@
+{
+  "id": "melon-madness-585506b1-v0.0.0.0",
+  "title": "Melon Madness",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Melon Madness (Title ID: 585506B1, v0.0.0.0).",
+  "title_id": "585506B1",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Melon%20Madness_585506B1_v0.0.0.0.zip",
+  "size_bytes": 53452998,
+  "sha1": "03B10DEF187FB4E601464100F6DFBE74098767A5",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,15 @@
+{
+  "id": "454108df-dead-space-2",
+  "title": "Dead Space 2",
+  "name": "Dead Space 2",
+  "title_id": "454108DF",
+  "game_title": "Dead Space 2",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Dead%20Space%202_454108DF.zip",
+  "size_bytes": 1902020486,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

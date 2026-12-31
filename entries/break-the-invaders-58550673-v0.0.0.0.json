@@ -1,0 +1,19 @@
+{
+  "id": "break-the-invaders-58550673-v0.0.0.0",
+  "title": "Break the Invaders",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Break the Invaders (Title ID: 58550673, v0.0.0.0).",
+  "title_id": "58550673",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Break%20the%20Invaders_58550673_v0.0.0.0.zip",
+  "size_bytes": 13217990,
+  "sha1": "B6BD18345F3FDFE30670F7C51129BBD18127B2DF",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

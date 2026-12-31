@@ -1,0 +1,19 @@
+{
+  "id": "avatar-of-the-dead-58550e98-v0.0.0.0",
+  "title": "Avatar of the Dead",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Avatar of the Dead (Title ID: 58550E98, v0.0.0.0).",
+  "title_id": "58550E98",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Avatar%20of%20the%20Dead_58550E98_v0.0.0.0.zip",
+  "size_bytes": 61767878,
+  "sha1": "243A223A71FE823A5EE2994A129C0B42E1156F36",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

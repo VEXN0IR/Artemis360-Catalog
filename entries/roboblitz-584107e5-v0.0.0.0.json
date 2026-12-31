@@ -1,0 +1,19 @@
+{
+  "id": "roboblitz-584107e5-v0.0.0.0",
+  "title": "RoboBlitz",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "RoboBlitz (Title ID: 584107E5, v0.0.0.0).",
+  "title_id": "584107E5",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/RoboBlitz_584107E5_v0.0.0.0.zip",
+  "size_bytes": 51667142,
+  "sha1": "F0A7091982815C5D93466AA57B510C0FBF7F2044",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

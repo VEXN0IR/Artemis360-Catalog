@@ -1,0 +1,25 @@
+{
+  "id": "bo2-sr",
+  "title": "BO2-SR Speedrun Suite",
+  "section": "xbox360",
+  "kind": "patch",
+  "category": "Shooter",
+  "featured_rank": 3,
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-27",
+  "description": "Black Ops 2 Zombies speedrun suite: Solo-EE Offline, speedrun timer and anti-cheat.",
+  "title_id": "415608C3",
+  "works_with": [
+    "Peer Pressure",
+    "RGH",
+    "BadUpdate"
+  ],
+  "needs_title_id": "415608C3",
+  "package_type": "zip",
+  "_repo": "BO2-SR",
+  "archive_url": "https://github.com/VEXN0IR/Artemis360-Catalog/releases/download/bo2-sr/bo2-sr.zip",
+  "size_bytes": 2097152,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "sonic-generations-53450848-v0.0.0.4",
+  "title": "Sonic Generations",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.4",
+  "description": "Sonic Generations (Title ID: 53450848, v0.0.0.4).",
+  "title_id": "53450848",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_7/Sonic%20Generations_53450848_v0.0.0.4.zip",
+  "size_bytes": 7744934182,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "CEC6152FF8A352EAD8F894094CA74D04D3FF39F1",
+  "requires_auth": false
+}

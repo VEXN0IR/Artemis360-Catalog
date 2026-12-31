@@ -1,0 +1,25 @@
+{
+  "id": "tu_4d5308d6_bf2ab004_00000004_3",
+  "title": "Fable III · Title Update 3",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU3",
+  "title_id": "4D5308D6",
+  "media_id": "BF2AB004",
+  "base_version": "00000004",
+  "package_type": "raw_tu",
+  "tu_file": "TU_16L626M_000000G000000.00000000000O4",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=21785",
+  "size_bytes": 4505600,
+  "added_date": "2011-07-28",
+  "description": "Official title update 3 for the disc with media ID BF2AB004 (base version 00000004), from XboxUnity.",
+  "_unity": {
+    "tuid": "21785",
+    "xboxunity_media": "BF2AB004",
+    "xboxunity_base": "00000004",
+    "xboxunity_hash": "2D2BD0F1B2D7803C8029B360146C383EA38DD448",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "candies-vs-hypnodeer-58550cc7-v0.0.0.0",
+  "title": "Candies vs Hypnodeer",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Candies vs Hypnodeer (Title ID: 58550CC7, v0.0.0.0).",
+  "title_id": "58550CC7",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Candies%20vs%20Hypnodeer_58550CC7_v0.0.0.0.zip",
+  "size_bytes": 15130822,
+  "sha1": "88D0B8F48DCC5F3C2671C0D21DC04E07F864D111",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

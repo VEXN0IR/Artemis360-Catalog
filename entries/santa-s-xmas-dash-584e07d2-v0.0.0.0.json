@@ -1,0 +1,19 @@
+{
+  "id": "santa-s-xmas-dash-584e07d2-v0.0.0.0",
+  "title": "Santa's Xmas Dash",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Santa's Xmas Dash (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Santa%27s%20Xmas%20Dash_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 24613062,
+  "sha1": "26E0CAF434EF938A447872E12C3332B2CD691D8E",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

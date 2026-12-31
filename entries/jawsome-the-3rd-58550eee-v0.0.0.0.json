@@ -1,0 +1,19 @@
+{
+  "id": "jawsome-the-3rd-58550eee-v0.0.0.0",
+  "title": "JAWSOME the 3rd",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "JAWSOME the 3rd (Title ID: 58550EEE, v0.0.0.0).",
+  "title_id": "58550EEE",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/JAWSOME%20the%203rd_58550EEE_v0.0.0.0.zip",
+  "size_bytes": 43294918,
+  "sha1": "436C76ED6B03FA45BA63D5D6BB4DF43FCDD474C3",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

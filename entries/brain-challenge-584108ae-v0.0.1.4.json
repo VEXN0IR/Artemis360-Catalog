@@ -1,0 +1,19 @@
+{
+  "id": "brain-challenge-584108ae-v0.0.1.4",
+  "title": "Brain Challenge™",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.1.4",
+  "description": "Brain Challenge™ (Title ID: 584108AE, v0.0.1.4).",
+  "title_id": "584108AE",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Brain%20Challenge%E2%84%A2_584108AE_v0.0.1.4.zip",
+  "size_bytes": 114553030,
+  "sha1": "B99F7875EDC2A6B9C9F56E05B64AB9EEA8B1C638",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

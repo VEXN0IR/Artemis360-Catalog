@@ -1,0 +1,19 @@
+{
+  "id": "awesome-pirates-58550c65-v0.0.0.0",
+  "title": "Awesome Pirates",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Awesome Pirates (Title ID: 58550C65, v0.0.0.0).",
+  "title_id": "58550C65",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Awesome%20Pirates_58550C65_v0.0.0.0.zip",
+  "size_bytes": 22855878,
+  "sha1": "DC066408990F0DA09D14BFA85593B4841D1A8910",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

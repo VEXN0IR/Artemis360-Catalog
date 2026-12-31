@@ -1,0 +1,15 @@
+{
+  "id": "53510823-rise-of-the-tomb-raider",
+  "title": "Rise of the Tomb Raider",
+  "name": "Rise of the Tomb Raider",
+  "title_id": "53510823",
+  "game_title": "Rise of the Tomb Raider",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Rise%20of%20the%20Tomb%20Raider_53510823.zip",
+  "size_bytes": 1938782856,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

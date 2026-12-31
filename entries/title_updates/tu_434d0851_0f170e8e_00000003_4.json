@@ -1,0 +1,25 @@
+{
+  "id": "tu_434d0851_0f170e8e_00000003_4",
+  "title": "GRID Autosport · Title Update 4",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU4",
+  "title_id": "434D0851",
+  "media_id": "0F170E8E",
+  "base_version": "00000003",
+  "package_type": "raw_tu",
+  "tu_file": "tu00000003_00000000",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=24021",
+  "size_bytes": 13053952,
+  "added_date": "2014-12-02",
+  "description": "Official title update 4 for the disc with media ID 0F170E8E (base version 00000003), from XboxUnity.",
+  "_unity": {
+    "tuid": "24021",
+    "xboxunity_media": "0F170E8E",
+    "xboxunity_base": "00000003",
+    "xboxunity_hash": "BD56183A431723AD34CAF93A97B936D3C3CFD473",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "monster-talk-58550837-v0.0.0.0",
+  "title": "Monster Talk",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Monster Talk (Title ID: 58550837, v0.0.0.0).",
+  "title_id": "58550837",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Monster%20Talk_58550837_v0.0.0.0.zip",
+  "size_bytes": 15044806,
+  "sha1": "D3783A997ECA26B36D191325B548BA8BB8002A27",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

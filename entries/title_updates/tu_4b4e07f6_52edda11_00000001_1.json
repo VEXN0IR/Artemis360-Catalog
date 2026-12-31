@@ -1,0 +1,25 @@
+{
+  "id": "tu_4b4e07f6_52edda11_00000001_1",
+  "title": "Rock Revolution (EU) · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "4B4E07F6",
+  "media_id": "52EDDA11",
+  "base_version": "00000001",
+  "package_type": "raw_tu",
+  "tu_file": "TU_15KS1VM_0000004000000.0000000000081",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=21394",
+  "size_bytes": 991232,
+  "added_date": "2011-06-08",
+  "description": "Official title update 1 for the disc with media ID 52EDDA11 (base version 00000001), from XboxUnity.",
+  "_unity": {
+    "tuid": "21394",
+    "xboxunity_media": "52EDDA11",
+    "xboxunity_base": "00000001",
+    "xboxunity_hash": "6471EACA6BA0FEFC6A8C3D753C02A5481F785ED2",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

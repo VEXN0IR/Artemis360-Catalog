@@ -1,0 +1,15 @@
+{
+  "id": "45410866-der-pate-ii",
+  "title": "Der Pate II",
+  "name": "Der Pate II",
+  "title_id": "45410866",
+  "game_title": "The Godfather II",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Der%20Pate%20II_45410866.zip",
+  "size_bytes": 209658758,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

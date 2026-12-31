@@ -1,0 +1,19 @@
+{
+  "id": "device-hero-58550636-v0.0.0.0",
+  "title": "Device Hero",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Device Hero (Title ID: 58550636, v0.0.0.0).",
+  "title_id": "58550636",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Device%20Hero_58550636_v0.0.0.0.zip",
+  "size_bytes": 12775622,
+  "sha1": "4883C852D14DFA5967B64A8E8BC16027044DDF0B",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

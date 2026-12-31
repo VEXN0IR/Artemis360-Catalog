@@ -1,0 +1,25 @@
+{
+  "id": "tu_584114ad_6cec3389_00000004_1",
+  "title": "Mmore Goatz Edition · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "584114AD",
+  "media_id": "6CEC3389",
+  "base_version": "00000004",
+  "package_type": "raw_tu",
+  "tu_file": "tu00000004_00000000",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=24789",
+  "size_bytes": 117628928,
+  "added_date": "2026-12-26",
+  "description": "Official title update 1 for the disc with media ID 6CEC3389 (base version 00000004), from XboxUnity.",
+  "_unity": {
+    "tuid": "24789",
+    "xboxunity_media": "6CEC3389",
+    "xboxunity_base": "00000004",
+    "xboxunity_hash": "031359BA5CED2FC5B6DFD23DAE95C3E3971CB8A9",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

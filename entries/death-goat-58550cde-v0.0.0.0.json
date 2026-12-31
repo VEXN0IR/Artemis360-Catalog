@@ -1,0 +1,19 @@
+{
+  "id": "death-goat-58550cde-v0.0.0.0",
+  "title": "Death Goat",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Death Goat (Title ID: 58550CDE, v0.0.0.0).",
+  "title_id": "58550CDE",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Death%20Goat_58550CDE_v0.0.0.0.zip",
+  "size_bytes": 195686598,
+  "sha1": "3B52FA6813BFB2E0E34F2D7118DE19E4478274BE",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

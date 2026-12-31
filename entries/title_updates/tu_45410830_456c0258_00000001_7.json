@@ -1,0 +1,25 @@
+{
+  "id": "tu_45410830_456c0258_00000001_7",
+  "title": "Left 4 Dead · Title Update 7",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU7",
+  "title_id": "45410830",
+  "media_id": "456C0258",
+  "base_version": "00000001",
+  "package_type": "raw_tu",
+  "tu_file": "TU_12K221G_0000004000000.00000000001O1",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=23762",
+  "size_bytes": 3702784,
+  "added_date": "2014-06-03",
+  "description": "Official title update 7 for the disc with media ID 456C0258 (base version 00000001), from XboxUnity.",
+  "_unity": {
+    "tuid": "23762",
+    "xboxunity_media": "456C0258",
+    "xboxunity_base": "00000001",
+    "xboxunity_hash": "E45A22C8944A3A70A249E65DDD359017E298D165",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

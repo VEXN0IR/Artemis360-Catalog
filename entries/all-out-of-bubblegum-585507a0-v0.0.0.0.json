@@ -1,0 +1,19 @@
+{
+  "id": "all-out-of-bubblegum-585507a0-v0.0.0.0",
+  "title": "All Out of Bubblegum!",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "All Out of Bubblegum! (Title ID: 585507A0, v0.0.0.0).",
+  "title_id": "585507A0",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/All%20Out%20of%20Bubblegum%21_585507A0_v0.0.0.0.zip",
+  "size_bytes": 19648710,
+  "sha1": "688C29E7FF6AD77B893343DDE7E3081A74AA9421",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

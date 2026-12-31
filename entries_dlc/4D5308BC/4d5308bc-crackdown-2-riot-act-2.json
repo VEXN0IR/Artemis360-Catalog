@@ -1,0 +1,15 @@
+{
+  "id": "4d5308bc-crackdown-2-riot-act-2",
+  "title": "Crackdown 2 ~ Riot Act 2",
+  "name": "Crackdown 2 ~ Riot Act 2",
+  "title_id": "4D5308BC",
+  "game_title": "Crackdown 2",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Crackdown%202%20~%20Riot%20Act%202_4D5308BC.zip",
+  "size_bytes": 227189368,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

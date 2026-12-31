@@ -1,0 +1,15 @@
+{
+  "id": "41560904-transformers-rise-of-the-dark-spark",
+  "title": "Transformers Rise of the Dark Spark",
+  "name": "Transformers Rise of the Dark Spark",
+  "title_id": "41560904",
+  "game_title": "TRANSFORMERS: RotDS",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Transformers%20Rise%20of%20the%20Dark%20Spark_41560904.zip",
+  "size_bytes": 361786,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

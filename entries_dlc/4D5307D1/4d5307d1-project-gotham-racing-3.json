@@ -1,0 +1,15 @@
+{
+  "id": "4d5307d1-project-gotham-racing-3",
+  "title": "Project Gotham Racing 3",
+  "name": "Project Gotham Racing 3",
+  "title_id": "4D5307D1",
+  "game_title": "PGR 3",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Project%20Gotham%20Racing%203_4D5307D1.zip",
+  "size_bytes": 78287440,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "assembly-line-585508fa-v0.0.0.0",
+  "title": "Assembly Line",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Assembly Line (Title ID: 585508FA, v0.0.0.0).",
+  "title_id": "585508FA",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Assembly%20Line_585508FA_v0.0.0.0.zip",
+  "size_bytes": 27599046,
+  "sha1": "FBC8CCB72AC5AE800552BDB92661402EB77B5BC0",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

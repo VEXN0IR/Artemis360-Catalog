@@ -1,0 +1,25 @@
+{
+  "id": "tu_484507d7_20d71017_00000004_1",
+  "title": "Rugby Challenge 2 - The Lions Tour Edition · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "484507D7",
+  "media_id": "20D71017",
+  "base_version": "00000004",
+  "package_type": "raw_tu",
+  "tu_file": "TU_144A1UN_000000G000000.0000000000084",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=23200",
+  "size_bytes": 1744896,
+  "added_date": "2013-09-14",
+  "description": "Official title update 1 for the disc with media ID 20D71017 (base version 00000004), from XboxUnity.",
+  "_unity": {
+    "tuid": "23200",
+    "xboxunity_media": "20D71017",
+    "xboxunity_base": "00000004",
+    "xboxunity_hash": "B4EABF3B3E92E87EC8E413F64651F6F455561271",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

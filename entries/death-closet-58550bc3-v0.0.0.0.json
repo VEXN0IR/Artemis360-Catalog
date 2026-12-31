@@ -1,0 +1,19 @@
+{
+  "id": "death-closet-58550bc3-v0.0.0.0",
+  "title": "Death Closet",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Death Closet (Title ID: 58550BC3, v0.0.0.0).",
+  "title_id": "58550BC3",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Death%20Closet_58550BC3_v0.0.0.0.zip",
+  "size_bytes": 7393478,
+  "sha1": "7E0BAB893DD9CEAD6A969D46C71DF59190F729C9",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "apocz-58550e32-v0.0.0.0",
+  "title": "ApocZ",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "ApocZ (Title ID: 58550E32, v0.0.0.0).",
+  "title_id": "58550E32",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/ApocZ_58550E32_v0.0.0.0.zip",
+  "size_bytes": 162492614,
+  "sha1": "8D2966B9A74CD6466AB443E7E1CA54B0C526AB42",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

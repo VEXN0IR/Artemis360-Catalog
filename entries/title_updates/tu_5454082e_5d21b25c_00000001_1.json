@@ -1,0 +1,25 @@
+{
+  "id": "tu_5454082e_5d21b25c_00000001_1",
+  "title": "NHL 2K9 · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "5454082E",
+  "media_id": "5D21B25C",
+  "base_version": "00000001",
+  "package_type": "raw_tu",
+  "tu_file": "TU_1A5821E_0000004000000.0000000000081",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=21040",
+  "size_bytes": 602112,
+  "added_date": "2011-06-08",
+  "description": "Official title update 1 for the disc with media ID 5D21B25C (base version 00000001), from XboxUnity.",
+  "_unity": {
+    "tuid": "21040",
+    "xboxunity_media": "5D21B25C",
+    "xboxunity_base": "00000001",
+    "xboxunity_hash": "0D6CE6091E5B70D6EA1BC0FA790D8A4BAC76558F",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

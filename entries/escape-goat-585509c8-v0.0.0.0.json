@@ -1,0 +1,19 @@
+{
+  "id": "escape-goat-585509c8-v0.0.0.0",
+  "title": "Escape Goat",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Escape Goat (Title ID: 585509C8, v0.0.0.0).",
+  "title_id": "585509C8",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Escape%20Goat_585509C8_v0.0.0.0.zip",
+  "size_bytes": 28893382,
+  "sha1": "AB91ADE1978BAD93135FD3599964A0DAB7B39545",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

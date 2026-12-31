@@ -1,0 +1,19 @@
+{
+  "id": "lightfish-585509b4-v0.0.0.0",
+  "title": "LightFish",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "LightFish (Title ID: 585509B4, v0.0.0.0).",
+  "title_id": "585509B4",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/LightFish_585509B4_v0.0.0.0.zip",
+  "size_bytes": 106242246,
+  "sha1": "0415DE4F76580ED444739B4F5A5CF5AAE3C7D7DF",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

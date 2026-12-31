@@ -1,0 +1,25 @@
+{
+  "id": "tu_454109c3_21c7ef7c_0000000e_6",
+  "title": "FIFA 14 · Title Update 6",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU6",
+  "title_id": "454109C3",
+  "media_id": "21C7EF7C",
+  "base_version": "0000000E",
+  "package_type": "raw_tu",
+  "tu_file": "tu0000000e_00000000",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=23748",
+  "size_bytes": 157052928,
+  "added_date": "2014-05-30",
+  "description": "Official title update 6 for the disc with media ID 21C7EF7C (base version 0000000E), from XboxUnity.",
+  "_unity": {
+    "tuid": "23748",
+    "xboxunity_media": "21C7EF7C",
+    "xboxunity_base": "0000000E",
+    "xboxunity_hash": "473359ADFE391CB2D6F803822579DE903340578A",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

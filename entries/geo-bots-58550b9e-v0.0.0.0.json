@@ -1,0 +1,19 @@
+{
+  "id": "geo-bots-58550b9e-v0.0.0.0",
+  "title": "Geo Bots",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Geo Bots (Title ID: 58550B9E, v0.0.0.0).",
+  "title_id": "58550B9E",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Geo%20Bots_58550B9E_v0.0.0.0.zip",
+  "size_bytes": 30113990,
+  "sha1": "0502AA8ABDD66B4C4E0AAA9CCD30997DBE620E2F",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

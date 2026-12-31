@@ -1,0 +1,19 @@
+{
+  "id": "dromedary-585501ce-v0.0.0.0",
+  "title": "Dromedary",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Dromedary (Title ID: 585501CE, v0.0.0.0).",
+  "title_id": "585501CE",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Dromedary_585501CE_v0.0.0.0.zip",
+  "size_bytes": 798918,
+  "sha1": "6C214464C710D4C2AB8E2C4B1DCDD3F6924BE9A4",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

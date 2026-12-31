@@ -1,0 +1,19 @@
+{
+  "id": "dante-s-inferno-shinkyoku-jigoku-hen-454108cf-v0.0.0.8",
+  "title": "Dante's Inferno Shinkyoku Jigoku-hen",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.8",
+  "description": "Dante's Inferno Shinkyoku Jigoku-hen (Title ID: 454108CF, v0.0.0.8).",
+  "title_id": "454108CF",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_2/Dante%27s%20Inferno%20Shinkyoku%20Jigoku-hen_454108CF_v0.0.0.8.zip",
+  "size_bytes": 5468033318,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "F6E30E314C5D4F6D655569606C225A6386A2DE1D",
+  "requires_auth": false
+}

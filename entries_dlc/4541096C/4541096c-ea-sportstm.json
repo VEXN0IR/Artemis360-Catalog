@@ -1,0 +1,15 @@
+{
+  "id": "4541096c-ea-sportstm",
+  "title": "EA SPORTS™",
+  "name": "EA SPORTS™",
+  "title_id": "4541096C",
+  "game_title": "EA SPORTS™",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/EA%20SPORTS%E2%84%A2_4541096C.zip",
+  "size_bytes": 57624,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

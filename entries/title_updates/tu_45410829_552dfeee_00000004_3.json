@@ -1,0 +1,25 @@
+{
+  "id": "tu_45410829_552dfeee_00000004_3",
+  "title": "Rock Band · Title Update 3",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU3",
+  "title_id": "45410829",
+  "media_id": "552DFEEE",
+  "base_version": "00000004",
+  "package_type": "raw_tu",
+  "tu_file": "TU_12K2219_000000G000000.00000000000O4",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=21610",
+  "size_bytes": 4407296,
+  "added_date": "2011-06-08",
+  "description": "Official title update 3 for the disc with media ID 552DFEEE (base version 00000004), from XboxUnity.",
+  "_unity": {
+    "tuid": "21610",
+    "xboxunity_media": "552DFEEE",
+    "xboxunity_base": "00000004",
+    "xboxunity_hash": "1CDCC01DFBB711E7E10053EF5C9D4E975B9B946A",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

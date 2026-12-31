@@ -1,0 +1,19 @@
+{
+  "id": "dragon-ball-z-budokai-hd-collection-4e4d0856-v0.0.0.3",
+  "title": "Dragon Ball Z Budokai HD Collection",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.3",
+  "description": "Dragon Ball Z Budokai HD Collection (Title ID: 4E4D0856, v0.0.0.3).",
+  "title_id": "4E4D0856",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_3/Dragon%20Ball%20Z%20Budokai%20HD%20Collection_4E4D0856_v0.0.0.3.zip",
+  "size_bytes": 3869225254,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "4EECA5623815EA05D5B3AD7B053BA714A729366A",
+  "requires_auth": false
+}

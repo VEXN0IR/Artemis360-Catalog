@@ -1,0 +1,19 @@
+{
+  "id": "farming-simulator-15-464507e1-v0.0.0.4",
+  "title": "Farming Simulator 15",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.4",
+  "description": "Farming Simulator 15 (Title ID: 464507E1, v0.0.0.4).",
+  "title_id": "464507E1",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_4/Farming%20Simulator%2015_464507E1_v0.0.0.4.zip",
+  "size_bytes": 454119622,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "BDA237F2CC1C8D19D3D358899CD00F1617B29F1E",
+  "requires_auth": false
+}

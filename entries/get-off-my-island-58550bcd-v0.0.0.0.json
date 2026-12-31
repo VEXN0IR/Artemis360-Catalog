@@ -1,0 +1,19 @@
+{
+  "id": "get-off-my-island-58550bcd-v0.0.0.0",
+  "title": "Get Off My Island",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Get Off My Island (Title ID: 58550BCD, v0.0.0.0).",
+  "title_id": "58550BCD",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Get%20Off%20My%20Island_58550BCD_v0.0.0.0.zip",
+  "size_bytes": 21455046,
+  "sha1": "06FDE95585E2BE52C5C92DF73CA6A4F3AA2C7913",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

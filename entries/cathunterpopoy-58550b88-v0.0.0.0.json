@@ -1,0 +1,19 @@
+{
+  "id": "cathunterpopoy-58550b88-v0.0.0.0",
+  "title": "CatHunterPopoy",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "CatHunterPopoy (Title ID: 58550B88, v0.0.0.0).",
+  "title_id": "58550B88",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/CatHunterPopoy_58550B88_v0.0.0.0.zip",
+  "size_bytes": 8655046,
+  "sha1": "E0E1E74DA4D573186A221AB695EE227ACA57C8C1",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

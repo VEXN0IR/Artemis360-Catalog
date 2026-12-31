@@ -1,0 +1,19 @@
+{
+  "id": "xmas-defender-584e07d2-v0.0.0.0",
+  "title": "Xmas Defender",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Xmas Defender (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Xmas%20Defender_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 33710278,
+  "sha1": "1E4C205CD15AE8CB7675F62ACE0C4581C903EE87",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

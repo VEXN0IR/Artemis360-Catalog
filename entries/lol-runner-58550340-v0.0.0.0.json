@@ -1,0 +1,19 @@
+{
+  "id": "lol-runner-58550340-v0.0.0.0",
+  "title": "LOL Runner",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "LOL Runner (Title ID: 58550340, v0.0.0.0).",
+  "title_id": "58550340",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/LOL%20Runner_58550340_v0.0.0.0.zip",
+  "size_bytes": 44417222,
+  "sha1": "D011EAD288FF6E048A31ECE5B637BF2DC612132A",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

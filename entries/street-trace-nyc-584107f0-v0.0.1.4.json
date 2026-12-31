@@ -1,0 +1,19 @@
+{
+  "id": "street-trace-nyc-584107f0-v0.0.1.4",
+  "title": "Street Trace NYC",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Demos",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.1.4",
+  "description": "Street Trace NYC (Title ID: 584107F0, v0.0.1.4).",
+  "title_id": "584107F0",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_game_trials/Street%20Trace%20NYC_584107F0_v0.0.1.4.zip",
+  "size_bytes": 52289734,
+  "sha1": "854006E8C098C10A18A77DB41EB3BDBCABF75F4C",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

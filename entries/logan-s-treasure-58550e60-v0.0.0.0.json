@@ -1,0 +1,19 @@
+{
+  "id": "logan-s-treasure-58550e60-v0.0.0.0",
+  "title": "Logan's Treasure",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Logan's Treasure (Title ID: 58550E60, v0.0.0.0).",
+  "title_id": "58550E60",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Logan%27s%20Treasure_58550E60_v0.0.0.0.zip",
+  "size_bytes": 3707078,
+  "sha1": "8755AC86624B1AB98624462E10E64DF8F3F49A97",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "arbor-vitae-585502b5-v0.0.0.0",
+  "title": "Arbor Vitae",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Arbor Vitae (Title ID: 585502B5, v0.0.0.0).",
+  "title_id": "585502B5",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Arbor%20Vitae_585502B5_v0.0.0.0.zip",
+  "size_bytes": 18284742,
+  "sha1": "C6472C36593D27DDD15E31918CB025CF6BB4D0A0",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

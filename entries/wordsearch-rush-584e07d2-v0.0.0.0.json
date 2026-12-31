@@ -1,0 +1,19 @@
+{
+  "id": "wordsearch-rush-584e07d2-v0.0.0.0",
+  "title": "Wordsearch Rush",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Wordsearch Rush (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Wordsearch%20Rush_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 5238982,
+  "sha1": "7B493FB981470D66D53D8D5EBF5B7EC7D1F18429",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

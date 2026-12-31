@@ -1,0 +1,15 @@
+{
+  "id": "475207d1-wartech-senko-no-ronde",
+  "title": "WarTech Senko no Ronde",
+  "name": "WarTech Senko no Ronde",
+  "title_id": "475207D1",
+  "game_title": "WAR TECH:SenkoNoRonde",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/WarTech%20Senko%20no%20Ronde_475207D1.zip",
+  "size_bytes": 140352646,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

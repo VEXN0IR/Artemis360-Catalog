@@ -1,0 +1,19 @@
+{
+  "id": "dream-chronicles-58410a3e-v0.0.0.1",
+  "title": "Dream Chronicles™",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Demos",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.1",
+  "description": "Dream Chronicles™ (Title ID: 58410A3E, v0.0.0.1).",
+  "title_id": "58410A3E",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_game_trials/Dream%20Chronicles%E2%84%A2_58410A3E_v0.0.0.1.zip",
+  "size_bytes": 294617286,
+  "sha1": "30363B2AE4248D73BA2DF6C3AEB45D907986BDE7",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

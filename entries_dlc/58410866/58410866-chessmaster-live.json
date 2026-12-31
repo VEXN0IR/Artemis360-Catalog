@@ -1,0 +1,15 @@
+{
+  "id": "58410866-chessmaster-live",
+  "title": "Chessmaster Live",
+  "name": "Chessmaster Live",
+  "title_id": "58410866",
+  "game_title": "Chessmaster Live",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Chessmaster%20Live_58410866.zip",
+  "size_bytes": 116087408,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

@@ -1,0 +1,25 @@
+{
+  "id": "tu_45410903_a326f0a6_0000000a_2",
+  "title": "Need for Speed Hot Pursuit · Title Update 2",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU2",
+  "title_id": "45410903",
+  "media_id": "A326F0A6",
+  "base_version": "0000000A",
+  "package_type": "raw_tu",
+  "tu_file": "TU_12K2283_0000018000000.00000000000GA",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=21473",
+  "size_bytes": 692224,
+  "added_date": "2011-06-08",
+  "description": "Official title update 2 for the disc with media ID A326F0A6 (base version 0000000A), from XboxUnity.",
+  "_unity": {
+    "tuid": "21473",
+    "xboxunity_media": "A326F0A6",
+    "xboxunity_base": "0000000A",
+    "xboxunity_hash": "D3315A02E0A0CABEC9FF53117D96A46DDB82D82F",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

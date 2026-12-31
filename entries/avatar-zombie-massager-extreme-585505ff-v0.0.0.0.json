@@ -1,0 +1,19 @@
+{
+  "id": "avatar-zombie-massager-extreme-585505ff-v0.0.0.0",
+  "title": "Avatar Zombie Massager Extreme",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Avatar Zombie Massager Extreme (Title ID: 585505FF, v0.0.0.0).",
+  "title_id": "585505FF",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Avatar%20Zombie%20Massager%20Extreme_585505FF_v0.0.0.0.zip",
+  "size_bytes": 3961030,
+  "sha1": "B92352A7508AA44067E99D0B16857FE5B7FDDDE6",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

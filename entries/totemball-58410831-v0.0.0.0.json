@@ -1,0 +1,19 @@
+{
+  "id": "totemball-58410831-v0.0.0.0",
+  "title": "TotemBall",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "TotemBall (Title ID: 58410831, v0.0.0.0).",
+  "title_id": "58410831",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/TotemBall_58410831_v0.0.0.0.zip",
+  "size_bytes": 41910470,
+  "sha1": "03D14EF562EE8F825688D0B5B3BA4338BB348474",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

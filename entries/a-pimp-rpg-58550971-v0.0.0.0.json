@@ -1,0 +1,19 @@
+{
+  "id": "a-pimp-rpg-58550971-v0.0.0.0",
+  "title": "A Pimp RPG",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "A Pimp RPG (Title ID: 58550971, v0.0.0.0).",
+  "title_id": "58550971",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/A%20Pimp%20RPG_58550971_v0.0.0.0.zip",
+  "size_bytes": 54513862,
+  "sha1": "22BBECCDC8F8D2F4FB5E475F812F85C32EA0DE21",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

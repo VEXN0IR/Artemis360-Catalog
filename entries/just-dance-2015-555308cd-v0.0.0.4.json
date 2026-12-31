@@ -1,0 +1,19 @@
+{
+  "id": "just-dance-2015-555308cd-v0.0.0.4",
+  "title": "Just Dance 2015",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.4",
+  "description": "Just Dance 2015 (Title ID: 555308CD, v0.0.0.4).",
+  "title_id": "555308CD",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_5/Just%20Dance%202015_555308CD_v0.0.0.4.zip",
+  "size_bytes": 6747771174,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "8A201DEE5C2D0B78E3BEAC7F74870002AD36618F",
+  "requires_auth": false
+}

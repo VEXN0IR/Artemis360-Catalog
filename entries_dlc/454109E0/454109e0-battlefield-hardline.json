@@ -1,0 +1,15 @@
+{
+  "id": "454109e0-battlefield-hardline",
+  "title": "Battlefield Hardline",
+  "name": "Battlefield Hardline",
+  "title_id": "454109E0",
+  "game_title": "Battlefield™ Hardline",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Battlefield%20Hardline_454109E0.zip",
+  "size_bytes": 3832663116,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "drummachine-58550e3d-v0.0.0.0",
+  "title": "DrumMachine",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "DrumMachine (Title ID: 58550E3D, v0.0.0.0).",
+  "title_id": "58550E3D",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/DrumMachine_58550E3D_v0.0.0.0.zip",
+  "size_bytes": 7987398,
+  "sha1": "E0E0A09DFB83BF8839A38884819495F644983254",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "tom-clancy-s-ghost-recon-advanced-warfighter-555307d5-v0.0.0",
+  "title": "Tom Clancy's Ghost Recon Advanced Warfighter",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.3",
+  "description": "Tom Clancy's Ghost Recon Advanced Warfighter (Title ID: 555307D5, v0.0.0.3).",
+  "title_id": "555307D5",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_8/Tom%20Clancy%27s%20Ghost%20Recon%20Advanced%20Warfighter_555307D5_v0.0.0.3.zip",
+  "size_bytes": 5133353254,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "791E41EB8484DCDFC0A4E3BB463DCD2B227D0F2D",
+  "requires_auth": false
+}

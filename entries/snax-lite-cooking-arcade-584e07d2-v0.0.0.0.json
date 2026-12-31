@@ -1,0 +1,19 @@
+{
+  "id": "snax-lite-cooking-arcade-584e07d2-v0.0.0.0",
+  "title": "Snax Lite (Cooking Arcade)",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Snax Lite (Cooking Arcade) (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Snax%20Lite%20%28Cooking%20Arcade%29_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 28262598,
+  "sha1": "A8ADD66D3BB2505B4AD1155AAAF25CC50C6F81FA",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

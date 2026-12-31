@@ -1,0 +1,19 @@
+{
+  "id": "pixelkiller-5855045a-v0.0.0.0",
+  "title": "Pixelkiller",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Pixelkiller (Title ID: 5855045A, v0.0.0.0).",
+  "title_id": "5855045A",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Pixelkiller_5855045A_v0.0.0.0.zip",
+  "size_bytes": 15864006,
+  "sha1": "C93298E077C7CB7F4926AD8FFAD429C643407AC7",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

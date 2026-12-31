@@ -1,0 +1,19 @@
+{
+  "id": "breakdown-465307ec-v0.0.0.0-044bda",
+  "title": "Breakdown",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Breakdown (Title ID: 465307EC, v0.0.0.0).",
+  "title_id": "465307EC",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbox_original_games/Breakdown_465307EC_v0.0.0.0_D119A99799E66DF09885DBDE699204BBD1FA384F.zip",
+  "size_bytes": 2177327398,
+  "sha1": "986BC6D18CE630500C8CC2A6CA4064C88BFC0F66",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

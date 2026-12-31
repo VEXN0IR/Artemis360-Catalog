@@ -1,0 +1,19 @@
+{
+  "id": "tales-of-vesperia-4e4d07e9-v0.0.0.6",
+  "title": "Tales of Vesperia",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.6",
+  "description": "Tales of Vesperia (Title ID: 4E4D07E9, v0.0.0.6).",
+  "title_id": "4E4D07E9",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_7/Tales%20of%20Vesperia_4E4D07E9_v0.0.0.6.zip",
+  "size_bytes": 5795094822,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "728E4DC36B3A10EAF1D997E6501E23DBE030FD7F",
+  "requires_auth": false
+}

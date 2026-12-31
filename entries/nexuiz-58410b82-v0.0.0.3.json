@@ -1,0 +1,19 @@
+{
+  "id": "nexuiz-58410b82-v0.0.0.3",
+  "title": "Nexuiz",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Demos",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.3",
+  "description": "Nexuiz (Title ID: 58410B82, v0.0.0.3).",
+  "title_id": "58410B82",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_game_trials/Nexuiz_58410B82_v0.0.0.3.zip",
+  "size_bytes": 1049784518,
+  "sha1": "F5CDF63D2414A57A603F0249E3B651F95D832010",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

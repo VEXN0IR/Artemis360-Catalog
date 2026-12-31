@@ -1,0 +1,19 @@
+{
+  "id": "a-shooter-5855066b-v0.0.0.0",
+  "title": "A Shooter",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "A Shooter (Title ID: 5855066B, v0.0.0.0).",
+  "title_id": "5855066B",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/A%20Shooter_5855066B_v0.0.0.0.zip",
+  "size_bytes": 10334406,
+  "sha1": "B11437574558DCA6E5D31DAD47B9A0137C959F65",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

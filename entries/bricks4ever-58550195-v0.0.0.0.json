@@ -1,0 +1,19 @@
+{
+  "id": "bricks4ever-58550195-v0.0.0.0",
+  "title": "bricks4ever",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "bricks4ever (Title ID: 58550195, v0.0.0.0).",
+  "title_id": "58550195",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/bricks4ever_58550195_v0.0.0.0.zip",
+  "size_bytes": 19263686,
+  "sha1": "BC951F2E812FD7DD6C9DD0F1AFB80CB05EAAA423",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

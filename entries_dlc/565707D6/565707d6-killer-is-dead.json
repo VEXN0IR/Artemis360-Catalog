@@ -1,0 +1,15 @@
+{
+  "id": "565707d6-killer-is-dead",
+  "title": "Killer Is Dead",
+  "name": "Killer Is Dead",
+  "title_id": "565707D6",
+  "game_title": "KILLER IS DEAD",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Killer%20Is%20Dead_565707D6.zip",
+  "size_bytes": 57584,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

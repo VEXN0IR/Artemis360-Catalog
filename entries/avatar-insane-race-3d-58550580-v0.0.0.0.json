@@ -1,0 +1,19 @@
+{
+  "id": "avatar-insane-race-3d-58550580-v0.0.0.0",
+  "title": "Avatar Insane Race 3D",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Avatar Insane Race 3D (Title ID: 58550580, v0.0.0.0).",
+  "title_id": "58550580",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Avatar%20Insane%20Race%203D_58550580_v0.0.0.0.zip",
+  "size_bytes": 51163334,
+  "sha1": "8D70C17799E7264B210ECC6F333B6076E0B18CC7",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

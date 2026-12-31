@@ -1,0 +1,19 @@
+{
+  "id": "unknown-4d530980-v0.0.1.4",
+  "title": "Unknown",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.1.4",
+  "description": "Unknown (Title ID: 4D530980, v0.0.1.4).",
+  "title_id": "4D530980",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_8/Unknown_4D530980_v0.0.1.4.zip",
+  "size_bytes": 3235610918,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "A1E5CD072998195A1F5ED2C9ECDDBA8036418910",
+  "requires_auth": false
+}

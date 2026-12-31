@@ -1,0 +1,19 @@
+{
+  "id": "beyond-good-evil-hd-58410afa-v0.0.0.3",
+  "title": "Beyond Good & Evil HD",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Demos",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.3",
+  "description": "Beyond Good & Evil HD (Title ID: 58410AFA, v0.0.0.3).",
+  "title_id": "58410AFA",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_game_trials/Beyond%20Good%20%26%20Evil%20HD_58410AFA_v0.0.0.3.zip",
+  "size_bytes": 1799557318,
+  "sha1": "771F954C5433A48EF5DDB0E5BCD257DD9D082FAA",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

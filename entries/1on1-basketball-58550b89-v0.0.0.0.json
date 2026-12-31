@@ -1,0 +1,19 @@
+{
+  "id": "1on1-basketball-58550b89-v0.0.0.0",
+  "title": "1on1 Basketball",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "1on1 Basketball (Title ID: 58550B89, v0.0.0.0).",
+  "title_id": "58550B89",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/1on1%20Basketball_58550B89_v0.0.0.0.zip",
+  "size_bytes": 44695750,
+  "sha1": "22ED7E04DEC1D24F163878FB8D0F8489A92E6709",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

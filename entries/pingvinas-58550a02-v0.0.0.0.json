@@ -1,0 +1,19 @@
+{
+  "id": "pingvinas-58550a02-v0.0.0.0",
+  "title": "Pingvinas",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Pingvinas (Title ID: 58550A02, v0.0.0.0).",
+  "title_id": "58550A02",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Pingvinas_58550A02_v0.0.0.0.zip",
+  "size_bytes": 42275014,
+  "sha1": "67F2A8BE28F79281B1F294265E3F018E8A5AF3B2",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

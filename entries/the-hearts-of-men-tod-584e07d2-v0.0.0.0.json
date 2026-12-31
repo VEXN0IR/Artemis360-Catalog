@@ -1,0 +1,19 @@
+{
+  "id": "the-hearts-of-men-tod-584e07d2-v0.0.0.0",
+  "title": "The Hearts of Men ToD",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "The Hearts of Men ToD (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/The%20Hearts%20of%20Men%20ToD_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 136880326,
+  "sha1": "2B1662FC363863402C32FD4B45B56525645FE044",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

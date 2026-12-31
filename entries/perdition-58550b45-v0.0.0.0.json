@@ -1,0 +1,19 @@
+{
+  "id": "perdition-58550b45-v0.0.0.0",
+  "title": "Perdition",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Perdition (Title ID: 58550B45, v0.0.0.0).",
+  "title_id": "58550B45",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Perdition_58550B45_v0.0.0.0.zip",
+  "size_bytes": 21532870,
+  "sha1": "DB6435B18CCC94C8C4ABF30EC215FF4B4BBD41DE",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

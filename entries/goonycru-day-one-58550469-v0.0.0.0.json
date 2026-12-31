@@ -1,0 +1,19 @@
+{
+  "id": "goonycru-day-one-58550469-v0.0.0.0",
+  "title": "GoonyCru Day One",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "GoonyCru Day One (Title ID: 58550469, v0.0.0.0).",
+  "title_id": "58550469",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/GoonyCru%20Day%20One_58550469_v0.0.0.0.zip",
+  "size_bytes": 57237702,
+  "sha1": "F23FB325F9A15C7913B717962A7D03E368253F59",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "blackgate-deluxe-ed-58411441-v0.0.0.4",
+  "title": "Blackgate Deluxe Ed",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.4",
+  "description": "Blackgate Deluxe Ed (Title ID: 58411441, v0.0.0.4).",
+  "title_id": "58411441",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Blackgate%20Deluxe%20Ed_58411441_v0.0.0.4.zip",
+  "size_bytes": 2842554662,
+  "sha1": "558EB8A7AFA3CFDF83A292073C97A17742069CCB",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

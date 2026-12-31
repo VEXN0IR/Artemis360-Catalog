@@ -1,0 +1,15 @@
+{
+  "id": "424507d1-kingdom-under-fire-circle-of-doom",
+  "title": "Kingdom Under Fire Circle of Doom",
+  "name": "Kingdom Under Fire Circle of Doom",
+  "title_id": "424507D1",
+  "game_title": "KUF: Circle of Doom",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Kingdom%20Under%20Fire%20Circle%20of%20Doom_424507D1.zip",
+  "size_bytes": 345442,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "winter-sports-2011-go-for-gold-445407da-v0.0.0.2",
+  "title": "Winter Sports 2011 Go for Gold",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.2",
+  "description": "Winter Sports 2011 Go for Gold (Title ID: 445407DA, v0.0.0.2).",
+  "title_id": "445407DA",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_8/Winter%20Sports%202011%20Go%20for%20Gold_445407DA_v0.0.0.2.zip",
+  "size_bytes": 2437869862,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "E5ACF1CC7B9A14DF21C6C7100C88063C5133A0AB",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "bomblocker-5855086a-v0.0.0.0",
+  "title": "BombLocker",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "BombLocker (Title ID: 5855086A, v0.0.0.0).",
+  "title_id": "5855086A",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/BombLocker_5855086A_v0.0.0.0.zip",
+  "size_bytes": 8401094,
+  "sha1": "26E3F6034E417198BA92DF40DD1C8548B758631E",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

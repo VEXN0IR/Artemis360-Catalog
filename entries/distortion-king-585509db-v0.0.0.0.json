@@ -1,0 +1,19 @@
+{
+  "id": "distortion-king-585509db-v0.0.0.0",
+  "title": "Distortion King",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Distortion King (Title ID: 585509DB, v0.0.0.0).",
+  "title_id": "585509DB",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Distortion%20King_585509DB_v0.0.0.0.zip",
+  "size_bytes": 43557062,
+  "sha1": "D38C6405E71AD295B9916A13A44BA64FBC3556BE",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

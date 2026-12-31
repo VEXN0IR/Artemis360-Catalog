@@ -1,0 +1,25 @@
+{
+  "id": "tu_545407ee_0f213645_00000001_1",
+  "title": "The Darkness · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "545407EE",
+  "media_id": "0F213645",
+  "base_version": "00000001",
+  "package_type": "raw_tu",
+  "tu_file": "tu00000001_00000000",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=24205",
+  "size_bytes": 954368,
+  "added_date": "2015-02-14",
+  "description": "Official title update 1 for the disc with media ID 0F213645 (base version 00000001), from XboxUnity.",
+  "_unity": {
+    "tuid": "24205",
+    "xboxunity_media": "0F213645",
+    "xboxunity_base": "00000001",
+    "xboxunity_hash": "BCB58EBE09605DAA526D7F795E55196FDE5EB2D6",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

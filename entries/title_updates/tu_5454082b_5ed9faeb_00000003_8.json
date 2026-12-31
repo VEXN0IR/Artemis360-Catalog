@@ -1,0 +1,25 @@
+{
+  "id": "tu_5454082b_5ed9faeb_00000003_8",
+  "title": "Red Dead Redemption · Title Update 8",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU8",
+  "title_id": "5454082B",
+  "media_id": "5ED9FAEB",
+  "base_version": "00000003",
+  "package_type": "raw_tu",
+  "tu_file": "tu00000003_00000000",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=24590",
+  "size_bytes": 8769536,
+  "added_date": "2026-11-16",
+  "description": "Official title update 8 for the disc with media ID 5ED9FAEB (base version 00000003), from XboxUnity.",
+  "_unity": {
+    "tuid": "24590",
+    "xboxunity_media": "5ED9FAEB",
+    "xboxunity_base": "00000003",
+    "xboxunity_hash": "DC939FE94117DD2D5A51CAADAA585872925F3AE7",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

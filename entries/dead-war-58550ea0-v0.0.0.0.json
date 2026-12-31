@@ -1,0 +1,19 @@
+{
+  "id": "dead-war-58550ea0-v0.0.0.0",
+  "title": "Dead War",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Dead War (Title ID: 58550EA0, v0.0.0.0).",
+  "title_id": "58550EA0",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Dead%20War_58550EA0_v0.0.0.0.zip",
+  "size_bytes": 108351686,
+  "sha1": "9BA5A9AD3F8E2A5471634437EB973EA28D46581F",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

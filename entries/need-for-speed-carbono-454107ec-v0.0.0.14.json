@@ -1,0 +1,19 @@
+{
+  "id": "need-for-speed-carbono-454107ec-v0.0.0.14",
+  "title": "Need for Speed Carbono",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.14",
+  "description": "Need for Speed Carbono (Title ID: 454107EC, v0.0.0.14).",
+  "title_id": "454107EC",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_6/Need%20for%20Speed%20Carbono_454107EC_v0.0.0.14.zip",
+  "size_bytes": 5527744806,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "60405B722D3B88E3A64159141FBAFB25E061DFDF",
+  "requires_auth": false
+}

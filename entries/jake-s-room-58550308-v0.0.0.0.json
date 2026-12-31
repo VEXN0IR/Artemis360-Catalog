@@ -1,0 +1,19 @@
+{
+  "id": "jake-s-room-58550308-v0.0.0.0",
+  "title": "Jake's Room",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Jake's Room (Title ID: 58550308, v0.0.0.0).",
+  "title_id": "58550308",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Jake%27s%20Room_58550308_v0.0.0.0.zip",
+  "size_bytes": 17453254,
+  "sha1": "5CC4811C1EDD4990859B9F950A31BAF7C8835DFF",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

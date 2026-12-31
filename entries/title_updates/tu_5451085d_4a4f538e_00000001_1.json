@@ -1,0 +1,25 @@
+{
+  "id": "tu_5451085d_4a4f538e_00000001_1",
+  "title": "WWE Smackdown vs. Raw 2011 · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "5451085D",
+  "media_id": "4A4F538E",
+  "base_version": "00000001",
+  "package_type": "raw_tu",
+  "tu_file": "TU_1A5222T_0000004000000.0000000000081",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=21036",
+  "size_bytes": 1110016,
+  "added_date": "2011-06-08",
+  "description": "Official title update 1 for the disc with media ID 4A4F538E (base version 00000001), from XboxUnity.",
+  "_unity": {
+    "tuid": "21036",
+    "xboxunity_media": "4A4F538E",
+    "xboxunity_base": "00000001",
+    "xboxunity_hash": "40902B6464976180B61EEC01D5D8AD8BF734DCB1",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

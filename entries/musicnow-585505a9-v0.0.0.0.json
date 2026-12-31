@@ -1,0 +1,19 @@
+{
+  "id": "musicnow-585505a9-v0.0.0.0",
+  "title": "MusicNow!",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "MusicNow! (Title ID: 585505A9, v0.0.0.0).",
+  "title_id": "585505A9",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/MusicNow%21_585505A9_v0.0.0.0.zip",
+  "size_bytes": 2261190,
+  "sha1": "61B0B4BD39854C1FE4C20351A24BD76821CA6A2A",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

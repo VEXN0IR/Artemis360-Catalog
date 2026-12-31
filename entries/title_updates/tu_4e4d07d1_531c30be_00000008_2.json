@@ -1,0 +1,25 @@
+{
+  "id": "tu_4e4d07d1_531c30be_00000008_2",
+  "title": "ACE COMBAT 6 · Title Update 2",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU2",
+  "title_id": "4E4D07D1",
+  "media_id": "531C30BE",
+  "base_version": "00000008",
+  "package_type": "raw_tu",
+  "tu_file": "TU_174Q1UH_0000010000000.00000000000G8",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=21465",
+  "size_bytes": 421888,
+  "added_date": "2011-06-08",
+  "description": "Official title update 2 for the disc with media ID 531C30BE (base version 00000008), from XboxUnity.",
+  "_unity": {
+    "tuid": "21465",
+    "xboxunity_media": "531C30BE",
+    "xboxunity_base": "00000008",
+    "xboxunity_hash": "A81F78FD8A00243092F3C53D5B757C9E5285C72E",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

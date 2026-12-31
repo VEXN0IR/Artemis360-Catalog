@@ -1,0 +1,19 @@
+{
+  "id": "alpha-chimp-episode-1-5855069a-v0.0.0.0",
+  "title": "Alpha Chimp Episode 1",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Alpha Chimp Episode 1 (Title ID: 5855069A, v0.0.0.0).",
+  "title_id": "5855069A",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Alpha%20Chimp%20Episode%201_5855069A_v0.0.0.0.zip",
+  "size_bytes": 153612486,
+  "sha1": "C5F4CD72A8CD9E4B4A6EAAA49F9779D5442ECE23",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,15 @@
+{
+  "id": "5553087e-driver-san-francisco",
+  "title": "Driver San Francisco",
+  "name": "Driver San Francisco",
+  "title_id": "5553087E",
+  "game_title": "Driver San Francisco",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Driver%20San%20Francisco_5553087E.zip",
+  "size_bytes": 57572,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

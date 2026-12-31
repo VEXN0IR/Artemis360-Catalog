@@ -1,0 +1,15 @@
+{
+  "id": "534507ee-virtua-fighter-5-live-arena",
+  "title": "Virtua Fighter 5 Live Arena",
+  "name": "Virtua Fighter 5 Live Arena",
+  "title_id": "534507EE",
+  "game_title": "Virtua Fighter 5",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Virtua%20Fighter%205%20Live%20Arena_534507EE.zip",
+  "size_bytes": 172678,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

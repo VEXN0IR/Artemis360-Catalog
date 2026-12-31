@@ -1,0 +1,19 @@
+{
+  "id": "jewelry-master-twinkle-light-58550465-v0.0.0.0",
+  "title": "Jewelry Master Twinkle Light",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Jewelry Master Twinkle Light (Title ID: 58550465, v0.0.0.0).",
+  "title_id": "58550465",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Jewelry%20Master%20Twinkle%20Light_58550465_v0.0.0.0.zip",
+  "size_bytes": 32252102,
+  "sha1": "9B76496939BB33A710D76FE798B177441D8D33AC",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

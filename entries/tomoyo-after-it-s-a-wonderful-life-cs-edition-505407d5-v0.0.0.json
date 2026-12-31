@@ -1,0 +1,19 @@
+{
+  "id": "tomoyo-after-it-s-a-wonderful-life-cs-edition-505407d5-v0.0.0",
+  "title": "Tomoyo After It's a Wonderful Life CS Edition",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.2",
+  "description": "Tomoyo After It's a Wonderful Life CS Edition (Title ID: 505407D5, v0.0.0.2).",
+  "title_id": "505407D5",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_8/Tomoyo%20After%20It%27s%20a%20Wonderful%20Life%20CS%20Edition_505407D5_v0.0.0.2.zip",
+  "size_bytes": 2490761510,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "1754F20188F1AC9DDC784C37008B6C38E1FCDCD8",
+  "requires_auth": false
+}

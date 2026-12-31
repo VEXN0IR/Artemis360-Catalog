@@ -1,0 +1,19 @@
+{
+  "id": "bloom-block-585504fc-v0.0.0.0",
+  "title": "Bloom＊Block",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Bloom＊Block (Title ID: 585504FC, v0.0.0.0).",
+  "title_id": "585504FC",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Bloom%EF%BC%8ABlock_585504FC_v0.0.0.0.zip",
+  "size_bytes": 52465862,
+  "sha1": "209D4ADBD7928C2AD484D7297FB0F090464F6EF2",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

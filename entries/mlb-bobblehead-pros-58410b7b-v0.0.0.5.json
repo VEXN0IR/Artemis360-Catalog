@@ -1,0 +1,19 @@
+{
+  "id": "mlb-bobblehead-pros-58410b7b-v0.0.0.5",
+  "title": "MLB® Bobblehead Pros",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Demos",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.5",
+  "description": "MLB® Bobblehead Pros (Title ID: 58410B7B, v0.0.0.5).",
+  "title_id": "58410B7B",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_game_trials/MLB%C2%AE%20Bobblehead%20Pros_58410B7B_v0.0.0.5.zip",
+  "size_bytes": 503869638,
+  "sha1": "9F3930FECE53B474A8B1E3BDF16BC2B9DBC090E5",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

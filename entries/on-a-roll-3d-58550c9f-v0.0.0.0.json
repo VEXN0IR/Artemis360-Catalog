@@ -1,0 +1,19 @@
+{
+  "id": "on-a-roll-3d-58550c9f-v0.0.0.0",
+  "title": "On A Roll 3D",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "On A Roll 3D (Title ID: 58550C9F, v0.0.0.0).",
+  "title_id": "58550C9F",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/On%20A%20Roll%203D_58550C9F_v0.0.0.0.zip",
+  "size_bytes": 132133062,
+  "sha1": "F3CA52E8A3AF3A4CD9DCA371BCDBC796B606F056",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

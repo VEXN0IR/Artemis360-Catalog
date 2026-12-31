@@ -1,0 +1,15 @@
+{
+  "id": "545407e6-mafia-ii",
+  "title": "Mafia II",
+  "name": "Mafia II",
+  "title_id": "545407E6",
+  "game_title": "Mafia II",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Mafia%20II_545407E6.zip",
+  "size_bytes": 1980180318,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

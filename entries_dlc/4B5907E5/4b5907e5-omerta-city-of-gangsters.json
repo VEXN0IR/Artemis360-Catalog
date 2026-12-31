@@ -1,0 +1,15 @@
+{
+  "id": "4b5907e5-omerta-city-of-gangsters",
+  "title": "Omerta City of Gangsters",
+  "name": "Omerta City of Gangsters",
+  "title_id": "4B5907E5",
+  "game_title": "Omerta - City of Gangsters",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Omerta%20City%20of%20Gangsters_4B5907E5.zip",
+  "size_bytes": 1082160328,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

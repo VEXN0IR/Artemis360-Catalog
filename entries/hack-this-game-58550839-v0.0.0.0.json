@@ -1,0 +1,19 @@
+{
+  "id": "hack-this-game-58550839-v0.0.0.0",
+  "title": "Hack This Game",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Hack This Game (Title ID: 58550839, v0.0.0.0).",
+  "title_id": "58550839",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Hack%20This%20Game_58550839_v0.0.0.0.zip",
+  "size_bytes": 2506950,
+  "sha1": "A52F13E589A8FE71C5CC780BC0D6347757521FDD",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

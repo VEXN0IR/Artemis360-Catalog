@@ -1,0 +1,19 @@
+{
+  "id": "halloween-hd-5855034a-v0.0.0.0",
+  "title": "Halloween HD",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Halloween HD (Title ID: 5855034A, v0.0.0.0).",
+  "title_id": "5855034A",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Halloween%20HD_5855034A_v0.0.0.0.zip",
+  "size_bytes": 34205894,
+  "sha1": "FEACD7BBBD249B1C3C041B8B627AF8BBA7B24017",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

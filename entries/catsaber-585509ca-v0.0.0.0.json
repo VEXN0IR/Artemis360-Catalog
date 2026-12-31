@@ -1,0 +1,19 @@
+{
+  "id": "catsaber-585509ca-v0.0.0.0",
+  "title": "CatSaber",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "CatSaber (Title ID: 585509CA, v0.0.0.0).",
+  "title_id": "585509CA",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/CatSaber_585509CA_v0.0.0.0.zip",
+  "size_bytes": 9924806,
+  "sha1": "C025B5E5D35DD55D9C376368FC4C59A260405680",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

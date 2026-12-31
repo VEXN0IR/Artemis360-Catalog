@@ -1,0 +1,19 @@
+{
+  "id": "catch22-5855037b-v0.0.0.0",
+  "title": "Catch22",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Catch22 (Title ID: 5855037B, v0.0.0.0).",
+  "title_id": "5855037B",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Catch22_5855037B_v0.0.0.0.zip",
+  "size_bytes": 37671110,
+  "sha1": "41A885A4B9E197CB54FD110432E515D0F551A9BF",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

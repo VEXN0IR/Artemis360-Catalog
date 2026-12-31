@@ -1,0 +1,25 @@
+{
+  "id": "tu_45410828_4c293f6e_00000004_4",
+  "title": "Mercenaries 2 · Title Update 4",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU4",
+  "title_id": "45410828",
+  "media_id": "4C293F6E",
+  "base_version": "00000004",
+  "package_type": "raw_tu",
+  "tu_file": "TU_12K2218_000000G000000.0000000000104",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=21508",
+  "size_bytes": 3174400,
+  "added_date": "2011-06-08",
+  "description": "Official title update 4 for the disc with media ID 4C293F6E (base version 00000004), from XboxUnity.",
+  "_unity": {
+    "tuid": "21508",
+    "xboxunity_media": "4C293F6E",
+    "xboxunity_base": "00000004",
+    "xboxunity_hash": "6550DB53B626AAD787622950231A076813316D05",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

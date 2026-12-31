@@ -1,0 +1,19 @@
+{
+  "id": "more-fun-with-twins-58550ed0-v0.0.0.0",
+  "title": "More Fun With Twins",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "More Fun With Twins (Title ID: 58550ED0, v0.0.0.0).",
+  "title_id": "58550ED0",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/More%20Fun%20With%20Twins_58550ED0_v0.0.0.0.zip",
+  "size_bytes": 12390598,
+  "sha1": "0F9DA4EB4F3E7BFAED232654F9973528C0C3407E",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

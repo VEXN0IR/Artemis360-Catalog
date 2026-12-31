@@ -1,0 +1,19 @@
+{
+  "id": "theamazingrumblinghypnodisc-584e07d2-v0.0.0.0",
+  "title": "TheAmazingRumblingHypnoDisc",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "TheAmazingRumblingHypnoDisc (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/TheAmazingRumblingHypnoDisc_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 17653958,
+  "sha1": "38466B8773D5BCE541D3A8B7739200E5FAF0E5AF",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

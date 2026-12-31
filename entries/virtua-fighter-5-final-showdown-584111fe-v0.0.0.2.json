@@ -1,0 +1,19 @@
+{
+  "id": "virtua-fighter-5-final-showdown-584111fe-v0.0.0.2",
+  "title": "Virtua Fighter 5 Final Showdown",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.2",
+  "description": "Virtua Fighter 5 Final Showdown (Title ID: 584111FE, v0.0.0.2).",
+  "title_id": "584111FE",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Virtua%20Fighter%205%20Final%20Showdown_584111FE_v0.0.0.2.zip",
+  "size_bytes": 2051182790,
+  "sha1": "8E59F5AB2EE729CDF8F3D66FB2E18C0A36A3E3EB",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

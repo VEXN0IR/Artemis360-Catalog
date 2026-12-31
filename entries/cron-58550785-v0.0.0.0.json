@@ -1,0 +1,19 @@
+{
+  "id": "cron-58550785-v0.0.0.0",
+  "title": "CRON",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "CRON (Title ID: 58550785, v0.0.0.0).",
+  "title_id": "58550785",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/CRON_58550785_v0.0.0.0.zip",
+  "size_bytes": 29753542,
+  "sha1": "024B9943FADDDDAA45A135FBFDA22A76C8B214E0",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

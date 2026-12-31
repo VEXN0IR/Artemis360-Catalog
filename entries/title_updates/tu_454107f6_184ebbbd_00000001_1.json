@@ -1,0 +1,25 @@
+{
+  "id": "tu_454107f6_184ebbbd_00000001_1",
+  "title": "MOH Airborne · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "454107F6",
+  "media_id": "184EBBBD",
+  "base_version": "00000001",
+  "package_type": "raw_tu",
+  "tu_file": "TU_12K21VM_0000004000000.0000000000081",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=21639",
+  "size_bytes": 1069056,
+  "added_date": "2011-06-08",
+  "description": "Official title update 1 for the disc with media ID 184EBBBD (base version 00000001), from XboxUnity.",
+  "_unity": {
+    "tuid": "21639",
+    "xboxunity_media": "184EBBBD",
+    "xboxunity_base": "00000001",
+    "xboxunity_hash": "10355CA9E9BF2BAB2172C8A31F79401867AF5DF0",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

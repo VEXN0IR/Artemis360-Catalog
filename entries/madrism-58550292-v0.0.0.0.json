@@ -1,0 +1,19 @@
+{
+  "id": "madrism-58550292-v0.0.0.0",
+  "title": "MADRISM",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "MADRISM (Title ID: 58550292, v0.0.0.0).",
+  "title_id": "58550292",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/MADRISM_58550292_v0.0.0.0.zip",
+  "size_bytes": 6828230,
+  "sha1": "2C24A18E2BEB8A7FE8EAFC833CBB9A5BEFA6506E",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

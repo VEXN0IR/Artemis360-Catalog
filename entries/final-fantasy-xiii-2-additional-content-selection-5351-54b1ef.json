@@ -1,0 +1,19 @@
+{
+  "id": "final-fantasy-xiii-2-additional-content-selection-5351-54b1ef",
+  "title": "Final Fantasy XIII-2 Additional Content Selection",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.15",
+  "description": "Final Fantasy XIII-2 Additional Content Selection (Title ID: 53510806, v0.0.0.15).",
+  "title_id": "53510806",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_4/Final%20Fantasy%20XIII-2%20Additional%20Content%20Selection_53510806_v0.0.0.15.zip",
+  "size_bytes": 8129581350,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "3CDC35EF7E73FD9DF962B23666052942C7890A64",
+  "requires_auth": false
+}

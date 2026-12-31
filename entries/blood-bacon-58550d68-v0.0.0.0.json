@@ -1,0 +1,19 @@
+{
+  "id": "blood-bacon-58550d68-v0.0.0.0",
+  "title": "BLOOD&BACON",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "BLOOD&BACON (Title ID: 58550D68, v0.0.0.0).",
+  "title_id": "58550D68",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/BLOOD%26BACON_58550D68_v0.0.0.0.zip",
+  "size_bytes": 315691206,
+  "sha1": "712EC17B856F85BF697AFE9F1375722E6DD2F1A9",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,25 @@
+{
+  "id": "tu_415707dd_39d5434c_00000005_1",
+  "title": "BLAZBLUE CONTINUUM SHIFT EXTEND · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "415707DD",
+  "media_id": "39D5434C",
+  "base_version": "00000005",
+  "package_type": "raw_tu",
+  "tu_file": "TU_10LE1UT_000000K000000.0000000000085",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=23756",
+  "size_bytes": 1015808,
+  "added_date": "2014-06-01",
+  "description": "Official title update 1 for the disc with media ID 39D5434C (base version 00000005), from XboxUnity.",
+  "_unity": {
+    "tuid": "23756",
+    "xboxunity_media": "39D5434C",
+    "xboxunity_base": "00000005",
+    "xboxunity_hash": "7E4FD1B61FE4139F14FFB70C86BF5EF34A1E8EFB",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

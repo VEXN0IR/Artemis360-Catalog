@@ -1,0 +1,19 @@
+{
+  "id": "stick-emup-arena-2-jetpacks-584e07d2-v0.0.0.0",
+  "title": "Stick'EmUp Arena 2 jetpacks!",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Stick'EmUp Arena 2 jetpacks! (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Stick%27EmUp%20Arena%202%20jetpacks%21_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 43253958,
+  "sha1": "4BDE0CFF24BF37D0278D838F515C82E41652414E",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

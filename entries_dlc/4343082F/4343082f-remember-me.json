@@ -1,0 +1,15 @@
+{
+  "id": "4343082f-remember-me",
+  "title": "Remember Me",
+  "name": "Remember Me",
+  "title_id": "4343082F",
+  "game_title": "Remember Me",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Remember%20Me_4343082F.zip",
+  "size_bytes": 1082356,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "get-the-ball-58550259-v0.0.0.0",
+  "title": "Get The Ball",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Get The Ball (Title ID: 58550259, v0.0.0.0).",
+  "title_id": "58550259",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Get%20The%20Ball_58550259_v0.0.0.0.zip",
+  "size_bytes": 7934150,
+  "sha1": "1B2344773FD92B79427223FABCC977656B99D319",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

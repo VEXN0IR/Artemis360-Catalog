@@ -1,0 +1,15 @@
+{
+  "id": "5841085b-lode-runnertm",
+  "title": "Lode Runner™",
+  "name": "Lode Runner™",
+  "title_id": "5841085B",
+  "game_title": "Lode Runner",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Lode%20Runner%E2%84%A2_5841085B.zip",
+  "size_bytes": 848334,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

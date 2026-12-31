@@ -1,0 +1,19 @@
+{
+  "id": "strania-58410aa5-v0.0.0.2",
+  "title": "Strania",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.2",
+  "description": "Strania (Title ID: 58410AA5, v0.0.0.2).",
+  "title_id": "58410AA5",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Strania_58410AA5_v0.0.0.2.zip",
+  "size_bytes": 216850630,
+  "sha1": "A50FE2D06B050E487B6A2FBD9156A79895071AFF",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

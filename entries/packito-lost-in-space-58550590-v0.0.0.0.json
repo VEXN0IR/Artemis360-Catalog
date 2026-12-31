@@ -1,0 +1,19 @@
+{
+  "id": "packito-lost-in-space-58550590-v0.0.0.0",
+  "title": "Packito lost in space",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Packito lost in space (Title ID: 58550590, v0.0.0.0).",
+  "title_id": "58550590",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Packito%20lost%20in%20space_58550590_v0.0.0.0.zip",
+  "size_bytes": 24940742,
+  "sha1": "0B3502F5597AC043021183EDA9DDC24E17C5FBC0",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

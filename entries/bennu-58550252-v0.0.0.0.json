@@ -1,0 +1,19 @@
+{
+  "id": "bennu-58550252-v0.0.0.0",
+  "title": "Bennu",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Bennu (Title ID: 58550252, v0.0.0.0).",
+  "title_id": "58550252",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Bennu_58550252_v0.0.0.0.zip",
+  "size_bytes": 70934726,
+  "sha1": "89980F78AEF9F3D030677984BBBA38C45F0DB241",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

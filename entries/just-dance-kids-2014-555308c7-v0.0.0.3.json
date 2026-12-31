@@ -1,0 +1,19 @@
+{
+  "id": "just-dance-kids-2014-555308c7-v0.0.0.3",
+  "title": "Just Dance Kids 2014",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.3",
+  "description": "Just Dance Kids 2014 (Title ID: 555308C7, v0.0.0.3).",
+  "title_id": "555308C7",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_5/Just%20Dance%20Kids%202014_555308C7_v0.0.0.3.zip",
+  "size_bytes": 6078058790,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "915D9B217F33AA9C1F2F42C3622A10B1E9FF59A9",
+  "requires_auth": false
+}

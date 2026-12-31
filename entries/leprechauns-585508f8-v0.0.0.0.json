@@ -1,0 +1,19 @@
+{
+  "id": "leprechauns-585508f8-v0.0.0.0",
+  "title": "Leprechauns",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Leprechauns (Title ID: 585508F8, v0.0.0.0).",
+  "title_id": "585508F8",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Leprechauns_585508F8_v0.0.0.0.zip",
+  "size_bytes": 8360134,
+  "sha1": "24C15510C8FC01C75C4411C8388E2907113A85D4",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

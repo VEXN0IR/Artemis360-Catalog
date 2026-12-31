@@ -1,0 +1,15 @@
+{
+  "id": "54540897-carnival-games-monkey-see-monkey-do",
+  "title": "Carnival Games Monkey See, Monkey Do",
+  "name": "Carnival Games Monkey See, Monkey Do",
+  "title_id": "54540897",
+  "game_title": "Carnival Games Monkey See, Monkey Do",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Carnival%20Games%20Monkey%20See%2C%20Monkey%20Do_54540897.zip",
+  "size_bytes": 344715700,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

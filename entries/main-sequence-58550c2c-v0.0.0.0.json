@@ -1,0 +1,19 @@
+{
+  "id": "main-sequence-58550c2c-v0.0.0.0",
+  "title": "Main Sequence",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Main Sequence (Title ID: 58550C2C, v0.0.0.0).",
+  "title_id": "58550C2C",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Main%20Sequence_58550C2C_v0.0.0.0.zip",
+  "size_bytes": 77430982,
+  "sha1": "CBC7AF9957CD32678F86FBC640D184029FF1311C",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

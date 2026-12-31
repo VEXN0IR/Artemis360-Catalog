@@ -1,0 +1,19 @@
+{
+  "id": "ifate-tarot-explorer-58550741-v0.0.0.0",
+  "title": "iFate Tarot Explorer",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "iFate Tarot Explorer (Title ID: 58550741, v0.0.0.0).",
+  "title_id": "58550741",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/iFate%20Tarot%20Explorer_58550741_v0.0.0.0.zip",
+  "size_bytes": 64823494,
+  "sha1": "A635DDC4F0FC606D84710003210E8D4A81ABCDEB",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

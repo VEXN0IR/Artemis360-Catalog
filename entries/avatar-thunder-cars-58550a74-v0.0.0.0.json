@@ -1,0 +1,19 @@
+{
+  "id": "avatar-thunder-cars-58550a74-v0.0.0.0",
+  "title": "Avatar Thunder Cars",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Avatar Thunder Cars (Title ID: 58550A74, v0.0.0.0).",
+  "title_id": "58550A74",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Avatar%20Thunder%20Cars_58550A74_v0.0.0.0.zip",
+  "size_bytes": 52281542,
+  "sha1": "248FADEFAD3D198EAB194BD00DECE4A79F01A791",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

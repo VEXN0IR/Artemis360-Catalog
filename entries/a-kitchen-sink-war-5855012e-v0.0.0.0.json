@@ -1,0 +1,19 @@
+{
+  "id": "a-kitchen-sink-war-5855012e-v0.0.0.0",
+  "title": "A Kitchen Sink War",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "A Kitchen Sink War (Title ID: 5855012E, v0.0.0.0).",
+  "title_id": "5855012E",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/A%20Kitchen%20Sink%20War_5855012E_v0.0.0.0.zip",
+  "size_bytes": 17871046,
+  "sha1": "181A457DCEB4C3ADE8D29EF1094B46B059EFFEB7",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

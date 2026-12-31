@@ -1,0 +1,25 @@
+{
+  "id": "tu_4c4107f3_300a9934_00000004_1",
+  "title": "LEGO Star Wars III · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "4C4107F3",
+  "media_id": "300A9934",
+  "base_version": "00000004",
+  "package_type": "raw_tu",
+  "tu_file": "TU_16421VJ_000000G000000.0000000000084",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=24448",
+  "size_bytes": 2920448,
+  "added_date": "2016-01-03",
+  "description": "Official title update 1 for the disc with media ID 300A9934 (base version 00000004), from XboxUnity.",
+  "_unity": {
+    "tuid": "24448",
+    "xboxunity_media": "300A9934",
+    "xboxunity_base": "00000004",
+    "xboxunity_hash": "DAC4B9FD1BE0624D9F651AE728E1730D05012A43",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

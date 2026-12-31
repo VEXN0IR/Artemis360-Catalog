@@ -1,0 +1,19 @@
+{
+  "id": "oft-horizon-precursor-58550eec-v0.0.0.0",
+  "title": "Oft Horizon Precursor",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Oft Horizon Precursor (Title ID: 58550EEC, v0.0.0.0).",
+  "title_id": "58550EEC",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Oft%20Horizon%20Precursor_58550EEC_v0.0.0.0.zip",
+  "size_bytes": 61419718,
+  "sha1": "4399E0C577E4670CF5084EED5894E48239130605",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

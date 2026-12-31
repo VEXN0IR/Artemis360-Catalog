@@ -1,0 +1,15 @@
+{
+  "id": "454107f7-nba-street-homecourt",
+  "title": "NBA Street Homecourt",
+  "name": "NBA Street Homecourt",
+  "title_id": "454107F7",
+  "game_title": "NBA STREET Homecourt",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/NBA%20Street%20Homecourt_454107F7.zip",
+  "size_bytes": 319230840,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

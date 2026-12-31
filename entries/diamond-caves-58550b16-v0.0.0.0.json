@@ -1,0 +1,19 @@
+{
+  "id": "diamond-caves-58550b16-v0.0.0.0",
+  "title": "Diamond Caves",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Diamond Caves (Title ID: 58550B16, v0.0.0.0).",
+  "title_id": "58550B16",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Diamond%20Caves_58550B16_v0.0.0.0.zip",
+  "size_bytes": 5341382,
+  "sha1": "F9227F9867F3A3FE93D7F2B89F35FA201EA02566",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

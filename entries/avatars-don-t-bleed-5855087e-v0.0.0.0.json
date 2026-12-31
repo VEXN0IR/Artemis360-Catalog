@@ -1,0 +1,19 @@
+{
+  "id": "avatars-don-t-bleed-5855087e-v0.0.0.0",
+  "title": "Avatars Don't Bleed",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Avatars Don't Bleed (Title ID: 5855087E, v0.0.0.0).",
+  "title_id": "5855087E",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Avatars%20Don%27t%20Bleed_5855087E_v0.0.0.0.zip",
+  "size_bytes": 26292422,
+  "sha1": "43A87D23851137CC1B79B23F83722C7A1B260D4F",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

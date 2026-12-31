@@ -1,0 +1,15 @@
+{
+  "id": "545107d2-the-outfit",
+  "title": "The Outfit",
+  "name": "The Outfit",
+  "title_id": "545107D2",
+  "game_title": "The Outfit",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/The%20Outfit_545107D2.zip",
+  "size_bytes": 119124686,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

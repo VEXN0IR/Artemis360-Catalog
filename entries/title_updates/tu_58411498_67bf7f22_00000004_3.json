@@ -1,0 +1,25 @@
+{
+  "id": "tu_58411498_67bf7f22_00000004_3",
+  "title": "Goat Simulator · Title Update 3",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU3",
+  "title_id": "58411498",
+  "media_id": "67BF7F22",
+  "base_version": "00000004",
+  "package_type": "raw_tu",
+  "tu_file": "tu00000004_00000000",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=24801",
+  "size_bytes": 307544064,
+  "added_date": "2026-12-27",
+  "description": "Official title update 3 for the disc with media ID 67BF7F22 (base version 00000004), from XboxUnity.",
+  "_unity": {
+    "tuid": "24801",
+    "xboxunity_media": "67BF7F22",
+    "xboxunity_base": "00000004",
+    "xboxunity_hash": "D98FCD207757E418E1ACC6AD0047F7AF70022A73",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

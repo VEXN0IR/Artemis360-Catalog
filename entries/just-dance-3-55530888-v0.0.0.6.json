@@ -1,0 +1,19 @@
+{
+  "id": "just-dance-3-55530888-v0.0.0.6",
+  "title": "Just Dance 3",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.6",
+  "description": "Just Dance 3 (Title ID: 55530888, v0.0.0.6).",
+  "title_id": "55530888",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_5/Just%20Dance%203_55530888_v0.0.0.6.zip",
+  "size_bytes": 8333873446,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "E4C50621A62A60B09E16DA4DF456421A56599C21",
+  "requires_auth": false
+}

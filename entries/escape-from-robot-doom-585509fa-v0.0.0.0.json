@@ -1,0 +1,19 @@
+{
+  "id": "escape-from-robot-doom-585509fa-v0.0.0.0",
+  "title": "Escape From Robot Doom",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Escape From Robot Doom (Title ID: 585509FA, v0.0.0.0).",
+  "title_id": "585509FA",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Escape%20From%20Robot%20Doom_585509FA_v0.0.0.0.zip",
+  "size_bytes": 47476934,
+  "sha1": "098F248A2D23A1F17804A8404BC3D7E8D7DF3357",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

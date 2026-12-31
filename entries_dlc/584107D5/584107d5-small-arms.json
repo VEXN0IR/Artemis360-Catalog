@@ -1,0 +1,15 @@
+{
+  "id": "584107d5-small-arms",
+  "title": "Small Arms",
+  "name": "Small Arms",
+  "title_id": "584107D5",
+  "game_title": "Small Arms",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Small%20Arms_584107D5.zip",
+  "size_bytes": 11591908,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

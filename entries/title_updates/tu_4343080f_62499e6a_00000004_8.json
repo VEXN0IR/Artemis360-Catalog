@@ -1,0 +1,25 @@
+{
+  "id": "tu_4343080f_62499e6a_00000004_8",
+  "title": "STREET FIGHTER X TEKKEN · Title Update 8",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU8",
+  "title_id": "4343080F",
+  "media_id": "62499E6A",
+  "base_version": "00000004",
+  "package_type": "raw_tu",
+  "tu_file": "TU_11K620F_000000G000000.0000000000204",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=22809",
+  "size_bytes": 4026368,
+  "added_date": "2013-01-29",
+  "description": "Official title update 8 for the disc with media ID 62499E6A (base version 00000004), from XboxUnity.",
+  "_unity": {
+    "tuid": "22809",
+    "xboxunity_media": "62499E6A",
+    "xboxunity_base": "00000004",
+    "xboxunity_hash": "E2532EB0D4BB6EB6CF12C858FA4C39D09946AE51",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

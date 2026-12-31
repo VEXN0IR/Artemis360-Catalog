@@ -1,0 +1,19 @@
+{
+  "id": "element-58550c99-v0.0.0.0",
+  "title": "Element",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Element (Title ID: 58550C99, v0.0.0.0).",
+  "title_id": "58550C99",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Element_58550C99_v0.0.0.0.zip",
+  "size_bytes": 35926214,
+  "sha1": "6855DF882C876C2494CDC19D6B2F3C27543949B7",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

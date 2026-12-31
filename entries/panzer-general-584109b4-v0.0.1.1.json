@@ -1,0 +1,19 @@
+{
+  "id": "panzer-general-584109b4-v0.0.1.1",
+  "title": "Panzer General",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.1.1",
+  "description": "Panzer General (Title ID: 584109B4, v0.0.1.1).",
+  "title_id": "584109B4",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Panzer%20General_584109B4_v0.0.1.1.zip",
+  "size_bytes": 248955078,
+  "sha1": "48EC33981F17F685BEB93B68AF5BCE2A4CBF63C9",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

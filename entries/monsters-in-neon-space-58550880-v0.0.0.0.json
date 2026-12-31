@@ -1,0 +1,19 @@
+{
+  "id": "monsters-in-neon-space-58550880-v0.0.0.0",
+  "title": "Monsters In Neon Space",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Monsters In Neon Space (Title ID: 58550880, v0.0.0.0).",
+  "title_id": "58550880",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Monsters%20In%20Neon%20Space_58550880_v0.0.0.0.zip",
+  "size_bytes": 21098694,
+  "sha1": "DE3EE6F7ED2D64DF8EC48D9535D13481B21598A5",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

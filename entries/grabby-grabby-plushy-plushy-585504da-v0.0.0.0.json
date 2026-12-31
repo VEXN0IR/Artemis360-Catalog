@@ -1,0 +1,19 @@
+{
+  "id": "grabby-grabby-plushy-plushy-585504da-v0.0.0.0",
+  "title": "Grabby Grabby Plushy Plushy",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Grabby Grabby Plushy Plushy (Title ID: 585504DA, v0.0.0.0).",
+  "title_id": "585504DA",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Grabby%20Grabby%20Plushy%20Plushy_585504DA_v0.0.0.0.zip",
+  "size_bytes": 26050758,
+  "sha1": "03274951A27DE27D79FB8CF1D4FACA1750D5A34E",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

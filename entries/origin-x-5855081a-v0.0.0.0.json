@@ -1,0 +1,19 @@
+{
+  "id": "origin-x-5855081a-v0.0.0.0",
+  "title": "Origin X",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Origin X (Title ID: 5855081A, v0.0.0.0).",
+  "title_id": "5855081A",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Origin%20X_5855081A_v0.0.0.0.zip",
+  "size_bytes": 43536582,
+  "sha1": "436C86D72D81FD004DFB0BDD5F9C0CCC058F156D",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "endless-princess-585509b3-v0.0.0.0",
+  "title": "Endless Princess",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Endless Princess (Title ID: 585509B3, v0.0.0.0).",
+  "title_id": "585509B3",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Endless%20Princess_585509B3_v0.0.0.0.zip",
+  "size_bytes": 46469318,
+  "sha1": "F54B426185F1046B1D910BF6349CA9ED8247DF14",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

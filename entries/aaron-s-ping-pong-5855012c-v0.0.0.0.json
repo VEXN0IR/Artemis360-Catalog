@@ -1,0 +1,19 @@
+{
+  "id": "aaron-s-ping-pong-5855012c-v0.0.0.0",
+  "title": "Aaron's Ping-Pong",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Aaron's Ping-Pong (Title ID: 5855012C, v0.0.0.0).",
+  "title_id": "5855012C",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Aaron%27s%20Ping-Pong_5855012C_v0.0.0.0.zip",
+  "size_bytes": 5320902,
+  "sha1": "A1AF9B95C2160AA6E5461B4319F17AF073277C1D",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "bed-time-nursery-rhymes-585502be-v0.0.0.0",
+  "title": "Bed Time Nursery Rhymes",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Bed Time Nursery Rhymes (Title ID: 585502BE, v0.0.0.0).",
+  "title_id": "585502BE",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Bed%20Time%20Nursery%20Rhymes_585502BE_v0.0.0.0.zip",
+  "size_bytes": 29712582,
+  "sha1": "76B1E0FC0AFC5A02936C21C7AD4B7E30655654E2",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

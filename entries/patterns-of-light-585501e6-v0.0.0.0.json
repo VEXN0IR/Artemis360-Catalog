@@ -1,0 +1,19 @@
+{
+  "id": "patterns-of-light-585501e6-v0.0.0.0",
+  "title": "Patterns Of Light",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Patterns Of Light (Title ID: 585501E6, v0.0.0.0).",
+  "title_id": "585501E6",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Patterns%20Of%20Light_585501E6_v0.0.0.0.zip",
+  "size_bytes": 11194566,
+  "sha1": "79C0ACAEFE6B3B4691C4E47B2D94235B096F7B84",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

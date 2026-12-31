@@ -1,0 +1,19 @@
+{
+  "id": "bombs-away-585505a2-v0.0.0.0",
+  "title": "Bombs Away",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Bombs Away (Title ID: 585505A2, v0.0.0.0).",
+  "title_id": "585505A2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Bombs%20Away_585505A2_v0.0.0.0.zip",
+  "size_bytes": 14500038,
+  "sha1": "C8E06EFA528E371958A8B65B0595B4D8EB001CAD",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

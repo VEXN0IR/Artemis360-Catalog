@@ -1,0 +1,19 @@
+{
+  "id": "lost-planet-2-434307ed-v0.0.0.3",
+  "title": "Lost Planet 2",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.3",
+  "description": "Lost Planet 2 (Title ID: 434307ED, v0.0.0.3).",
+  "title_id": "434307ED",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_5/Lost%20Planet%202_434307ED_v0.0.0.3.zip",
+  "size_bytes": 7160770854,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "02B515ED8B207A952D955039C08F357A6BA4E283",
+  "requires_auth": false
+}

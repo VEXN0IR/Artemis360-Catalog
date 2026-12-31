@@ -1,0 +1,25 @@
+{
+  "id": "tu_54540817_25c799f6_00000002_1",
+  "title": "MLB 2K8 · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "54540817",
+  "media_id": "25C799F6",
+  "base_version": "00000002",
+  "package_type": "raw_tu",
+  "tu_file": "TU_1A5820N_0000008000000.0000000000082",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=21235",
+  "size_bytes": 864256,
+  "added_date": "2011-06-08",
+  "description": "Official title update 1 for the disc with media ID 25C799F6 (base version 00000002), from XboxUnity.",
+  "_unity": {
+    "tuid": "21235",
+    "xboxunity_media": "25C799F6",
+    "xboxunity_base": "00000002",
+    "xboxunity_hash": "4E9A936398457532B4CE318D2B45DE1BFF0C3722",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

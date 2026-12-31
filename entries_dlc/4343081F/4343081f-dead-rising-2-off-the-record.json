@@ -1,0 +1,15 @@
+{
+  "id": "4343081f-dead-rising-2-off-the-record",
+  "title": "Dead Rising 2 Off the Record",
+  "name": "Dead Rising 2 Off the Record",
+  "title_id": "4343081F",
+  "game_title": "DEAD RISING 2 OFF THE RECORD",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Dead%20Rising%202%20Off%20the%20Record_4343081F.zip",
+  "size_bytes": 67872052,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

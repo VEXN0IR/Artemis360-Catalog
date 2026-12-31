@@ -1,0 +1,15 @@
+{
+  "id": "5841083e-catan",
+  "title": "Catan",
+  "name": "Catan",
+  "title_id": "5841083E",
+  "game_title": "Catan",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Catan_5841083E.zip",
+  "size_bytes": 496086,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "uno-rush-5841089a-v0.0.1.3",
+  "title": "UNO RUSH™",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Demos",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.1.3",
+  "description": "UNO RUSH™ (Title ID: 5841089A, v0.0.1.3).",
+  "title_id": "5841089A",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_game_trials/UNO%20RUSH%E2%84%A2_5841089A_v0.0.1.3.zip",
+  "size_bytes": 70500550,
+  "sha1": "3AFC1B104F354BEDA7E8C5F6D7F986519DC661FF",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

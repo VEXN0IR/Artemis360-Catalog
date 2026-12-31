@@ -1,0 +1,19 @@
+{
+  "id": "apple-jack-2-58550b4d-v0.0.0.0",
+  "title": "Apple Jack 2",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Apple Jack 2 (Title ID: 58550B4D, v0.0.0.0).",
+  "title_id": "58550B4D",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Apple%20Jack%202_58550B4D_v0.0.0.0.zip",
+  "size_bytes": 85995718,
+  "sha1": "28D9EF7EF8E1EF4846A8F42891B55EA4BAF5037F",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

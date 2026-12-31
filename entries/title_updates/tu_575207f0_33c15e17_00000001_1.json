@@ -1,0 +1,25 @@
+{
+  "id": "tu_575207f0_33c15e17_00000001_1",
+  "title": "LEGO Rock Band · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "575207F0",
+  "media_id": "33C15E17",
+  "base_version": "00000001",
+  "package_type": "raw_tu",
+  "tu_file": "TU_1BL41VG_0000004000000.0000000000081",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=21392",
+  "size_bytes": 2592768,
+  "added_date": "2011-06-08",
+  "description": "Official title update 1 for the disc with media ID 33C15E17 (base version 00000001), from XboxUnity.",
+  "_unity": {
+    "tuid": "21392",
+    "xboxunity_media": "33C15E17",
+    "xboxunity_base": "00000001",
+    "xboxunity_hash": "A292234E09345AE61F2D4F754111A4448D2F5FE9",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "saints-row-gat-out-of-hell-4b4d0800-v0.0.0.6",
+  "title": "Saints Row Gat out of Hell",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.6",
+  "description": "Saints Row Gat out of Hell (Title ID: 4B4D0800, v0.0.0.6).",
+  "title_id": "4B4D0800",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_7/Saints%20Row%20Gat%20out%20of%20Hell_4B4D0800_v0.0.0.6.zip",
+  "size_bytes": 5243310374,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "C251C4A507B650C9416D6FA804184B92428603C5",
+  "requires_auth": false
+}

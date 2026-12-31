@@ -1,0 +1,19 @@
+{
+  "id": "psychonauts-453307d1-v0.0.0.0-a77ee8",
+  "title": "Psychonauts",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Psychonauts (Title ID: 453307D1, v0.0.0.0).",
+  "title_id": "453307D1",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbox_original_games/Psychonauts_453307D1_v0.0.0.0_57A28F54D000246A0BB98CF85644D262208DA125.zip",
+  "size_bytes": 4478804262,
+  "sha1": "CA329755F381C41A66CE059BB3238B204A736ED8",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

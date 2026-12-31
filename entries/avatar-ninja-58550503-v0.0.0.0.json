@@ -1,0 +1,19 @@
+{
+  "id": "avatar-ninja-58550503-v0.0.0.0",
+  "title": "Avatar Ninja!",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Avatar Ninja! (Title ID: 58550503, v0.0.0.0).",
+  "title_id": "58550503",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Avatar%20Ninja%21_58550503_v0.0.0.0.zip",
+  "size_bytes": 22573254,
+  "sha1": "F0E7FBFDDE023332C9B4B9BC6790FA866F76E713",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

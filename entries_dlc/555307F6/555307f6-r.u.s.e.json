@@ -1,0 +1,15 @@
+{
+  "id": "555307f6-r.u.s.e",
+  "title": "R.U.S.E",
+  "name": "R.U.S.E",
+  "title_id": "555307F6",
+  "game_title": "R.U.S.E.",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/R.U.S.E_555307F6.zip",
+  "size_bytes": 651436724,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "border-wars-585503af-v0.0.0.0",
+  "title": "Border Wars",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Border Wars (Title ID: 585503AF, v0.0.0.0).",
+  "title_id": "585503AF",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Border%20Wars_585503AF_v0.0.0.0.zip",
+  "size_bytes": 50348230,
+  "sha1": "9F6C994B1C2D46B98C4835B917F054F26CF44747",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

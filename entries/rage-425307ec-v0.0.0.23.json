@@ -1,0 +1,19 @@
+{
+  "id": "rage-425307ec-v0.0.0.23",
+  "title": "Rage",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.23",
+  "description": "Rage (Title ID: 425307EC, v0.0.0.23).",
+  "title_id": "425307EC",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_6/Rage_425307EC_v0.0.0.23.zip",
+  "size_bytes": 22917677350,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "9861D8729DA600D21348281331E8D6E4393CCBC0",
+  "requires_auth": false
+}

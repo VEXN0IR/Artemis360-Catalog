@@ -1,0 +1,19 @@
+{
+  "id": "avatar-surfing-challenge-585504d5-v0.0.0.0",
+  "title": "Avatar Surfing Challenge",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Avatar Surfing Challenge (Title ID: 585504D5, v0.0.0.0).",
+  "title_id": "585504D5",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Avatar%20Surfing%20Challenge_585504D5_v0.0.0.0.zip",
+  "size_bytes": 31862982,
+  "sha1": "A976F1FDFC04DAAA6DC034EE42F2E6603DC959A5",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

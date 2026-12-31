@@ -1,0 +1,19 @@
+{
+  "id": "584e07d2-v0.0.0.0-dabf82",
+  "title": "ツアー",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "ツアー (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/%E3%83%84%E3%82%A2%E3%83%BC_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 3268806,
+  "sha1": "DF9D4F1BB7B960D9DDAE60D3A9B4CEB61A6C9AE8",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

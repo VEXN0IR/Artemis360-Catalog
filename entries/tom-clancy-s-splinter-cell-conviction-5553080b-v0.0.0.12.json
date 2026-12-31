@@ -1,0 +1,19 @@
+{
+  "id": "tom-clancy-s-splinter-cell-conviction-5553080b-v0.0.0.12",
+  "title": "Tom Clancy's Splinter Cell Conviction",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.12",
+  "description": "Tom Clancy's Splinter Cell Conviction (Title ID: 5553080B, v0.0.0.12).",
+  "title_id": "5553080B",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_8/Tom%20Clancy%27s%20Splinter%20Cell%20Conviction_5553080B_v0.0.0.12.zip",
+  "size_bytes": 6356607270,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "43A1FB0FC048C0B6582C4365C8C7C76BA3561538",
+  "requires_auth": false
+}

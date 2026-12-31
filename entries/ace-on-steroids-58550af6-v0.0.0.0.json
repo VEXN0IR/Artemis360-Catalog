@@ -1,0 +1,19 @@
+{
+  "id": "ace-on-steroids-58550af6-v0.0.0.0",
+  "title": "Ace on Steroids",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Ace on Steroids (Title ID: 58550AF6, v0.0.0.0).",
+  "title_id": "58550AF6",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Ace%20on%20Steroids_58550AF6_v0.0.0.0.zip",
+  "size_bytes": 21905606,
+  "sha1": "3063720D6D0A2066DF67E5136529EFF358B8085D",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

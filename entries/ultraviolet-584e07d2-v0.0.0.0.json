@@ -1,0 +1,19 @@
+{
+  "id": "ultraviolet-584e07d2-v0.0.0.0",
+  "title": "Ultraviolet",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Ultraviolet (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Ultraviolet_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 40640710,
+  "sha1": "37517147CA6B55CD8CB50082867479CD5E321E74",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "fatal-fury-special-5841083a-v0.0.1.4",
+  "title": "Fatal Fury Special",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.1.4",
+  "description": "Fatal Fury Special (Title ID: 5841083A, v0.0.1.4).",
+  "title_id": "5841083A",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Fatal%20Fury%20Special_5841083A_v0.0.1.4.zip",
+  "size_bytes": 24387782,
+  "sha1": "17B0E5F3973B0E8D8A9AAEB33F4A221CFE2E5364",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "assault-heroes-584107fe-v0.0.0.0",
+  "title": "Assault Heroes",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Assault Heroes (Title ID: 584107FE, v0.0.0.0).",
+  "title_id": "584107FE",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Assault%20Heroes_584107FE_v0.0.0.0.zip",
+  "size_bytes": 49914054,
+  "sha1": "248A68E007E5F160A11EF22CEC97DCFE89ABFE44",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

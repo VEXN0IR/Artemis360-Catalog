@@ -1,0 +1,19 @@
+{
+  "id": "prairie-dog-massacre-585509be-v0.0.0.0",
+  "title": "Prairie Dog Massacre",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Prairie Dog Massacre (Title ID: 585509BE, v0.0.0.0).",
+  "title_id": "585509BE",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Prairie%20Dog%20Massacre_585509BE_v0.0.0.0.zip",
+  "size_bytes": 32587974,
+  "sha1": "FB1CD78DA6DA52A8B0BDCEDFC39E0FC134071021",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

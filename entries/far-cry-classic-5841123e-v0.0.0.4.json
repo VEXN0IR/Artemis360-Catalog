@@ -1,0 +1,19 @@
+{
+  "id": "far-cry-classic-5841123e-v0.0.0.4",
+  "title": "Far Cry Classic",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.4",
+  "description": "Far Cry Classic (Title ID: 5841123E, v0.0.0.4).",
+  "title_id": "5841123E",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Far%20Cry%20Classic_5841123E_v0.0.0.4.zip",
+  "size_bytes": 2100093126,
+  "sha1": "2A83AB3B1FFF515B52E3867D00264DD0CDE5FE48",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

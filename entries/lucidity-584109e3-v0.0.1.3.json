@@ -1,0 +1,19 @@
+{
+  "id": "lucidity-584109e3-v0.0.1.3",
+  "title": "Lucidity",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.1.3",
+  "description": "Lucidity (Title ID: 584109E3, v0.0.1.3).",
+  "title_id": "584109E3",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Lucidity_584109E3_v0.0.1.3.zip",
+  "size_bytes": 418398406,
+  "sha1": "D49413061DEA25852CCACD116AFC6B807134A52D",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

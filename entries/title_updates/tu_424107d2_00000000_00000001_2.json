@@ -1,0 +1,25 @@
+{
+  "id": "tu_424107d2_00000000_00000001_2",
+  "title": "Culdcept SAGA · Title Update 2",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU2",
+  "title_id": "424107D2",
+  "media_id": "00000000",
+  "base_version": "00000001",
+  "package_type": "raw_tu",
+  "tu_file": "TU_11421UI_0000004000000.00000000000G1",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=21366",
+  "size_bytes": 2228224,
+  "added_date": "2011-06-08",
+  "description": "Official title update 2 for the disc with media ID 00000000 (base version 00000001), from XboxUnity.",
+  "_unity": {
+    "tuid": "21366",
+    "xboxunity_media": "7547DF5C",
+    "xboxunity_base": "00000001",
+    "xboxunity_hash": "9698F1F8F0B4664D41BFF85A7269A257CDD3913C",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

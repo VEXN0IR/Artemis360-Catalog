@@ -1,0 +1,19 @@
+{
+  "id": "masquerade-58411495-v0.0.0.5",
+  "title": "Masquerade",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.5",
+  "description": "Masquerade (Title ID: 58411495, v0.0.0.5).",
+  "title_id": "58411495",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Masquerade_58411495_v0.0.0.5.zip",
+  "size_bytes": 2172023078,
+  "sha1": "BA2B78A260E8E587309B2A3B14A84FC2B5B0490A",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

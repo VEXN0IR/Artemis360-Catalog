@@ -1,0 +1,19 @@
+{
+  "id": "fable-heroes-58410b86-v0.0.0.2",
+  "title": "Fable Heroes",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.2",
+  "description": "Fable Heroes (Title ID: 58410B86, v0.0.0.2).",
+  "title_id": "58410B86",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Fable%20Heroes_58410B86_v0.0.0.2.zip",
+  "size_bytes": 1490673862,
+  "sha1": "94A78B6BC96DEAF2C163C8DB9D98245648564FF2",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

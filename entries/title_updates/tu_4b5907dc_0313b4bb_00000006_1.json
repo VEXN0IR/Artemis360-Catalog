@@ -1,0 +1,25 @@
+{
+  "id": "tu_4b5907dc_0313b4bb_00000006_1",
+  "title": "Tropico 4 · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "4B5907DC",
+  "media_id": "0313B4BB",
+  "base_version": "00000006",
+  "package_type": "raw_tu",
+  "tu_file": "TU_15LI1US_000000O000000.0000000000086",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=22271",
+  "size_bytes": 851968,
+  "added_date": "2012-04-05",
+  "description": "Official title update 1 for the disc with media ID 0313B4BB (base version 00000006), from XboxUnity.",
+  "_unity": {
+    "tuid": "22271",
+    "xboxunity_media": "0313B4BB",
+    "xboxunity_base": "00000006",
+    "xboxunity_hash": "B7296858A8E3CCB2BB51CF46B60879A58BD90A8D",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

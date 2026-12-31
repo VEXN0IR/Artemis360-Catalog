@@ -1,0 +1,19 @@
+{
+  "id": "attanck-2-58550a1e-v0.0.0.0",
+  "title": "Attanck!2",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Attanck!2 (Title ID: 58550A1E, v0.0.0.0).",
+  "title_id": "58550A1E",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Attanck%212_58550A1E_v0.0.0.0.zip",
+  "size_bytes": 62038214,
+  "sha1": "FB963A1D3C924FF5E2F3A804E868748959D3A21C",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,15 @@
+{
+  "id": "434d0844-grid-2",
+  "title": "Grid 2",
+  "name": "Grid 2",
+  "title_id": "434D0844",
+  "game_title": "GRID 2",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Grid%202_434D0844.zip",
+  "size_bytes": 48660722,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

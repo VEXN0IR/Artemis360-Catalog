@@ -1,0 +1,19 @@
+{
+  "id": "decimation-x3-58550717-v0.0.0.0",
+  "title": "Decimation X3",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Decimation X3 (Title ID: 58550717, v0.0.0.0).",
+  "title_id": "58550717",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Decimation%20X3_58550717_v0.0.0.0.zip",
+  "size_bytes": 5095622,
+  "sha1": "789B517B97FFD09B0376A9F70C82EA88434E066A",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

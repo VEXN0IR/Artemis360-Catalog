@@ -1,0 +1,19 @@
+{
+  "id": "console-info-585506f8-v0.0.0.0",
+  "title": "Console Info",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Console Info (Title ID: 585506F8, v0.0.0.0).",
+  "title_id": "585506F8",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Console%20Info_585506F8_v0.0.0.0.zip",
+  "size_bytes": 1827014,
+  "sha1": "E0870DB21BE2A1523F21911D42EF5E32F2873B55",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

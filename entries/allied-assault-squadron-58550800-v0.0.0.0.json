@@ -1,0 +1,19 @@
+{
+  "id": "allied-assault-squadron-58550800-v0.0.0.0",
+  "title": "Allied Assault Squadron",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Allied Assault Squadron (Title ID: 58550800, v0.0.0.0).",
+  "title_id": "58550800",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Allied%20Assault%20Squadron_58550800_v0.0.0.0.zip",
+  "size_bytes": 61038790,
+  "sha1": "6B6287D0FAEE939B303863572B4BBC9EA0B605B5",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

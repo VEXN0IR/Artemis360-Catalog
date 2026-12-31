@@ -1,0 +1,19 @@
+{
+  "id": "morrowind-425307f9-v0.0.0.0",
+  "title": "Morrowind",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Morrowind (Title ID: 425307F9, v0.0.0.0).",
+  "title_id": "425307F9",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbox_original_games/Morrowind_425307F9_v0.0.0.0_92B55E0FB4DC8E0CB662234383C1C4DE6A0C22A7.zip",
+  "size_bytes": 1039179974,
+  "sha1": "24E0A25BD4B98FBD0784F3C7BBAC33D203C96D27",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

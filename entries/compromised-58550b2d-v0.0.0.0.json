@@ -1,0 +1,19 @@
+{
+  "id": "compromised-58550b2d-v0.0.0.0",
+  "title": "Compromised",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Compromised (Title ID: 58550B2D, v0.0.0.0).",
+  "title_id": "58550B2D",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Compromised_58550B2D_v0.0.0.0.zip",
+  "size_bytes": 278581446,
+  "sha1": "F05B9E2EB5C5289A5BBBAA6D2717464FB126F9EE",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

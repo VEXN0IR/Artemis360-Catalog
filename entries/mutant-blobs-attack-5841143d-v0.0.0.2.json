@@ -1,0 +1,19 @@
+{
+  "id": "mutant-blobs-attack-5841143d-v0.0.0.2",
+  "title": "Mutant Blobs Attack",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Demos",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.2",
+  "description": "Mutant Blobs Attack (Title ID: 5841143D, v0.0.0.2).",
+  "title_id": "5841143D",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_game_trials/Mutant%20Blobs%20Attack_5841143D_v0.0.0.2.zip",
+  "size_bytes": 243003590,
+  "sha1": "DD66E78321D36552D1BE9B24D556DFA880267BEB",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

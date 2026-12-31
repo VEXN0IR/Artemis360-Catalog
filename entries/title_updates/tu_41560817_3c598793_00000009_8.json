@@ -1,0 +1,25 @@
+{
+  "id": "tu_41560817_3c598793_00000009_8",
+  "title": "Modern Warfare 2 · Title Update 8",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU8",
+  "title_id": "41560817",
+  "media_id": "3C598793",
+  "base_version": "00000009",
+  "package_type": "raw_tu",
+  "tu_file": "TU_10LC20N_0000014000000.0000000000209",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=23419",
+  "size_bytes": 3510272,
+  "added_date": "2013-12-27",
+  "description": "Official title update 8 for the disc with media ID 3C598793 (base version 00000009), from XboxUnity.",
+  "_unity": {
+    "tuid": "23419",
+    "xboxunity_media": "3C598793",
+    "xboxunity_base": "00000009",
+    "xboxunity_hash": "1B1E9E9767B2CA692A59485E465E375492D0E66A",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

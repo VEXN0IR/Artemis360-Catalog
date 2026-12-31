@@ -1,0 +1,19 @@
+{
+  "id": "shin-sangoku-musou-5-empires-4b4f07e7-v0.0.0.14",
+  "title": "Shin Sangoku Musou 5 Empires",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.14",
+  "description": "Shin Sangoku Musou 5 Empires (Title ID: 4B4F07E7, v0.0.0.14).",
+  "title_id": "4B4F07E7",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_7/Shin%20Sangoku%20Musou%205%20Empires_4B4F07E7_v0.0.0.14.zip",
+  "size_bytes": 5046071590,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "E08BD271C1C5FBDA4FB3D17C2A344236C8214641",
+  "requires_auth": false
+}

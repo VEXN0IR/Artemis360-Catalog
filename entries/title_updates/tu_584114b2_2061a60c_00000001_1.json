@@ -1,0 +1,25 @@
+{
+  "id": "tu_584114b2_2061a60c_00000001_1",
+  "title": "The Walking Dead: Michonne - Episode 1 · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "584114B2",
+  "media_id": "2061A60C",
+  "base_version": "00000001",
+  "package_type": "raw_tu",
+  "tu_file": "TU_1C4255I_0000004000000.0000000000081",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=24471",
+  "size_bytes": 1744896,
+  "added_date": "2016-04-26",
+  "description": "Official title update 1 for the disc with media ID 2061A60C (base version 00000001), from XboxUnity.",
+  "_unity": {
+    "tuid": "24471",
+    "xboxunity_media": "2061A60C",
+    "xboxunity_base": "00000001",
+    "xboxunity_hash": "CC8FBA6B0F96CCFCC8C952034EC114EAC0EE579B",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

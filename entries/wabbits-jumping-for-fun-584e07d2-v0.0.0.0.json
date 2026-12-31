@@ -1,0 +1,19 @@
+{
+  "id": "wabbits-jumping-for-fun-584e07d2-v0.0.0.0",
+  "title": "Wabbits! Jumping For Fun",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Wabbits! Jumping For Fun (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Wabbits%21%20Jumping%20For%20Fun_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 8630470,
+  "sha1": "3A0E442274C1A72C42C69FA2804A5660BF8947FA",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

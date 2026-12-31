@@ -1,0 +1,25 @@
+{
+  "id": "tu_45410822_3478318d_00000005_2",
+  "title": "NFS ProStreet · Title Update 2",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU2",
+  "title_id": "45410822",
+  "media_id": "3478318D",
+  "base_version": "00000005",
+  "package_type": "raw_tu",
+  "tu_file": "TU_12K2212_000000K000000.00000000000G5",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=22787",
+  "size_bytes": 1695744,
+  "added_date": "2013-01-21",
+  "description": "Official title update 2 for the disc with media ID 3478318D (base version 00000005), from XboxUnity.",
+  "_unity": {
+    "tuid": "22787",
+    "xboxunity_media": "3478318D",
+    "xboxunity_base": "00000005",
+    "xboxunity_hash": "30E4B56B38CB1F5FC8E12C742B3388509E1B4001",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

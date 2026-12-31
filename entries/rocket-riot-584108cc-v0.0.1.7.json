@@ -1,0 +1,19 @@
+{
+  "id": "rocket-riot-584108cc-v0.0.1.7",
+  "title": "Rocket Riot",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.1.7",
+  "description": "Rocket Riot (Title ID: 584108CC, v0.0.1.7).",
+  "title_id": "584108CC",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Rocket%20Riot_584108CC_v0.0.1.7.zip",
+  "size_bytes": 80515270,
+  "sha1": "6833CD28FE7E7A2F7BD5878240F498CEA52A3FC9",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

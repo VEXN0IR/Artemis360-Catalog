@@ -1,0 +1,19 @@
+{
+  "id": "german-101-58550588-v0.0.0.0",
+  "title": "German 101",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "German 101 (Title ID: 58550588, v0.0.0.0).",
+  "title_id": "58550588",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/German%20101_58550588_v0.0.0.0.zip",
+  "size_bytes": 28491974,
+  "sha1": "DBBF9DC8EB700EB84E552DD6900A85F60C0BB3E9",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

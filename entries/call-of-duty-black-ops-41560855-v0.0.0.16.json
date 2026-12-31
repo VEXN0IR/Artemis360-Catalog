@@ -1,0 +1,19 @@
+{
+  "id": "call-of-duty-black-ops-41560855-v0.0.0.16",
+  "title": "Call of Duty Black Ops",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.16",
+  "description": "Call of Duty Black Ops (Title ID: 41560855, v0.0.0.16).",
+  "title_id": "41560855",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_2/Call%20of%20Duty%20Black%20Ops_41560855_v0.0.0.16.zip",
+  "size_bytes": 7269634342,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "74D3C51EECA39A916C2149A830A5616116C946BE",
+  "requires_auth": false
+}

@@ -1,0 +1,15 @@
+{
+  "id": "43430842-resident-evil-0",
+  "title": "Resident Evil 0",
+  "name": "Resident Evil 0",
+  "title_id": "43430842",
+  "game_title": "Resident Evil 0",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Resident%20Evil%200_43430842.zip",
+  "size_bytes": 25139536,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

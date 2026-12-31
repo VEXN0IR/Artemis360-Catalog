@@ -1,0 +1,25 @@
+{
+  "id": "tu_58411434_6f762aee_00000004_3",
+  "title": "Battle Academy · Title Update 3",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU3",
+  "title_id": "58411434",
+  "media_id": "6F762AEE",
+  "base_version": "00000004",
+  "package_type": "raw_tu",
+  "tu_file": "tu00000004_00000000",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=24697",
+  "size_bytes": 270336,
+  "added_date": "2026-12-26",
+  "description": "Official title update 3 for the disc with media ID 6F762AEE (base version 00000004), from XboxUnity.",
+  "_unity": {
+    "tuid": "24697",
+    "xboxunity_media": "6F762AEE",
+    "xboxunity_base": "00000004",
+    "xboxunity_hash": "209499CA23F5D7A22FB2685F0E862B31A78E447C",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

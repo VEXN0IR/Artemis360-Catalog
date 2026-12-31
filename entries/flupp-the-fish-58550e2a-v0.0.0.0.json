@@ -1,0 +1,19 @@
+{
+  "id": "flupp-the-fish-58550e2a-v0.0.0.0",
+  "title": "Flupp the Fish",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Flupp the Fish (Title ID: 58550E2A, v0.0.0.0).",
+  "title_id": "58550E2A",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Flupp%20the%20Fish_58550E2A_v0.0.0.0.zip",
+  "size_bytes": 2199750,
+  "sha1": "A67DCB2A871030A1962D38F9624D4D775F2EB977",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

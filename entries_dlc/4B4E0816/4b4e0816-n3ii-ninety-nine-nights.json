@@ -1,0 +1,15 @@
+{
+  "id": "4b4e0816-n3ii-ninety-nine-nights",
+  "title": "N3II Ninety-Nine Nights",
+  "name": "N3II Ninety-Nine Nights",
+  "title_id": "4B4E0816",
+  "game_title": "Ninety-Nine Nights II",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/N3II%20Ninety-Nine%20Nights_4B4E0816.zip",
+  "size_bytes": 213616,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

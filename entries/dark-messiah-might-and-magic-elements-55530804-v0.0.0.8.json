@@ -1,0 +1,19 @@
+{
+  "id": "dark-messiah-might-and-magic-elements-55530804-v0.0.0.8",
+  "title": "Dark Messiah Might and Magic Elements",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.8",
+  "description": "Dark Messiah Might and Magic Elements (Title ID: 55530804, v0.0.0.8).",
+  "title_id": "55530804",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_2/Dark%20Messiah%20Might%20and%20Magic%20Elements_55530804_v0.0.0.8.zip",
+  "size_bytes": 6101090598,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "D2293C136C5008D5FC3F3CF346C9E12AB3973182",
+  "requires_auth": false
+}

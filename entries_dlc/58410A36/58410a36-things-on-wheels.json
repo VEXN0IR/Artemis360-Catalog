@@ -1,0 +1,15 @@
+{
+  "id": "58410a36-things-on-wheels",
+  "title": "Things on Wheels",
+  "name": "Things on Wheels",
+  "title_id": "58410A36",
+  "game_title": "Things on Wheels",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Things%20on%20Wheels_58410A36.zip",
+  "size_bytes": 28107360,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

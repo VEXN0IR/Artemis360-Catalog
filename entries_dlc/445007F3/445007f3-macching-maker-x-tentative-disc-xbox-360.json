@@ -1,0 +1,15 @@
+{
+  "id": "445007f3-macching-maker-x-tentative-disc-xbox-360",
+  "title": "Macching Maker X (tentative) Disc Xbox 360",
+  "name": "Macching Maker X (tentative) Disc Xbox 360",
+  "title_id": "445007F3",
+  "game_title": "Macching Maker X (tentative) Disc Xbox 360",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Macching%20Maker%20X%20%28tentative%29%20Disc%20Xbox%20360_445007F3.zip",
+  "size_bytes": 49833240,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

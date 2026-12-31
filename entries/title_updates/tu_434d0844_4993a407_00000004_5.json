@@ -1,0 +1,25 @@
+{
+  "id": "tu_434d0844_4993a407_00000004_5",
+  "title": "GRID 2 · Title Update 5",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU5",
+  "title_id": "434D0844",
+  "media_id": "4993A407",
+  "base_version": "00000004",
+  "package_type": "raw_tu",
+  "tu_file": "tu00000004_00000000",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=23496",
+  "size_bytes": 14995456,
+  "added_date": "2014-02-14",
+  "description": "Official title update 5 for the disc with media ID 4993A407 (base version 00000004), from XboxUnity.",
+  "_unity": {
+    "tuid": "23496",
+    "xboxunity_media": "4993A407",
+    "xboxunity_base": "00000004",
+    "xboxunity_hash": "E96369836B73484E48EB7D67F0F4F3B07D8B1A77",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

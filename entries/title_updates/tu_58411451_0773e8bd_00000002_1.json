@@ -1,0 +1,25 @@
+{
+  "id": "tu_58411451_0773e8bd_00000002_1",
+  "title": "Chivalry · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "58411451",
+  "media_id": "0773E8BD",
+  "base_version": "00000002",
+  "package_type": "raw_tu",
+  "tu_file": "tu00000002_00000000",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=24024",
+  "size_bytes": 37068800,
+  "added_date": "2014-12-05",
+  "description": "Official title update 1 for the disc with media ID 0773E8BD (base version 00000002), from XboxUnity.",
+  "_unity": {
+    "tuid": "24024",
+    "xboxunity_media": "0773E8BD",
+    "xboxunity_base": "00000002",
+    "xboxunity_hash": "CDA5C51881F5BD07E96C27D55CD31B45D07C8B2D",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

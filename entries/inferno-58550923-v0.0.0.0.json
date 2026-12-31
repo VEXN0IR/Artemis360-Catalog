@@ -1,0 +1,19 @@
+{
+  "id": "inferno-58550923-v0.0.0.0",
+  "title": "Inferno!",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Inferno! (Title ID: 58550923, v0.0.0.0).",
+  "title_id": "58550923",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Inferno%21_58550923_v0.0.0.0.zip",
+  "size_bytes": 10965190,
+  "sha1": "E11FCB71967DEBEB4D81F662E8FF425C0EAF7775",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

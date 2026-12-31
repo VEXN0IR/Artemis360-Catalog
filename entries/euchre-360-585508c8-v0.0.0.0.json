@@ -1,0 +1,19 @@
+{
+  "id": "euchre-360-585508c8-v0.0.0.0",
+  "title": "Euchre 360",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Euchre 360 (Title ID: 585508C8, v0.0.0.0).",
+  "title_id": "585508C8",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Euchre%20360_585508C8_v0.0.0.0.zip",
+  "size_bytes": 26620102,
+  "sha1": "98E11C98F3254DF8D6F4893104B8EB05940A4581",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "memory-freak-58550b18-v0.0.0.0",
+  "title": "Memory Freak",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Memory Freak (Title ID: 58550B18, v0.0.0.0).",
+  "title_id": "58550B18",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Memory%20Freak_58550B18_v0.0.0.0.zip",
+  "size_bytes": 41148614,
+  "sha1": "BC2D680960BCDB967545B5A4B2417E4BD6BF7F56",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

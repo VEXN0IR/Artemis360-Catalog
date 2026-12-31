@@ -1,0 +1,19 @@
+{
+  "id": "mathflash-58550574-v0.0.0.0",
+  "title": "MathFlash",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "MathFlash (Title ID: 58550574, v0.0.0.0).",
+  "title_id": "58550574",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/MathFlash_58550574_v0.0.0.0.zip",
+  "size_bytes": 1372358,
+  "sha1": "2FF5AED18EEE94D7DBD9F2853038BE210F759661",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

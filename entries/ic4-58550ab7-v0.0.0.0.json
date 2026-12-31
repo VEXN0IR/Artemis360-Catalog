@@ -1,0 +1,19 @@
+{
+  "id": "ic4-58550ab7-v0.0.0.0",
+  "title": "IC4",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "IC4 (Title ID: 58550AB7, v0.0.0.0).",
+  "title_id": "58550AB7",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/IC4_58550AB7_v0.0.0.0.zip",
+  "size_bytes": 28201158,
+  "sha1": "90289277C43FCA4F5A2E8150EB5A12B8B33BAE89",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

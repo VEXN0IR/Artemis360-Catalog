@@ -1,0 +1,19 @@
+{
+  "id": "cobalt-58411448-v0.0.0.3",
+  "title": "Cobalt",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.3",
+  "description": "Cobalt (Title ID: 58411448, v0.0.0.3).",
+  "title_id": "58411448",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Cobalt_58411448_v0.0.0.3.zip",
+  "size_bytes": 1249915078,
+  "sha1": "5193A298734F2E57ACD39CF0D1B64CFAD3DD7909",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

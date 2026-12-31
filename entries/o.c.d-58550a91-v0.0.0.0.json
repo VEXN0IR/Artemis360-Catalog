@@ -1,0 +1,19 @@
+{
+  "id": "o.c.d-58550a91-v0.0.0.0",
+  "title": "O.C.D",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "O.C.D (Title ID: 58550A91, v0.0.0.0).",
+  "title_id": "58550A91",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/O.C.D_58550A91_v0.0.0.0.zip",
+  "size_bytes": 12431558,
+  "sha1": "6810E2A06EC200D5EA9F988D3EFB00D154C11B56",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "ninja-gaiden-black-4b5607eb-v0.0.0.0",
+  "title": "Ninja Gaiden Black",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Ninja Gaiden Black (Title ID: 4B5607EB, v0.0.0.0).",
+  "title_id": "4B5607EB",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbox_original_games/Ninja%20Gaiden%20Black_4B5607EB_v0.0.0.0.zip",
+  "size_bytes": 6655799590,
+  "sha1": "7509BD330685924DE815A62A6DAB123D4E38F6A8",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

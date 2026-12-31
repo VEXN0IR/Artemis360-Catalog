@@ -1,0 +1,19 @@
+{
+  "id": "the-houchi-play-584e07d2-v0.0.0.0",
+  "title": "The Houchi Play 放置プレイ",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "The Houchi Play 放置プレイ (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/The%20Houchi%20Play%20%E6%94%BE%E7%BD%AE%E3%83%97%E3%83%AC%E3%82%A4_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 84463814,
+  "sha1": "0D177BE00CFA0B123200DE38D3CFB0C5E6D91D39",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

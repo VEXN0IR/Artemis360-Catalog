@@ -1,0 +1,19 @@
+{
+  "id": "destination-arcade-58410a5d-v0.0.0.4",
+  "title": "Destination Arcade",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.4",
+  "description": "Destination Arcade (Title ID: 58410A5D, v0.0.0.4).",
+  "title_id": "58410A5D",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Destination%20Arcade_58410A5D_v0.0.0.4.zip",
+  "size_bytes": 26718406,
+  "sha1": "2C4E1B4ECF65EF55CF6BA69D1F98D9877659E834",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

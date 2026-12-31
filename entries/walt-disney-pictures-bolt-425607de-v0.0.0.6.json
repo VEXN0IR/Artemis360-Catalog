@@ -1,0 +1,19 @@
+{
+  "id": "walt-disney-pictures-bolt-425607de-v0.0.0.6",
+  "title": "Walt Disney Pictures Bolt",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.6",
+  "description": "Walt Disney Pictures Bolt (Title ID: 425607DE, v0.0.0.6).",
+  "title_id": "425607DE",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_8/Walt%20Disney%20Pictures%20Bolt_425607DE_v0.0.0.6.zip",
+  "size_bytes": 7118201126,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "FD9DC99C1CD40EAF24DA8017CF07341AC9BA71DE",
+  "requires_auth": false
+}

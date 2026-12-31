@@ -1,0 +1,19 @@
+{
+  "id": "tester-phase-one-584e07d2-v0.0.0.0",
+  "title": "テスターフェイズワン(TESTER PHASE ONE)",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "テスターフェイズワン(TESTER PHASE ONE) (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/%E3%83%86%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%95%E3%82%A7%E3%82%A4%E3%82%BA%E3%83%AF%E3%83%B3%28TESTER%20PHASE%20ONE%29_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 54575302,
+  "sha1": "E4AAC792A1FF838145556A29930FC8290C629B5C",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "blood-of-the-werewolf-5841142e-v0.0.0.2",
+  "title": "Blood of the Werewolf",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Demos",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.2",
+  "description": "Blood of the Werewolf (Title ID: 5841142E, v0.0.0.2).",
+  "title_id": "5841142E",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_game_trials/Blood%20of%20the%20Werewolf_5841142E_v0.0.0.2.zip",
+  "size_bytes": 1879957702,
+  "sha1": "D5AE06A45B1018C65F5F1E0BD1E9842D3FE787D7",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

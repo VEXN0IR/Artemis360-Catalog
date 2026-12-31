@@ -1,0 +1,19 @@
+{
+  "id": "astro-tempest-585508a5-v0.0.0.0",
+  "title": "Astro Tempest",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Astro Tempest (Title ID: 585508A5, v0.0.0.0).",
+  "title_id": "585508A5",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Astro%20Tempest_585508A5_v0.0.0.0.zip",
+  "size_bytes": 20115654,
+  "sha1": "99FC0B7AE5BDC4B1F913040FB69472487A410F40",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

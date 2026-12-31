@@ -1,0 +1,25 @@
+{
+  "id": "tu_4e4d07e9_16198d2f_00000004_2",
+  "title": "Tales of Vesperia · Title Update 2",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU2",
+  "title_id": "4E4D07E9",
+  "media_id": "16198D2F",
+  "base_version": "00000004",
+  "package_type": "raw_tu",
+  "tu_file": "TU_174Q1V9_000000G000000.00000000000G4",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=21529",
+  "size_bytes": 1228800,
+  "added_date": "2011-06-08",
+  "description": "Official title update 2 for the disc with media ID 16198D2F (base version 00000004), from XboxUnity.",
+  "_unity": {
+    "tuid": "21529",
+    "xboxunity_media": "16198D2F",
+    "xboxunity_base": "00000004",
+    "xboxunity_hash": "32598ABBC51EA6C851C1374979E01060C7A1D112",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

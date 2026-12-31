@@ -1,0 +1,19 @@
+{
+  "id": "whack-em-in-a-hole-584e07d2-v0.0.0.0",
+  "title": "Whack Em in a Hole",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Whack Em in a Hole (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Whack%20Em%20in%20a%20Hole_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 24682694,
+  "sha1": "C9C93821FAB6A2495FF80D69F2DFB99BBF9D4904",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

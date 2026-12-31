@@ -1,0 +1,19 @@
+{
+  "id": "a-tricky-game-with-a-cookie-585507f7-v0.0.0.0",
+  "title": "A tricky game with a cookie",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "A tricky game with a cookie (Title ID: 585507F7, v0.0.0.0).",
+  "title_id": "585507F7",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/A%20tricky%20game%20with%20a%20cookie_585507F7_v0.0.0.0.zip",
+  "size_bytes": 11137222,
+  "sha1": "EA4AA15E1294FD449993A3B01D6932E05416A795",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

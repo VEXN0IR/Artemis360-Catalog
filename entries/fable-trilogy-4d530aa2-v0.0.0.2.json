@@ -1,0 +1,19 @@
+{
+  "id": "fable-trilogy-4d530aa2-v0.0.0.2",
+  "title": "Fable Trilogy",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.2",
+  "description": "Fable Trilogy (Title ID: 4D530AA2, v0.0.0.2).",
+  "title_id": "4D530AA2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_4/Fable%20Trilogy_4D530AA2_v0.0.0.2.zip",
+  "size_bytes": 48058566,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "CC31DD5EF631DED846D53DB3E74FD3D4B9302C53",
+  "requires_auth": false
+}

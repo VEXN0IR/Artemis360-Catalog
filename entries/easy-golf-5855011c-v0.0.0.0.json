@@ -1,0 +1,19 @@
+{
+  "id": "easy-golf-5855011c-v0.0.0.0",
+  "title": "Easy Golf",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Easy Golf (Title ID: 5855011C, v0.0.0.0).",
+  "title_id": "5855011C",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Easy%20Golf_5855011C_v0.0.0.0.zip",
+  "size_bytes": 110919878,
+  "sha1": "E0800FE07E55F39E156A88B783EAE33FF75BAD33",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

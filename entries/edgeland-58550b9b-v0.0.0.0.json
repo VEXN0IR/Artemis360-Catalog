@@ -1,0 +1,19 @@
+{
+  "id": "edgeland-58550b9b-v0.0.0.0",
+  "title": "Edgeland",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Edgeland (Title ID: 58550B9B, v0.0.0.0).",
+  "title_id": "58550B9B",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Edgeland_58550B9B_v0.0.0.0.zip",
+  "size_bytes": 25080006,
+  "sha1": "EE3ED8D4C8E2660FBC629A412A9FD12BA6BF01D7",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

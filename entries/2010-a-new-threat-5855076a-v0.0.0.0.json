@@ -1,0 +1,19 @@
+{
+  "id": "2010-a-new-threat-5855076a-v0.0.0.0",
+  "title": "2010 A New Threat",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "2010 A New Threat (Title ID: 5855076A, v0.0.0.0).",
+  "title_id": "5855076A",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/2010%20A%20New%20Threat_5855076A_v0.0.0.0.zip",
+  "size_bytes": 41558214,
+  "sha1": "7033CDA935DF72C8EAC53269A21C427CF88E20E9",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

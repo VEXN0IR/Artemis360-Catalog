@@ -1,0 +1,19 @@
+{
+  "id": "cataclysm-58550cb3-v0.0.0.0",
+  "title": "Cataclysm!",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Cataclysm! (Title ID: 58550CB3, v0.0.0.0).",
+  "title_id": "58550CB3",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Cataclysm%21_58550CB3_v0.0.0.0.zip",
+  "size_bytes": 20222150,
+  "sha1": "13206879C07003EA18AD862A52FA8E7F76AE9F21",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

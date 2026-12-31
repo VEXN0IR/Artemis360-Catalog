@@ -1,0 +1,19 @@
+{
+  "id": "the-legend-of-aylesbury-584e07d2-v0.0.0.0",
+  "title": "The Legend of Aylesbury",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "The Legend of Aylesbury (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/The%20Legend%20of%20Aylesbury_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 51421382,
+  "sha1": "06BFC7B91F4A6D12CEF3D7FEA1CEE497E550FF70",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

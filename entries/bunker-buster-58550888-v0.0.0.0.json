@@ -1,0 +1,19 @@
+{
+  "id": "bunker-buster-58550888-v0.0.0.0",
+  "title": "Bunker Buster",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Bunker Buster (Title ID: 58550888, v0.0.0.0).",
+  "title_id": "58550888",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Bunker%20Buster_58550888_v0.0.0.0.zip",
+  "size_bytes": 26177734,
+  "sha1": "A0D2C8342F32EFED5CB81F6AA1ACB91EFD2625F6",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

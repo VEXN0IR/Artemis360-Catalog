@@ -1,0 +1,19 @@
+{
+  "id": "colosseum-hammerball-5855032c-v0.0.0.0",
+  "title": "Colosseum Hammerball",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Colosseum Hammerball (Title ID: 5855032C, v0.0.0.0).",
+  "title_id": "5855032C",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Colosseum%20Hammerball_5855032C_v0.0.0.0.zip",
+  "size_bytes": 45707462,
+  "sha1": "3C2DAE8B90CA16998CB43ADEB80899786AD2030D",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

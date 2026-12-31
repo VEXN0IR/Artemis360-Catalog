@@ -1,0 +1,19 @@
+{
+  "id": "temple-topper-584e07d2-v0.0.0.0",
+  "title": "Temple Topper",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Temple Topper (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Temple%20Topper_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 11739334,
+  "sha1": "DE3CAAA796081E703DBB3F388ABAF4F3B1E02F51",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

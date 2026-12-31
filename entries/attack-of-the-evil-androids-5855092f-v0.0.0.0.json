@@ -1,0 +1,19 @@
+{
+  "id": "attack-of-the-evil-androids-5855092f-v0.0.0.0",
+  "title": "Attack of the evil androids",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Attack of the evil androids (Title ID: 5855092F, v0.0.0.0).",
+  "title_id": "5855092F",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Attack%20of%20the%20evil%20androids_5855092F_v0.0.0.0.zip",
+  "size_bytes": 64389318,
+  "sha1": "CAEF6F7B7B894AC88181A50E024929CF6CCFB36B",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

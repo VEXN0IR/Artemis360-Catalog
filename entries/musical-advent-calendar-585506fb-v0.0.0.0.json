@@ -1,0 +1,19 @@
+{
+  "id": "musical-advent-calendar-585506fb-v0.0.0.0",
+  "title": "Musical Advent Calendar",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Musical Advent Calendar (Title ID: 585506FB, v0.0.0.0).",
+  "title_id": "585506FB",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Musical%20Advent%20Calendar_585506FB_v0.0.0.0.zip",
+  "size_bytes": 45985990,
+  "sha1": "739406D095D43E0BD006ADB8CAD27C0ADB8F0A23",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

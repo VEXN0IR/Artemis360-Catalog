@@ -1,0 +1,15 @@
+{
+  "id": "58411413-the-walking-dead-season-two",
+  "title": "The Walking Dead Season Two",
+  "name": "The Walking Dead Season Two",
+  "title_id": "58411413",
+  "game_title": "The Walking Dead: Season Two",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/The%20Walking%20Dead%20Season%20Two_58411413.zip",
+  "size_bytes": 1769866482,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

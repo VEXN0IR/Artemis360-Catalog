@@ -1,0 +1,19 @@
+{
+  "id": "the-fantastic-fivesome-584e07d2-v0.0.0.0",
+  "title": "The Fantastic Fivesome",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "The Fantastic Fivesome (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/The%20Fantastic%20Fivesome_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 41840838,
+  "sha1": "EC9CFCFBE302D35BCC139A646A2EDB89F9BDAF85",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

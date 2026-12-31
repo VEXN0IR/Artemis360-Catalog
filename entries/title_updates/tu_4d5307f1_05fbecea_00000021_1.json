@@ -1,0 +1,25 @@
+{
+  "id": "tu_4d5307f1_05fbecea_00000021_1",
+  "title": "Fable II · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "4D5307F1",
+  "media_id": "05FBECEA",
+  "base_version": "00000021",
+  "package_type": "raw_tu",
+  "tu_file": "TU_16L61VH_0000044000000.0000000000091",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=21398",
+  "size_bytes": 3166208,
+  "added_date": "2011-06-08",
+  "description": "Official title update 1 for the disc with media ID 05FBECEA (base version 00000021), from XboxUnity.",
+  "_unity": {
+    "tuid": "21398",
+    "xboxunity_media": "05FBECEA",
+    "xboxunity_base": "00000021",
+    "xboxunity_hash": "939CB1E3ADAA609C1B53865CAA47CADA586C8128",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

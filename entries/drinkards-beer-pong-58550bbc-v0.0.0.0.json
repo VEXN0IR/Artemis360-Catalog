@@ -1,0 +1,19 @@
+{
+  "id": "drinkards-beer-pong-58550bbc-v0.0.0.0",
+  "title": "Drinkards Beer Pong",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Drinkards Beer Pong (Title ID: 58550BBC, v0.0.0.0).",
+  "title_id": "58550BBC",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Drinkards%20Beer%20Pong_58550BBC_v0.0.0.0.zip",
+  "size_bytes": 160465094,
+  "sha1": "8694B346371E7106AB126BBEA869B5AEFCEDCCA2",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

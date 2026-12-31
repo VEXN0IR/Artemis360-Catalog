@@ -1,0 +1,19 @@
+{
+  "id": "lococycle-5841128a-v0.0.0.2",
+  "title": "LocoCycle",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.2",
+  "description": "LocoCycle (Title ID: 5841128A, v0.0.0.2).",
+  "title_id": "5841128A",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/LocoCycle_5841128A_v0.0.0.2.zip",
+  "size_bytes": 2134696134,
+  "sha1": "F0FA4E94F8A819328CE45F0ED3A727845757D464",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

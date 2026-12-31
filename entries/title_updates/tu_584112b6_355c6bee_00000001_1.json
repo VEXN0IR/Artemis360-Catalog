@@ -1,0 +1,25 @@
+{
+  "id": "tu_584112b6_355c6bee_00000001_1",
+  "title": "3 Point Contest · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "584112B6",
+  "media_id": "355C6BEE",
+  "base_version": "00000001",
+  "package_type": "raw_tu",
+  "tu_file": "tu00000001_00000000",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=24742",
+  "size_bytes": 2109440,
+  "added_date": "2026-12-26",
+  "description": "Official title update 1 for the disc with media ID 355C6BEE (base version 00000001), from XboxUnity.",
+  "_unity": {
+    "tuid": "24742",
+    "xboxunity_media": "355C6BEE",
+    "xboxunity_base": "00000001",
+    "xboxunity_hash": "6E5AFEC716ED90301A77704BA9BC44CBDA57DB95",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

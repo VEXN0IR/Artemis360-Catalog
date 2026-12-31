@@ -1,0 +1,15 @@
+{
+  "id": "454108f3-fifa-soccer-11",
+  "title": "FIFA Soccer 11",
+  "name": "FIFA Soccer 11",
+  "title_id": "454108F3",
+  "game_title": "FIFA Soccer 11",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/FIFA%20Soccer%2011_454108F3.zip",
+  "size_bytes": 147584040,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

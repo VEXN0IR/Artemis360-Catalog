@@ -1,0 +1,19 @@
+{
+  "id": "extreme-xoxo-58550c19-v0.0.0.0",
+  "title": "Extreme XOXO",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Extreme XOXO (Title ID: 58550C19, v0.0.0.0).",
+  "title_id": "58550C19",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Extreme%20XOXO_58550C19_v0.0.0.0.zip",
+  "size_bytes": 22712518,
+  "sha1": "7B873DC155A248A26935E0F1F08BE9AA6717598A",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

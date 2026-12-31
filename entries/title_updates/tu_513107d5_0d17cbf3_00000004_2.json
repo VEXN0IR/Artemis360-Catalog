@@ -1,0 +1,25 @@
+{
+  "id": "tu_513107d5_0d17cbf3_00000004_2",
+  "title": "MotoGP 14 · Title Update 2",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU2",
+  "title_id": "513107D5",
+  "media_id": "0D17CBF3",
+  "base_version": "00000004",
+  "package_type": "raw_tu",
+  "tu_file": "tu00000004_00000000",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=23854",
+  "size_bytes": 5435392,
+  "added_date": "2014-09-11",
+  "description": "Official title update 2 for the disc with media ID 0D17CBF3 (base version 00000004), from XboxUnity.",
+  "_unity": {
+    "tuid": "23854",
+    "xboxunity_media": "0D17CBF3",
+    "xboxunity_base": "00000004",
+    "xboxunity_hash": "A985845092ADEAF9F07018EE94004295897D20E1",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

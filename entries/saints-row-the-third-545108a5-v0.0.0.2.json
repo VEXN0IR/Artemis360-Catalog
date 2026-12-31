@@ -1,0 +1,19 @@
+{
+  "id": "saints-row-the-third-545108a5-v0.0.0.2",
+  "title": "Saints Row The Third",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.2",
+  "description": "Saints Row The Third (Title ID: 545108A5, v0.0.0.2).",
+  "title_id": "545108A5",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_7/Saints%20Row%20The%20Third_545108A5_v0.0.0.2.zip",
+  "size_bytes": 7369736486,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "24899D737DAF724A0F5A9A34EC88E4278782801B",
+  "requires_auth": false
+}

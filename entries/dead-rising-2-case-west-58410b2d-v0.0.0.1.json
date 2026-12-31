@@ -1,0 +1,19 @@
+{
+  "id": "dead-rising-2-case-west-58410b2d-v0.0.0.1",
+  "title": "DEAD RISING 2 CASE WEST",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.1",
+  "description": "DEAD RISING 2 CASE WEST (Title ID: 58410B2D, v0.0.0.1).",
+  "title_id": "58410B2D",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/DEAD%20RISING%202%20CASE%20WEST_58410B2D_v0.0.0.1.zip",
+  "size_bytes": 1224167622,
+  "sha1": "9D6F494FCA0BE4B818F6CC11318E3C2211FDC889",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

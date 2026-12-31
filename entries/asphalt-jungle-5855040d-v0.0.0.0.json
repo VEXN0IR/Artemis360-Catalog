@@ -1,0 +1,19 @@
+{
+  "id": "asphalt-jungle-5855040d-v0.0.0.0",
+  "title": "Asphalt Jungle",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Asphalt Jungle (Title ID: 5855040D, v0.0.0.0).",
+  "title_id": "5855040D",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Asphalt%20Jungle_5855040D_v0.0.0.0.zip",
+  "size_bytes": 3510470,
+  "sha1": "45EB3BF88CA97B77E5BD6E5B6702A71A8977D9DA",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

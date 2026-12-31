@@ -1,0 +1,19 @@
+{
+  "id": "stardeath-3000-584e07d2-v0.0.0.0",
+  "title": "StarDeath 3000",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "StarDeath 3000 (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/StarDeath%203000_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 34431174,
+  "sha1": "DEEEBD7164B7B2A2CDBC487F36C5E4B43AE66926",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

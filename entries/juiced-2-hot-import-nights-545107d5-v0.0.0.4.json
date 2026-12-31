@@ -1,0 +1,19 @@
+{
+  "id": "juiced-2-hot-import-nights-545107d5-v0.0.0.4",
+  "title": "Juiced 2 Hot Import Nights",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.4",
+  "description": "Juiced 2 Hot Import Nights (Title ID: 545107D5, v0.0.0.4).",
+  "title_id": "545107D5",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_5/Juiced%202%20Hot%20Import%20Nights_545107D5_v0.0.0.4.zip",
+  "size_bytes": 5510119718,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "02EA6CDD02A3021E290C3DA1ACCE99517E9DC899",
+  "requires_auth": false
+}

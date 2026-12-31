@@ -1,0 +1,19 @@
+{
+  "id": "no-pain-no-brain-585509b1-v0.0.0.0",
+  "title": "No Pain No Brain",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "No Pain No Brain (Title ID: 585509B1, v0.0.0.0).",
+  "title_id": "585509B1",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/No%20Pain%20No%20Brain_585509B1_v0.0.0.0.zip",
+  "size_bytes": 17957062,
+  "sha1": "D6E00A177D897403D53F51F2AC3492ED06340B80",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "adamant-ants-58550b50-v0.0.0.0",
+  "title": "Adamant Ants",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Adamant Ants (Title ID: 58550B50, v0.0.0.0).",
+  "title_id": "58550B50",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Adamant%20Ants_58550B50_v0.0.0.0.zip",
+  "size_bytes": 101507270,
+  "sha1": "4640C3F8646F0534577DF1C375F7D98D273A6C35",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

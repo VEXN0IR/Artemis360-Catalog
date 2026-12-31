@@ -1,0 +1,19 @@
+{
+  "id": "halo-3-4d5307e6-v0.0.0.52",
+  "title": "Halo 3",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.52",
+  "description": "Halo 3 (Title ID: 4D5307E6, v0.0.0.52).",
+  "title_id": "4D5307E6",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_4/Halo%203_4D5307E6_v0.0.0.52.zip",
+  "size_bytes": 6127587622,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "9ADB12474EAA56A608A3F38471828A373031F0B8",
+  "requires_auth": false
+}

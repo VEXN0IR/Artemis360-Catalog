@@ -1,0 +1,19 @@
+{
+  "id": "guwange-58410a78-v0.0.0.4",
+  "title": "Guwange",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.4",
+  "description": "Guwange (Title ID: 58410A78, v0.0.0.4).",
+  "title_id": "58410A78",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Guwange_58410A78_v0.0.0.4.zip",
+  "size_bytes": 113418438,
+  "sha1": "607F1D413C6E703AC7D3CAD59349437AB910F776",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

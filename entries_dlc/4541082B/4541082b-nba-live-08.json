@@ -1,0 +1,15 @@
+{
+  "id": "4541082b-nba-live-08",
+  "title": "NBA Live 08",
+  "name": "NBA Live 08",
+  "title_id": "4541082B",
+  "game_title": "NBA LIVE 08",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/NBA%20Live%2008_4541082B.zip",
+  "size_bytes": 39031048,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

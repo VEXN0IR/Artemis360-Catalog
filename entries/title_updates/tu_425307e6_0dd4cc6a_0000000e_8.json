@@ -1,0 +1,25 @@
+{
+  "id": "tu_425307e6_0dd4cc6a_0000000e_8",
+  "title": "Skyrim · Title Update 8",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU8",
+  "title_id": "425307E6",
+  "media_id": "0DD4CC6A",
+  "base_version": "0000000E",
+  "package_type": "raw_tu",
+  "tu_file": "tu0000000e_00000000",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=24794",
+  "size_bytes": 27979776,
+  "added_date": "2026-12-26",
+  "description": "Official title update 8 for the disc with media ID 0DD4CC6A (base version 0000000E), from XboxUnity.",
+  "_unity": {
+    "tuid": "24794",
+    "xboxunity_media": "0DD4CC6A",
+    "xboxunity_base": "0000000E",
+    "xboxunity_hash": "BA5CE2AED01766644885237F016B1DD3408DE845",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

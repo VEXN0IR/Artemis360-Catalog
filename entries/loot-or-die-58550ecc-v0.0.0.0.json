@@ -1,0 +1,19 @@
+{
+  "id": "loot-or-die-58550ecc-v0.0.0.0",
+  "title": "Loot or Die",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Loot or Die (Title ID: 58550ECC, v0.0.0.0).",
+  "title_id": "58550ECC",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Loot%20or%20Die_58550ECC_v0.0.0.0.zip",
+  "size_bytes": 17404102,
+  "sha1": "CFAF1305BCA72B89AFB94EEC7C68C7ECE6FE7E7B",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

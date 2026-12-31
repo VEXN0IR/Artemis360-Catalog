@@ -1,0 +1,25 @@
+{
+  "id": "tu_5841144c_639d55d4_00000003_6",
+  "title": "Resident Evil: Revelations 2 · Title Update 6",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU6",
+  "title_id": "5841144C",
+  "media_id": "639D55D4",
+  "base_version": "00000003",
+  "package_type": "raw_tu",
+  "tu_file": "tu00000003_00000000",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=24331",
+  "size_bytes": 124866560,
+  "added_date": "2015-06-12",
+  "description": "Official title update 6 for the disc with media ID 639D55D4 (base version 00000003), from XboxUnity.",
+  "_unity": {
+    "tuid": "24331",
+    "xboxunity_media": "639D55D4",
+    "xboxunity_base": "00000003",
+    "xboxunity_hash": "647AC8566ECC17379BCA0BEDA21124325ECAE7CC",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

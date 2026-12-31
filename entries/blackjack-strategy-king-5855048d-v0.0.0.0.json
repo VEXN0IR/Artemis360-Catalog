@@ -1,0 +1,19 @@
+{
+  "id": "blackjack-strategy-king-5855048d-v0.0.0.0",
+  "title": "Blackjack Strategy King",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Blackjack Strategy King (Title ID: 5855048D, v0.0.0.0).",
+  "title_id": "5855048D",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Blackjack%20Strategy%20King_5855048D_v0.0.0.0.zip",
+  "size_bytes": 6865094,
+  "sha1": "F72198170ED928CB21279869ECA96593557EE4CF",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

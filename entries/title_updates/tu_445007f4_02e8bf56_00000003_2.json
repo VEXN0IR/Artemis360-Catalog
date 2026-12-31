@@ -1,0 +1,25 @@
+{
+  "id": "tu_445007f4_02e8bf56_00000003_2",
+  "title": "Onechambara Z Kagura(お姉チャンバラZ ～カグラ～) · Title Update 2",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU2",
+  "title_id": "445007F4",
+  "media_id": "02E8BF56",
+  "base_version": "00000003",
+  "package_type": "raw_tu",
+  "tu_file": "TU_12501VK_000000C000000.00000000000G3",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=23425",
+  "size_bytes": 757760,
+  "added_date": "2013-12-27",
+  "description": "Official title update 2 for the disc with media ID 02E8BF56 (base version 00000003), from XboxUnity.",
+  "_unity": {
+    "tuid": "23425",
+    "xboxunity_media": "02E8BF56",
+    "xboxunity_base": "00000003",
+    "xboxunity_hash": "E5E2F65046C248241A858743661EAC6003CC8581",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "retro-pixel-racers-584e07d2-v0.0.0.0",
+  "title": "Retro Pixel Racers",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Retro Pixel Racers (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Retro%20Pixel%20Racers_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 4890822,
+  "sha1": "8BF0222758C1FCC722D83488968FDE80F8FD615B",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

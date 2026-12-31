@@ -1,0 +1,15 @@
+{
+  "id": "545408a7-grand-theft-auto-v",
+  "title": "Grand Theft Auto V",
+  "name": "Grand Theft Auto V",
+  "title_id": "545408A7",
+  "game_title": "GTA V",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Grand%20Theft%20Auto%20V_545408A7.zip",
+  "size_bytes": 10148972502,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

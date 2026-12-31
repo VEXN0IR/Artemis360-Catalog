@@ -1,0 +1,19 @@
+{
+  "id": "pixel-man-585502fe-v0.0.0.0",
+  "title": "Pixel Man",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Pixel Man (Title ID: 585502FE, v0.0.0.0).",
+  "title_id": "585502FE",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Pixel%20Man_585502FE_v0.0.0.0.zip",
+  "size_bytes": 311494,
+  "sha1": "4DB537D067FDE40F02B28E4976A847EB4E9D255A",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

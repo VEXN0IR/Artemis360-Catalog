@@ -1,0 +1,19 @@
+{
+  "id": "nba-street-homecourt-454107f7-v0.0.0.6",
+  "title": "NBA Street Homecourt",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.6",
+  "description": "NBA Street Homecourt (Title ID: 454107F7, v0.0.0.6).",
+  "title_id": "454107F7",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_6/NBA%20Street%20Homecourt_454107F7_v0.0.0.6.zip",
+  "size_bytes": 4660830502,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "1D1C44303030995217A9F2A6E57E342538E8C01B",
+  "requires_auth": false
+}

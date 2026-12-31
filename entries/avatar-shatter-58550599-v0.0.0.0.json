@@ -1,0 +1,19 @@
+{
+  "id": "avatar-shatter-58550599-v0.0.0.0",
+  "title": "Avatar Shatter",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Avatar Shatter (Title ID: 58550599, v0.0.0.0).",
+  "title_id": "58550599",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Avatar%20Shatter_58550599_v0.0.0.0.zip",
+  "size_bytes": 23179462,
+  "sha1": "D300DAED95D7A1C4C0CCF3E757FB84E791F9F4EE",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

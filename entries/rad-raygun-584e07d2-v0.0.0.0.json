@@ -1,0 +1,19 @@
+{
+  "id": "rad-raygun-584e07d2-v0.0.0.0",
+  "title": "Rad Raygun",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Rad Raygun (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Rad%20Raygun_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 48836806,
+  "sha1": "1EB79BB0E5CEB04CAB6B1026D4DFC718C45A3F6F",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

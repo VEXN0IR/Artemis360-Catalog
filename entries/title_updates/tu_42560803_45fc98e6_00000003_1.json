@@ -1,0 +1,25 @@
+{
+  "id": "tu_42560803_45fc98e6_00000003_1",
+  "title": "Disney Universe · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "42560803",
+  "media_id": "45FC98E6",
+  "base_version": "00000003",
+  "package_type": "raw_tu",
+  "tu_file": "TU_115C203_000000C000000.0000000000083",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=24420",
+  "size_bytes": 942080,
+  "added_date": "2015-11-05",
+  "description": "Official title update 1 for the disc with media ID 45FC98E6 (base version 00000003), from XboxUnity.",
+  "_unity": {
+    "tuid": "24420",
+    "xboxunity_media": "45FC98E6",
+    "xboxunity_base": "00000003",
+    "xboxunity_hash": "847D5DE1217A463220D594BEB161E293ADF00AD5",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "qbtron-3d-584e07d2-v0.0.0.0",
+  "title": "QbTron 3D",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "QbTron 3D (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/QbTron%203D_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 33943750,
+  "sha1": "33F7BC0ADFB461B9BC5F12A1B858CBE9FD16A1C9",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,25 @@
+{
+  "id": "tu_475207f6_5e421396_00000001_1",
+  "title": "Mamoru-Kun (まもるクンは呪われてしまった！) · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "475207F6",
+  "media_id": "5E421396",
+  "base_version": "00000001",
+  "package_type": "raw_tu",
+  "tu_file": "TU_13L41VM_0000004000000.0000000000081",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=21259",
+  "size_bytes": 1286144,
+  "added_date": "2011-06-08",
+  "description": "Official title update 1 for the disc with media ID 5E421396 (base version 00000001), from XboxUnity.",
+  "_unity": {
+    "tuid": "21259",
+    "xboxunity_media": "5E421396",
+    "xboxunity_base": "00000001",
+    "xboxunity_hash": "39974F3846A15D3B73F6CC361DC2D44817598063",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

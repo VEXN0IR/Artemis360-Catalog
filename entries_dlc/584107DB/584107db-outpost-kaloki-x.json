@@ -1,0 +1,15 @@
+{
+  "id": "584107db-outpost-kaloki-x",
+  "title": "Outpost Kaloki X",
+  "name": "Outpost Kaloki X",
+  "title_id": "584107DB",
+  "game_title": "Outpost Kaloki X",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Outpost%20Kaloki%20X_584107DB.zip",
+  "size_bytes": 3937328,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

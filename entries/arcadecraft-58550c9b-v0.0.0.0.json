@@ -1,0 +1,19 @@
+{
+  "id": "arcadecraft-58550c9b-v0.0.0.0",
+  "title": "Arcadecraft",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Arcadecraft (Title ID: 58550C9B, v0.0.0.0).",
+  "title_id": "58550C9B",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Arcadecraft_58550C9B_v0.0.0.0.zip",
+  "size_bytes": 111280326,
+  "sha1": "4D6A99F1ED70092F7F7136B7BC23CD313F12B168",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

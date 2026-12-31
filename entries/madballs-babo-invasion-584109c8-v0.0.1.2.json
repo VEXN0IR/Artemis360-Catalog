@@ -1,0 +1,19 @@
+{
+  "id": "madballs-babo-invasion-584109c8-v0.0.1.2",
+  "title": "Madballs Babo Invasion",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.1.2",
+  "description": "Madballs Babo Invasion (Title ID: 584109C8, v0.0.1.2).",
+  "title_id": "584109C8",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Madballs%20Babo%20Invasion_584109C8_v0.0.1.2.zip",
+  "size_bytes": 251809990,
+  "sha1": "A3ACC1E6F26650E253BB716F69E93016F651383A",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

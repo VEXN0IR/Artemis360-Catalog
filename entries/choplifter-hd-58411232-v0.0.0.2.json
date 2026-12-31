@@ -1,0 +1,19 @@
+{
+  "id": "choplifter-hd-58411232-v0.0.0.2",
+  "title": "Choplifter HD",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.2",
+  "description": "Choplifter HD (Title ID: 58411232, v0.0.0.2).",
+  "title_id": "58411232",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Choplifter%20HD_58411232_v0.0.0.2.zip",
+  "size_bytes": 1464938694,
+  "sha1": "8A2B44139F49A4A9970548720383A9425433565B",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

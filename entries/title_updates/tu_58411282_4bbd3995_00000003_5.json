@@ -1,0 +1,25 @@
+{
+  "id": "tu_58411282_4bbd3995_00000003_5",
+  "title": "Guardians of Middle-earth · Title Update 5",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU5",
+  "title_id": "58411282",
+  "media_id": "4BBD3995",
+  "base_version": "00000003",
+  "package_type": "raw_tu",
+  "tu_file": "TU_1C424K2_000000C000000.0000000000183",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=23557",
+  "size_bytes": 2555904,
+  "added_date": "2014-03-16",
+  "description": "Official title update 5 for the disc with media ID 4BBD3995 (base version 00000003), from XboxUnity.",
+  "_unity": {
+    "tuid": "23557",
+    "xboxunity_media": "4BBD3995",
+    "xboxunity_base": "00000003",
+    "xboxunity_hash": "A710BB8350790173E033086140206F05C7B48047",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

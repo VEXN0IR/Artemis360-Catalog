@@ -1,0 +1,19 @@
+{
+  "id": "anim-puzzles-58550e54-v0.0.0.0",
+  "title": "Anim Puzzles",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Anim Puzzles (Title ID: 58550E54, v0.0.0.0).",
+  "title_id": "58550E54",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Anim%20Puzzles_58550E54_v0.0.0.0.zip",
+  "size_bytes": 137449670,
+  "sha1": "DD96380A5A90DA684F53A5A0B5FFFFFF46288832",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

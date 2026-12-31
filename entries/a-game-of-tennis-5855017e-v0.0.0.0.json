@@ -1,0 +1,19 @@
+{
+  "id": "a-game-of-tennis-5855017e-v0.0.0.0",
+  "title": "A Game of Tennis",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "A Game of Tennis (Title ID: 5855017E, v0.0.0.0).",
+  "title_id": "5855017E",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/A%20Game%20of%20Tennis_5855017E_v0.0.0.0.zip",
+  "size_bytes": 815302,
+  "sha1": "6957F8AF7127139067E3B90F97BAB58236A1DB4D",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

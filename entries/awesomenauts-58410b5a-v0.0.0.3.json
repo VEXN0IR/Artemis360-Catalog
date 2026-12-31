@@ -1,0 +1,19 @@
+{
+  "id": "awesomenauts-58410b5a-v0.0.0.3",
+  "title": "Awesomenauts",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.3",
+  "description": "Awesomenauts (Title ID: 58410B5A, v0.0.0.3).",
+  "title_id": "58410B5A",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Awesomenauts_58410B5A_v0.0.0.3.zip",
+  "size_bytes": 566284486,
+  "sha1": "1BE377A879320DF62AE227E4D0AFAA8829428CDD",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

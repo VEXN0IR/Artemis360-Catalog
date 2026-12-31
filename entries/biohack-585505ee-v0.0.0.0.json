@@ -1,0 +1,19 @@
+{
+  "id": "biohack-585505ee-v0.0.0.0",
+  "title": "BioHack",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "BioHack (Title ID: 585505EE, v0.0.0.0).",
+  "title_id": "585505EE",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/BioHack_585505EE_v0.0.0.0.zip",
+  "size_bytes": 19898566,
+  "sha1": "615CC36AA3CD6066B97A6B627A0D6C91E38E82D9",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

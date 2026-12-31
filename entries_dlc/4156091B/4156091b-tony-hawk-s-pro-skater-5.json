@@ -1,0 +1,15 @@
+{
+  "id": "4156091b-tony-hawk-s-pro-skater-5",
+  "title": "Tony Hawk's Pro Skater 5",
+  "name": "Tony Hawk's Pro Skater 5",
+  "title_id": "4156091B",
+  "game_title": "Pro Skater™ 5",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Tony%20Hawk%27s%20Pro%20Skater%205_4156091B.zip",
+  "size_bytes": 57594,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

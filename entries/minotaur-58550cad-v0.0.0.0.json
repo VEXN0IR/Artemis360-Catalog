@@ -1,0 +1,19 @@
+{
+  "id": "minotaur-58550cad-v0.0.0.0",
+  "title": "Minotaur",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Minotaur (Title ID: 58550CAD, v0.0.0.0).",
+  "title_id": "58550CAD",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Minotaur_58550CAD_v0.0.0.0.zip",
+  "size_bytes": 124915910,
+  "sha1": "7EA0962D481D3BE568BFED0023F69A806AF5B978",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

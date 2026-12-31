@@ -1,0 +1,19 @@
+{
+  "id": "metronome-hd-5855044e-v0.0.0.0",
+  "title": "Metronome HD",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Metronome HD (Title ID: 5855044E, v0.0.0.0).",
+  "title_id": "5855044E",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Metronome%20HD_5855044E_v0.0.0.0.zip",
+  "size_bytes": 29524166,
+  "sha1": "3BED9A83AE5D80F1C8E5ECBF879682CD7B663E5E",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

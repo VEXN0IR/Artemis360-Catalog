@@ -1,0 +1,19 @@
+{
+  "id": "dogfight-1942-58411265-v0.0.0.2",
+  "title": "Dogfight 1942",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.2",
+  "description": "Dogfight 1942 (Title ID: 58411265, v0.0.0.2).",
+  "title_id": "58411265",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Dogfight%201942_58411265_v0.0.0.2.zip",
+  "size_bytes": 2139910342,
+  "sha1": "452D9A2491F967646CE919AAF30D94FA001CA89A",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

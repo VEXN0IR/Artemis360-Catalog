@@ -1,0 +1,19 @@
+{
+  "id": "t-kara-puzzles-584e07d2-v0.0.0.0",
+  "title": "T-Kara Puzzles",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "T-Kara Puzzles (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/T-Kara%20Puzzles_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 21090502,
+  "sha1": "20BE52F4BA3A8466DAA1A0D0F839B21F11B1C40B",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

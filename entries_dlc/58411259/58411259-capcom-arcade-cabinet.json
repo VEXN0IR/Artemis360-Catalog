@@ -1,0 +1,15 @@
+{
+  "id": "58411259-capcom-arcade-cabinet",
+  "title": "CAPCOM ARCADE CABINET",
+  "name": "CAPCOM ARCADE CABINET",
+  "title_id": "58411259",
+  "game_title": "CAPCOM ARCADE CABINET",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/CAPCOM%20ARCADE%20CABINET_58411259.zip",
+  "size_bytes": 7581156,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

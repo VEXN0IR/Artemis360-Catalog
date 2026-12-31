@@ -1,0 +1,19 @@
+{
+  "id": "moon-taxi-585504d8-v0.0.0.0",
+  "title": "Moon Taxi",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Moon Taxi (Title ID: 585504D8, v0.0.0.0).",
+  "title_id": "585504D8",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Moon%20Taxi_585504D8_v0.0.0.0.zip",
+  "size_bytes": 119165126,
+  "sha1": "01F2E51119D5919F44FCC2202184E01CE73A3306",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

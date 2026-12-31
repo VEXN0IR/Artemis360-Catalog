@@ -1,0 +1,19 @@
+{
+  "id": "viva-pinata-party-animals-4d530819-v0.0.0.3",
+  "title": "Viva Piñata Party Animals",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.3",
+  "description": "Viva Piñata Party Animals (Title ID: 4D530819, v0.0.0.3).",
+  "title_id": "4D530819",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_8/Viva%20Pi%C3%B1ata%20Party%20Animals_4D530819_v0.0.0.3.zip",
+  "size_bytes": 4586000678,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "187E925579B8DE8DD91F79668E09389C4EA6013E",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "trials-evolution-58410aad-v0.0.0.3",
+  "title": "Trials Evolution",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Demos",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.3",
+  "description": "Trials Evolution (Title ID: 58410AAD, v0.0.0.3).",
+  "title_id": "58410AAD",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_game_trials/Trials%20Evolution_58410AAD_v0.0.0.3.zip",
+  "size_bytes": 1316257990,
+  "sha1": "B5C042B4D9C3509A510197F1183F64BE1BD6F9EC",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

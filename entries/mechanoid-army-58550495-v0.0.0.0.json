@@ -1,0 +1,19 @@
+{
+  "id": "mechanoid-army-58550495-v0.0.0.0",
+  "title": "Mechanoid Army",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Mechanoid Army (Title ID: 58550495, v0.0.0.0).",
+  "title_id": "58550495",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Mechanoid%20Army_58550495_v0.0.0.0.zip",
+  "size_bytes": 241557702,
+  "sha1": "4980273E105874B98628746237B0456C57119FF0",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

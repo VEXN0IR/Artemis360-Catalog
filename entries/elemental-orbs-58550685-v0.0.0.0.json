@@ -1,0 +1,19 @@
+{
+  "id": "elemental-orbs-58550685-v0.0.0.0",
+  "title": "EleMental Orbs",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "EleMental Orbs (Title ID: 58550685, v0.0.0.0).",
+  "title_id": "58550685",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/EleMental%20Orbs_58550685_v0.0.0.0.zip",
+  "size_bytes": 16314566,
+  "sha1": "B6E99284636856640144D639B575D489775CEB46",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

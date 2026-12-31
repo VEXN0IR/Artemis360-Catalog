@@ -1,0 +1,19 @@
+{
+  "id": "ace-of-dynamites-585508eb-v0.0.0.0",
+  "title": "Ace of Dynamites",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Ace of Dynamites (Title ID: 585508EB, v0.0.0.0).",
+  "title_id": "585508EB",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Ace%20of%20Dynamites_585508EB_v0.0.0.0.zip",
+  "size_bytes": 7504070,
+  "sha1": "70C18B736890F5B6C009CDA9E19DD8457D3ACCBE",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

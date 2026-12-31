@@ -1,0 +1,19 @@
+{
+  "id": "tug-of-four-584e07d2-v0.0.0.0",
+  "title": "Tug of Four",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Tug of Four (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Tug%20of%20Four_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 53219526,
+  "sha1": "45485627395B64CA3BF2F3722FA1250F2428B770",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

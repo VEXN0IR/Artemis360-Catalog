@@ -1,0 +1,25 @@
+{
+  "id": "tu_57520829_42636452_00000005_7",
+  "title": "Injustice: Gods Among Us · Title Update 7",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU7",
+  "title_id": "57520829",
+  "media_id": "42636452",
+  "base_version": "00000005",
+  "package_type": "raw_tu",
+  "tu_file": "tu00000005_00000000",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=24553",
+  "size_bytes": 7942144,
+  "added_date": "2026-06-08",
+  "description": "Official title update 7 for the disc with media ID 42636452 (base version 00000005), from XboxUnity.",
+  "_unity": {
+    "tuid": "24553",
+    "xboxunity_media": "42636452",
+    "xboxunity_base": "00000005",
+    "xboxunity_hash": "9C2C386FDA2CA839F8AF3742E51B3F7DF1B3B8DC",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

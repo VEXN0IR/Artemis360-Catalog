@@ -1,0 +1,19 @@
+{
+  "id": "get-your-cell-together-58550d33-v0.0.0.0",
+  "title": "Get Your Cell Together",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Get Your Cell Together (Title ID: 58550D33, v0.0.0.0).",
+  "title_id": "58550D33",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Get%20Your%20Cell%20Together_58550D33_v0.0.0.0.zip",
+  "size_bytes": 19865798,
+  "sha1": "854C976B1B989EFC8E4C0B42EDA80ACFB951949E",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

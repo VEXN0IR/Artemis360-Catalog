@@ -1,0 +1,19 @@
+{
+  "id": "barf-and-beer-5855018e-v0.0.0.0",
+  "title": "Barf And Beer",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Barf And Beer (Title ID: 5855018E, v0.0.0.0).",
+  "title_id": "5855018E",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Barf%20And%20Beer_5855018E_v0.0.0.0.zip",
+  "size_bytes": 3297478,
+  "sha1": "6E2DAAFA687FF7486727ECE495411260AF55CA84",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

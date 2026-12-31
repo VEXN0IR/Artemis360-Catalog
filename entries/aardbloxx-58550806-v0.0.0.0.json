@@ -1,0 +1,19 @@
+{
+  "id": "aardbloxx-58550806-v0.0.0.0",
+  "title": "AardBloxX",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "AardBloxX (Title ID: 58550806, v0.0.0.0).",
+  "title_id": "58550806",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/AardBloxX_58550806_v0.0.0.0.zip",
+  "size_bytes": 30982342,
+  "sha1": "E5AC2755E28757F2C4615E4C99CADBD5614A24B1",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

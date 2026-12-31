@@ -1,0 +1,19 @@
+{
+  "id": "dossun-island-58550521-v0.0.0.0",
+  "title": "Dossun Island",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Dossun Island (Title ID: 58550521, v0.0.0.0).",
+  "title_id": "58550521",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Dossun%20Island_58550521_v0.0.0.0.zip",
+  "size_bytes": 8667334,
+  "sha1": "BA3C2675FCEBE6A7F3E323390C4D026A63A75B50",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,15 @@
+{
+  "id": "58410a7d-nba-jam",
+  "title": "NBA JAM",
+  "name": "NBA JAM",
+  "title_id": "58410A7D",
+  "game_title": "NBA JAM",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/NBA%20JAM_58410A7D.zip",
+  "size_bytes": 57570,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

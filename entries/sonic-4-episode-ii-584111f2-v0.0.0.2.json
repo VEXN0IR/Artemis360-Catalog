@@ -1,0 +1,19 @@
+{
+  "id": "sonic-4-episode-ii-584111f2-v0.0.0.2",
+  "title": "SONIC 4 Episode II",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.2",
+  "description": "SONIC 4 Episode II (Title ID: 584111F2, v0.0.0.2).",
+  "title_id": "584111F2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/SONIC%204%20Episode%20II_584111F2_v0.0.0.2.zip",
+  "size_bytes": 434385094,
+  "sha1": "FD9C7E5E68C57E1B0D35068519086983A19FD93C",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,15 @@
+{
+  "id": "58410841-3d-ultratm-minigolf",
+  "title": "3D Ultra™ Minigolf",
+  "name": "3D Ultra™ Minigolf",
+  "title_id": "58410841",
+  "game_title": "3D Ultra Minigolf",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/3D%20Ultra%E2%84%A2%20Minigolf_58410841.zip",
+  "size_bytes": 24477976,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

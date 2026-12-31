@@ -1,0 +1,15 @@
+{
+  "id": "555308c5-south-park-the-stick-of-truth",
+  "title": "South Park The Stick of Truth",
+  "name": "South Park The Stick of Truth",
+  "title_id": "555308C5",
+  "game_title": "The Stick of Truth",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/South%20Park%20The%20Stick%20of%20Truth_555308C5.zip",
+  "size_bytes": 172818,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

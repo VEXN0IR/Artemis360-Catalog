@@ -1,0 +1,19 @@
+{
+  "id": "lego-indiana-jones-2-the-adventure-continues-4c4107ed-v0.0.0",
+  "title": "LEGO Indiana Jones 2 The Adventure Continues",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.2",
+  "description": "LEGO Indiana Jones 2 The Adventure Continues (Title ID: 4C4107ED, v0.0.0.2).",
+  "title_id": "4C4107ED",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_5/LEGO%20Indiana%20Jones%202%20The%20Adventure%20Continues_4C4107ED_v0.0.0.2.zip",
+  "size_bytes": 6009770278,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "18F3D0AE31AF368F65D1F2616338AA6BE870922A",
+  "requires_auth": false
+}

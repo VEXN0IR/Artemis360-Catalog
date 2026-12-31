@@ -1,0 +1,15 @@
+{
+  "id": "415607ff-007-quantum-of-solace",
+  "title": "007 Quantum of Solace",
+  "name": "007 Quantum of Solace",
+  "title_id": "415607FF",
+  "game_title": "Quantum of Solace",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/007%20Quantum%20of%20Solace_415607FF.zip",
+  "size_bytes": 162746600,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

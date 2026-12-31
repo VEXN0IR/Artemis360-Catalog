@@ -1,0 +1,19 @@
+{
+  "id": "lodestar-1000-5855035d-v0.0.0.0",
+  "title": "Lodestar 1000",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Lodestar 1000 (Title ID: 5855035D, v0.0.0.0).",
+  "title_id": "5855035D",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Lodestar%201000_5855035D_v0.0.0.0.zip",
+  "size_bytes": 28643526,
+  "sha1": "A556967D1EBCEF899ADAB30C4E9DC777B5C790F9",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

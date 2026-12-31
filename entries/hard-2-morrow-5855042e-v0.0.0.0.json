@@ -1,0 +1,19 @@
+{
+  "id": "hard-2-morrow-5855042e-v0.0.0.0",
+  "title": "Hard 2 Morrow",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Hard 2 Morrow (Title ID: 5855042E, v0.0.0.0).",
+  "title_id": "5855042E",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Hard%202%20Morrow_5855042E_v0.0.0.0.zip",
+  "size_bytes": 70623430,
+  "sha1": "16A9DA731EFFCD21801B6152D259A3B057EC260F",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

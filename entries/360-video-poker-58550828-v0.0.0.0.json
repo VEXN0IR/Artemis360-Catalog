@@ -1,0 +1,19 @@
+{
+  "id": "360-video-poker-58550828-v0.0.0.0",
+  "title": "360 Video Poker",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "360 Video Poker (Title ID: 58550828, v0.0.0.0).",
+  "title_id": "58550828",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/360%20Video%20Poker_58550828_v0.0.0.0.zip",
+  "size_bytes": 1904838,
+  "sha1": "1E0F0350D88C0ED04F04731572A2728744415E55",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "crystal-skies-58550b46-v0.0.0.0",
+  "title": "Crystal Skies",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Crystal Skies (Title ID: 58550B46, v0.0.0.0).",
+  "title_id": "58550B46",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Crystal%20Skies_58550B46_v0.0.0.0.zip",
+  "size_bytes": 16117958,
+  "sha1": "15AE69AEDE2C50EFE802056C9E5DD1A34ECE5B72",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

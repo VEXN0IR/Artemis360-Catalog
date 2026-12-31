@@ -1,0 +1,19 @@
+{
+  "id": "s.d.g.t-584e07d2-v0.0.0.0",
+  "title": "S.D.G.T",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "S.D.G.T (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/S.D.G.T_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 144904390,
+  "sha1": "C0F5BBA0DFFFC6179DF332E30F370A92D3CC1AE0",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "bobby-585509d7-v0.0.0.0",
+  "title": "Bobby",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Bobby (Title ID: 585509D7, v0.0.0.0).",
+  "title_id": "585509D7",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Bobby_585509D7_v0.0.0.0.zip",
+  "size_bytes": 5128390,
+  "sha1": "AD1E896DCED4A8C0F1177DFD9791FC437F6E13D3",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,25 @@
+{
+  "id": "tu_5841143e_6d232d44_00000009_1",
+  "title": "Guncraft · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "5841143E",
+  "media_id": "6D232D44",
+  "base_version": "00000009",
+  "package_type": "raw_tu",
+  "tu_file": "TU_1C4251U_0000014000000.0000000000089",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=24365",
+  "size_bytes": 2125824,
+  "added_date": "2015-08-12",
+  "description": "Official title update 1 for the disc with media ID 6D232D44 (base version 00000009), from XboxUnity.",
+  "_unity": {
+    "tuid": "24365",
+    "xboxunity_media": "6D232D44",
+    "xboxunity_base": "00000009",
+    "xboxunity_hash": "A73F07B76FD9163C77F51D30D7CAA0A83847410F",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

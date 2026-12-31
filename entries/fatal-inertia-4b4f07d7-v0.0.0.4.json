@@ -1,0 +1,19 @@
+{
+  "id": "fatal-inertia-4b4f07d7-v0.0.0.4",
+  "title": "Fatal Inertia",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.4",
+  "description": "Fatal Inertia (Title ID: 4B4F07D7, v0.0.0.4).",
+  "title_id": "4B4F07D7",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_4/Fatal%20Inertia_4B4F07D7_v0.0.0.4.zip",
+  "size_bytes": 1093263558,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "DC7DE0330E059BD72FE4B9C9D606485802A0234D",
+  "requires_auth": false
+}

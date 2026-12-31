@@ -1,0 +1,15 @@
+{
+  "id": "5841129a-castlestorm",
+  "title": "CastleStorm",
+  "name": "CastleStorm",
+  "title_id": "5841129A",
+  "game_title": "CastleStorm",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/CastleStorm_5841129A.zip",
+  "size_bytes": 149860808,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

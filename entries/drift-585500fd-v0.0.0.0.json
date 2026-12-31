@@ -1,0 +1,19 @@
+{
+  "id": "drift-585500fd-v0.0.0.0",
+  "title": "Drift",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Drift (Title ID: 585500FD, v0.0.0.0).",
+  "title_id": "585500FD",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Drift_585500FD_v0.0.0.0.zip",
+  "size_bytes": 19742918,
+  "sha1": "612BCF00F862B7C3893A0384AB84D4215CEE3724",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

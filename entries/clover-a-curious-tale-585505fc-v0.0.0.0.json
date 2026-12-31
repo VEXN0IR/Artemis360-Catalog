@@ -1,0 +1,19 @@
+{
+  "id": "clover-a-curious-tale-585505fc-v0.0.0.0",
+  "title": "Clover A Curious Tale",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Clover A Curious Tale (Title ID: 585505FC, v0.0.0.0).",
+  "title_id": "585505FC",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Clover%20A%20Curious%20Tale_585505FC_v0.0.0.0.zip",
+  "size_bytes": 110964934,
+  "sha1": "FEFB708D73CF170AB4A46879FA89E45998DD76A5",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "freak-out-58550722-v0.0.0.0",
+  "title": "Freak Out",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Freak Out (Title ID: 58550722, v0.0.0.0).",
+  "title_id": "58550722",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Freak%20Out_58550722_v0.0.0.0.zip",
+  "size_bytes": 9306310,
+  "sha1": "8B50514140D94B133BB0DE1EFEDFFDA09A5F016C",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

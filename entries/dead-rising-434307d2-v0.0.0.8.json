@@ -1,0 +1,19 @@
+{
+  "id": "dead-rising-434307d2-v0.0.0.8",
+  "title": "Dead Rising",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.8",
+  "description": "Dead Rising (Title ID: 434307D2, v0.0.0.8).",
+  "title_id": "434307D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_3/Dead%20Rising_434307D2_v0.0.0.8.zip",
+  "size_bytes": 6381469990,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "14680EC895D1E804300D14132E9151E91505D9FB",
+  "requires_auth": false
+}

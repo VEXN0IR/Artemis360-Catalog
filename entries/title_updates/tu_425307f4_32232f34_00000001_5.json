@@ -1,0 +1,25 @@
+{
+  "id": "tu_425307f4_32232f34_00000001_5",
+  "title": "The Evil Within · Title Update 5",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU5",
+  "title_id": "425307F4",
+  "media_id": "32232F34",
+  "base_version": "00000001",
+  "package_type": "raw_tu",
+  "tu_file": "tu00000001_00000000",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=24352",
+  "size_bytes": 36483072,
+  "added_date": "2015-07-11",
+  "description": "Official title update 5 for the disc with media ID 32232F34 (base version 00000001), from XboxUnity.",
+  "_unity": {
+    "tuid": "24352",
+    "xboxunity_media": "32232F34",
+    "xboxunity_base": "00000001",
+    "xboxunity_hash": "2BD9A4F0E59477FB10DB78A381C3D61FDB4CAF6F",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

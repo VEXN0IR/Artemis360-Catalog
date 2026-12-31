@@ -1,0 +1,19 @@
+{
+  "id": "wik-fable-of-souls-584107dd-v0.0.0.0",
+  "title": "Wik Fable of Souls",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Wik Fable of Souls (Title ID: 584107DD, v0.0.0.0).",
+  "title_id": "584107DD",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Wik%20Fable%20of%20Souls_584107DD_v0.0.0.0.zip",
+  "size_bytes": 23621830,
+  "sha1": "6FF3A7AE4FEEFC9791A41E69FA664E8498185CB7",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

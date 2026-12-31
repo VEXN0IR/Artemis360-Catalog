@@ -1,0 +1,19 @@
+{
+  "id": "jewellcity-58550e72-v0.0.0.0",
+  "title": "JewellCity",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "JewellCity (Title ID: 58550E72, v0.0.0.0).",
+  "title_id": "58550E72",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/JewellCity_58550E72_v0.0.0.0.zip",
+  "size_bytes": 2818246,
+  "sha1": "9C45CE793FD033B35372EB67DDE29C5339F62043",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

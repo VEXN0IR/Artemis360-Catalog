@@ -1,0 +1,19 @@
+{
+  "id": "the-keep-zombie-horde-584e07d2-v0.0.0.0",
+  "title": "The Keep Zombie Horde",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "The Keep Zombie Horde (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/The%20Keep%20Zombie%20Horde_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 128209094,
+  "sha1": "BC827746500D247DDC398C24BB08121286395927",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

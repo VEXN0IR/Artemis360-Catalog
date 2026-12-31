@@ -1,0 +1,25 @@
+{
+  "id": "tu_41560871_2e8b7fe2_00000103_2",
+  "title": "Guitar Hero VIP Pass · Title Update 2",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU2",
+  "title_id": "41560871",
+  "media_id": "2E8B7FE2",
+  "base_version": "00000103",
+  "package_type": "raw_tu",
+  "tu_file": "TU_10LC23H_000010C000000.00000000000G3",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=22437",
+  "size_bytes": 737280,
+  "added_date": "2012-07-09",
+  "description": "Official title update 2 for the disc with media ID 2E8B7FE2 (base version 00000103), from XboxUnity.",
+  "_unity": {
+    "tuid": "22437",
+    "xboxunity_media": "2E8B7FE2",
+    "xboxunity_base": "00000103",
+    "xboxunity_hash": "94D2DC6FA0F8023006465E80D2BAC64D39239A73",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

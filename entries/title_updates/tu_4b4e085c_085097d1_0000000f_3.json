@@ -1,0 +1,25 @@
+{
+  "id": "tu_4b4e085c_085097d1_0000000f_3",
+  "title": "METAL GEAR SOLID V: GROUND ZEROES · Title Update 3",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU3",
+  "title_id": "4B4E085C",
+  "media_id": "085097D1",
+  "base_version": "0000000F",
+  "package_type": "raw_tu",
+  "tu_file": "tu0000000f_00000000",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=24059",
+  "size_bytes": 186908672,
+  "added_date": "2014-12-16",
+  "description": "Official title update 3 for the disc with media ID 085097D1 (base version 0000000F), from XboxUnity.",
+  "_unity": {
+    "tuid": "24059",
+    "xboxunity_media": "085097D1",
+    "xboxunity_base": "0000000F",
+    "xboxunity_hash": "34309661FFE04C40ED9F5B3A5165B66E146B6422",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

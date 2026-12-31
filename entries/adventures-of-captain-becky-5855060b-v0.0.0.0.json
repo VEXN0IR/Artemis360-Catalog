@@ -1,0 +1,19 @@
+{
+  "id": "adventures-of-captain-becky-5855060b-v0.0.0.0",
+  "title": "ADVENTURES of CAPTAIN Becky",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "ADVENTURES of CAPTAIN Becky (Title ID: 5855060B, v0.0.0.0).",
+  "title_id": "5855060B",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/ADVENTURES%20of%20CAPTAIN%20Becky_5855060B_v0.0.0.0.zip",
+  "size_bytes": 47087814,
+  "sha1": "F72CE63F171AF66D56353A96B2E0034FA5D30E75",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

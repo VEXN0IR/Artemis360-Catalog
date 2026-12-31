@@ -1,0 +1,19 @@
+{
+  "id": "drooop-5855046e-v0.0.0.0",
+  "title": "Drooop!!",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Drooop!! (Title ID: 5855046E, v0.0.0.0).",
+  "title_id": "5855046E",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Drooop%21%21_5855046E_v0.0.0.0.zip",
+  "size_bytes": 8028358,
+  "sha1": "000D01610BCE5C4F649446D1C6669B8D253070AD",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

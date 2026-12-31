@@ -1,0 +1,19 @@
+{
+  "id": "kinetic-kube-s-58550836-v0.0.0.0",
+  "title": "Kinetic Kube S",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Kinetic Kube S (Title ID: 58550836, v0.0.0.0).",
+  "title_id": "58550836",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Kinetic%20Kube%20S_58550836_v0.0.0.0.zip",
+  "size_bytes": 32559302,
+  "sha1": "9CA46283CAF878EB375CD82E926D59FFA2043234",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

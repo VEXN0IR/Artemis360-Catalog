@@ -1,0 +1,19 @@
+{
+  "id": "motorheat-58550457-v0.0.0.0",
+  "title": "MotorHEAT",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "MotorHEAT (Title ID: 58550457, v0.0.0.0).",
+  "title_id": "58550457",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/MotorHEAT_58550457_v0.0.0.0.zip",
+  "size_bytes": 27160774,
+  "sha1": "EF671A8C4C577294EF8B0FF72BA16886BDA9C456",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,15 @@
+{
+  "id": "4e4d080a-magnacarta-ii",
+  "title": "Magnacarta II",
+  "name": "Magnacarta II",
+  "title_id": "4E4D080A",
+  "game_title": "Magnacarta2 (マグナカルタ2)",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Magnacarta%20II_4E4D080A.zip",
+  "size_bytes": 92830016,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "5minrpg-58550b28-v0.0.0.0",
+  "title": "5MinRPG",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "5MinRPG (Title ID: 58550B28, v0.0.0.0).",
+  "title_id": "58550B28",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/5MinRPG_58550B28_v0.0.0.0.zip",
+  "size_bytes": 41681094,
+  "sha1": "F5B27E5EAACBF631F3EEC4890A864E9B3DD1C1C5",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

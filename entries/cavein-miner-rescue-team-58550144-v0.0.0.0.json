@@ -1,0 +1,19 @@
+{
+  "id": "cavein-miner-rescue-team-58550144-v0.0.0.0",
+  "title": "CaveIn - Miner Rescue Team",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "CaveIn - Miner Rescue Team (Title ID: 58550144, v0.0.0.0).",
+  "title_id": "58550144",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/CaveIn%20-%20Miner%20Rescue%20Team_58550144_v0.0.0.0.zip",
+  "size_bytes": 49180870,
+  "sha1": "B986FA956D0109886989BA27ADB9B7681B54768D",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,15 @@
+{
+  "id": "4b4e07d1-rumble-roses-xx",
+  "title": "Rumble Roses XX",
+  "name": "Rumble Roses XX",
+  "title_id": "4B4E07D1",
+  "game_title": "Rumble Roses XX",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Rumble%20Roses%20XX_4B4E07D1.zip",
+  "size_bytes": 2264575970,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

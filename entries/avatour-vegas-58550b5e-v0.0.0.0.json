@@ -1,0 +1,19 @@
+{
+  "id": "avatour-vegas-58550b5e-v0.0.0.0",
+  "title": "AVATOUR - VEGAS",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "AVATOUR - VEGAS (Title ID: 58550B5E, v0.0.0.0).",
+  "title_id": "58550B5E",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/AVATOUR%20-%20VEGAS_58550B5E_v0.0.0.0.zip",
+  "size_bytes": 123662534,
+  "sha1": "EB58EFBFA4B32195B1E9951C6EDDA4362C88A8DE",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

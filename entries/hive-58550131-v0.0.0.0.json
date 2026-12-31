@@ -1,0 +1,19 @@
+{
+  "id": "hive-58550131-v0.0.0.0",
+  "title": "Hive",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Hive (Title ID: 58550131, v0.0.0.0).",
+  "title_id": "58550131",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Hive_58550131_v0.0.0.0.zip",
+  "size_bytes": 10207430,
+  "sha1": "3FB3B8249EEEEC558CED1DC1A60ABFF6B03B231B",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

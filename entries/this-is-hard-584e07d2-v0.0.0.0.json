@@ -1,0 +1,19 @@
+{
+  "id": "this-is-hard-584e07d2-v0.0.0.0",
+  "title": "This Is Hard",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "This Is Hard (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/This%20Is%20Hard_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 42942662,
+  "sha1": "3A4090706B82FD0E3B4595A4EDA1074827A6F85A",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

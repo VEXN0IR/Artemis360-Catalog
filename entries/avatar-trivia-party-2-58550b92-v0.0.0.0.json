@@ -1,0 +1,19 @@
+{
+  "id": "avatar-trivia-party-2-58550b92-v0.0.0.0",
+  "title": "Avatar Trivia Party 2",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Avatar Trivia Party 2 (Title ID: 58550B92, v0.0.0.0).",
+  "title_id": "58550B92",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Avatar%20Trivia%20Party%202_58550B92_v0.0.0.0.zip",
+  "size_bytes": 20127942,
+  "sha1": "7701F6E5A0E31CD0C31D200430635AE0115F19B3",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

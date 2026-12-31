@@ -1,0 +1,19 @@
+{
+  "id": "voodoo-dice-58410a52-v0.0.1.1",
+  "title": "Voodoo Dice",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.1.1",
+  "description": "Voodoo Dice (Title ID: 58410A52, v0.0.1.1).",
+  "title_id": "58410A52",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Voodoo%20Dice_58410A52_v0.0.1.1.zip",
+  "size_bytes": 96379078,
+  "sha1": "B04D5DDB46F7E173435D9D8B7B8A7A7133156C31",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

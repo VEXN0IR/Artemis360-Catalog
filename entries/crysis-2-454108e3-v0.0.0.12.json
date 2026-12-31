@@ -1,0 +1,19 @@
+{
+  "id": "crysis-2-454108e3-v0.0.0.12",
+  "title": "Crysis 2",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.12",
+  "description": "Crysis 2 (Title ID: 454108E3, v0.0.0.12).",
+  "title_id": "454108E3",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_2/Crysis%202_454108E3_v0.0.0.12.zip",
+  "size_bytes": 5500932390,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "04C88F150D39E195A70358587766BFE0FA212A77",
+  "requires_auth": false
+}

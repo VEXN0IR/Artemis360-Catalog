@@ -1,0 +1,19 @@
+{
+  "id": "avatar-snowboarding-58550c10-v0.0.0.0",
+  "title": "Avatar Snowboarding",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Avatar Snowboarding (Title ID: 58550C10, v0.0.0.0).",
+  "title_id": "58550C10",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Avatar%20Snowboarding_58550C10_v0.0.0.0.zip",
+  "size_bytes": 50401478,
+  "sha1": "CC292F651E1A5A37C2DFA509EC19A30EE8B24041",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

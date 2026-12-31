@@ -1,0 +1,15 @@
+{
+  "id": "445007f9-earth-defense-force-insect-armageddon",
+  "title": "Earth Defense Force Insect Armageddon",
+  "name": "Earth Defense Force Insect Armageddon",
+  "title_id": "445007F9",
+  "game_title": "Earth Defense Force: IA",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Earth%20Defense%20Force%20Insect%20Armageddon_445007F9.zip",
+  "size_bytes": 115118,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

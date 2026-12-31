@@ -1,0 +1,19 @@
+{
+  "id": "temple-of-dogolrak-584e07d2-v0.0.0.0",
+  "title": "Temple of Dogolrak",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Temple of Dogolrak (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Temple%20of%20Dogolrak_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 88522950,
+  "sha1": "8E0D721FA9BAF1757E983E4669A17D12F38F4EE0",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

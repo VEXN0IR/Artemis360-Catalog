@@ -1,0 +1,19 @@
+{
+  "id": "lifeless-58550dcb-v0.0.0.0",
+  "title": "Lifeless",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Lifeless (Title ID: 58550DCB, v0.0.0.0).",
+  "title_id": "58550DCB",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Lifeless_58550DCB_v0.0.0.0.zip",
+  "size_bytes": 3772614,
+  "sha1": "328B815ABDE59BFDE7C8B5E50694D432527F224C",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

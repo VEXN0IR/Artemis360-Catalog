@@ -1,0 +1,19 @@
+{
+  "id": "figure-8-racing-5855096b-v0.0.0.0",
+  "title": "Figure 8 Racing",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Figure 8 Racing (Title ID: 5855096B, v0.0.0.0).",
+  "title_id": "5855096B",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Figure%208%20Racing_5855096B_v0.0.0.0.zip",
+  "size_bytes": 40014022,
+  "sha1": "30BC26F195FFA948CB83CB76DD865FB9EEBA050E",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

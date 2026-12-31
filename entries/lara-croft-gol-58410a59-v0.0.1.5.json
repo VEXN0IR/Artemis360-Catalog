@@ -1,0 +1,19 @@
+{
+  "id": "lara-croft-gol-58410a59-v0.0.1.5",
+  "title": "Lara Croft GoL",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.1.5",
+  "description": "Lara Croft GoL (Title ID: 58410A59, v0.0.1.5).",
+  "title_id": "58410A59",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Lara%20Croft%20GoL_58410A59_v0.0.1.5.zip",
+  "size_bytes": 2165489958,
+  "sha1": "8B6374320D83823549A78A8B84173AC6C93A7ABA",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "avatar-baseball-5855065b-v0.0.0.0",
+  "title": "Avatar Baseball",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Avatar Baseball (Title ID: 5855065B, v0.0.0.0).",
+  "title_id": "5855065B",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Avatar%20Baseball_5855065B_v0.0.0.0.zip",
+  "size_bytes": 13467846,
+  "sha1": "979EBD7301CD773364DE6D279EAFFC5FCE381A3F",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

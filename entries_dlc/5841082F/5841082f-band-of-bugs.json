@@ -1,0 +1,15 @@
+{
+  "id": "5841082f-band-of-bugs",
+  "title": "Band of Bugs",
+  "name": "Band of Bugs",
+  "title_id": "5841082F",
+  "game_title": "Band of Bugs",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Band%20of%20Bugs_5841082F.zip",
+  "size_bytes": 40957146,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

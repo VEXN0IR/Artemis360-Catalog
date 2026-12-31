@@ -1,0 +1,19 @@
+{
+  "id": "wrc-powerslide-584113d1-v0.0.0.3",
+  "title": "WRC Powerslide",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.3",
+  "description": "WRC Powerslide (Title ID: 584113D1, v0.0.0.3).",
+  "title_id": "584113D1",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/WRC%20Powerslide_584113D1_v0.0.0.3.zip",
+  "size_bytes": 1150918854,
+  "sha1": "FD48FE59F0DEA578EE0560E4EC983234D0D4D27E",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

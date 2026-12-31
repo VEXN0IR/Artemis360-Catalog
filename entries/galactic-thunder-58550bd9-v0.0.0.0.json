@@ -1,0 +1,19 @@
+{
+  "id": "galactic-thunder-58550bd9-v0.0.0.0",
+  "title": "Galactic Thunder",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Galactic Thunder (Title ID: 58550BD9, v0.0.0.0).",
+  "title_id": "58550BD9",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Galactic%20Thunder_58550BD9_v0.0.0.0.zip",
+  "size_bytes": 85758150,
+  "sha1": "76E9F8D3FDC8FD0D6C985DFACB5D9363E40CDE6C",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

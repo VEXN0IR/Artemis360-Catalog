@@ -1,0 +1,19 @@
+{
+  "id": "the-book-of-unwritten-tales-2-354807de-v0.0.0.7",
+  "title": "The Book of Unwritten Tales 2",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.7",
+  "description": "The Book of Unwritten Tales 2 (Title ID: 354807DE, v0.0.0.7).",
+  "title_id": "354807DE",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_7/The%20Book%20of%20Unwritten%20Tales%202_354807DE_v0.0.0.7.zip",
+  "size_bytes": 6178189606,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "374CFE3560A59FF05E0F36370C043531BB732AA5",
+  "requires_auth": false
+}

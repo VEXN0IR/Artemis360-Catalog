@@ -1,0 +1,15 @@
+{
+  "id": "475207f9-senkou-no-ronde-duo",
+  "title": "Senkou no Ronde Duo",
+  "name": "Senkou no Ronde Duo",
+  "title_id": "475207F9",
+  "game_title": "旋光の輪舞 DUO",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Senkou%20no%20Ronde%20Duo_475207F9.zip",
+  "size_bytes": 111134600,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

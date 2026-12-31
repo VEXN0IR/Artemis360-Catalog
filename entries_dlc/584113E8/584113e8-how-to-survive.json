@@ -1,0 +1,15 @@
+{
+  "id": "584113e8-how-to-survive",
+  "title": "How to Survive",
+  "name": "How to Survive",
+  "title_id": "584113E8",
+  "game_title": "How to Survive",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/How%20to%20Survive_584113E8.zip",
+  "size_bytes": 230262,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

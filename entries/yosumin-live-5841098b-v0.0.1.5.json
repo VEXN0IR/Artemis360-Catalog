@@ -1,0 +1,19 @@
+{
+  "id": "yosumin-live-5841098b-v0.0.1.5",
+  "title": "Yosumin! LIVE",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.1.5",
+  "description": "Yosumin! LIVE (Title ID: 5841098B, v0.0.1.5).",
+  "title_id": "5841098B",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Yosumin%21%20LIVE_5841098B_v0.0.1.5.zip",
+  "size_bytes": 147042502,
+  "sha1": "95AB300633EB74EBC662588448BB52369393634E",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

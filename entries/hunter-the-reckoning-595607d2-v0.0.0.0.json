@@ -1,0 +1,19 @@
+{
+  "id": "hunter-the-reckoning-595607d2-v0.0.0.0",
+  "title": "Hunter The Reckoning",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Hunter The Reckoning (Title ID: 595607D2, v0.0.0.0).",
+  "title_id": "595607D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbox_original_games/Hunter%20The%20Reckoning_595607D2_v0.0.0.0_35F7A6110BBA81739B7E04AC33953E49642A81B6.zip",
+  "size_bytes": 3034190118,
+  "sha1": "10FB8E14CD6E4839BF04E2E0AEE786FAFD305F53",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

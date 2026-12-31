@@ -1,0 +1,19 @@
+{
+  "id": "crysis-3-4541098e-v0.0.0.11",
+  "title": "Crysis 3",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.11",
+  "description": "Crysis 3 (Title ID: 4541098E, v0.0.0.11).",
+  "title_id": "4541098E",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_2/Crysis%203_4541098E_v0.0.0.11.zip",
+  "size_bytes": 5317497126,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "11C52B097DEEFA5DCE811CE731A3248ABB973E4D",
+  "requires_auth": false
+}

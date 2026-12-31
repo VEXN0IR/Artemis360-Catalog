@@ -1,0 +1,15 @@
+{
+  "id": "494607d7-x-edge-dash",
+  "title": "X Edge Dash",
+  "name": "X Edge Dash",
+  "title_id": "494607D7",
+  "game_title": "Cross Edge Dash (クロスエッジ ダッシュ)",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/X%20Edge%20Dash_494607D7.zip",
+  "size_bytes": 590725176,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

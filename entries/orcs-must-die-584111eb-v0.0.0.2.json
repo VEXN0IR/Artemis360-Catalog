@@ -1,0 +1,19 @@
+{
+  "id": "orcs-must-die-584111eb-v0.0.0.2",
+  "title": "Orcs Must Die!",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.2",
+  "description": "Orcs Must Die! (Title ID: 584111EB, v0.0.0.2).",
+  "title_id": "584111EB",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Orcs%20Must%20Die%21_584111EB_v0.0.0.2.zip",
+  "size_bytes": 1767665862,
+  "sha1": "03DC7D883E5E71F2AB8DB7D3AC62F3FF670BFC30",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

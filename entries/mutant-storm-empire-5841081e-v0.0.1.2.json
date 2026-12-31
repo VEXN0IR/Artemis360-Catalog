@@ -1,0 +1,19 @@
+{
+  "id": "mutant-storm-empire-5841081e-v0.0.1.2",
+  "title": "Mutant Storm Empire",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.1.2",
+  "description": "Mutant Storm Empire (Title ID: 5841081E, v0.0.1.2).",
+  "title_id": "5841081E",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Mutant%20Storm%20Empire_5841081E_v0.0.1.2.zip",
+  "size_bytes": 47489222,
+  "sha1": "D7A3B5FFEFB871D6F58B7C3F2BD321864EFEDC5E",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "ms.pac-man-58410837-v0.0.0.0",
+  "title": "MS.PAC-MAN",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Demos",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "MS.PAC-MAN (Title ID: 58410837, v0.0.0.0).",
+  "title_id": "58410837",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_game_trials/MS.PAC-MAN_58410837_v0.0.0.0.zip",
+  "size_bytes": 12464326,
+  "sha1": "52361B18FA50E5D0977671A3CE67EA7B8BCAC81A",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

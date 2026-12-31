@@ -1,0 +1,19 @@
+{
+  "id": "starfighter-584e07d2-v0.0.0.0",
+  "title": "Starfighter",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Starfighter (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Starfighter_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 14549190,
+  "sha1": "6A51D0762C84974325B8C4789C503438AB4BB83F",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

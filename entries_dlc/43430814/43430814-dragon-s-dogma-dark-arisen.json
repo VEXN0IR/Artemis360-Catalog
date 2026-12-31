@@ -1,0 +1,15 @@
+{
+  "id": "43430814-dragon-s-dogma-dark-arisen",
+  "title": "Dragon's Dogma Dark Arisen",
+  "name": "Dragon's Dogma Dark Arisen",
+  "title_id": "43430814",
+  "game_title": "DD: Dark Arisen",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Dragon%27s%20Dogma%20Dark%20Arisen_43430814.zip",
+  "size_bytes": 3293048240,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

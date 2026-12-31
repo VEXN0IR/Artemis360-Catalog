@@ -1,0 +1,19 @@
+{
+  "id": "584e07d2-v0.0.0.0-43d090",
+  "title": "ぬさっ娘",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "ぬさっ娘 (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/%E3%81%AC%E3%81%95%E3%81%A3%E5%A8%98_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 30281926,
+  "sha1": "FE9F417D4A738BDE6D72CD87F43CBD60B3568D3A",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

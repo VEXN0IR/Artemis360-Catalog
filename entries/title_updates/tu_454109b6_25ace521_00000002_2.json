@@ -1,0 +1,25 @@
+{
+  "id": "tu_454109b6_25ace521_00000002_2",
+  "title": "NCAA Football 14 · Title Update 2",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU2",
+  "title_id": "454109B6",
+  "media_id": "25ACE521",
+  "base_version": "00000002",
+  "package_type": "raw_tu",
+  "tu_file": "tu00000002_00000000",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=23625",
+  "size_bytes": 11902976,
+  "added_date": "2014-03-30",
+  "description": "Official title update 2 for the disc with media ID 25ACE521 (base version 00000002), from XboxUnity.",
+  "_unity": {
+    "tuid": "23625",
+    "xboxunity_media": "25ACE521",
+    "xboxunity_base": "00000002",
+    "xboxunity_hash": "028D02B7EE09DA199E413B7752CD7114BD733CAE",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

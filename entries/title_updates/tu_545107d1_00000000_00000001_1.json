@@ -1,0 +1,25 @@
+{
+  "id": "tu_545107d1_00000000_00000001_1",
+  "title": "Saints Row · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "545107D1",
+  "media_id": "00000000",
+  "base_version": "00000001",
+  "package_type": "raw_tu",
+  "tu_file": "TU_1A521UH_0000004000000.0000000000081",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=21213",
+  "size_bytes": 1277952,
+  "added_date": "2011-06-08",
+  "description": "Official title update 1 for the disc with media ID 00000000 (base version 00000001), from XboxUnity.",
+  "_unity": {
+    "tuid": "21213",
+    "xboxunity_media": "24367742",
+    "xboxunity_base": "00000001",
+    "xboxunity_hash": "F0A54397561BF092C3407DBE1D66B3A55B1DBA5A",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

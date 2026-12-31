@@ -1,0 +1,25 @@
+{
+  "id": "tu_545408a7_7286bd80_0000000b_7",
+  "title": "GTA V · Title Update 7",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU7",
+  "title_id": "545408A7",
+  "media_id": "7286BD80",
+  "base_version": "0000000B",
+  "package_type": "raw_tu",
+  "tu_file": "tu0000000b_00000000",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=23434",
+  "size_bytes": 64913408,
+  "added_date": "2014-01-02",
+  "description": "Official title update 7 for the disc with media ID 7286BD80 (base version 0000000B), from XboxUnity.",
+  "_unity": {
+    "tuid": "23434",
+    "xboxunity_media": "7286BD80",
+    "xboxunity_base": "0000000B",
+    "xboxunity_hash": "07A82F75A1A819EB53E95CACD799EA0AC41D819E",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

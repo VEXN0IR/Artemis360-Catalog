@@ -1,0 +1,19 @@
+{
+  "id": "murder-on-snake-road-585503f4-v0.0.0.0",
+  "title": "Murder On Snake Road",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Murder On Snake Road (Title ID: 585503F4, v0.0.0.0).",
+  "title_id": "585503F4",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Murder%20On%20Snake%20Road_585503F4_v0.0.0.0.zip",
+  "size_bytes": 46969030,
+  "sha1": "E01316092B919BBEE132000F242EE8FEC2D703DC",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

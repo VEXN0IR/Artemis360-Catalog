@@ -1,0 +1,19 @@
+{
+  "id": "space-gladiator-584e07d2-v0.0.0.0",
+  "title": "Space Gladiator",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Space Gladiator (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Space%20Gladiator_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 28455110,
+  "sha1": "E79DA50BADD925A9A96261FFDA7657D9E763A934",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

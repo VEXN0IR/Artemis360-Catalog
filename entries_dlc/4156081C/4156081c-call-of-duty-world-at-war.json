@@ -1,0 +1,15 @@
+{
+  "id": "4156081c-call-of-duty-world-at-war",
+  "title": "Call of Duty World at War",
+  "name": "Call of Duty World at War",
+  "title_id": "4156081C",
+  "game_title": "Call of Duty: WaW",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Call%20of%20Duty%20World%20at%20War_4156081C.zip",
+  "size_bytes": 16765512694,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

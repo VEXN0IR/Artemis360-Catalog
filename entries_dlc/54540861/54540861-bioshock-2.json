@@ -1,0 +1,15 @@
+{
+  "id": "54540861-bioshock-2",
+  "title": "BioShock 2",
+  "name": "BioShock 2",
+  "title_id": "54540861",
+  "game_title": "BioShock 2",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/BioShock%202_54540861.zip",
+  "size_bytes": 3031553220,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

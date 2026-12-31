@@ -1,0 +1,25 @@
+{
+  "id": "tu_5553083b_6ea4a69f_00000001_2",
+  "title": "Assassin's Creed II · Title Update 2",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU2",
+  "title_id": "5553083B",
+  "media_id": "6EA4A69F",
+  "base_version": "00000001",
+  "package_type": "raw_tu",
+  "tu_file": "TU_1AL621R_0000004000000.00000000000G1",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=21563",
+  "size_bytes": 2740224,
+  "added_date": "2011-06-08",
+  "description": "Official title update 2 for the disc with media ID 6EA4A69F (base version 00000001), from XboxUnity.",
+  "_unity": {
+    "tuid": "21563",
+    "xboxunity_media": "6EA4A69F",
+    "xboxunity_base": "00000001",
+    "xboxunity_hash": "A5928010A611C3A20C719FFEA22B9CE1535FC693",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

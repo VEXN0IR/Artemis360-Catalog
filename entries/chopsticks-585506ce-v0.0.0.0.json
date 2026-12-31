@@ -1,0 +1,19 @@
+{
+  "id": "chopsticks-585506ce-v0.0.0.0",
+  "title": "Chopsticks",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Chopsticks (Title ID: 585506CE, v0.0.0.0).",
+  "title_id": "585506CE",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Chopsticks_585506CE_v0.0.0.0.zip",
+  "size_bytes": 37699782,
+  "sha1": "6622D04291C2B42541EB9A8C6AF2B0995574750E",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

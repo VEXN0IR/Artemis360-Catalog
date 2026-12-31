@@ -1,0 +1,19 @@
+{
+  "id": "mind-warp-585503b1-v0.0.0.0",
+  "title": "Mind Warp",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Mind Warp (Title ID: 585503B1, v0.0.0.0).",
+  "title_id": "585503B1",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Mind%20Warp_585503B1_v0.0.0.0.zip",
+  "size_bytes": 46149830,
+  "sha1": "249B7F9C097EAE3BE789BAA236EC8E1932C226BB",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

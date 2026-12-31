@@ -1,0 +1,19 @@
+{
+  "id": "fish-listening-to-radio-58550445-v0.0.0.0",
+  "title": "Fish Listening to Radio",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Fish Listening to Radio (Title ID: 58550445, v0.0.0.0).",
+  "title_id": "58550445",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Fish%20Listening%20to%20Radio_58550445_v0.0.0.0.zip",
+  "size_bytes": 19206342,
+  "sha1": "B72169C04331FA8FE3580532E079B4C3AB5C1241",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

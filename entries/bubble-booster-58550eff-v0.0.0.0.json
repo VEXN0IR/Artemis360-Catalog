@@ -1,0 +1,19 @@
+{
+  "id": "bubble-booster-58550eff-v0.0.0.0",
+  "title": "Bubble Booster",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Bubble Booster (Title ID: 58550EFF, v0.0.0.0).",
+  "title_id": "58550EFF",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Bubble%20Booster_58550EFF_v0.0.0.0.zip",
+  "size_bytes": 88948934,
+  "sha1": "E933365A848575F86371676F21A856045B47A250",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

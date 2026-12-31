@@ -1,0 +1,19 @@
+{
+  "id": "space-pirates-adventures-584e07d2-v0.0.0.0",
+  "title": "Space Pirates Adventures",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Space Pirates Adventures (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Space%20Pirates%20Adventures_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 21672134,
+  "sha1": "6902567D521C7ABAC8C0EF1BA6F989A61319970C",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

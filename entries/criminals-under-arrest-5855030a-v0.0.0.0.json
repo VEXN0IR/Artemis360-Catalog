@@ -1,0 +1,19 @@
+{
+  "id": "criminals-under-arrest-5855030a-v0.0.0.0",
+  "title": "Criminals Under Arrest",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Criminals Under Arrest (Title ID: 5855030A, v0.0.0.0).",
+  "title_id": "5855030A",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Criminals%20Under%20Arrest_5855030A_v0.0.0.0.zip",
+  "size_bytes": 49721542,
+  "sha1": "378243EEE8D7E2F7B0825437839E5FF1A5889844",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

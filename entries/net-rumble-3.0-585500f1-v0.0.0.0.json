@@ -1,0 +1,19 @@
+{
+  "id": "net-rumble-3.0-585500f1-v0.0.0.0",
+  "title": "Net Rumble 3.0",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Net Rumble 3.0 (Title ID: 585500F1, v0.0.0.0).",
+  "title_id": "585500F1",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Net%20Rumble%203.0_585500F1_v0.0.0.0.zip",
+  "size_bytes": 10584262,
+  "sha1": "F32BC0CEABC55A44D9DB51C3CA27C332B0E0C93E",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

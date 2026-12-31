@@ -1,0 +1,19 @@
+{
+  "id": "american-mensa-academy-58411230-v0.0.0.2",
+  "title": "American Mensa Academy",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.2",
+  "description": "American Mensa Academy (Title ID: 58411230, v0.0.0.2).",
+  "title_id": "58411230",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/American%20Mensa%20Academy_58411230_v0.0.0.2.zip",
+  "size_bytes": 307683526,
+  "sha1": "BE232411B55D77881725AAF8D4C7F0B15FA08DA6",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

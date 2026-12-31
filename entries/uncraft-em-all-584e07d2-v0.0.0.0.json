@@ -1,0 +1,19 @@
+{
+  "id": "uncraft-em-all-584e07d2-v0.0.0.0",
+  "title": "Uncraft'Em All",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Uncraft'Em All (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Uncraft%27Em%20All_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 182214854,
+  "sha1": "85D9E27B1B8CF867DA6489A2CD12E8AD8E18C82F",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

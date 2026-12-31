@@ -1,0 +1,19 @@
+{
+  "id": "blowout-4d4a07d4-v0.0.0.0",
+  "title": "BlowOut",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "BlowOut (Title ID: 4D4A07D4, v0.0.0.0).",
+  "title_id": "4D4A07D4",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbox_original_games/BlowOut_4D4A07D4_v0.0.0.0_40F75BFDED4138CA79CC0D0B17DDB28ECBDE00F0.zip",
+  "size_bytes": 403239110,
+  "sha1": "FA9DB617D1D434E56583A938AB697F68435535C7",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

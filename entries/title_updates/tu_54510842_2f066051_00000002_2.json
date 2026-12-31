@@ -1,0 +1,25 @@
+{
+  "id": "tu_54510842_2f066051_00000002_2",
+  "title": "Metro 2033 · Title Update 2",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU2",
+  "title_id": "54510842",
+  "media_id": "2F066051",
+  "base_version": "00000002",
+  "package_type": "raw_tu",
+  "tu_file": "TU_1A52222_0000008000000.00000000000G2",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=21813",
+  "size_bytes": 3538944,
+  "added_date": "2011-08-19",
+  "description": "Official title update 2 for the disc with media ID 2F066051 (base version 00000002), from XboxUnity.",
+  "_unity": {
+    "tuid": "21813",
+    "xboxunity_media": "2F066051",
+    "xboxunity_base": "00000002",
+    "xboxunity_hash": "181D75CC14BA3B04383D922CA3ABCDF68E003F06",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

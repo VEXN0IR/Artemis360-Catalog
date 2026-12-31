@@ -1,0 +1,15 @@
+{
+  "id": "544f07d2-zoids-alternative",
+  "title": "Zoids Alternative",
+  "name": "Zoids Alternative",
+  "title_id": "544F07D2",
+  "game_title": "Zoids Alternative",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Zoids%20Alternative_544F07D2.zip",
+  "size_bytes": 563256,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

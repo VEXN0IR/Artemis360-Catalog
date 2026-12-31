@@ -1,0 +1,19 @@
+{
+  "id": "smash-a-seal-584e07d2-v0.0.0.0",
+  "title": "Smash-A-Seal",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Smash-A-Seal (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Smash-A-Seal_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 4620486,
+  "sha1": "E81A862D2296821EF85BC1775AB51B7FA8FCF749",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

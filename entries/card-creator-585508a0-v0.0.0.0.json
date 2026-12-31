@@ -1,0 +1,19 @@
+{
+  "id": "card-creator-585508a0-v0.0.0.0",
+  "title": "Card Creator",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Card Creator (Title ID: 585508A0, v0.0.0.0).",
+  "title_id": "585508A0",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Card%20Creator_585508A0_v0.0.0.0.zip",
+  "size_bytes": 1511622,
+  "sha1": "65B208AEFE093BC37F31FC95E9C141FB62CC1472",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

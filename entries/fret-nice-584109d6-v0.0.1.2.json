@@ -1,0 +1,19 @@
+{
+  "id": "fret-nice-584109d6-v0.0.1.2",
+  "title": "Fret Nice",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.1.2",
+  "description": "Fret Nice (Title ID: 584109D6, v0.0.1.2).",
+  "title_id": "584109D6",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Fret%20Nice_584109D6_v0.0.1.2.zip",
+  "size_bytes": 194048198,
+  "sha1": "FC5FBF33012855FE9407AB2542351BCBF03CCEDB",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

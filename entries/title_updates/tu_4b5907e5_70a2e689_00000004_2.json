@@ -1,0 +1,25 @@
+{
+  "id": "tu_4b5907e5_70a2e689_00000004_2",
+  "title": "Omerta - City of Gangsters · Title Update 2",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU2",
+  "title_id": "4B5907E5",
+  "media_id": "70A2E689",
+  "base_version": "00000004",
+  "package_type": "raw_tu",
+  "tu_file": "TU_15LI1V5_000000G000000.00000000000G4",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=23623",
+  "size_bytes": 974848,
+  "added_date": "2014-03-27",
+  "description": "Official title update 2 for the disc with media ID 70A2E689 (base version 00000004), from XboxUnity.",
+  "_unity": {
+    "tuid": "23623",
+    "xboxunity_media": "70A2E689",
+    "xboxunity_base": "00000004",
+    "xboxunity_hash": "4E5F3D928DC7A74CF048EA31CB97D948ACA50EDE",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "astero-defender-58550301-v0.0.0.0",
+  "title": "Astero Defender",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Astero Defender (Title ID: 58550301, v0.0.0.0).",
+  "title_id": "58550301",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Astero%20Defender_58550301_v0.0.0.0.zip",
+  "size_bytes": 13832390,
+  "sha1": "F0BB55D05C096EEEF34EEA1E173FC4AC203D36B1",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

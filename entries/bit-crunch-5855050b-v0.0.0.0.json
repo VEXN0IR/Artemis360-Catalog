@@ -1,0 +1,19 @@
+{
+  "id": "bit-crunch-5855050b-v0.0.0.0",
+  "title": "Bit Crunch",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Bit Crunch (Title ID: 5855050B, v0.0.0.0).",
+  "title_id": "5855050B",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Bit%20Crunch_5855050B_v0.0.0.0.zip",
+  "size_bytes": 372934,
+  "sha1": "13F0A97C65B4384FD551ED157648035BA312E7A1",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

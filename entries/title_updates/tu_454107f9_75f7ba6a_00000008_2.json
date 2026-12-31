@@ -1,0 +1,25 @@
+{
+  "id": "tu_454107f9_75f7ba6a_00000008_2",
+  "title": "Battlefield: Bad Co. · Title Update 2",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU2",
+  "title_id": "454107F9",
+  "media_id": "75F7BA6A",
+  "base_version": "00000008",
+  "package_type": "raw_tu",
+  "tu_file": "TU_12K21VP_0000010000000.00000000000G8",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=21224",
+  "size_bytes": 3866624,
+  "added_date": "2011-06-08",
+  "description": "Official title update 2 for the disc with media ID 75F7BA6A (base version 00000008), from XboxUnity.",
+  "_unity": {
+    "tuid": "21224",
+    "xboxunity_media": "75F7BA6A",
+    "xboxunity_base": "00000008",
+    "xboxunity_hash": "B1E8142950066E54BBFE10F568FDA1814A6D421E",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

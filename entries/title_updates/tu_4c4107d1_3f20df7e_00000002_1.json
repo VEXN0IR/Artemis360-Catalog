@@ -1,0 +1,25 @@
+{
+  "id": "tu_4c4107d1_3f20df7e_00000002_1",
+  "title": "LEGO Star Wars II · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "4C4107D1",
+  "media_id": "3F20DF7E",
+  "base_version": "00000002",
+  "package_type": "raw_tu",
+  "tu_file": "TU_16421UH_0000008000000.0000000000082",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=21511",
+  "size_bytes": 638976,
+  "added_date": "2011-06-08",
+  "description": "Official title update 1 for the disc with media ID 3F20DF7E (base version 00000002), from XboxUnity.",
+  "_unity": {
+    "tuid": "21511",
+    "xboxunity_media": "3F20DF7E",
+    "xboxunity_base": "00000002",
+    "xboxunity_hash": "3FBAC58CEFD0C7D1C0732F2FF4FF2E299BFCA8F2",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

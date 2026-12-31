@@ -1,0 +1,19 @@
+{
+  "id": "smouldering-skies-584e07d2-v0.0.0.0",
+  "title": "Smouldering Skies",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Smouldering Skies (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Smouldering%20Skies_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 77430982,
+  "sha1": "9B3054575C648979967D21CA5CD68A87528C6564",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

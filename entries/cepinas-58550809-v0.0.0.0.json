@@ -1,0 +1,19 @@
+{
+  "id": "cepinas-58550809-v0.0.0.0",
+  "title": "CEPINAS",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "CEPINAS (Title ID: 58550809, v0.0.0.0).",
+  "title_id": "58550809",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/CEPINAS_58550809_v0.0.0.0.zip",
+  "size_bytes": 39182534,
+  "sha1": "E263212A4739B123974AF146A0B6D52F7E990F6E",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "blue-beacon-58550e33-v0.0.0.0",
+  "title": "Blue Beacon",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Blue Beacon (Title ID: 58550E33, v0.0.0.0).",
+  "title_id": "58550E33",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Blue%20Beacon_58550E33_v0.0.0.0.zip",
+  "size_bytes": 26349766,
+  "sha1": "8F458C95D57CF7FC47FC390C0B9C1CBF166A7595",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

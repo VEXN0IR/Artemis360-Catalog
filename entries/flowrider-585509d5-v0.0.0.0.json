@@ -1,0 +1,19 @@
+{
+  "id": "flowrider-585509d5-v0.0.0.0",
+  "title": "Flowrider",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Flowrider (Title ID: 585509D5, v0.0.0.0).",
+  "title_id": "585509D5",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Flowrider_585509D5_v0.0.0.0.zip",
+  "size_bytes": 59105478,
+  "sha1": "385EE96139BDC7836C75C6E82A3DBD2774E1BADF",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

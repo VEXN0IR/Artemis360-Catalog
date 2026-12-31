@@ -1,0 +1,15 @@
+{
+  "id": "394f07d4-diablo-iii-reaper-of-souls-ultimate-evil",
+  "title": "Diablo III Reaper of Souls Ultimate Evil Edition",
+  "name": "Diablo III Reaper of Souls Ultimate Evil Edition",
+  "title_id": "394F07D4",
+  "game_title": "Diablo III Reaper of Souls",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Diablo%20III%20Reaper%20of%20Souls%20Ultimate%20Evil%20Edition_394F07D4.zip",
+  "size_bytes": 61700,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

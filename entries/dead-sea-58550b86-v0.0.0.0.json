@@ -1,0 +1,19 @@
+{
+  "id": "dead-sea-58550b86-v0.0.0.0",
+  "title": "Dead sea",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Dead sea (Title ID: 58550B86, v0.0.0.0).",
+  "title_id": "58550B86",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Dead%20sea_58550B86_v0.0.0.0.zip",
+  "size_bytes": 149024966,
+  "sha1": "DF1FB3F0D182B15956E50E1439E0C292F7BC93F1",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

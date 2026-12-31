@@ -1,0 +1,25 @@
+{
+  "id": "tu_5451087b_5306e1d5_00000003_1",
+  "title": "MX vs. ATV Alive · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "5451087B",
+  "media_id": "5306E1D5",
+  "base_version": "00000003",
+  "package_type": "raw_tu",
+  "tu_file": "TU_1A5223R_000000C000000.0000000000083",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=21773",
+  "size_bytes": 4030464,
+  "added_date": "2011-07-28",
+  "description": "Official title update 1 for the disc with media ID 5306E1D5 (base version 00000003), from XboxUnity.",
+  "_unity": {
+    "tuid": "21773",
+    "xboxunity_media": "5306E1D5",
+    "xboxunity_base": "00000003",
+    "xboxunity_hash": "7624C2C4B7B0CA4938314323829282EF4534C4FB",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

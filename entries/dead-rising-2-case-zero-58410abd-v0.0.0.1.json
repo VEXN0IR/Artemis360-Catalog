@@ -1,0 +1,19 @@
+{
+  "id": "dead-rising-2-case-zero-58410abd-v0.0.0.1",
+  "title": "DEAD RISING 2 CASE ZERO",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.1",
+  "description": "DEAD RISING 2 CASE ZERO (Title ID: 58410ABD, v0.0.0.1).",
+  "title_id": "58410ABD",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/DEAD%20RISING%202%20CASE%20ZERO_58410ABD_v0.0.0.1.zip",
+  "size_bytes": 864903366,
+  "sha1": "759EEAE0B8F36268E7316B037CEB34D3617E666C",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

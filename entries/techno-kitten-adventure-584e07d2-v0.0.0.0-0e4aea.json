@@ -1,0 +1,19 @@
+{
+  "id": "techno-kitten-adventure-584e07d2-v0.0.0.0-0e4aea",
+  "title": "Techno Kitten Adventure",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Techno Kitten Adventure (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Techno%20Kitten%20Adventure_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 9621702,
+  "sha1": "750632758F2AA46DA5FB1C0DE1B735DE84A9ABCD",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

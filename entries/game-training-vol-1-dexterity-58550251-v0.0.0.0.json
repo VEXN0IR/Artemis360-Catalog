@@ -1,0 +1,19 @@
+{
+  "id": "game-training-vol-1-dexterity-58550251-v0.0.0.0",
+  "title": "Game Training Vol 1 Dexterity",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Game Training Vol 1 Dexterity (Title ID: 58550251, v0.0.0.0).",
+  "title_id": "58550251",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Game%20Training%20Vol%201%20Dexterity_58550251_v0.0.0.0.zip",
+  "size_bytes": 162054342,
+  "sha1": "5F79FD4D231663C77357573A12ED60BBC56CCBE2",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

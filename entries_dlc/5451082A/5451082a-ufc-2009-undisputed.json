@@ -1,0 +1,15 @@
+{
+  "id": "5451082a-ufc-2009-undisputed",
+  "title": "UFC 2009 Undisputed",
+  "name": "UFC 2009 Undisputed",
+  "title_id": "5451082A",
+  "game_title": "UFC 2009 Undisputed",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/UFC%202009%20Undisputed_5451082A.zip",
+  "size_bytes": 28537070,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

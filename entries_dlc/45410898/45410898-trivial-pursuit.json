@@ -1,0 +1,15 @@
+{
+  "id": "45410898-trivial-pursuit",
+  "title": "Trivial Pursuit",
+  "name": "Trivial Pursuit",
+  "title_id": "45410898",
+  "game_title": "Trivial Pursuit",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Trivial%20Pursuit_45410898.zip",
+  "size_bytes": 85582646,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

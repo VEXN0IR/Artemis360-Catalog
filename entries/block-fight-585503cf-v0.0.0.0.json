@@ -1,0 +1,19 @@
+{
+  "id": "block-fight-585503cf-v0.0.0.0",
+  "title": "Block Fight!!",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Block Fight!! (Title ID: 585503CF, v0.0.0.0).",
+  "title_id": "585503CF",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Block%20Fight%21%21_585503CF_v0.0.0.0.zip",
+  "size_bytes": 250054,
+  "sha1": "B869CD4CCA2DCD8FCBFA3B58C93F8AD83C046DFD",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

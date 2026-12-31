@@ -1,0 +1,25 @@
+{
+  "id": "tu_4b5607e3_51cfbfd9_00000003_1",
+  "title": "Fist of the North Star: Ken's rage 2 · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "4B5607E3",
+  "media_id": "51CFBFD9",
+  "base_version": "00000003",
+  "package_type": "raw_tu",
+  "tu_file": "TU_15LC1V3_000000C000000.0000000000083",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=22821",
+  "size_bytes": 380928,
+  "added_date": "2013-02-07",
+  "description": "Official title update 1 for the disc with media ID 51CFBFD9 (base version 00000003), from XboxUnity.",
+  "_unity": {
+    "tuid": "22821",
+    "xboxunity_media": "51CFBFD9",
+    "xboxunity_base": "00000003",
+    "xboxunity_hash": "DB62BADFF1F315BFE98D05006857B42869261B24",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

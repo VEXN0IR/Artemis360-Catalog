@@ -1,0 +1,19 @@
+{
+  "id": "angry-zombie-ninja-cats-585509ea-v0.0.0.0",
+  "title": "Angry Zombie Ninja Cats",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Angry Zombie Ninja Cats (Title ID: 585509EA, v0.0.0.0).",
+  "title_id": "585509EA",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Angry%20Zombie%20Ninja%20Cats_585509EA_v0.0.0.0.zip",
+  "size_bytes": 175468742,
+  "sha1": "66AF7CF6E23307A9C8F2E66741565D17CF177332",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

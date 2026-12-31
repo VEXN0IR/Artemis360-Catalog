@@ -1,0 +1,19 @@
+{
+  "id": "dark-58550329-v0.0.0.0",
+  "title": "Dark",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Dark (Title ID: 58550329, v0.0.0.0).",
+  "title_id": "58550329",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Dark_58550329_v0.0.0.0.zip",
+  "size_bytes": 14287046,
+  "sha1": "10A83BC18008E2C1CD4E7BB62BA8D1D5DD492D3B",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

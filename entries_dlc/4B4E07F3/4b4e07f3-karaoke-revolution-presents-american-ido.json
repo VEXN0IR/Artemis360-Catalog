@@ -1,0 +1,15 @@
+{
+  "id": "4b4e07f3-karaoke-revolution-presents-american-ido",
+  "title": "Karaoke Revolution Presents American Idol Encore 2",
+  "name": "Karaoke Revolution Presents American Idol Encore 2",
+  "title_id": "4B4E07F3",
+  "game_title": "KR: AI Encore 2",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Karaoke%20Revolution%20Presents%20American%20Idol%20Encore%202_4B4E07F3.zip",
+  "size_bytes": 715546484,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

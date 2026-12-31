@@ -1,0 +1,19 @@
+{
+  "id": "hole-in-the-wall-58410a1d-v0.0.0.3",
+  "title": "Hole In The Wall™",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Demos",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.3",
+  "description": "Hole In The Wall™ (Title ID: 58410A1D, v0.0.0.3).",
+  "title_id": "58410A1D",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_game_trials/Hole%20In%20The%20Wall%E2%84%A2_58410A1D_v0.0.0.3.zip",
+  "size_bytes": 353730758,
+  "sha1": "8DC9668A0D0DB3AA4CB66A9B8A91B8C443ED913A",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

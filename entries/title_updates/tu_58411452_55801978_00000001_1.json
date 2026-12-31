@@ -1,0 +1,25 @@
+{
+  "id": "tu_58411452_55801978_00000001_1",
+  "title": "Costume Quest 2 · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "58411452",
+  "media_id": "55801978",
+  "base_version": "00000001",
+  "package_type": "raw_tu",
+  "tu_file": "TU_1C4252I_0000004000000.0000000000081",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=23994",
+  "size_bytes": 811008,
+  "added_date": "2014-11-19",
+  "description": "Official title update 1 for the disc with media ID 55801978 (base version 00000001), from XboxUnity.",
+  "_unity": {
+    "tuid": "23994",
+    "xboxunity_media": "55801978",
+    "xboxunity_base": "00000001",
+    "xboxunity_hash": "175522F7BD8501BE4B75F3A8CB4A65955DCF9694",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

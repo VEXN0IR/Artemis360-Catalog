@@ -1,0 +1,25 @@
+{
+  "id": "tu_545407f1_00000000_00000001_1",
+  "title": "College Hoops 2K7 · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "545407F1",
+  "media_id": "00000000",
+  "base_version": "00000001",
+  "package_type": "raw_tu",
+  "tu_file": "TU_1A581VH_0000004000000.0000000000081",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=23459",
+  "size_bytes": 786432,
+  "added_date": "2014-02-04",
+  "description": "Official title update 1 for the disc with media ID 00000000 (base version 00000001), from XboxUnity.",
+  "_unity": {
+    "tuid": "23459",
+    "xboxunity_media": "5CBBBD95",
+    "xboxunity_base": "00000001",
+    "xboxunity_hash": "60A1D974742FB8164229E46548743D45FF6BDE79",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

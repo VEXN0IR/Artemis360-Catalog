@@ -1,0 +1,15 @@
+{
+  "id": "5841083f-bomberman-live",
+  "title": "Bomberman LIVE",
+  "name": "Bomberman LIVE",
+  "title_id": "5841083F",
+  "game_title": "Bomberman LIVE",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Bomberman%20LIVE_5841083F.zip",
+  "size_bytes": 14619302,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

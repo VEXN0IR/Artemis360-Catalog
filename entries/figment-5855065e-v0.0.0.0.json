@@ -1,0 +1,19 @@
+{
+  "id": "figment-5855065e-v0.0.0.0",
+  "title": "Figment",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Figment (Title ID: 5855065E, v0.0.0.0).",
+  "title_id": "5855065E",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Figment_5855065E_v0.0.0.0.zip",
+  "size_bytes": 44585158,
+  "sha1": "228E76F07A965991BAEDD392D6C6F86CCE53C17E",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

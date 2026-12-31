@@ -1,0 +1,19 @@
+{
+  "id": "zoo-tycoon-4d530a95-v0.0.0.4",
+  "title": "Zoo Tycoon",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.4",
+  "description": "Zoo Tycoon (Title ID: 4D530A95, v0.0.0.4).",
+  "title_id": "4D530A95",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_8/Zoo%20Tycoon_4D530A95_v0.0.0.4.zip",
+  "size_bytes": 1063239878,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "0EB238B09B2F8D757CE41F05E5B0E04D589D2A27",
+  "requires_auth": false
+}

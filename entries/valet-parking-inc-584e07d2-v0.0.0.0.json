@@ -1,0 +1,19 @@
+{
+  "id": "valet-parking-inc-584e07d2-v0.0.0.0",
+  "title": "Valet Parking Inc",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Valet Parking Inc (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Valet%20Parking%20Inc_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 11964614,
+  "sha1": "2B63EECD5EC70164546C484DE5CA88D5B654701F",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

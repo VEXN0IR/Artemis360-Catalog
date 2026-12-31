@@ -1,0 +1,25 @@
+{
+  "id": "tu_4d5307d1_00000000_00000000_5",
+  "title": "PGR 3 · Title Update 5",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU5",
+  "title_id": "4D5307D1",
+  "media_id": "00000000",
+  "base_version": "00000000",
+  "package_type": "raw_tu",
+  "tu_file": "TU_16L61UH_0000000000000.0000000000183",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=21298",
+  "size_bytes": 1052672,
+  "added_date": "2011-06-08",
+  "description": "Official title update 5 for the disc with media ID 00000000 (base version 00000000), from XboxUnity.",
+  "_unity": {
+    "tuid": "21298",
+    "xboxunity_media": "76B5460C",
+    "xboxunity_base": "00000000",
+    "xboxunity_hash": "A134F5179E7E811EEAB1603FDE01F9E771D1063A",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

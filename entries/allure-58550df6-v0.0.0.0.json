@@ -1,0 +1,19 @@
+{
+  "id": "allure-58550df6-v0.0.0.0",
+  "title": "Allure",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Allure (Title ID: 58550DF6, v0.0.0.0).",
+  "title_id": "58550DF6",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Allure_58550DF6_v0.0.0.0.zip",
+  "size_bytes": 60510406,
+  "sha1": "92A066C338AF2E22E36EEEF2AF92CB13A21840D2",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

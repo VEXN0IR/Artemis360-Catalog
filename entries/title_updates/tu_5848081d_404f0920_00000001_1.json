@@ -1,0 +1,25 @@
+{
+  "id": "tu_5848081d_404f0920_00000001_1",
+  "title": "Mutation Station · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "5848081D",
+  "media_id": "404F0920",
+  "base_version": "00000001",
+  "package_type": "raw_tu",
+  "tu_file": "TU_1C4G20T_0000004000000.0000000000081",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=24475",
+  "size_bytes": 1404928,
+  "added_date": "2016-05-04",
+  "description": "Official title update 1 for the disc with media ID 404F0920 (base version 00000001), from XboxUnity.",
+  "_unity": {
+    "tuid": "24475",
+    "xboxunity_media": "404F0920",
+    "xboxunity_base": "00000001",
+    "xboxunity_hash": "7FEBBA3F0C024C8828761DBDA5F838CA10342D87",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

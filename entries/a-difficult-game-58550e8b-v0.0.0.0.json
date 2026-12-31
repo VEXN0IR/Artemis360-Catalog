@@ -1,0 +1,19 @@
+{
+  "id": "a-difficult-game-58550e8b-v0.0.0.0",
+  "title": "A Difficult Game",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "A Difficult Game (Title ID: 58550E8B, v0.0.0.0).",
+  "title_id": "58550E8B",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/A%20Difficult%20Game_58550E8B_v0.0.0.0.zip",
+  "size_bytes": 1859782,
+  "sha1": "CE325460480CFED204BEB847C9E9B81C90A7375C",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

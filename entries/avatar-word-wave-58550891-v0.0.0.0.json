@@ -1,0 +1,19 @@
+{
+  "id": "avatar-word-wave-58550891-v0.0.0.0",
+  "title": "Avatar Word Wave",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Avatar Word Wave (Title ID: 58550891, v0.0.0.0).",
+  "title_id": "58550891",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Avatar%20Word%20Wave_58550891_v0.0.0.0.zip",
+  "size_bytes": 32190662,
+  "sha1": "3A2B2420521116A3C62F92EFA653783254B29BD0",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

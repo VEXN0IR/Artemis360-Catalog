@@ -1,0 +1,19 @@
+{
+  "id": "jigsaw-world-58550237-v0.0.0.0",
+  "title": "Jigsaw World",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Jigsaw World (Title ID: 58550237, v0.0.0.0).",
+  "title_id": "58550237",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Jigsaw%20World_58550237_v0.0.0.0.zip",
+  "size_bytes": 152780998,
+  "sha1": "982E229DFA991E46C1C03822D155E262EA155E07",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

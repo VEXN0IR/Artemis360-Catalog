@@ -1,0 +1,19 @@
+{
+  "id": "deck-of-heroes-58550eca-v0.0.0.0",
+  "title": "Deck of Heroes",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Deck of Heroes (Title ID: 58550ECA, v0.0.0.0).",
+  "title_id": "58550ECA",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Deck%20of%20Heroes_58550ECA_v0.0.0.0.zip",
+  "size_bytes": 99082438,
+  "sha1": "61AA9BCE339A0806B00908215D68ADDDAC83EC57",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

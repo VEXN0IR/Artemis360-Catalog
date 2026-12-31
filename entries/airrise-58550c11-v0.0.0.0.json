@@ -1,0 +1,19 @@
+{
+  "id": "airrise-58550c11-v0.0.0.0",
+  "title": "Airrise",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Airrise (Title ID: 58550C11, v0.0.0.0).",
+  "title_id": "58550C11",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Airrise_58550C11_v0.0.0.0.zip",
+  "size_bytes": 9556166,
+  "sha1": "1A07E25A932432850CB6E3FBA70D989FE1C95C9A",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

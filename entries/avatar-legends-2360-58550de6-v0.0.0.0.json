@@ -1,0 +1,19 @@
+{
+  "id": "avatar-legends-2360-58550de6-v0.0.0.0",
+  "title": "Avatar Legends 2360",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Avatar Legends 2360 (Title ID: 58550DE6, v0.0.0.0).",
+  "title_id": "58550DE6",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Avatar%20Legends%202360_58550DE6_v0.0.0.0.zip",
+  "size_bytes": 176316614,
+  "sha1": "4A33570FAF790FA0508881180E46402BE03B81C0",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "epic-dungeon-58550706-v0.0.0.0",
+  "title": "Epic Dungeon",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Epic Dungeon (Title ID: 58550706, v0.0.0.0).",
+  "title_id": "58550706",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Epic%20Dungeon_58550706_v0.0.0.0.zip",
+  "size_bytes": 16052422,
+  "sha1": "DB76072D638A057257F81799A655072928F6B713",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

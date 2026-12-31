@@ -1,0 +1,19 @@
+{
+  "id": "fifa-19-legacy-edition-454109f9-v0.0.0.2",
+  "title": "FIFA 19 Legacy Edition",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.2",
+  "description": "FIFA 19 Legacy Edition (Title ID: 454109F9, v0.0.0.2).",
+  "title_id": "454109F9",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_4/FIFA%2019%20Legacy%20Edition_454109F9_v0.0.0.2.zip",
+  "size_bytes": 6509232422,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "17E8D5AC97E4DEABB13A6D6A7586A330E6993968",
+  "requires_auth": false
+}

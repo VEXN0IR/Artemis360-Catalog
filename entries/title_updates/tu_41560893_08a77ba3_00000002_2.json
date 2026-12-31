@@ -1,0 +1,25 @@
+{
+  "id": "tu_41560893_08a77ba3_00000002_2",
+  "title": "NASCAR The Game 2011 · Title Update 2",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU2",
+  "title_id": "41560893",
+  "media_id": "08A77BA3",
+  "base_version": "00000002",
+  "package_type": "raw_tu",
+  "tu_file": "tu00000002_00000000",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=21807",
+  "size_bytes": 8257536,
+  "added_date": "2011-08-09",
+  "description": "Official title update 2 for the disc with media ID 08A77BA3 (base version 00000002), from XboxUnity.",
+  "_unity": {
+    "tuid": "21807",
+    "xboxunity_media": "08A77BA3",
+    "xboxunity_base": "00000002",
+    "xboxunity_hash": "E328AE702CCAE2828B9443FF4A5E461D49DE17F4",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

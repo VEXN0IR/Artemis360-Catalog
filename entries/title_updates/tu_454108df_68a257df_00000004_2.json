@@ -1,0 +1,25 @@
+{
+  "id": "tu_454108df_68a257df_00000004_2",
+  "title": "Dead Space 2 · Title Update 2",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU2",
+  "title_id": "454108DF",
+  "media_id": "68A257DF",
+  "base_version": "00000004",
+  "package_type": "raw_tu",
+  "tu_file": "TU_12K226V_000000G000000.00000000000G4",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=21915",
+  "size_bytes": 2650112,
+  "added_date": "2011-10-23",
+  "description": "Official title update 2 for the disc with media ID 68A257DF (base version 00000004), from XboxUnity.",
+  "_unity": {
+    "tuid": "21915",
+    "xboxunity_media": "68A257DF",
+    "xboxunity_base": "00000004",
+    "xboxunity_hash": "C3CD4B4F3136AB394F50DCAB7A332D5DA08B2FC5",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "crypt-of-the-serpent-king-58550ed9-v0.0.0.0",
+  "title": "Crypt of the Serpent King",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Crypt of the Serpent King (Title ID: 58550ED9, v0.0.0.0).",
+  "title_id": "58550ED9",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Crypt%20of%20the%20Serpent%20King_58550ED9_v0.0.0.0.zip",
+  "size_bytes": 131100870,
+  "sha1": "9B9935F7B04ADA4A9F273DFFB3D41B5B96BFD911",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

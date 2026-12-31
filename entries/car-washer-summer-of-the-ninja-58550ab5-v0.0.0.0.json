@@ -1,0 +1,19 @@
+{
+  "id": "car-washer-summer-of-the-ninja-58550ab5-v0.0.0.0",
+  "title": "Car Washer Summer of the Ninja",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Car Washer Summer of the Ninja (Title ID: 58550AB5, v0.0.0.0).",
+  "title_id": "58550AB5",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Car%20Washer%20Summer%20of%20the%20Ninja_58550AB5_v0.0.0.0.zip",
+  "size_bytes": 159391942,
+  "sha1": "296417D0CFC53D79DDC381CA644468456C868549",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

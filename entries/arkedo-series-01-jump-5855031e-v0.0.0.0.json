@@ -1,0 +1,19 @@
+{
+  "id": "arkedo-series-01-jump-5855031e-v0.0.0.0",
+  "title": "Arkedo Series - 01 JUMP!",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Arkedo Series - 01 JUMP! (Title ID: 5855031E, v0.0.0.0).",
+  "title_id": "5855031E",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Arkedo%20Series%20-%2001%20JUMP%21_5855031E_v0.0.0.0.zip",
+  "size_bytes": 16908486,
+  "sha1": "D4184CB5A360846D7CD482B7E36F3EFA98BCADDF",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

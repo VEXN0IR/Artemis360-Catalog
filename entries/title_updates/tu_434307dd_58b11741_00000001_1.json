@@ -1,0 +1,25 @@
+{
+  "id": "tu_434307dd_58b11741_00000001_1",
+  "title": "Bionic Commando · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "434307DD",
+  "media_id": "58B11741",
+  "base_version": "00000001",
+  "package_type": "raw_tu",
+  "tu_file": "TU_11K61UT_0000004000000.0000000000081",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=21002",
+  "size_bytes": 2527232,
+  "added_date": "2011-06-08",
+  "description": "Official title update 1 for the disc with media ID 58B11741 (base version 00000001), from XboxUnity.",
+  "_unity": {
+    "tuid": "21002",
+    "xboxunity_media": "58B11741",
+    "xboxunity_base": "00000001",
+    "xboxunity_hash": "4123C9CD19CC7942D714A94BC2FB91FFCA8CDCB6",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

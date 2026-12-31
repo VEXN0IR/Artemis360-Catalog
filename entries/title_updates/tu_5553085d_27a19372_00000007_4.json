@@ -1,0 +1,25 @@
+{
+  "id": "tu_5553085d_27a19372_00000007_4",
+  "title": "Assassin's Creed Brotherhood · Title Update 4",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU4",
+  "title_id": "5553085D",
+  "media_id": "27A19372",
+  "base_version": "00000007",
+  "package_type": "raw_tu",
+  "tu_file": "tu00000007_00000000",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=22776",
+  "size_bytes": 11509760,
+  "added_date": "2013-01-18",
+  "description": "Official title update 4 for the disc with media ID 27A19372 (base version 00000007), from XboxUnity.",
+  "_unity": {
+    "tuid": "22776",
+    "xboxunity_media": "27A19372",
+    "xboxunity_base": "00000007",
+    "xboxunity_hash": "D81D76B43F89ED87E68205A1EA7960B021E1DD77",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

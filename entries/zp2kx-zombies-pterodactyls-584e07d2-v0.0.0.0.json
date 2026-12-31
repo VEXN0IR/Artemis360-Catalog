@@ -1,0 +1,19 @@
+{
+  "id": "zp2kx-zombies-pterodactyls-584e07d2-v0.0.0.0",
+  "title": "ZP2KX Zombies & Pterodactyls!",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "ZP2KX Zombies & Pterodactyls! (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/ZP2KX%20Zombies%20%26%20Pterodactyls%21_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 55038150,
+  "sha1": "0E295FF68D16711164473340BA340F545317ABA4",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

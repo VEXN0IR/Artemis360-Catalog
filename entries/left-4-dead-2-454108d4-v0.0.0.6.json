@@ -1,0 +1,19 @@
+{
+  "id": "left-4-dead-2-454108d4-v0.0.0.6",
+  "title": "Left 4 Dead 2",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.6",
+  "description": "Left 4 Dead 2 (Title ID: 454108D4, v0.0.0.6).",
+  "title_id": "454108D4",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_5/Left%204%20Dead%202_454108D4_v0.0.0.6.zip",
+  "size_bytes": 4681318694,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "C2BE55B3DA82E3A913DB8DEA09AD384566739348",
+  "requires_auth": false
+}

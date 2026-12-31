@@ -1,0 +1,19 @@
+{
+  "id": "wushi-584e07d2-v0.0.0.0",
+  "title": "Wushi",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Wushi (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Wushi_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 16838854,
+  "sha1": "6DB710DE2CF635849D3C94DFD2573F563F71ED83",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

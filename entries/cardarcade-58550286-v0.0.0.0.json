@@ -1,0 +1,19 @@
+{
+  "id": "cardarcade-58550286-v0.0.0.0",
+  "title": "CardArcade",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "CardArcade (Title ID: 58550286, v0.0.0.0).",
+  "title_id": "58550286",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/CardArcade_58550286_v0.0.0.0.zip",
+  "size_bytes": 31658182,
+  "sha1": "C69A8BE31D3CA1C63B073698A59FB99F0B80243A",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

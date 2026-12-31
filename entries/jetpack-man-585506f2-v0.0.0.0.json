@@ -1,0 +1,19 @@
+{
+  "id": "jetpack-man-585506f2-v0.0.0.0",
+  "title": "Jetpack Man",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Jetpack Man (Title ID: 585506F2, v0.0.0.0).",
+  "title_id": "585506F2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Jetpack%20Man_585506F2_v0.0.0.0.zip",
+  "size_bytes": 34799814,
+  "sha1": "7C471974DD0D42D90B24976125BAAA8D26DDFBAA",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

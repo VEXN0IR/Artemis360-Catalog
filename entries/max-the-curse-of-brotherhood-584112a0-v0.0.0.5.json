@@ -1,0 +1,19 @@
+{
+  "id": "max-the-curse-of-brotherhood-584112a0-v0.0.0.5",
+  "title": "Max The Curse of Brotherhood",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.5",
+  "description": "Max The Curse of Brotherhood (Title ID: 584112A0, v0.0.0.5).",
+  "title_id": "584112A0",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Max%20The%20Curse%20of%20Brotherhood_584112A0_v0.0.0.5.zip",
+  "size_bytes": 2127220934,
+  "sha1": "E177E30A40F78569BA69FFB12CCFAC9D61E5F329",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

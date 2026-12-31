@@ -1,0 +1,19 @@
+{
+  "id": "snake-584e07d2-v0.0.0.0",
+  "title": "Snake",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Snake (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Snake_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 3150022,
+  "sha1": "B7DF265EEE3D22B847FB70F7AF8F3DBDBFA39485",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

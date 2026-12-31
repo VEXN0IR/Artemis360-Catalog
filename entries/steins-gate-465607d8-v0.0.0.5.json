@@ -1,0 +1,19 @@
+{
+  "id": "steins-gate-465607d8-v0.0.0.5",
+  "title": "Steins;Gate",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.5",
+  "description": "Steins;Gate (Title ID: 465607D8, v0.0.0.5).",
+  "title_id": "465607D8",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_7/Steins%3BGate_465607D8_v0.0.0.5.zip",
+  "size_bytes": 4361994534,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "3D45B6FBC9F613A8F0A0D63352671787EC02C0D7",
+  "requires_auth": false
+}

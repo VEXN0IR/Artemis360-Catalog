@@ -1,0 +1,19 @@
+{
+  "id": "ghosts-of-tarr-minos-58550b24-v0.0.0.0",
+  "title": "Ghosts of Tarr-Minos",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Ghosts of Tarr-Minos (Title ID: 58550B24, v0.0.0.0).",
+  "title_id": "58550B24",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Ghosts%20of%20Tarr-Minos_58550B24_v0.0.0.0.zip",
+  "size_bytes": 8036550,
+  "sha1": "708C1F70AF9978053C26865720D0732C71273846",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

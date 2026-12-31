@@ -1,0 +1,19 @@
+{
+  "id": "rabbids-alive-kicking-55530882-v0.0.0.3",
+  "title": "Rabbids Alive & Kicking",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.3",
+  "description": "Rabbids Alive & Kicking (Title ID: 55530882, v0.0.0.3).",
+  "title_id": "55530882",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_6/Rabbids%20Alive%20%26%20Kicking_55530882_v0.0.0.3.zip",
+  "size_bytes": 2796564774,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "9092B79E70BE85C0E5EB0358F84DC814FFA08963",
+  "requires_auth": false
+}

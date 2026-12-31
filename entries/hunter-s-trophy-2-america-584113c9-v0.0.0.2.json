@@ -1,0 +1,19 @@
+{
+  "id": "hunter-s-trophy-2-america-584113c9-v0.0.0.2",
+  "title": "Hunter's Trophy 2 - America",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.2",
+  "description": "Hunter's Trophy 2 - America (Title ID: 584113C9, v0.0.0.2).",
+  "title_id": "584113C9",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Hunter%27s%20Trophy%202%20-%20America_584113C9_v0.0.0.2.zip",
+  "size_bytes": 1752166598,
+  "sha1": "7E018506C533904DA76B551FFD1CF278DD9DBF30",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

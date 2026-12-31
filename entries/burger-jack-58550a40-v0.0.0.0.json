@@ -1,0 +1,19 @@
+{
+  "id": "burger-jack-58550a40-v0.0.0.0",
+  "title": "Burger Jack",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Burger Jack (Title ID: 58550A40, v0.0.0.0).",
+  "title_id": "58550A40",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Burger%20Jack_58550A40_v0.0.0.0.zip",
+  "size_bytes": 36806854,
+  "sha1": "0C1FFAD818ACA32161B116DB98A80CAC1511CF56",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

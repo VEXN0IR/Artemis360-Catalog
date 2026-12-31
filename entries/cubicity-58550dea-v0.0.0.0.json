@@ -1,0 +1,19 @@
+{
+  "id": "cubicity-58550dea-v0.0.0.0",
+  "title": "Cubicity",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Cubicity (Title ID: 58550DEA, v0.0.0.0).",
+  "title_id": "58550DEA",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Cubicity_58550DEA_v0.0.0.0.zip",
+  "size_bytes": 46985414,
+  "sha1": "5BB870C524573235111763886576DE75876BEBC6",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

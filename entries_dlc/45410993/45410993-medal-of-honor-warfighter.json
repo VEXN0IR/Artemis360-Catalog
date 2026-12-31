@@ -1,0 +1,15 @@
+{
+  "id": "45410993-medal-of-honor-warfighter",
+  "title": "Medal of Honor Warfighter",
+  "name": "Medal of Honor Warfighter",
+  "title_id": "45410993",
+  "game_title": "Medal of Honor Warfighter",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Medal%20of%20Honor%20Warfighter_45410993.zip",
+  "size_bytes": 945813502,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

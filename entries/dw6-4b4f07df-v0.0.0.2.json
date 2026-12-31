@@ -1,0 +1,19 @@
+{
+  "id": "dw6-4b4f07df-v0.0.0.2",
+  "title": "DW6",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.2",
+  "description": "DW6 (Title ID: 4B4F07DF, v0.0.0.2).",
+  "title_id": "4B4F07DF",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_3/DW6_4B4F07DF_v0.0.0.2.zip",
+  "size_bytes": 7128768806,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "F9894985939E4FE92A5F1F32A55452238073BF1E",
+  "requires_auth": false
+}

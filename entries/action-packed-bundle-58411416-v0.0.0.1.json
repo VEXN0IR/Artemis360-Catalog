@@ -1,0 +1,19 @@
+{
+  "id": "action-packed-bundle-58411416-v0.0.0.1",
+  "title": "Action Packed Bundle",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.1",
+  "description": "Action Packed Bundle (Title ID: 58411416, v0.0.0.1).",
+  "title_id": "58411416",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Action%20Packed%20Bundle_58411416_v0.0.0.1.zip",
+  "size_bytes": 9928902,
+  "sha1": "C6D2D8FE4CF5D107086C4988F7D07268FD4DF573",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

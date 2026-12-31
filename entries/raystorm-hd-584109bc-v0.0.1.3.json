@@ -1,0 +1,19 @@
+{
+  "id": "raystorm-hd-584109bc-v0.0.1.3",
+  "title": "RAYSTORM HD",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.1.3",
+  "description": "RAYSTORM HD (Title ID: 584109BC, v0.0.1.3).",
+  "title_id": "584109BC",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/RAYSTORM%20HD_584109BC_v0.0.1.3.zip",
+  "size_bytes": 427573446,
+  "sha1": "25B52614CE5694796495430154668313AC8ADB1B",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

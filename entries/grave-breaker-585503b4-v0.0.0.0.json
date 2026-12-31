@@ -1,0 +1,19 @@
+{
+  "id": "grave-breaker-585503b4-v0.0.0.0",
+  "title": "Grave Breaker",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Grave Breaker (Title ID: 585503B4, v0.0.0.0).",
+  "title_id": "585503B4",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Grave%20Breaker_585503B4_v0.0.0.0.zip",
+  "size_bytes": 57442502,
+  "sha1": "5B6C870A6A0AC994F429C6CA2FCC674F3971F0C0",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

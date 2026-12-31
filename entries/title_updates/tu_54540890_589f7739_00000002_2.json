@@ -1,0 +1,25 @@
+{
+  "id": "tu_54540890_589f7739_00000002_2",
+  "title": "Carnival Games: MSMD · Title Update 2",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU2",
+  "title_id": "54540890",
+  "media_id": "589F7739",
+  "base_version": "00000002",
+  "package_type": "raw_tu",
+  "tu_file": "TU_1A5824G_0000008000000.00000000000G2",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=22007",
+  "size_bytes": 1388544,
+  "added_date": "2011-11-25",
+  "description": "Official title update 2 for the disc with media ID 589F7739 (base version 00000002), from XboxUnity.",
+  "_unity": {
+    "tuid": "22007",
+    "xboxunity_media": "589F7739",
+    "xboxunity_base": "00000002",
+    "xboxunity_hash": "A66D19A42AEBE51EE94D5850729C02F9CD13825B",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "tu_434307ed_533314e0_00000003_1",
+  "title": "LOST PLANET 2 · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "434307ED",
+  "media_id": "533314E0",
+  "base_version": "00000003",
+  "package_type": "raw_tu",
+  "tu_file": "TU_11K61VD_000000C000000.0000000000083",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=23157",
+  "size_bytes": 2789376,
+  "added_date": "2013-08-26",
+  "description": "Official title update 1 for the disc with media ID 533314E0 (base version 00000003), from XboxUnity.",
+  "_unity": {
+    "tuid": "23157",
+    "xboxunity_media": "1CC87107",
+    "xboxunity_base": "00000003",
+    "xboxunity_hash": "62D63CF375122B9CA420047842A0059B73222976",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

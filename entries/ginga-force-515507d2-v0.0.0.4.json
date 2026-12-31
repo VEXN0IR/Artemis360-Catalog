@@ -1,0 +1,19 @@
+{
+  "id": "ginga-force-515507d2-v0.0.0.4",
+  "title": "Ginga Force",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.4",
+  "description": "Ginga Force (Title ID: 515507D2, v0.0.0.4).",
+  "title_id": "515507D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_4/Ginga%20Force_515507D2_v0.0.0.4.zip",
+  "size_bytes": 1332158662,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "B96E3105294171727ACDDE22B94B13D68254384D",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "constant-c-58411421-v0.0.0.2",
+  "title": "Constant C",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.2",
+  "description": "Constant C (Title ID: 58411421, v0.0.0.2).",
+  "title_id": "58411421",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Constant%20C_58411421_v0.0.0.2.zip",
+  "size_bytes": 243495110,
+  "sha1": "7D29DB3E8036C498FC74664B24B4B66DA6150E4A",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "castlevania-lords-of-shadow-4b4e0809-v0.0.0.9",
+  "title": "Castlevania Lords of Shadow",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.9",
+  "description": "Castlevania Lords of Shadow (Title ID: 4B4E0809, v0.0.0.9).",
+  "title_id": "4B4E0809",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_2/Castlevania%20Lords%20of%20Shadow_4B4E0809_v0.0.0.9.zip",
+  "size_bytes": 12846977318,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "439C24D95AAEA6D709576C23CEE32E40F593EFF9",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "avatar-warriors-5855056a-v0.0.0.0",
+  "title": "Avatar Warriors",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Avatar Warriors (Title ID: 5855056A, v0.0.0.0).",
+  "title_id": "5855056A",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Avatar%20Warriors_5855056A_v0.0.0.0.zip",
+  "size_bytes": 31494342,
+  "sha1": "FEC58DAE51E3C8E5368006B635C8254B71CAD08F",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

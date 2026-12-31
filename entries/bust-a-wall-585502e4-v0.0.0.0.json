@@ -1,0 +1,19 @@
+{
+  "id": "bust-a-wall-585502e4-v0.0.0.0",
+  "title": "Bust a Wall",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Bust a Wall (Title ID: 585502E4, v0.0.0.0).",
+  "title_id": "585502E4",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Bust%20a%20Wall_585502E4_v0.0.0.0.zip",
+  "size_bytes": 17420486,
+  "sha1": "71A3E3D532C5F20C3509B20303E6471A0CEA24D3",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

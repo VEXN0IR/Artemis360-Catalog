@@ -1,0 +1,19 @@
+{
+  "id": "one-million-taps-58550bae-v0.0.0.0",
+  "title": "One Million Taps",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "One Million Taps (Title ID: 58550BAE, v0.0.0.0).",
+  "title_id": "58550BAE",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/One%20Million%20Taps_58550BAE_v0.0.0.0.zip",
+  "size_bytes": 4952262,
+  "sha1": "F341BCD1A52D7A7D39848352B40B126FE911C6F5",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

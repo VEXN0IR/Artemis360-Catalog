@@ -1,0 +1,15 @@
+{
+  "id": "434307e1-street-fighter-iv",
+  "title": "Street Fighter IV",
+  "name": "Street Fighter IV",
+  "title_id": "434307E1",
+  "game_title": "STREET FIGHTER IV",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Street%20Fighter%20IV_434307E1.zip",
+  "size_bytes": 17675770,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

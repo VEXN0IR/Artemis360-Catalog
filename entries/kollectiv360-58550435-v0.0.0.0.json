@@ -1,0 +1,19 @@
+{
+  "id": "kollectiv360-58550435-v0.0.0.0",
+  "title": "Kollectiv360",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Kollectiv360 (Title ID: 58550435, v0.0.0.0).",
+  "title_id": "58550435",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Kollectiv360_58550435_v0.0.0.0.zip",
+  "size_bytes": 28332230,
+  "sha1": "8E62D442DF4535FCADEC52F0305E43AE9C82A82A",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

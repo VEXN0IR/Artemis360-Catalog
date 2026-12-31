@@ -1,0 +1,19 @@
+{
+  "id": "amoeba-generator-58550528-v0.0.0.0",
+  "title": "Amoeba Generator",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Amoeba Generator (Title ID: 58550528, v0.0.0.0).",
+  "title_id": "58550528",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Amoeba%20Generator_58550528_v0.0.0.0.zip",
+  "size_bytes": 42332358,
+  "sha1": "E2551F1583DBA51599E2F7E0F98D1FF17820E975",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

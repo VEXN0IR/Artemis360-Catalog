@@ -1,0 +1,19 @@
+{
+  "id": "cutouts-5855068f-v0.0.0.0",
+  "title": "Cutouts!",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Cutouts! (Title ID: 5855068F, v0.0.0.0).",
+  "title_id": "5855068F",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Cutouts%21_5855068F_v0.0.0.0.zip",
+  "size_bytes": 30908614,
+  "sha1": "0A7E6D6191BFB16DD5903664657AEE40A80377F7",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

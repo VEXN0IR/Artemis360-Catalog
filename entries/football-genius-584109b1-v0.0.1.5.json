@@ -1,0 +1,19 @@
+{
+  "id": "football-genius-584109b1-v0.0.1.5",
+  "title": "Football Genius",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Demos",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.1.5",
+  "description": "Football Genius (Title ID: 584109B1, v0.0.1.5).",
+  "title_id": "584109B1",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_game_trials/Football%20Genius_584109B1_v0.0.1.5.zip",
+  "size_bytes": 166068422,
+  "sha1": "60E4E602015EA901BC056698282CD12C169E69E7",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,15 @@
+{
+  "id": "565507d9-f.e.a.r.-first-encounter-assault-recon",
+  "title": "F.E.A.R. First Encounter Assault Recon",
+  "name": "F.E.A.R. First Encounter Assault Recon",
+  "title_id": "565507D9",
+  "game_title": "F.E.A.R.",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/F.E.A.R.%20First%20Encounter%20Assault%20Recon_565507D9.zip",
+  "size_bytes": 913163122,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

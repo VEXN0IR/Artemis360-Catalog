@@ -1,0 +1,25 @@
+{
+  "id": "tu_434d082d_6ed9d986_00000002_1",
+  "title": "F1 2010 · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "434D082D",
+  "media_id": "6ED9D986",
+  "base_version": "00000002",
+  "package_type": "raw_tu",
+  "tu_file": "TU_11KQ21D_0000008000000.0000000000082",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=21391",
+  "size_bytes": 1654784,
+  "added_date": "2011-06-08",
+  "description": "Official title update 1 for the disc with media ID 6ED9D986 (base version 00000002), from XboxUnity.",
+  "_unity": {
+    "tuid": "21391",
+    "xboxunity_media": "6ED9D986",
+    "xboxunity_base": "00000002",
+    "xboxunity_hash": "B93DFC82C506745E56D3876912406911292C933F",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "tank-negotiator-584e07d2-v0.0.0.0",
+  "title": "Tank Negotiator",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Tank Negotiator (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Tank%20Negotiator_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 49426630,
+  "sha1": "16D0DF8D1D23798F31288891819646CB58F2C0E4",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

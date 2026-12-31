@@ -1,0 +1,19 @@
+{
+  "id": "snoopy-flying-ace-584109b5-v0.0.1.1",
+  "title": "Snoopy Flying Ace",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Demos",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.1.1",
+  "description": "Snoopy Flying Ace (Title ID: 584109B5, v0.0.1.1).",
+  "title_id": "584109B5",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_game_trials/Snoopy%20Flying%20Ace_584109B5_v0.0.1.1.zip",
+  "size_bytes": 583037126,
+  "sha1": "71D59E76EC0D5B837B72569FABF77A9C8F3D5F27",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

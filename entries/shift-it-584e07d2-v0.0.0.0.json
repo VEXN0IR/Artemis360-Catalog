@@ -1,0 +1,19 @@
+{
+  "id": "shift-it-584e07d2-v0.0.0.0",
+  "title": "Shift It",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Shift It (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Shift%20It_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 4677830,
+  "sha1": "E80E39238457B29C0AFF91F336F69CFE3BCAC229",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

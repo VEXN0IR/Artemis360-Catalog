@@ -1,0 +1,19 @@
+{
+  "id": "bridge-physics-58550d45-v0.0.0.0",
+  "title": "Bridge Physics",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Bridge Physics (Title ID: 58550D45, v0.0.0.0).",
+  "title_id": "58550D45",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Bridge%20Physics_58550D45_v0.0.0.0.zip",
+  "size_bytes": 38437062,
+  "sha1": "1A89EB996B06E57E8EE6C21FFA85BEFC46AF8703",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "the-flying-dead-584e07d2-v0.0.0.0",
+  "title": "The Flying Dead",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "The Flying Dead (Title ID: 584E07D2, v0.0.0.0).",
+  "title_id": "584E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/The%20Flying%20Dead_584E07D2_v0.0.0.0.zip",
+  "size_bytes": 4997318,
+  "sha1": "076E14DAB19A31B5269689627AF6AA4A66E17149",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

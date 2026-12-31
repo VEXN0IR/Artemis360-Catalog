@@ -1,0 +1,19 @@
+{
+  "id": "ballsandblocks-585502c9-v0.0.0.0",
+  "title": "BallsAndBlocks",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "BallsAndBlocks (Title ID: 585502C9, v0.0.0.0).",
+  "title_id": "585502C9",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/BallsAndBlocks_585502C9_v0.0.0.0.zip",
+  "size_bytes": 7909574,
+  "sha1": "7AAD2E0CEF4D27DF02B45D9A53AC0B6C3A6A3FD9",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

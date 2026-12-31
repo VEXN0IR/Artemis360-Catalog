@@ -1,0 +1,19 @@
+{
+  "id": "molly-the-were-zompire-585503ab-v0.0.0.0",
+  "title": "Molly the Were-Zompire",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Molly the Were-Zompire (Title ID: 585503AB, v0.0.0.0).",
+  "title_id": "585503AB",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Molly%20the%20Were-Zompire_585503AB_v0.0.0.0.zip",
+  "size_bytes": 18178246,
+  "sha1": "8C31855644EFB0B1D0B39DBE7C766DCB38495B60",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

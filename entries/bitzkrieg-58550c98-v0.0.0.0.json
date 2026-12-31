@@ -1,0 +1,19 @@
+{
+  "id": "bitzkrieg-58550c98-v0.0.0.0",
+  "title": "BitzKrieg",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "BitzKrieg (Title ID: 58550C98, v0.0.0.0).",
+  "title_id": "58550C98",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/BitzKrieg_58550C98_v0.0.0.0.zip",
+  "size_bytes": 102867142,
+  "sha1": "A33F6470B520564F05FE5F0B718081FB38E2802A",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

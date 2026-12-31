@@ -1,0 +1,19 @@
+{
+  "id": "toybox-turbos-58411463-v0.0.0.2",
+  "title": "Toybox Turbos",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Demos",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.2",
+  "description": "Toybox Turbos (Title ID: 58411463, v0.0.0.2).",
+  "title_id": "58411463",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_game_trials/Toybox%20Turbos_58411463_v0.0.0.2.zip",
+  "size_bytes": 244089030,
+  "sha1": "4BF7CD901466D82310446F7634F1D022EACE02D7",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

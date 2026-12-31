@@ -1,0 +1,15 @@
+{
+  "id": "555308ae-assassin-s-creed-iii",
+  "title": "Assassin's Creed III",
+  "name": "Assassin's Creed III",
+  "title_id": "555308AE",
+  "game_title": "Assassin's Creed III",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Assassin%27s%20Creed%20III_555308AE.zip",
+  "size_bytes": 6609409864,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

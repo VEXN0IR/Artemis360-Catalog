@@ -1,0 +1,19 @@
+{
+  "id": "mad-blocker-arcade-585508ab-v0.0.0.0",
+  "title": "Mad Blocker Arcade",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Mad Blocker Arcade (Title ID: 585508AB, v0.0.0.0).",
+  "title_id": "585508AB",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Mad%20Blocker%20Arcade_585508AB_v0.0.0.0.zip",
+  "size_bytes": 31662278,
+  "sha1": "1B442496B07D6F15E8333C15BCBE1F0257C9AA14",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

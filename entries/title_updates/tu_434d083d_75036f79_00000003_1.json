@@ -1,0 +1,25 @@
+{
+  "id": "tu_434d083d_75036f79_00000003_1",
+  "title": "DiRT 3 · Title Update 1",
+  "section": "xbox360",
+  "kind": "title_update",
+  "category": "Title Update",
+  "version": "TU1",
+  "title_id": "434D083D",
+  "media_id": "75036F79",
+  "base_version": "00000003",
+  "package_type": "raw_tu",
+  "tu_file": "TU_11KQ21T_000000C000000.0000000000083",
+  "archive_url": "http://xboxunity.net/Resources/Lib/TitleUpdate.php?tuid=21802",
+  "size_bytes": 3108864,
+  "added_date": "2011-08-03",
+  "description": "Official title update 1 for the disc with media ID 75036F79 (base version 00000003), from XboxUnity.",
+  "_unity": {
+    "tuid": "21802",
+    "xboxunity_media": "75036F79",
+    "xboxunity_base": "00000003",
+    "xboxunity_hash": "47A1EFAC74A0012121FAA3A513EE937934EA5901",
+    "pulled": "2026-12-29",
+    "note": "made by pull_tus.bat - edit freely; a new pull updates the download fields only"
+  }
+}

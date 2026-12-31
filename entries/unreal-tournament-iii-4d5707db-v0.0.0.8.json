@@ -1,0 +1,19 @@
+{
+  "id": "unreal-tournament-iii-4d5707db-v0.0.0.8",
+  "title": "Unreal Tournament III",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-29",
+  "version": "v0.0.0.8",
+  "description": "Unreal Tournament III (Title ID: 4D5707DB, v0.0.0.8).",
+  "title_id": "4D5707DB",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_8/Unreal%20Tournament%20III_4D5707DB_v0.0.0.8.zip",
+  "size_bytes": 5240082726,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "739BDAC416E68238F83423A613968E927A327065",
+  "requires_auth": false
+}

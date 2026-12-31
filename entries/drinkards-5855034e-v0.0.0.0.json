@@ -1,0 +1,19 @@
+{
+  "id": "drinkards-5855034e-v0.0.0.0",
+  "title": "Drinkards",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Drinkards (Title ID: 5855034E, v0.0.0.0).",
+  "title_id": "5855034E",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Drinkards_5855034E_v0.0.0.0.zip",
+  "size_bytes": 42811590,
+  "sha1": "36C740F89DA51D05F55E12FA5205B78BAE33BC42",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

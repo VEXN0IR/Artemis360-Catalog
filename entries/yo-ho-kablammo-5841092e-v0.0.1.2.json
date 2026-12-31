@@ -1,0 +1,19 @@
+{
+  "id": "yo-ho-kablammo-5841092e-v0.0.1.2",
+  "title": "Yo-Ho Kablammo",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.1.2",
+  "description": "Yo-Ho Kablammo (Title ID: 5841092E, v0.0.1.2).",
+  "title_id": "5841092E",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_xbla_games/Yo-Ho%20Kablammo_5841092E_v0.0.1.2.zip",
+  "size_bytes": 142749894,
+  "sha1": "BB59DCAA9C4645A6702C0FFFDB839C8055BC3153",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

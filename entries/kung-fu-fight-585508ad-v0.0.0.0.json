@@ -1,0 +1,19 @@
+{
+  "id": "kung-fu-fight-585508ad-v0.0.0.0",
+  "title": "Kung Fu FIGHT!",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Kung Fu FIGHT! (Title ID: 585508AD, v0.0.0.0).",
+  "title_id": "585508AD",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Kung%20Fu%20FIGHT%21_585508AD_v0.0.0.0.zip",
+  "size_bytes": 10764486,
+  "sha1": "B9C8029D6C05DAF46578A733D4434EC1F7BFCC32",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

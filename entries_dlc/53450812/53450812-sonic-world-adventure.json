@@ -1,0 +1,15 @@
+{
+  "id": "53450812-sonic-world-adventure",
+  "title": "Sonic World Adventure",
+  "name": "Sonic World Adventure",
+  "title_id": "53450812",
+  "game_title": "SONIC UNLEASHED",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Sonic%20World%20Adventure_53450812.zip",
+  "size_bytes": 7519071118,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

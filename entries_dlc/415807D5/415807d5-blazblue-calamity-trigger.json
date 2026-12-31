@@ -1,0 +1,15 @@
+{
+  "id": "415807d5-blazblue-calamity-trigger",
+  "title": "BlazBlue Calamity Trigger",
+  "name": "BlazBlue Calamity Trigger",
+  "title_id": "415807D5",
+  "game_title": "BlazBlue",
+  "kind": "dlc",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/BlazBlue%20Calamity%20Trigger_415807D5.zip",
+  "size_bytes": 979030,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "added_date": "2026-12-30",
+  "requires_auth": false,
+  "content_type": "00000002"
+}

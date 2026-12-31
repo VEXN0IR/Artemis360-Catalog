@@ -1,0 +1,19 @@
+{
+  "id": "mechanician-alex-2-58550eb5-v0.0.0.0",
+  "title": "Mechanician Alex 2",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Mechanician Alex 2 (Title ID: 58550EB5, v0.0.0.0).",
+  "title_id": "58550EB5",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Mechanician%20Alex%202_58550EB5_v0.0.0.0.zip",
+  "size_bytes": 13451462,
+  "sha1": "A6E0E71B8B200177FF9342EF4A2DD35BA599E998",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}

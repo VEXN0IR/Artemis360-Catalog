@@ -1,0 +1,19 @@
+{
+  "id": "avatar-random-chat-58550b56-v0.0.0.0",
+  "title": "Avatar Random Chat",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "Avatar Random Chat (Title ID: 58550B56, v0.0.0.0).",
+  "title_id": "58550B56",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/Avatar%20Random%20Chat_58550B56_v0.0.0.0.zip",
+  "size_bytes": 1380550,
+  "sha1": "DF4C104D163DF8C3D0964B6D871A5AF4CEF22158",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "requires_auth": false
+}
