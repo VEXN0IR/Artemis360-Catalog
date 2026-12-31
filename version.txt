@@ -1,12 +1,12 @@
 # Artemis360-Catalog - read by the store at every start; made by build_catalog.py 2.12 (created by V£XNØIR)
-version=547bc8cae547
-catalog_sha256=73b63c2b4c0c0f12c9715bec373bf56f1eec7665943c3ca86a1e34b944dc96ee
-art_pack_sha256=a3a5569d5c8d22ce933d8be61c61fb76df10e940981a30ed0bcb46dd84e384f4
-art_pack_size=134517697
-items=7283
-built=2026-12-31T01:39:42Z
+version=85036b824d7d
+catalog_sha256=c9963aa15928a213fbc6a208b4bd56d3041fd3b20f5361de134254dc805bfaef
+art_pack_sha256=ef983dba9753b023c2ae404d1aee57a2b5391361c3f83b7b59b877c141a7c8c1
+art_pack_size=141341173
+items=7490
+built=2026-12-31T10:58:02Z
 index_sha256=2e7af4b8376049b81fd8fa18114d421b1f901b2ee701a3b252cc7db3c69a57cc
 index_titles=4352
-dlc_sha256=f47d1067092d5c211081d34ae837106da1003efab9927c5b3c553a3e26b4cadd
-dlc_titles=546
-dlc_items=546
+dlc_sha256=d421000a1760c3509f98d9687863730183f2bee249557f2018df6ea19e5c7394
+dlc_titles=737
+dlc_items=737

@@ -1,0 +1,19 @@
+{
+  "id": "armored-core-verdict-day-4e4d0864-v0.0.0.4",
+  "title": "Armored Core Verdict Day",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-31",
+  "version": "v0.0.0.4",
+  "description": "Armored Core Verdict Day (Title ID: 4E4D0864, v0.0.0.4).",
+  "title_id": "4E4D0864",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_1/Armored%20Core%20Verdict%20Day_4E4D0864_v0.0.0.4.zip",
+  "size_bytes": 5451551014,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "F41B26782F4935C5758357D59A6B8BAF62049AA5",
+  "requires_auth": false
+}

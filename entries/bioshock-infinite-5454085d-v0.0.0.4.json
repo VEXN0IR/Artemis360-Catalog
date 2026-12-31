@@ -1,0 +1,19 @@
+{
+  "id": "bioshock-infinite-5454085d-v0.0.0.4",
+  "title": "BioShock Infinite",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-31",
+  "version": "v0.0.0.4",
+  "description": "BioShock Infinite (Title ID: 5454085D, v0.0.0.4).",
+  "title_id": "5454085D",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_1/BioShock%20Infinite_5454085D_v0.0.0.4.zip",
+  "size_bytes": 6969872678,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "C1B7E9541AE4BB8476ADCCC20476A5CA4FEDD474",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "anarchy-reigns-max-anarchy-5345083f-v0.0.0.5",
+  "title": "Anarchy Reigns ~ Max Anarchy",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-31",
+  "version": "v0.0.0.5",
+  "description": "Anarchy Reigns ~ Max Anarchy (Title ID: 5345083F, v0.0.0.5).",
+  "title_id": "5345083F",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_1/Anarchy%20Reigns%20~%20Max%20Anarchy_5345083F_v0.0.0.5.zip",
+  "size_bytes": 8166338854,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "1A9C2B7AC67EC1403307C1295D8066B2D18DDDE0",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "bullet-soul-465607df-v0.0.0.3",
+  "title": "Bullet Soul",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-31",
+  "version": "v0.0.0.3",
+  "description": "Bullet Soul (Title ID: 465607DF, v0.0.0.3).",
+  "title_id": "465607DF",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_1/Bullet%20Soul_465607DF_v0.0.0.3.zip",
+  "size_bytes": 1339220166,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "5DAD1F2379F69937C0AADB43ADCCB15428B5C20B",
+  "requires_auth": false
+}

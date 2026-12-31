@@ -1,0 +1,19 @@
+{
+  "id": "brothers-in-arms-hell-s-highway-555307ea-v0.0.0.10",
+  "title": "Brothers in Arms Hell's Highway",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-31",
+  "version": "v0.0.0.10",
+  "description": "Brothers in Arms Hell's Highway (Title ID: 555307EA, v0.0.0.10).",
+  "title_id": "555307EA",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_1/Brothers%20in%20Arms%20Hell%27s%20Highway_555307EA_v0.0.0.10.zip",
+  "size_bytes": 5397414182,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "BEC90C872A08100AD22C0A172626FED4DCB8ABB1",
+  "requires_auth": false
+}

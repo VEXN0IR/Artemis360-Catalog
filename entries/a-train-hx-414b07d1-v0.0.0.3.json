@@ -1,0 +1,19 @@
+{
+  "id": "a-train-hx-414b07d1-v0.0.0.3",
+  "title": "A-Train HX",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-31",
+  "version": "v0.0.0.3",
+  "description": "A-Train HX (Title ID: 414B07D1, v0.0.0.3).",
+  "title_id": "414B07D1",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_1/A-Train%20HX_414B07D1_v0.0.0.3.zip",
+  "size_bytes": 594784454,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "136A3F2FFAF3CD65A2B4626A48507CC17B3F41D1",
+  "requires_auth": false
+}

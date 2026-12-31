@@ -1,0 +1,19 @@
+{
+  "id": "baja-edge-of-control-545107ef-v0.0.0.3",
+  "title": "Baja Edge of Control",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-31",
+  "version": "v0.0.0.3",
+  "description": "Baja Edge of Control (Title ID: 545107EF, v0.0.0.3).",
+  "title_id": "545107EF",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_1/Baja%20Edge%20of%20Control_545107EF_v0.0.0.3.zip",
+  "size_bytes": 5936136486,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "42A5C1FEB7783BCAF6210310A0D7E6BFA38277A4",
+  "requires_auth": false
+}

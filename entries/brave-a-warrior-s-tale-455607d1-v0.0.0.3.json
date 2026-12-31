@@ -1,0 +1,19 @@
+{
+  "id": "brave-a-warrior-s-tale-455607d1-v0.0.0.3",
+  "title": "Brave A Warrior's Tale",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-31",
+  "version": "v0.0.0.3",
+  "description": "Brave A Warrior's Tale (Title ID: 455607D1, v0.0.0.3).",
+  "title_id": "455607D1",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_1/Brave%20A%20Warrior%27s%20Tale_455607D1_v0.0.0.3.zip",
+  "size_bytes": 2230735142,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "7958355B1F2259578D64482185BD306DA92EC8AF",
+  "requires_auth": false
+}

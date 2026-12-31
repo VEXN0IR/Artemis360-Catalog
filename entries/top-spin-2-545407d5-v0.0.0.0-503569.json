@@ -1,0 +1,19 @@
+{
+  "id": "top-spin-2-545407d5-v0.0.0.0-503569",
+  "title": "Top Spin 2",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-31",
+  "version": "v0.0.0.0",
+  "description": "Top Spin 2 (Title ID: 545407D5, v0.0.0.0).",
+  "title_id": "545407D5",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_game_demos/Top%20Spin%202_545407D5_v0.0.0.0_A3355BF06D064A98DACB8F04BEDF020D3FD327BF.zip",
+  "size_bytes": 511598790,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "B0D651E84E4C1F87BA2C0C6DC6C72EB42A1CC32A",
+  "requires_auth": false
+}

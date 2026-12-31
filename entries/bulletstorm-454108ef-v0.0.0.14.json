@@ -1,0 +1,19 @@
+{
+  "id": "bulletstorm-454108ef-v0.0.0.14",
+  "title": "Bulletstorm",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-31",
+  "version": "v0.0.0.14",
+  "description": "Bulletstorm (Title ID: 454108EF, v0.0.0.14).",
+  "title_id": "454108EF",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_1/Bulletstorm_454108EF_v0.0.0.14.zip",
+  "size_bytes": 4884562214,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "566E0F86FC1C62685F9CEBA8B830BB527CD41D84",
+  "requires_auth": false
+}

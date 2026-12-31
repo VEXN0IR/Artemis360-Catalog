@@ -1,0 +1,19 @@
+{
+  "id": "big-league-sports-415608ce-v0.0.0.5",
+  "title": "Big League Sports",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-31",
+  "version": "v0.0.0.5",
+  "description": "Big League Sports (Title ID: 415608CE, v0.0.0.5).",
+  "title_id": "415608CE",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_1/Big%20League%20Sports_415608CE_v0.0.0.5.zip",
+  "size_bytes": 498823366,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "CB86C0B127DBDFF37E377833FCFA9DC4F9684319",
+  "requires_auth": false
+}

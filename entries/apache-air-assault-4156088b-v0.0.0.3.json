@@ -1,0 +1,19 @@
+{
+  "id": "apache-air-assault-4156088b-v0.0.0.3",
+  "title": "Apache Air Assault",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-31",
+  "version": "v0.0.0.3",
+  "description": "Apache Air Assault (Title ID: 4156088B, v0.0.0.3).",
+  "title_id": "4156088B",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_1/Apache%20Air%20Assault_4156088B_v0.0.0.3.zip",
+  "size_bytes": 1499623622,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "35E06227C959E2926294E1A4AD29CCAAD44E14E4",
+  "requires_auth": false
+}

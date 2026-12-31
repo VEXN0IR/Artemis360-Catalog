@@ -1,0 +1,19 @@
+{
+  "id": "borderlands-54540866-v0.0.0.2",
+  "title": "Borderlands",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-31",
+  "version": "v0.0.0.2",
+  "description": "Borderlands (Title ID: 54540866, v0.0.0.2).",
+  "title_id": "54540866",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_1/Borderlands_54540866_v0.0.0.2.zip",
+  "size_bytes": 3692179750,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "C4913CE1E64D6754E7FA1D94EE10AF136FBDEB3A",
+  "requires_auth": false
+}

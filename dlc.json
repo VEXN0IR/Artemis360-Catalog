@@ -1,6 +1,6 @@
 {
   "schema": "artemis.dlc/1",
-  "generated_at": "2026-12-30T23:00:10Z",
+  "generated_at": "2026-12-31T11:08:10Z",
   "generator": "build_dlc_catalog.py 1.2 (created by V£XNØIR)",
   "titles": {
     "354807D1": {
@@ -294,6 +294,26 @@
         }
       ]
     },
+    "415607DC": {
+      "game_title": "Cabela's Alaskan Adventures",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "415607dc-cabela-s-alaskan-adventures",
+          "name": "Cabela's Alaskan Adventures",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\415607DC\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Cabela%27s%20Alaskan%20Adventures_415607DC.zip",
+          "size_bytes": 57584,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "098737313CBCA396D51253CB203018D208B2E547"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
     "415607DE": {
       "game_title": "Wolfenstein",
       "dlc_count": 1,
@@ -332,6 +352,26 @@
             "86767399401D3377CB1CDFA61991BEF72ADCE4FC",
             "8DA6A35A055E7456B8F5B53786A55813CA508E12",
             "BE285241D408C51237C35315B633A7777E180713"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "415607E5": {
+      "game_title": "Cabela's African Safari",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "415607e5-cabela-s-african-safari",
+          "name": "Cabela's African Safari",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\415607E5\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Cabela%27s%20African%20Safari_415607E5.zip",
+          "size_bytes": 57582,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "3C9DA7C13FE9FE7B318526C1563774654A8D6BDA"
           ],
           "magic": "LIVE"
         }
@@ -1361,7 +1401,7 @@
       ]
     },
     "415707DA": {
-      "game_title": "BLAZBLUE CS",
+      "game_title": "BlazBlue Continuum Shift",
       "dlc_count": 1,
       "items": [
         {
@@ -1450,7 +1490,7 @@
       ]
     },
     "415707DD": {
-      "game_title": "BLAZBLUE CONTINUUM SHIFT EXTEND",
+      "game_title": "BlazBlue Continuum Shift Extend",
       "dlc_count": 1,
       "items": [
         {
@@ -1476,7 +1516,7 @@
       ]
     },
     "415807D5": {
-      "game_title": "BlazBlue",
+      "game_title": "BlazBlue Calamity Trigger",
       "dlc_count": 1,
       "items": [
         {
@@ -2122,7 +2162,7 @@
       ]
     },
     "434107D1": {
-      "game_title": "BulletWitch",
+      "game_title": "Bullet Witch",
       "dlc_count": 1,
       "items": [
         {
@@ -2158,6 +2198,29 @@
             "EAD951CA4D5548319F5BE239A856AEB292E1B30C",
             "EB89361E37F117CBAB0C60CFE8917E89EF44ACD1",
             "F7C757DED39D3E8472595933E28AF31BC44226E0"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "434107D3": {
+      "game_title": "Vampire Rain",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "434107d3-vampire-rain",
+          "name": "Vampire Rain",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\434107D3\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Vampire%20Rain_434107D3.zip",
+          "size_bytes": 328522,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "0E4CE7A43E2575CA0CAE55DDB6DEFDF141475E06",
+            "90DB2B7976D2BFA62BFFC3377D8EF40436D6D88D",
+            "C214092649984ED4DEC7065191CFC54ACDA169F9",
+            "C6EF217982349BA2600628E1CD72EA947E81AA34"
           ],
           "magic": "LIVE"
         }
@@ -2636,7 +2699,7 @@
       ]
     },
     "43430817": {
-      "game_title": "ASURA'S WRATH",
+      "game_title": "Asura's Wrath",
       "dlc_count": 1,
       "items": [
         {
@@ -2956,6 +3019,26 @@
           "files": [
             "2EF17EF69E1C78C97A059BD455F7B59DA662A943",
             "69DE3053CBB38F82E4417327801213623544F122"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "434D07D2": {
+      "game_title": "LMA Manager 2007",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "434d07d2-lma-manager-2007",
+          "name": "LMA Manager 2007",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\434D07D2\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/LMA%20Manager%202007_434D07D2.zip",
+          "size_bytes": 1753330,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "00FD6C253CF100AF45A404A0611E3EC447ADD696"
           ],
           "magic": "LIVE"
         }
@@ -3343,6 +3426,26 @@
           "files": [
             "10AA29185AAE116BC7F7200641CE6E494806480C",
             "2F634E55C8F18A84B76600F11F44575AFA1FBE6A"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "435A07DD": {
+      "game_title": "Akai Katana Shin",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "435a07dd-akai-katana-shin",
+          "name": "Akai Katana Shin",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\435A07DD\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Akai%20Katana%20Shin_435A07DD.zip",
+          "size_bytes": 12718356,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "A68357B0EE44E49855A04B2AA85985D2E0C3BD8E"
           ],
           "magic": "LIVE"
         }
@@ -3963,7 +4066,7 @@
       ]
     },
     "454107F9": {
-      "game_title": "Battlefield: Bad Co.",
+      "game_title": "Battlefield Bad Company",
       "dlc_count": 1,
       "items": [
         {
@@ -3984,7 +4087,7 @@
       ]
     },
     "45410806": {
-      "game_title": "Burnout Paradise",
+      "game_title": "Burnout Paradise The Ultimate Box",
       "dlc_count": 1,
       "items": [
         {
@@ -5575,7 +5678,7 @@
       ]
     },
     "4541084C": {
-      "game_title": "Army of Two (EU)",
+      "game_title": "Army of Two",
       "dlc_count": 1,
       "items": [
         {
@@ -7175,7 +7278,7 @@
       ]
     },
     "454108A8": {
-      "game_title": "Battlefield: Bad Co. 2",
+      "game_title": "Battlefield Bad Company 2",
       "dlc_count": 1,
       "items": [
         {
@@ -7382,7 +7485,7 @@
       ]
     },
     "454108BC": {
-      "game_title": "FIFA 10",
+      "game_title": "FIFA Soccer 10",
       "dlc_count": 1,
       "items": [
         {
@@ -7542,7 +7645,7 @@
       ]
     },
     "454108C5": {
-      "game_title": "Brutal Legend",
+      "game_title": "Brütal Legend",
       "dlc_count": 1,
       "items": [
         {
@@ -10615,6 +10718,29 @@
         }
       ]
     },
+    "45410916": {
+      "game_title": "Alice Madness Returns",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "45410916-alice-madness-returns",
+          "name": "Alice Madness Returns",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\45410916\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Alice%20Madness%20Returns_45410916.zip",
+          "size_bytes": 2017092546,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "8C1D9FFDE82867B1D8AA42AA5AF0948AA70CC96B",
+            "A5FBD9A1D9F3B40F273EDD1DDD279A98C813C570",
+            "AA9DA5D4074AF56204D8A2C92719E0062FBCAE75",
+            "D9A4B72B89A521542CD1AA6261B4A5D920915D81"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
     "45410934": {
       "game_title": "SHIFT 2 UNLEASHED",
       "dlc_count": 1,
@@ -11163,6 +11289,26 @@
         }
       ]
     },
+    "464507D1": {
+      "game_title": "Blood Bowl",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "464507d1-blood-bowl",
+          "name": "Blood Bowl",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\464507D1\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Blood%20Bowl_464507D1.zip",
+          "size_bytes": 102080732,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "9B55C846A12A371A213F18B89872381FA802205E"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
     "464507DB": {
       "game_title": "Game of Thrones",
       "dlc_count": 1,
@@ -11608,6 +11754,26 @@
         }
       ]
     },
+    "484507D2": {
+      "game_title": "AFL Live",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "484507d2-afl-live",
+          "name": "AFL Live",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\484507D2\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/AFL%20Live_484507D2.zip",
+          "size_bytes": 216551664,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "EF9F88A906033FBA90F53391B64A5D9378463281"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
     "484507D5": {
       "game_title": "Rugby League Live 2",
       "dlc_count": 1,
@@ -11664,7 +11830,7 @@
       ]
     },
     "494607D5": {
-      "game_title": "APOCALYPSE",
+      "game_title": "Apocalypse Desire Next",
       "dlc_count": 1,
       "items": [
         {
@@ -11685,7 +11851,7 @@
       ]
     },
     "494607D6": {
-      "game_title": "Agarest Senki - Rapier Lance",
+      "game_title": "Agarest Senki Re-appearance",
       "dlc_count": 1,
       "items": [
         {
@@ -11882,6 +12048,47 @@
         }
       ]
     },
+    "494707DB": {
+      "game_title": "Bullet Witch",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "494707db-bullet-witch",
+          "name": "Bullet Witch",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\494707DB\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Bullet%20Witch_494707DB.zip",
+          "size_bytes": 121774562,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "198544A5CE796E41E8F439FF4264FB2791BE404C",
+            "399A9F8619B04F51316B85E104E7BF2A2BF89B6E",
+            "4FA0357AB280BD8757708915DD774BF45A468B6A",
+            "537AE60047C0C56AA663148C5D19AFB84BC65E6D",
+            "58E393CC3CF2167EAA5FEFCABD9FCE512D59798B",
+            "5AAA73870B83869E975CFD0AAB9621A50FB2665F",
+            "5EFE8B3D1D78AF8990A2A2D3C19AB74425FD17B8",
+            "64A8D1C55334822678E085999DCD0F8E4E959AEA",
+            "77E20DF37B9E96E2EC386EA5990637FC907F4599",
+            "7DB0ADC78BB686E5E61D9E0D79F2D7EC7DB96E77",
+            "92FC52F026CDC6D438A053B95258E40EBB89C34A",
+            "98C14B4AD41F92123B71CD8B1B2419F26141ABC0",
+            "A012956A9188B039A4E6F9E23D9ADEF4FC768A20",
+            "AF72E286A98D3205144F7FCDE84BB35613F8BFA4",
+            "B33BCCEBA22C09B07C736D10CA0825E37A6D00FE",
+            "BB44D925B11A50E39D9119D169B31D19EAD47036",
+            "CF412F0962D4AE116D38A98BFEE574362EE3A033",
+            "D76F287B118EA6B0E4C04050BBA7EA2034E355BD",
+            "DB8DC3C2084E33522A1C91B6EF762B9435799FF4",
+            "EC849CEBF6C3A9FF8D46CD47D4A15F2CFF9CB1A0",
+            "FAAFA5756C37C0A0394BC133A5B6DA7AB57F429B",
+            "FD7FCB47C8B92373E12BA02EC0552585EBBF7CE7"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
     "494707E4": {
       "game_title": "Race Pro",
       "dlc_count": 1,
@@ -12007,7 +12214,7 @@
       ]
     },
     "4A5707D2": {
-      "game_title": "ArcaniA",
+      "game_title": "Arcania The Complete Tale",
       "dlc_count": 1,
       "items": [
         {
@@ -12922,6 +13129,26 @@
             "BE4D5BBD667027FB2C0247B8C80108219E3DF663",
             "C1989ED12CFFB80904ED6C7344F6DDD1D8C2320A",
             "C20411787367995755640490FF2E4CA19FC283F9"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "4B4E0819": {
+      "game_title": "Adrenalin Misfits",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "4b4e0819-adrenalin-misfits",
+          "name": "Adrenalin Misfits",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\4B4E0819\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Adrenalin%20Misfits_4B4E0819.zip",
+          "size_bytes": 86242,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "ED8A01304EE4074077383264C094C149ED650AF2"
           ],
           "magic": "LIVE"
         }
@@ -14148,6 +14375,28 @@
         }
       ]
     },
+    "4C5307EC": {
+      "game_title": "MUD FIM Motocross World Championship",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "4c5307ec-mud-fim-motocross-world-championship",
+          "name": "MUD FIM Motocross World Championship",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\4C5307EC\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/MUD%20FIM%20Motocross%20World%20Championship_4C5307EC.zip",
+          "size_bytes": 189207242,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "79B2C5B514727FA462E4ACE4484EF53FD6BAD5E1",
+            "81C9B5856A979DA49466E7CE23A91E28D698D8C9",
+            "C9F2CF0E55AF4C46C0D3423BA8EBCFA7C5173A39"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
     "4D4F07D1": {
       "game_title": "Raiden IV",
       "dlc_count": 1,
@@ -14170,7 +14419,7 @@
       ]
     },
     "4D5307D1": {
-      "game_title": "PGR 3",
+      "game_title": "Project Gotham Racing 3",
       "dlc_count": 1,
       "items": [
         {
@@ -14404,7 +14653,7 @@
       ]
     },
     "4D5307ED": {
-      "game_title": "Banjo Kazooie: N n B",
+      "game_title": "Banjo-Kazooie Nuts & Bolts",
       "dlc_count": 1,
       "items": [
         {
@@ -14488,6 +14737,27 @@
             "9B7EB9C7CFFBA4B9A54625E31E6136276EF8D99A",
             "A0E09CF7C5E45B001186800ADD98AB6F368227FE",
             "C4390E60CCD75ED71DBC2BE0E15755E6287ED500"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "4D530805": {
+      "game_title": "Alan Wake",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "4d530805-alan-wake",
+          "name": "Alan Wake",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\4D530805\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Alan%20Wake_4D530805.zip",
+          "size_bytes": 899928554,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "7E178CE4269463FE55AB91CCD77FD031C9EF587D",
+            "877279780907BCF5779ADE7E1A80CAC31E80BE53"
           ],
           "magic": "LIVE"
         }
@@ -15682,6 +15952,41 @@
         }
       ]
     },
+    "4E4D07DC": {
+      "game_title": "Beautiful Katamari Damacy",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "4e4d07dc-beautiful-katamari-damacy",
+          "name": "Beautiful Katamari Damacy",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\4E4D07DC\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Beautiful%20Katamari%20Damacy_4E4D07DC.zip",
+          "size_bytes": 5180758,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "2A67A02E381DF6379E5A27037496C9A3EC289D39",
+            "438CFE1429D384B4772D0127FF2C0C47EF5944EF",
+            "4AEBE0E8FF7A4A37B2EF8510390CBD2D054A8D8A",
+            "4F7D8719B1E673E1C29E6192E730C422B4C8D1BE",
+            "52A5EE664A5C23892251C7061F57DF4A70DCBBCB",
+            "710B85D1F36829116B46BAAC7CAC2E4A49A88AC1",
+            "9488B6099122F93196838A163B6CECD4C47B78E2",
+            "A61CA85F74F9FA2583CC03755B4EBEA1AED61F0D",
+            "B6B7C1884348C42BD64C76DFAF41F11733AE532B",
+            "BA569564C99E727E3900482527CAC0EB3D802C7B",
+            "CAC31BC1DBF916801DAB27E4998430ADD859D3FB",
+            "CE97AA8FE56754BE05E073B4B816B5B97ED06AE0",
+            "D0CF5278DF17B20C66ABD1FF072DF16392F1DE4E",
+            "D172BA73EFA9640570D22C0FF675727B1D0B9A17",
+            "D47DE91A30CF294EE16C2FEEE6B56F5F7AF8F7DA",
+            "FC5CB28D550D5BFDB000F5914C086CDAFA6CA708"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
     "4E4D07E0": {
       "game_title": "Soulcalibur IV",
       "dlc_count": 1,
@@ -15908,7 +16213,7 @@
       ]
     },
     "4E4D0803": {
-      "game_title": "DB: Raging Blast",
+      "game_title": "Dragon Ball Raging Blast",
       "dlc_count": 1,
       "items": [
         {
@@ -16013,7 +16318,7 @@
       ]
     },
     "4E4D0826": {
-      "game_title": "DB: Raging Blast 2",
+      "game_title": "Dragon Ball Raging Blast 2",
       "dlc_count": 1,
       "items": [
         {
@@ -16223,7 +16528,7 @@
       ]
     },
     "4E4D085C": {
-      "game_title": "NARUTO STORM 3",
+      "game_title": "Naruto Shippuuden Narutimate Storm 3",
       "dlc_count": 1,
       "items": [
         {
@@ -16275,7 +16580,7 @@
       ]
     },
     "4E4D0864": {
-      "game_title": "ARMORED CORE: VERDICT DAY",
+      "game_title": "Armored Core Verdict Day",
       "dlc_count": 1,
       "items": [
         {
@@ -16373,7 +16678,7 @@
       ]
     },
     "513107D1": {
-      "game_title": "MotoGP13",
+      "game_title": "MotoGP 13",
       "dlc_count": 1,
       "items": [
         {
@@ -16524,7 +16829,7 @@
       ]
     },
     "534307D9": {
-      "game_title": "Battlestations: Midway",
+      "game_title": "Battlestations Midway",
       "dlc_count": 1,
       "items": [
         {
@@ -16640,6 +16945,30 @@
             "9FDDD06617D1016DE468ACF53AC663E8BA2AD418",
             "AC0089F81B621CD0E0C156B6176EFCC6C844705D",
             "E5AFB2B959A72C52120D73678AED11BD87526867"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "534307F6": {
+      "game_title": "Batman Arkham Asylum",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "534307f6-batman-arkham-asylum",
+          "name": "Batman Arkham Asylum",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\534307F6\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Batman%20Arkham%20Asylum_534307F6.zip",
+          "size_bytes": 361452662,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "439BBE35F8087B8BFD3F4ACA5A1BD5CE9B452F25",
+            "63F587CB92A4E719BD175CD8FDB76B116A690F03",
+            "700EC6CAA1DBB88B1204BA64EA923EA217577D70",
+            "7ABA8ABC7791399DC1E5A88E4078220093B9AA70",
+            "BB144A243565932C248972B681DE16EF8EB09257"
           ],
           "magic": "LIVE"
         }
@@ -16826,7 +17155,7 @@
       ]
     },
     "5345080C": {
-      "game_title": "Aliens: Colonial Marines",
+      "game_title": "Aliens Colonial Marines",
       "dlc_count": 1,
       "items": [
         {
@@ -16928,7 +17257,7 @@
       ]
     },
     "5345082A": {
-      "game_title": "Aliens vs Predator",
+      "game_title": "Aliens vs. Predator",
       "dlc_count": 1,
       "items": [
         {
@@ -16944,6 +17273,30 @@
             "8B860433C77B38BC7F3AE28A3203994230EBA33A",
             "C9F54F12400FC1A353A4DA31B73B0548C3DEEFB7",
             "D8178C20E55D3AB2DF28302C9FED30842F6636EA"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "5345083F": {
+      "game_title": "Anarchy Reigns ~ Max Anarchy",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "5345083f-anarchy-reigns-max-anarchy",
+          "name": "Anarchy Reigns ~ Max Anarchy",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\5345083F\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Anarchy%20Reigns%20~%20Max%20Anarchy_5345083F.zip",
+          "size_bytes": 9118774,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "37BED37EC5A9F437D8D7143782909A47D051D12F",
+            "6A49BA276BEBCE1F1F38B38542C89A9DB5F43C5D",
+            "74B295D2089CB8A76520B40DBD1043058021E196",
+            "835A1121AFB9D3CAD754D1A4DBF6C75572610001",
+            "CC8755C033B227192FA5B72C7B4874AC43883069"
           ],
           "magic": "LIVE"
         }
@@ -17012,7 +17365,7 @@
       ]
     },
     "5345085C": {
-      "game_title": "BINARY DOMAIN",
+      "game_title": "Binary Domain",
       "dlc_count": 1,
       "items": [
         {
@@ -17054,7 +17407,7 @@
       ]
     },
     "5345085E": {
-      "game_title": "Alien: Isolation",
+      "game_title": "Alien Isolation",
       "dlc_count": 1,
       "items": [
         {
@@ -17081,7 +17434,7 @@
       ]
     },
     "534E07D2": {
-      "game_title": "KOF XII",
+      "game_title": "The King of Fighters XII",
       "dlc_count": 1,
       "items": [
         {
@@ -19132,7 +19485,7 @@
       ]
     },
     "54540866": {
-      "game_title": "Borderlands (JP)",
+      "game_title": "Borderlands",
       "dlc_count": 1,
       "items": [
         {
@@ -19384,7 +19737,7 @@
       ]
     },
     "545408B4": {
-      "game_title": "Borderlands: The Pre-Sequel",
+      "game_title": "Borderlands The Pre-Sequel!",
       "dlc_count": 1,
       "items": [
         {
@@ -19808,7 +20161,7 @@
       ]
     },
     "5553083B": {
-      "game_title": "Assassin's Creed II",
+      "game_title": "Assassin's Creed II Special Edition",
       "dlc_count": 1,
       "items": [
         {
@@ -22161,7 +22514,7 @@
       ]
     },
     "555308CE": {
-      "game_title": "Assassin's Creed® Rogue",
+      "game_title": "Assassin's Creed Rogue",
       "dlc_count": 1,
       "items": [
         {
@@ -22349,7 +22702,7 @@
       ]
     },
     "57520802": {
-      "game_title": "Batman: Arkham City",
+      "game_title": "Batman Arkham City",
       "dlc_count": 1,
       "items": [
         {
@@ -22689,6 +23042,2612 @@
         }
       ]
     },
+    "584107D5": {
+      "game_title": "Small Arms",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "584107d5-small-arms",
+          "name": "Small Arms",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\584107D5\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Small%20Arms_584107D5.zip",
+          "size_bytes": 11591908,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "669C8215FC46EF4AD7B0B61C77548B2989A6A7C7"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "584107D7": {
+      "game_title": "Marble Blast Ultra",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "584107d7-marble-blast-ultra",
+          "name": "Marble Blast Ultra",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\584107D7\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Marble%20Blast%20Ultra_584107D7.zip",
+          "size_bytes": 729770,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "3EFB961BD2FF2E1228413051FFB8C373498A9C55",
+            "4BD7DD79916685F183D74C0DC5F0121174C536D0",
+            "E5B691E991055D4F2487940D3D652E85EB4A4B86"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "584107DB": {
+      "game_title": "Outpost Kaloki X",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "584107db-outpost-kaloki-x",
+          "name": "Outpost Kaloki X",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\584107DB\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Outpost%20Kaloki%20X_584107DB.zip",
+          "size_bytes": 3937328,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "290ECB572EF5C921B2ECF0F11B6E95673E523652",
+            "36821133F240E8543350F483963E978F9159BC74",
+            "545DD3F3BE41F6F9ADE5E5397C22917FD7883046",
+            "59EF6B6B6457DB14A8040E0C49674E10F1CEEBCD",
+            "B577A6C058678EDE20486FF70639A50B3BB483A9"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "584107DE": {
+      "game_title": "Worms",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "584107de-worms",
+          "name": "Worms",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\584107DE\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Worms_584107DE.zip",
+          "size_bytes": 48588272,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "0D22C2441D1CA50C185F7A3942259ED178741939",
+            "2EBA4BF1DD4FBE179007E191CA02296B62183494",
+            "8BD6D28D690B99EDE4AFB214187D0C04726B26E8",
+            "A0EA4C7C8C33C770269BB2335D7B664702CB3E1D",
+            "AA59A12FA4C5B0D0C9ABB02F2545C77CE9125D70",
+            "B7EFD70A52E161E447AE37F0ED107A752D944788",
+            "B8E30EAACB36DE8E8DB3DB03A9965B373DEBBF68"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "584107E9": {
+      "game_title": "Novadrome",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "584107e9-novadrome",
+          "name": "Novadrome",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\584107E9\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Novadrome_584107E9.zip",
+          "size_bytes": 4088048,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "C9C1C89EC949BAA3D254DCC301CF36ED64F63D66"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "584107EE": {
+      "game_title": "Crystal Quest",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "584107ee-crystal-quest",
+          "name": "Crystal Quest",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\584107EE\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Crystal%20Quest_584107EE.zip",
+          "size_bytes": 17597424,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "19583206665CD6F315DAEB5F49B928C9A923FB5E",
+            "1C5C140B170036EA8F7A9FE56CC751B43FB2C027",
+            "41E1BFFE392AAAA646487EBB99391DE50C0FE627",
+            "6F6D0F7286F7BDF53901C4418483F4859B7CFAEB",
+            "B4452A8E322B81D2FB03AF80A719E6F7454C76E8"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "584107F3": {
+      "game_title": "UNO",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "584107f3-uno",
+          "name": "UNO",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\584107F3\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/UNO_584107F3.zip",
+          "size_bytes": 21504840,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "460243E92D197081E6E5253CD0CD1842EE8DC9BA",
+            "59AA11F236809822EA3401C0D9FD690C8D6EF39E",
+            "6B82C4A2D06B5167B61B6AC7828F35132421854E",
+            "E797BB6ACB3BB761894BC39EDD5428AE2BE1953B"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "584107F6": {
+      "game_title": "Texas Hold'em",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "584107f6-texas-hold-em",
+          "name": "Texas Hold'em",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\584107F6\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Texas%20Hold%27em_584107F6.zip",
+          "size_bytes": 6464200,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "1AEF18B8FF0429AA18A652863360C7E85F36EB04",
+            "C487CF8484A681702BECAB986423DDD08ACC379B",
+            "C78CBECD2538CA65489B9D7FC8A37F543F0C0327"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "584107F7": {
+      "game_title": "Mad Tracks",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "584107f7-mad-tracks",
+          "name": "Mad Tracks",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\584107F7\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Mad%20Tracks_584107F7.zip",
+          "size_bytes": 34288060,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "26D36B650726FEB43E21B09F175BA094C11CED66",
+            "494EC7B42D8F2825AAE099BEDED47EAD3E01BF2A"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "584107F8": {
+      "game_title": "LUMINES LIVE!",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "584107f8-lumines-live",
+          "name": "LUMINES LIVE!",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\584107F8\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/LUMINES%20LIVE%21_584107F8.zip",
+          "size_bytes": 874886828,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "1D71851DF21A8DB3CA67C0F1FF72C90207DA8EEB",
+            "27BD9EB4C0573EBE3925EC9405AC90896950D810",
+            "6E59515702AF65331D0BF692EBB0169DAFFF60BB",
+            "72844F6973678577A1552335F61263DF8456D277",
+            "76E4B6D35D64AAF65F01E7403F69374B6CB83C10",
+            "8DE7D97FB83CE54A13A77EE08947EBB6E5817A02",
+            "BA1A6A9636E7B2F0951E7CFFA7272A6569836E94",
+            "CCBE4517C934FD60207808F2502DFE3523B3D006"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "58410820": {
+      "game_title": "Buku Sudoku",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "58410820-buku-sudoku",
+          "name": "Buku Sudoku",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\58410820\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Buku%20Sudoku_58410820.zip",
+          "size_bytes": 6200788,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "11801CFE1CF69746B0508B38F3651E5FAEC4947B",
+            "2352B94AF80EFCFB0E57B45847D383495F14BA4B",
+            "3E893062FB29E9759795B25BFE5081431522A0CA",
+            "4052051C380CCB1C8823EAAAC3F4A4778E903D61",
+            "527D86809D0B92598894B787799113EB7B7BE87D",
+            "5B2440040A0E5C1BC452AA5DFD600A942AF0A9A4",
+            "61116FA815C7E9F263A68961E92E45743541EECF",
+            "761D44A379DD38AB189327232FB66629141E2E6A",
+            "80E755559428C55840F436B8DBD5A733FE2D53F0",
+            "8AF65A071E63160061DD4BC853A5004CCB6E0A92",
+            "9B79E12C4D0C8EE497A77B2AE457CE331CF96A9C",
+            "A152D79980B599339507EAA4557654748B563744",
+            "A51BD84D48ED66562AF4DFF9CA6EFB49C75F7C60",
+            "D734C67BA5B702619B6212D035BDB4968FB4EE71",
+            "DC1C1849ABF0C201411A2FE14BCBC36F34C0EF5C",
+            "FCFD362582D8F77E14293D3D968E3B5ED96A2A5D",
+            "FDE742AE93076CFB4B4B0372594E2955F7216A15"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "58410825": {
+      "game_title": "Eets Chowdown",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "58410825-eets-chowdown",
+          "name": "Eets Chowdown",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\58410825\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Eets%20Chowdown_58410825.zip",
+          "size_bytes": 10248622,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "9D762E0B49FC0DE9C20145C3256345E0717D07E1",
+            "F9670C8C4302984D4EBD0641632250ECDCBD659D"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "5841082F": {
+      "game_title": "Band of Bugs",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "5841082f-band-of-bugs",
+          "name": "Band of Bugs",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\5841082F\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Band%20of%20Bugs_5841082F.zip",
+          "size_bytes": 40957146,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "1BFA4FD1FBBD9881DFDBC4085C9B0F101998DCE3",
+            "86FBD85E01B16B475BE30058B88E0E27B6DC573C",
+            "8D0E1782949BC44BA1FC311A13391DCB264CDC03",
+            "96549D8A68D637BC0FD757B7A5F24EC7B21886E3",
+            "9D185D3ED176B0AB09861192E8753DA85E9B09A5",
+            "A523BFA3DC5EE2661FB45ECDCAA2D93862229DEC"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "58410834": {
+      "game_title": "Pinball FX",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "58410834-pinball-fx",
+          "name": "Pinball FX",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\58410834\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Pinball%20FX_58410834.zip",
+          "size_bytes": 176846060,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "728A5A006BB0B67081D800F1163F9C8ACEC9BCB7",
+            "A8BB3B1C80F08177888E41FD93279790F4BCFEEC",
+            "C19BFC4E9379F3F80F18ACA745DBEDA555BC5AD2",
+            "CC0DBEA2972CCD3965CCD68270652FF004795672",
+            "E0559F411714F2DB23D31EBA99E7F8F9673262EC",
+            "EBA24FB5C530167AC1E5491B5606FF6245887D70"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "5841083B": {
+      "game_title": "Tetris Splash",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "5841083b-tetris-splash",
+          "name": "Tetris Splash",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\5841083B\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Tetris%20Splash_5841083B.zip",
+          "size_bytes": 17054598,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "068AFF740FD787EE11AD24FA0C2F374DAB4220C3",
+            "196D2E29ADF247BC42427B98F7EC89ED909D3941",
+            "36A416D67B0D1BD1CCE51A022164E2B6BCEAEB43",
+            "692986A236AE17E0598AE733B9C05DDE3840A232",
+            "6DF969B78428E898235B21AF5D1D6B199FD2CCF9",
+            "73D2572028F3F88E5D464CD0908D6A720B5CAC3F",
+            "81515243027744FF9FE7386AEC4FC3F0C3E6E80D",
+            "866450C520B391DA2AC42CF93E097209D1FDFB1D",
+            "9CB921395E45F7E43E2851292C20A4F2C0A002E0",
+            "BC7BAD1CFE7A9FB1791A2EA12911D7DA40E3B7F1",
+            "DBE26DB4F72C50449018AC5250B9038D019DFEF5",
+            "E8244123468C9A5322B7C9FA06F05B2DE91FF3D6",
+            "EA19D205D6B9E600C2CEC42104462C7B7F08F9A9",
+            "F658755DD96CC81FD66802E06BA5BFD95383A5A4"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "5841083D": {
+      "game_title": "Soltrio Solitaire",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "5841083d-soltrio-solitaire",
+          "name": "Soltrio Solitaire",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\5841083D\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Soltrio%20Solitaire_5841083D.zip",
+          "size_bytes": 2148126,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "00A2082812546C00324311233FB0FC1575C4494F",
+            "0449A73CA87076908D37DD1CAAC26285F84F83DC",
+            "3F5C42285668FC8572784BD994D185CFDCF909E0",
+            "93222525CF5276610E34F8AF2498B04B28302E12",
+            "A60424265023BCD89AF935759EBAD251E411707E",
+            "C0550EF9FB3BD99FDE978C47BA78EC01CB015FFB",
+            "C0D5EB0387E2E154F657CA8A91E07C6AF96B10EA",
+            "E10E5A427AC66FA78F2491930B1C4423472C544E",
+            "E65419CE0292B802041C5B3869558F7302C27739"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "5841083E": {
+      "game_title": "Catan",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "5841083e-catan",
+          "name": "Catan",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\5841083E\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Catan_5841083E.zip",
+          "size_bytes": 496086,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "C7C49BC90B300BA3AAE62DB32D870935043574EA",
+            "E1555B1832DFC43608EEA81B0D6B43DBF93B6B5B"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "5841083F": {
+      "game_title": "Bomberman LIVE",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "5841083f-bomberman-live",
+          "name": "Bomberman LIVE",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\5841083F\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Bomberman%20LIVE_5841083F.zip",
+          "size_bytes": 14619302,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "1A6B3E4D21305D184C0786504C57B481DBFD56EA",
+            "46040079564C25A1E31C40CA07E3C6F47DE79CDD",
+            "53149DDA2106B5E889D07C23C065E69A8CB42A2C"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "58410840": {
+      "game_title": "Carcassonne",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "58410840-carcassonne",
+          "name": "Carcassonne",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\58410840\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Carcassonne_58410840.zip",
+          "size_bytes": 164302,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "6D95A822C8A77D562B3C715B8BEC8D822188F6B8",
+            "DB43F1003462A480834B823A3CDFEB76CE0E16A0"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "58410841": {
+      "game_title": "3D Ultra™ Minigolf",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "58410841-3d-ultratm-minigolf",
+          "name": "3D Ultra™ Minigolf",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\58410841\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/3D%20Ultra%E2%84%A2%20Minigolf_58410841.zip",
+          "size_bytes": 24477976,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "514E12B978B4CFE1646424CCC2E35751FE43582C"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "58410846": {
+      "game_title": "Alien Hominid HD",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "58410846-alien-hominid-hd",
+          "name": "Alien Hominid HD",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\58410846\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Alien%20Hominid%20HD_58410846.zip",
+          "size_bytes": 705496,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "0A354CD6D5F7255E79B284FA0E029765B5AEA947",
+            "678C39F55B1725E563D8FE62756329578A0DA88E",
+            "7F6E8624894243F878C193D81961CE997DA5D983",
+            "9E10E66DA121CF5141E6C5C990A359B1B99E648B",
+            "E36F60B1536890ED1B01CB22CB323F7D881630CF"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "5841085B": {
+      "game_title": "Lode Runner™",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "5841085b-lode-runnertm",
+          "name": "Lode Runner™",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\5841085B\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Lode%20Runner%E2%84%A2_5841085B.zip",
+          "size_bytes": 848334,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "64676DBC724EAC43F9FC7308141EE2519E4906F2",
+            "CD86EA2627F9BBB306866B0C5A0EE1B7A69766EE"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "5841085C": {
+      "game_title": "N+",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "5841085c-n",
+          "name": "N+",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\5841085C\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/N%2B_5841085C.zip",
+          "size_bytes": 766592,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "110CF2D690ECC5583863FFB358320A512BC333D2",
+            "7630C934614516E3734196B913DD78C81E601C73",
+            "8423CC204542314E0E51FF35B596D780FF2E6BE1"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "5841085E": {
+      "game_title": "Marathon Durandal",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "5841085e-marathon-durandal",
+          "name": "Marathon Durandal",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\5841085E\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Marathon%20Durandal_5841085E.zip",
+          "size_bytes": 6742478,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "6DF754B7AAD1838FE25F1DBBB1983224F361C38F",
+            "B13924A845882C126425D598B21E8D37CA6998DA"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "58410860": {
+      "game_title": "Magic The Gathering",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "58410860-magic-the-gathering",
+          "name": "Magic The Gathering",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\58410860\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Magic%20The%20Gathering_58410860.zip",
+          "size_bytes": 117452356,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "060AD1DD45E6EB5A56FB5C46A2578CFC6314C80A",
+            "09314000486BF54F05D81128A8CD93A1864A71C2",
+            "23809BB8EE912B8D5F8EDCA76ACBC53DD4631071",
+            "2ACCCA8576262AAE8635A2A799E110012BA62235",
+            "333097C283DFB55959A60779B8BC92EF50C89265",
+            "501CE01C5F865D3B1CEC0D2542101C0A92E3C532",
+            "5B7BD43195040F36F06507F79D222E0F72E437D5",
+            "81D4D19238298058AC5BD14114997222F1DE4B2D",
+            "86D248D28398BF1409535D40FF32B7C91DBBAF4E",
+            "9FD359DC8527A79A340242801766E6D79A9D834C",
+            "A0848FA2F53A372AB5F1F8D58B0E79EB920B0046",
+            "E90BCF5AACD05DD230DAF911A5A750157CD771D2",
+            "EEC40B930EF5AF0CD60A20DEE3C6EC17E442801A",
+            "F407D6BB452A6A15FC6FFB8918EF14EEF7E2F8A1",
+            "FB86453729FFD45BCE5630CA0613109151B36D3B",
+            "FEE9AF5FBEA4CBB748E9D4ACF083ACDECEEAADDC"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "58410866": {
+      "game_title": "Chessmaster Live",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "58410866-chessmaster-live",
+          "name": "Chessmaster Live",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\58410866\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Chessmaster%20Live_58410866.zip",
+          "size_bytes": 116087408,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "081713B4AD09E6B293BDC579AA574529D163DC5C",
+            "29D0896BD35E2CFB79503D9E85B5D3C2FD394CD4",
+            "3CB9E93B022560938ABE65318012B00B1035FFE9",
+            "5334A8EFBE0CD9996F44301D927C64AFB67DB2D9",
+            "7AC551BF4BF45198B2C03E75A07323B20D7E799C",
+            "7CF52775A4B5D25FC34974BC6BFFA1143C81E582",
+            "9447CE91C5AC20AE248F622D2BF18FBFF68FACE2",
+            "B4751A8A08B4A93181B791CA933852472F06554A",
+            "BAFCDC31B04CCBC50CADB15CD66711A27FA0C3B2",
+            "D5ED8320A065C240BF9961FBB01294546E82E88D",
+            "EDEF3112D5C5182F32AE5506303AC1064B2C1820",
+            "F888EFF655FF34740034EE82EE2FFF71EE3FC627",
+            "FA9745EF6390A6989FF503910A04A03D0B93B92E"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "5841086A": {
+      "game_title": "Boom Boom Rocket",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "5841086a-boom-boom-rocket",
+          "name": "Boom Boom Rocket",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\5841086A\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Boom%20Boom%20Rocket_5841086A.zip",
+          "size_bytes": 20541678,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "6AEA31EE84E8BEA3F4B54E11550BE98EC94C68D7"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "5841086F": {
+      "game_title": "Rocketmen Axis of Evil",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "5841086f-rocketmen-axis-of-evil",
+          "name": "Rocketmen Axis of Evil",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\5841086F\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Rocketmen%20Axis%20of%20Evil_5841086F.zip",
+          "size_bytes": 21860610,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "DBAA719AB9B0F68DD61F87E87EA4409D29223447"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "58410873": {
+      "game_title": "Undertow",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "58410873-undertow",
+          "name": "Undertow",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\58410873\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Undertow_58410873.zip",
+          "size_bytes": 25501952,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "61196BA34ED40D1EE09A7C32E81DFA5241D06835"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "58410889": {
+      "game_title": "Peggle",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "58410889-peggle",
+          "name": "Peggle",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\58410889\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Peggle_58410889.zip",
+          "size_bytes": 23445730,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "6AE5772224F8D86683B03E3A1B7509A48D1D4AAE"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "5841088D": {
+      "game_title": "Speedball 2",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "5841088d-speedball-2",
+          "name": "Speedball 2",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\5841088D\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Speedball%202_5841088D.zip",
+          "size_bytes": 172746,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "5183B4EB124E19B727574A765452F1CAB84A92DC",
+            "75307F81D10F3968A6F48A6DC3553682C2CB6EAD",
+            "A9B6397F49BA8F8CC45E8E792F1025AEEFE4ADFA"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "58410896": {
+      "game_title": "Puzzle Quest",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "58410896-puzzle-quest",
+          "name": "Puzzle Quest",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\58410896\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Puzzle%20Quest_58410896.zip",
+          "size_bytes": 14438652,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "4B91FE8DC88CB614D8FA97EE1D85B9B27A1DDD79"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "58410899": {
+      "game_title": "Domino Master",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "58410899-domino-master",
+          "name": "Domino Master",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\58410899\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Domino%20Master_58410899.zip",
+          "size_bytes": 77288790,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "53E41F85DC94467E19E5195DC26AAF17B2A12DD4",
+            "A03FDCDCD8C1218F428CEAF3FA48F4A7E02492D3",
+            "BC667D7161F4AD381A36BEB435C94F682C585F61",
+            "CE515980A978301C0A8FF4A05530FC8A6BEDCEA0",
+            "EA5F224BF8FB38D18861B9215A3B5EE2FD6909E2",
+            "FEBBA528143758E61988799D2E6818C174D07996"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "5841089C": {
+      "game_title": "Poker Smash",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "5841089c-poker-smash",
+          "name": "Poker Smash",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\5841089C\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Poker%20Smash_5841089C.zip",
+          "size_bytes": 30163670,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "5D628FF10F07D3606FDB9C3821ED1850BCC0C3EE",
+            "BD16BE8E29D863A84C206836F3B73BE0719456B6",
+            "FB8A457C5E7237BCC53B991D860B72513DAD2DBF"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "5841089E": {
+      "game_title": "GripShift",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "5841089e-gripshift",
+          "name": "GripShift",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\5841089E\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/GripShift_5841089E.zip",
+          "size_bytes": 40505584,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "5153268C4FEA163A5114BEEDE4969335A3A58EE1"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "584108A0": {
+      "game_title": "Puzzle Arcade",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "584108a0-puzzle-arcade",
+          "name": "Puzzle Arcade",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\584108A0\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Puzzle%20Arcade_584108A0.zip",
+          "size_bytes": 111878594,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "7945497C3100670E406E8A5E4884ADA9CD420B9F",
+            "C046F849EB3C89D3CB368DD885A5E7F312CAB8E3"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "584108A1": {
+      "game_title": "Golf Tee It Up!",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "584108a1-golf-tee-it-up",
+          "name": "Golf Tee It Up!",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\584108A1\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Golf%20Tee%20It%20Up%21_584108A1.zip",
+          "size_bytes": 51852006,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "2BB411B9B6507EC3153AC62E1B07EAC9A248126D",
+            "4529EDE1EFF342E75C68C9C0371C2065ED068994",
+            "52970127CCEA22E9584C19816DF0D953E9D89223"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "584108A6": {
+      "game_title": "Wits & Wagers",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "584108a6-wits-wagers",
+          "name": "Wits & Wagers",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\584108A6\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Wits%20%26%20Wagers_584108A6.zip",
+          "size_bytes": 299270,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "E02846250F3BC0B6EC88BF2D117D487BE36E7BB4"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "584108A7": {
+      "game_title": "EXIT",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "584108a7-exit",
+          "name": "EXIT",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\584108A7\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/EXIT_584108A7.zip",
+          "size_bytes": 258518,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "AEFE50A11473DE96FECBDDE81A4738060C3906D6",
+            "D498E2C1B46D3B9B17A55FFF69F3C6F9CE5534AB"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "584108A8": {
+      "game_title": "Vigilante 8 Arcade",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "584108a8-vigilante-8-arcade",
+          "name": "Vigilante 8 Arcade",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\584108A8\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Vigilante%208%20Arcade_584108A8.zip",
+          "size_bytes": 43430120,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "58E81BC6F6A66C5F496295026302CB2183EE135E"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "584108B7": {
+      "game_title": "Castle Crashers",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "584108b7-castle-crashers",
+          "name": "Castle Crashers",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\584108B7\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Castle%20Crashers_584108B7.zip",
+          "size_bytes": 431054,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "384334EEDB6E137D68002EE58163E7492B44A794",
+            "5DFECAE2283ED9EADB86DAEB1AC1CCAF012FF218",
+            "701F4A129239E7060AF7B601C61A9186F70BE248",
+            "A0714538DC5C5ED99F874AA1424BCEFC9355E39C"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "584108C2": {
+      "game_title": "The Maw",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "584108c2-the-maw",
+          "name": "The Maw",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\584108C2\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/The%20Maw_584108C2.zip",
+          "size_bytes": 1708758,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "06B440EFC446C0CCADF27CEC797D47665B4C64BF",
+            "08B39415844A0F7930500FC57189C855B5D28B28",
+            "23D97AFDF571D17614ACC778FF43658457FFB03F"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "584108CB": {
+      "game_title": "Defense Grid",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "584108cb-defense-grid",
+          "name": "Defense Grid",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\584108CB\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Defense%20Grid_584108CB.zip",
+          "size_bytes": 297694432,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "094C0F0D694DAB48737254326675315DE6F60B06",
+            "2AB76C70FBB0482BF331669B1C6F9A6C6468A07C",
+            "7BA5F8AAAABCA1B3FFDAC60345A0D920FDB36B24",
+            "939629A0F3D3B34F0825A9BC185ACD1EF552C869",
+            "C944F63239094F7B84517FA97D4BCC0416384B85"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "584108DB": {
+      "game_title": "A Kingdom for Keflings",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "584108db-a-kingdom-for-keflings",
+          "name": "A Kingdom for Keflings",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\584108DB\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/A%20Kingdom%20for%20Keflings_584108DB.zip",
+          "size_bytes": 123314,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "9A7C88D4E0745CC6901D46921C36A99F0CBC3948",
+            "B2BF5998B5D2551BB9B9030A20A89F2CA689D482"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "584108EC": {
+      "game_title": "Ticket to Ride™",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "584108ec-ticket-to-ridetm",
+          "name": "Ticket to Ride™",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\584108EC\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Ticket%20to%20Ride%E2%84%A2_584108EC.zip",
+          "size_bytes": 860658,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "7CEC3DB93011639E94BC753DDC94F51D4312C1EF",
+            "8F13490B90BACC3DECB20DEEC8C23403B89384CF"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "584108EF": {
+      "game_title": "Double D Dodgeball",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "584108ef-double-d-dodgeball",
+          "name": "Double D Dodgeball",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\584108EF\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Double%20D%20Dodgeball_584108EF.zip",
+          "size_bytes": 115128,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "0B29DE5BCD4B5BE802CC6B57D8C9B8696BD4D496",
+            "7426C4D22AB827B89069318F6500DB2578120601"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "58410900": {
+      "game_title": "5th Grader",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "58410900-5th-grader",
+          "name": "5th Grader",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\58410900\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/5th%20Grader_58410900.zip",
+          "size_bytes": 1532138,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "25DA9B65DD7122616AFD6E7F1B0EBA526345375B"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "5841090F": {
+      "game_title": "Gin Rummy",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "5841090f-gin-rummy",
+          "name": "Gin Rummy",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\5841090F\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Gin%20Rummy_5841090F.zip",
+          "size_bytes": 8696052,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "84A891EF4BCBD472BE6A80DC19832BE5608098DB"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "58410912": {
+      "game_title": "Worms 2 Armageddon",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "58410912-worms-2-armageddon",
+          "name": "Worms 2 Armageddon",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\58410912\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Worms%202%20Armageddon_58410912.zip",
+          "size_bytes": 200996034,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "22ACED3F480758416D2841C05D22B845A02547B5",
+            "50EDE6CB0D0A11327935E14B28D4A76442242F6A",
+            "52ACC5D511C1456C09DAF84E54BF0367025F373E",
+            "788FF307CF21F9DBA4E7820AB14BEB6B732B0470",
+            "7C9D7633BF963AB14B7FAF23D447700C0B858685",
+            "C0D5295B22E33ECD767188327187FEB791606A9A"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "5841091C": {
+      "game_title": "METEOS WARS",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "5841091c-meteos-wars",
+          "name": "METEOS WARS",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\5841091C\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/METEOS%20WARS_5841091C.zip",
+          "size_bytes": 68993482,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "73D60EA7DBACB46455852DBE78C307FFACA35100",
+            "A68875D3B2CFAAF2AB3B1A5E2D297022C12A3BA6"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "5841091E": {
+      "game_title": "Buku数字パズル",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "5841091e-buku",
+          "name": "Buku数字パズル",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\5841091E\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Buku%E6%95%B0%E5%AD%97%E3%83%91%E3%82%BA%E3%83%AB_5841091E.zip",
+          "size_bytes": 2296740,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "1F8EFCBBD0EDE8F671908F3A1CE68AF3A09DF996",
+            "5A082741BBFAB07CCEA6912CE1EE31C7FB1BB161",
+            "6543B7C559078B9F86957A245995B3F711F0D50F",
+            "656613961EE6EE3D0D19F53143B87D81357D69B2",
+            "6D53A43B088C2C1EDA3B2AFA49792A556A28D354",
+            "74753D3768DA8DDB8185CBA53DDB78570B404C60",
+            "9AD774EE0491662C3160AA006894F04A8DC3CD82",
+            "A556A1BF647EBB2A4DAAF259B6469D534FC44DE3",
+            "AE5F12220448A46508370E80E0F8C001653ED8AF",
+            "B5108407D1F1FAF66B935ADD1C730DDF9B255D3A",
+            "B6C9FB37A50E1EBFD61CF4BB21A700C8EBBC99ED",
+            "B89EB585F10A8B2384AA7557CA7D2810A6AF08E6",
+            "B9457C353CE26F3821FDC2841798F1186EBA0E12",
+            "D2E0E6407958869218CA7A01A2163897A75267B2"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "5841091F": {
+      "game_title": "Buku Números",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "5841091f-buku-numeros",
+          "name": "Buku Números",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\5841091F\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Buku%20N%C3%BAmeros_5841091F.zip",
+          "size_bytes": 2497384,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "10EDC68CBE829D1735FA164A27BAED9749A9D2F8",
+            "34B1C3FA2A562A17B49FA03E3B1A2CE01612E1A8",
+            "3A04C99B7F66DF36F393197CFB53505B7F74D22D",
+            "3A41442EB918DA958BE69BB3086B1BDDD2FB0C53",
+            "3B3F2B08AD8E2CA3E9D12031C254EDE4EACF532F",
+            "49AB2D7CEBDF2DD13B3A66DB508C20805BF2B747",
+            "59534611526F7F797443FEA45873AE72638E10F3",
+            "662D643747B4949D90F0D2C4EE92DB2A766CADA1",
+            "6CA10B0C2D5DAF1E4CB91B6F33B81FB108EE9B7F",
+            "6DA61F04C6B4BD764DBCF2BC8C0646F85CBEBDE4",
+            "9946C415DC0740C1EA2D26B61CC6E7A8454EA973",
+            "B6673DF365A5A2014B11ECB01A0F8A105455B51A",
+            "BA65BFE861612449A804A841390ABB5C08847FC1",
+            "D7BC03D5CEEC760AFF2AAD1EFFB4C5D771D2F7DF"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "58410920": {
+      "game_title": "Raskulls",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "58410920-raskulls",
+          "name": "Raskulls",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\58410920\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Raskulls_58410920.zip",
+          "size_bytes": 803294,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "5DF84442A6AB7D60A424E604C6BF6D48F895C510",
+            "DBA2D36A99EA9B6B43D2BC093618E6FC246F0F31"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "5841092A": {
+      "game_title": "MEGA MAN 9",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "5841092a-mega-man-9",
+          "name": "MEGA MAN 9",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\5841092A\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/MEGA%20MAN%209_5841092A.zip",
+          "size_bytes": 287866,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "0E507BE4D5C302581252B97B0C23A595D5BB4B95",
+            "4CE22800B40595E2906957FFA20CD9970A00A121",
+            "7E02463C7A24EB92B8983711A566BFF8E89F4AE7",
+            "B60FC172819930C8CAC8880C1A6F232FFA3EE8E6",
+            "D583317A09F63F5ABD8EE77BE66A5AA8BDB5A8E6"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "5841092B": {
+      "game_title": "Merv Griffin's Xwords",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "5841092b-merv-griffin-s-xwords",
+          "name": "Merv Griffin's Xwords",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\5841092B\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Merv%20Griffin%27s%20Xwords_5841092B.zip",
+          "size_bytes": 1077488,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "AEDEF7F1AAFA982ADFB5CAA94B00BB7749670338"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "58410931": {
+      "game_title": "South Park",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "58410931-south-park",
+          "name": "South Park",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\58410931\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/South%20Park_58410931.zip",
+          "size_bytes": 115198,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "6C2A0E1B0548F49C695D4692D4F462E70DCCB3A0",
+            "7A56F969503EB6FC3B7D98866AFC10FDACB67380"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "58410932": {
+      "game_title": "FunTown Mahjong",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "58410932-funtown-mahjong",
+          "name": "FunTown Mahjong",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\58410932\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/FunTown%20Mahjong_58410932.zip",
+          "size_bytes": 60572726,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "37DF29130E80F92BB5BBCFA7D387035AA3C6BF60",
+            "38DE79D90150EB8E231CAABBBB13ECA17BF801CC",
+            "5FF46C1D37065E11DC5458F11B0917D0031D3E72",
+            "9F88C81D762D6DF88B43221795AD951141EC7D48",
+            "B7EDDDC6016BBBEFE89E9A1313707C9DACEE852C"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "5841095A": {
+      "game_title": "Trials HD",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "5841095a-trials-hd",
+          "name": "Trials HD",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\5841095A\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Trials%20HD_5841095A.zip",
+          "size_bytes": 16843216,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "B1A493BA359C56825FB0BD67F37931CEFA716959",
+            "C149E88B0A92946B58022D1B063F2911B60748C2"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "5841095E": {
+      "game_title": "Ancients of Ooga",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "5841095e-ancients-of-ooga",
+          "name": "Ancients of Ooga",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\5841095E\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Ancients%20of%20Ooga_5841095E.zip",
+          "size_bytes": 1261812,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "A24CA35E6CD35D7E8C9239685B229E60273FB672"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "5841096A": {
+      "game_title": "Hydro Thunder",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "5841096a-hydro-thunder",
+          "name": "Hydro Thunder",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\5841096A\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Hydro%20Thunder_5841096A.zip",
+          "size_bytes": 112115938,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "C995E87FB46F446F58E194647202F4ABB3BD77E9"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "58410972": {
+      "game_title": "Metal Slug XX",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "58410972-metal-slug-xx",
+          "name": "Metal Slug XX",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\58410972\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Metal%20Slug%20XX_58410972.zip",
+          "size_bytes": 57596,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "A770E8B0A5F71214B2E8CB265F44E58854F3F731"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "58410981": {
+      "game_title": "Family Game Night",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "58410981-family-game-night",
+          "name": "Family Game Night",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\58410981\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Family%20Game%20Night_58410981.zip",
+          "size_bytes": 236673782,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "03119B20A684FE7CFF1B0ECF70BB5A6A194E749C",
+            "42D062E77847D4497E51158354F735FEFB26E472",
+            "7D3B6301CE25860669DF13BD5B0993C8A8808AE2",
+            "7E3B598378455144D8CDE7271C6C77EAF26B9DCC",
+            "95C9B2C9A09F533898CEF288861CFACF54FC6F62",
+            "A5E979E16858E0D3775C63FF69556922B18B861C",
+            "B62B98D52B55DC59E626CACBA72E5EC883EE3AD0",
+            "D95EF669B54EA14B36F26064DB39B8969BC74153",
+            "D9BE1A838D4FED4FCA8F0E2948606561194291F1",
+            "F7889B1427D82C6527770BDBB62DAC907B1875AC",
+            "FA51B02E66887FDAC7FC3C4043977DA1972741E3",
+            "FC9E153AFE3F29C0F9F80308BDFAAFA4EE5DC59E",
+            "FCEF3D8B1502F963C8F1E2F75F940D6426463613",
+            "FF6FDDF177EE1AE1BD70FD64E92E014C566747F6"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "58410983": {
+      "game_title": "Crimson Alliance™",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "58410983-crimson-alliancetm",
+          "name": "Crimson Alliance™",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\58410983\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Crimson%20Alliance%E2%84%A2_58410983.zip",
+          "size_bytes": 43083032,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "100F0D97D7ABA5566969B62D5F3A4BE64F0A3AE9",
+            "2587750F996668CC3BBD97B67D9D37B69C038604",
+            "3FC38403BA856691014FC0734F5602B237224A61",
+            "6E2CDD3BA01454277E747588B73002904CBEB5A3",
+            "A28A77FDC4CC3D98F57EF21810AF8F64C771917E",
+            "F1282C4271F056994CB6CE883B9B3B8CA9545FDE"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "5841098B": {
+      "game_title": "Yosumin! LIVE",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "5841098b-yosumin-live",
+          "name": "Yosumin! LIVE",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\5841098B\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Yosumin%21%20LIVE_5841098B.zip",
+          "size_bytes": 14282988,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "424AF6E0689D1DC0C48A689B0FBD647D6A4A40E5"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "5841098D": {
+      "game_title": "Full House Poker",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "5841098d-full-house-poker",
+          "name": "Full House Poker",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\5841098D\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Full%20House%20Poker_5841098D.zip",
+          "size_bytes": 1041120,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "05703AAC4271FC6CDCBE265D1F58A4F2C36C8242",
+            "7F01725E26BF66C240FD164B2FCDDBFDA31E6CAA",
+            "7F84F93F8B3F4CB7BEB2427D770353CAB6C06C9D"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "5841098E": {
+      "game_title": "Star Trek D·A·C",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "5841098e-star-trek-dac",
+          "name": "Star Trek D·A·C",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\5841098E\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Star%20Trek%20D%C2%B7A%C2%B7C_5841098E.zip",
+          "size_bytes": 312869136,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "AF1B13E74D0ACD09F7870A8D5F9E6206BF082E53"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "5841098F": {
+      "game_title": "Splosion Man",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "5841098f-splosion-man",
+          "name": "Splosion Man",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\5841098F\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Splosion%20Man_5841098F.zip",
+          "size_bytes": 897280,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "CCB5AF46AFE1347322A89783FA671A6B481D0197"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "58410990": {
+      "game_title": "EXIT2",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "58410990-exit2",
+          "name": "EXIT2",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\58410990\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/EXIT2_58410990.zip",
+          "size_bytes": 798968,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "6B9DC1897DB5DE03421D8AF91423A93E23101B7A"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "58410991": {
+      "game_title": "ARKANOID Live!",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "58410991-arkanoid-live",
+          "name": "ARKANOID Live!",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\58410991\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/ARKANOID%20Live%21_58410991.zip",
+          "size_bytes": 7229962,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "67BFF16771D4B5BA11057CC49F97E3BFB88D0AD8",
+            "C71888FB76FECE362E5ABB41637E659F0E1C2E3F"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "58410996": {
+      "game_title": "Space Invaders Extreme",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "58410996-space-invaders-extreme",
+          "name": "Space Invaders Extreme",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\58410996\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Space%20Invaders%20Extreme_58410996.zip",
+          "size_bytes": 57618,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "2AEF9F58C476749C908A8581F56DD30F6C3F83E2"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "58410998": {
+      "game_title": "NCAA® Basketball MME",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "58410998-ncaa-basketball-mme",
+          "name": "NCAA® Basketball MME",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\58410998\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/NCAA%C2%AE%20Basketball%20MME_58410998.zip",
+          "size_bytes": 113754392,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "4BBA0DA7B08CCDCAFC5A23C097E008656ACBE362"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "5841099E": {
+      "game_title": "Toy Soldiers",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "5841099e-toy-soldiers",
+          "name": "Toy Soldiers",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\5841099E\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Toy%20Soldiers_5841099E.zip",
+          "size_bytes": 80220398,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "F7F77485ED6C5DDB5662D4B0C1516A5214A969F2"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "584109A8": {
+      "game_title": "0D Beat Drop",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "584109a8-0d-beat-drop",
+          "name": "0D Beat Drop",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\584109A8\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/0D%20Beat%20Drop_584109A8.zip",
+          "size_bytes": 19292436,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "B22616C93E1193319EEA161A2E95977B19524E35"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "584109B0": {
+      "game_title": "BUBBLE BOBBLE Neo!",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "584109b0-bubble-bobble-neo",
+          "name": "BUBBLE BOBBLE Neo!",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\584109B0\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/BUBBLE%20BOBBLE%20Neo%21_584109B0.zip",
+          "size_bytes": 254450,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "BEFA00B5BFC4549AE2A48B081534538224628A53",
+            "FE720AD7EA24F1AD9A022ACE0A78A28875C253B5"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "584109B2": {
+      "game_title": "Bomberman Battlefest",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "584109b2-bomberman-battlefest",
+          "name": "Bomberman Battlefest",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\584109B2\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Bomberman%20Battlefest_584109B2.zip",
+          "size_bytes": 14733958,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "014EE577F6A96886E7E0AE61C49EC2F0AB4DA5D2",
+            "1BBE0B1151F02ACAECEC3CD572CF9C6A7E2F6FBC",
+            "F3CB9062E79594DA8D23B862B0582C332D8BB1ED"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "584109B5": {
+      "game_title": "Snoopy Flying Ace",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "584109b5-snoopy-flying-ace",
+          "name": "Snoopy Flying Ace",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\584109B5\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Snoopy%20Flying%20Ace_584109B5.zip",
+          "size_bytes": 471462,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "14618792C7C51D46666E626AA3C8868E59ADC3A7",
+            "CA18C1D4225F0EE91FBADFDC9D4356D514BCF1F8"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "584109B7": {
+      "game_title": "0 day Attack on Earth",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "584109b7-0-day-attack-on-earth",
+          "name": "0 day Attack on Earth",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\584109B7\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/0%20day%20Attack%20on%20Earth_584109B7.zip",
+          "size_bytes": 248275398,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "4942E61AFD9154744E668C0B9AEFE57800AAEABE",
+            "51A36D8B3D51B0E5983B9A0A63EB5EB4877F5823"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "584109B8": {
+      "game_title": "TROUBLE WITCHES NEO",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "584109b8-trouble-witches-neo",
+          "name": "TROUBLE WITCHES NEO",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\584109B8\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/TROUBLE%20WITCHES%20NEO_584109B8.zip",
+          "size_bytes": 61672,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "E6458F805B41DF10C24FDA62A7C0F8F8DD906A48"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "584109BE": {
+      "game_title": "Spelunky",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "584109be-spelunky",
+          "name": "Spelunky",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\584109BE\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Spelunky_584109BE.zip",
+          "size_bytes": 5026250,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "527AC197F71C8BDED6951F4619A155D62956A8FF",
+            "E13842847BFA24BE9E85F748B076EE99CDAE310B"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "584109C1": {
+      "game_title": "PUZZLE BOBBLE Live!",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "584109c1-puzzle-bobble-live",
+          "name": "PUZZLE BOBBLE Live!",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\584109C1\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/PUZZLE%20BOBBLE%20Live%21_584109C1.zip",
+          "size_bytes": 131514,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "BD59150E2B2348D6EB75AC05C1A8E345BAABA882",
+            "F2A148A8149490E8F858FFF9B055B3159F91C58C"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "584109C6": {
+      "game_title": "Gyromancer",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "584109c6-gyromancer",
+          "name": "Gyromancer",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\584109C6\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Gyromancer_584109C6.zip",
+          "size_bytes": 340424,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "46F96FE868FFE89BF4E1CFF595023921D453C0C3",
+            "C00B2A3B587D0BBDFBC25DC46F206CD91529D2BF"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "584109C8": {
+      "game_title": "Madballs Babo Invasion",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "584109c8-madballs-babo-invasion",
+          "name": "Madballs Babo Invasion",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\584109C8\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Madballs%20Babo%20Invasion_584109C8.zip",
+          "size_bytes": 3392024,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "7A9FF288E0835AAE09FBB23322AC7A89DD9DA090",
+            "C8D02F939C942E2E357B7D84EA3CA6884582B575"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "584109DB": {
+      "game_title": "A World of Keflings",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "584109db-a-world-of-keflings",
+          "name": "A World of Keflings",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\584109DB\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/A%20World%20of%20Keflings_584109DB.zip",
+          "size_bytes": 139604686,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "BEBC6FFCEEE61C40FD6C328F5617BC02CA30FFCD",
+            "E12657939A5641538FCFDB50CEF013EEC4967D8F",
+            "E34D0DF5E2904526A9880DF02A5D75C022F32EF3"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "584109E4": {
+      "game_title": "QIX++",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "584109e4-qix",
+          "name": "QIX++",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\584109E4\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/QIX%2B%2B_584109E4.zip",
+          "size_bytes": 115176,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "5FC17B7CFBCCF003B953A1AFFFD69261C6735768",
+            "F1AE0922F661F48B87AF99FB8BDF3002900FEA9C"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "584109E9": {
+      "game_title": "Hybrid",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "584109e9-hybrid",
+          "name": "Hybrid",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\584109E9\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Hybrid_584109E9.zip",
+          "size_bytes": 172636,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "4D957AB7497793F8AAD1B9CFDF2AED31746633A2",
+            "5BB6CF225B974661D405EFFCDAF84F1664CAF3AF",
+            "79BCFFCD345A1BF963D85C0A1F1D467C494BC2C0"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "584109EE": {
+      "game_title": "MEGA MAN 10",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "584109ee-mega-man-10",
+          "name": "MEGA MAN 10",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\584109EE\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/MEGA%20MAN%2010_584109EE.zip",
+          "size_bytes": 287768,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "0E72A9235BB15E656C97638C9EC4F158EC6530DC",
+            "9D67BBB08DC8636A2D6A89E5F0C8DB4290A5F570",
+            "BAE1313EBE705A2D8D85E0826E4D47BF8D9A2D40",
+            "D8FF001027B86816F048ABE2B43904663FFE4199",
+            "E85B405A4494F760022C7DC2D871719D6F0AA8B2"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "58410A03": {
+      "game_title": "Yu-Gi-Oh! 5D's Decade Duels Plus",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "58410a03-yu-gi-oh-5d-s-decade-duels-plus",
+          "name": "Yu-Gi-Oh! 5D's Decade Duels Plus",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\58410A03\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Yu-Gi-Oh%21%205D%27s%20Decade%20Duels%20Plus_58410A03.zip",
+          "size_bytes": 2774192,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "0882D86F3215EF4C8543322E6D1F71A64B3F8AD4",
+            "209ADBB9A4897CE2330620101BD303B75C1DD293",
+            "214CF9E4CC023F2011C21D28691BE3F5417BF04F",
+            "29E6ABC507EA9B8A5467A9778BDF125C763B64AD",
+            "3126FE6EE0C110FD1EE5AEE415953BFA4D1790E6",
+            "32447B57AF05D69D530231C537CB466C0C0B1908",
+            "3555E9D31222548B1259F415B5ED779E00EE139E",
+            "39B32CFE5D8F03FB1680DEF05DEEF54870A7025D",
+            "3A967ED649C3BDDD8E5C49770D1BDD61CB2CFFE1",
+            "3EE540B01A666D5F9DD7C7209CA3F75EE2BDBFBB",
+            "41FC6E55F80108850B8AAF8ADC4BD31CF40D71A9",
+            "43E5480D7FD8AE2FBAB1C2A054BD2337ADCA12F0",
+            "450BC3C77BE7F94AF62FB13E481C67A0B5692E7C",
+            "505E4C64694235066319378C16AD6F5723A63855",
+            "5657C646765802A8FD4781CD01A7D438569446A5",
+            "56B11CEB41747698479BE49D3FB6F4DABFF61D75",
+            "587A3A8E96E53D3F351429E713C0DBAF33ACBB99",
+            "65CF2A3885020FAD0E8A3A26E5C4D5B8371EB800",
+            "6D85479C7E45FE5B75FEAB813F714F7D57B441B1",
+            "709B6C0A0039C8597A9D93114006AB569A50F8E1",
+            "7B48E37E47726006EA5DDB28E34EA2FFA622EC4E",
+            "7CE02FD98FB59C2EDF5901A8AC5E10225BC93CB8",
+            "80C79E161BA9EE6B74F970F81793873BA0EECBC1",
+            "85D913A8A9AA818E2A06D8A06D9AC745CE97B7EB",
+            "8891668DB5E7AAA1077C32B9E72899362DD07B66",
+            "8D4B89D7B48D487DB8EE744A36E562664F82E9B2",
+            "8D77F599F5FBE5BA8BA70C54E45825C75845BBC9",
+            "8E47EDBD467CE281E035877E0BA5D882D1DDE3FD",
+            "98E926405CA8BC2E65CB9586A878A33DE4C8C303",
+            "9A79CC5E8E89615B4167AC7C3530DE8F13D23D6C",
+            "9AFF9188631D89BD74E06F564C793ECDFBEF1C73",
+            "9CB354D2C3DB7B62A51D667C39ECB0579F6B74A8",
+            "A8772301CB09C5FFF221DF34B07785C4D6DCD784",
+            "AF4744730BA902FBAF20159956E32E8E62C0ACD0",
+            "B04E0D133DA355A2EEA0A33E67DEE8CF5B7D7502",
+            "BEB8A9371A2D0A74574F5648A23DB5EF0C1D65C2",
+            "CF0261E2C3BB4D5C1212E0190CD1FB16CE613A68",
+            "D4CDC9D4227F7B3A940A6A4A46ED213168AA01D3",
+            "D94C7AC66ACB63345CA0BAC2FA386026B8C70E12",
+            "D9EE05F4A1C54FF0F63EC77F2608D0F37F55AD1D",
+            "DC9AB0374C6E61CFBE2E77F2DA08756D9B5B7D2C",
+            "E42E3586DECB315360ACAE320F4F9C5C24870739",
+            "E683885BA991E84B09CCDCAFF4EDFDF7A482C413",
+            "E7E5E7E1612EE41EA8C6B016B0E07811EBECD1D4",
+            "F9DAA339C5622681122F20EA17EA0E453C9AAD1B"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "58410A18": {
+      "game_title": "Hard Corps Uprising",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "58410a18-hard-corps-uprising",
+          "name": "Hard Corps Uprising",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\58410A18\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Hard%20Corps%20Uprising_58410A18.zip",
+          "size_bytes": 40092394,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "73168E136E602ACC9BEBAB434297CF803B03E305",
+            "AA928CFD0AED7A13DC4BD96128CB4967C8B738A0",
+            "B95B88A8664323D54AB7C70E01D3F81357FC51F9"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "58410A19": {
+      "game_title": "Might & Magic Clash of Heroes™",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "58410a19-might-magic-clash-of-heroestm",
+          "name": "Might & Magic Clash of Heroes™",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\58410A19\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Might%20%26%20Magic%20Clash%20of%20Heroes%E2%84%A2_58410A19.zip",
+          "size_bytes": 5865736,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "1308A8226B73780BC8ECFD32239E9991A6AF8828"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "58410A1B": {
+      "game_title": "ilomilo",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "58410a1b-ilomilo",
+          "name": "ilomilo",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\58410A1B\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/ilomilo_58410A1B.zip",
+          "size_bytes": 15823070,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "83D040DB5A47383A5D947B3A889729566A0F4417"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "58410A23": {
+      "game_title": "Pinball FX2",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "58410a23-pinball-fx2",
+          "name": "Pinball FX2",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\58410A23\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Pinball%20FX2_58410A23.zip",
+          "size_bytes": 3949793808,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "01E5050973538B97B62529043F7EBEA6F7C442A9",
+            "0FCA51EA44566C2F8A0184AAB6EB102D91971265",
+            "11B1E0C42D594AFA4B0BF2015A6136072EABA743",
+            "135A5A21C38F99F45CFE920C02B3D4225E8D7E3A",
+            "1ACCDB4F97E8777EDC19261FC938AB8C4EC16C24",
+            "25E5B70E6A7E66FB0DFD8D80FAED3BB872A77E4B",
+            "2B78B332AA13C7B9B66CD1902ABCA90523EA9995",
+            "301C87742B0239DE0D1623557708C626159A6818",
+            "31EF2968AF2C21F0895FB49EC03982D617E9A8B6",
+            "3985C43133DBBD1EC8AB49757A0E6ADB72AE9AD4",
+            "4A7616E53A5ADC77ECD8566E0192229D52C0D776",
+            "4D8C4F97A2D6BF74CEC8083786EB9AD6E05D80EA",
+            "5536095B03E12BDDA37515ACE64304EF308A8FB2",
+            "5B6A086D8BA5706486BAADCDB394207DB8F51C5D",
+            "5EF42D0A1F2DF2D6E8C26B33A1D147CF421B4450",
+            "6D38FAAA9C4C76DC5194B2EA2F5222515488E9E1",
+            "70EA2567010F363688A53EF0C836A6F2B1412AFB",
+            "76A77E3DF58D8B99EEFA5F888D50606EE68D7131",
+            "783C62B3515E6B1547A54FCEE435F1D4033D6410",
+            "7AC0CA60ECFDB37556EEE5969329BC70804ADE2D",
+            "7C1D6800AA6FBFD6EE176771CCDE6FDB65CA577B",
+            "7CF2F003A5366A31D5C2B9F1EF16A3E2FCD3F0FB",
+            "845E82BEDD3ADC86A064A280BADA78DA01FF7FA9",
+            "84CD593D8851156094292A5DC064AD92BE159EF6",
+            "884B99788BC16C1D5C9FBCB38964F07735544BDB",
+            "90598FDD78B53C21F5B60F14AE274BB48102F529",
+            "94A54CEE6D0140F5774C27BF91565E56E42136DC",
+            "A22BFC1D650C62CEE3AC3AABEDF2769F558962AF",
+            "AF3F39089442FF3A3D103D04B36AF48824CE0DB6",
+            "C186CC2C7348586B4508A9517A801867AD154423",
+            "C2B6F5BF5B6E022FFB6F059C74E36252BB60479B",
+            "C9EA25B651285D6ACAB05543BE87EA208AF00703",
+            "D78D9B794CF0572AE93B3CA3AC4D3DE3F0293A32",
+            "DA3762421EFEC67F3F979C484E534C179EFAA080",
+            "DCE6C7C6D76E5CC2527EB6CB311FCC9EB32CFEEF",
+            "DE44931E2FE38F1A331FFCA88A97C9D098874DF8",
+            "E578A500611F2726038BB009ED5E982048964DF5",
+            "E8B103EDC5626001A9041EF2A9E03A3C8E913CAC",
+            "F13A45258686CD725B79045FFAF8E629436EB116"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "58410A25": {
+      "game_title": "Sonic Adventure",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "58410a25-sonic-adventure",
+          "name": "Sonic Adventure",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\58410A25\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Sonic%20Adventure_58410A25.zip",
+          "size_bytes": 181879030,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "5DA03E425DD730BB2EA3AE7B3BD9FA4FC530645D"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "58410A2D": {
+      "game_title": "MOON DIVER",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "58410a2d-moon-diver",
+          "name": "MOON DIVER",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\58410A2D\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/MOON%20DIVER_58410A2D.zip",
+          "size_bytes": 172678,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "129BF469DB9C6149840D4A082D13A04E221CC0E1",
+            "D55129EA815E2C3372CB609AC4BC85C6F4DCCB5D",
+            "E36FB2239834E00EEF4576B9D0628899E7D79A44"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "58410A36": {
+      "game_title": "Things on Wheels",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "58410a36-things-on-wheels",
+          "name": "Things on Wheels",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\58410A36\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Things%20on%20Wheels_58410A36.zip",
+          "size_bytes": 28107360,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "194B26E9FAD222C6CAEFBEA1C400121BBCEB2EA7",
+            "B1E24B07F314A177F811953E9C4CA12A03077FF1",
+            "E500AE3C57A451AC2AAD9EECC77E8A6C1CC53DB1"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "58410A3B": {
+      "game_title": "3D Ultra MiniGolf 2",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "58410a3b-3d-ultra-minigolf-2",
+          "name": "3D Ultra MiniGolf 2",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\58410A3B\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/3D%20Ultra%20MiniGolf%202_58410A3B.zip",
+          "size_bytes": 48173298,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "45DE9EEEB118B038F3EDFFE42E2226C05F60A8DA"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "58410A3D": {
+      "game_title": "Monday Night Combat",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "58410a3d-monday-night-combat",
+          "name": "Monday Night Combat",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\58410A3D\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Monday%20Night%20Combat_58410A3D.zip",
+          "size_bytes": 518648046,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "F8E3FA0E0A6F00945C5643644495827DEBB2B036"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "58410A4D": {
+      "game_title": "Space Invaders IG",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "58410a4d-space-invaders-ig",
+          "name": "Space Invaders IG",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\58410A4D\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Space%20Invaders%20IG_58410A4D.zip",
+          "size_bytes": 172726,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "232ADF59F93C36979DAAE3A0E8A5397EB906F02E",
+            "297F5FD278BE1C2947CDF21007E938AC2A74ED2A",
+            "E2A403635B3AD3CB501F6C2DA9EEAC77378192F9"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "58410A58": {
+      "game_title": "TNT Racers",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "58410a58-tnt-racers",
+          "name": "TNT Racers",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\58410A58\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/TNT%20Racers_58410A58.zip",
+          "size_bytes": 23302586,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "CB8AFF26004F4A856D65301B98247619478EE068",
+            "ED36A03EEB905788A58E231B5592C878A026A111"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "58410A59": {
+      "game_title": "Lara Croft GoL",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "58410a59-lara-croft-gol",
+          "name": "Lara Croft GoL",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\58410A59\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Lara%20Croft%20GoL_58410A59.zip",
+          "size_bytes": 595723474,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "445BEF35FB5B6B8ECA4FCC09AF8C79F5D6A7F0AB",
+            "4B71D9BAA190B82BD0D8146146D0A6B630ABE564",
+            "5A67B888550F70B20B35AEA57293B5E1953D95E5",
+            "62A3614552DC8889590070534F4C469DA466B850",
+            "8A11579367AEE811A2EFCB13F3389383CF9699B0"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "58410A65": {
+      "game_title": "Batman Imposters Download Games for Windows Live XServer",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "58410a65-batman-imposters-download-games-for-wind",
+          "name": "Batman Imposters Download Games for Windows Live XServer",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\58410A65\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Batman%20Imposters%20Download%20Games%20for%20Windows%20Live%20XServer_58410A65.zip",
+          "size_bytes": 836068866,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "16826384A30A28B28A09D9C64339D55DFA02399A",
+            "36688DBD2D2227A127B2D779B2C0AEA517B7763F",
+            "583F9CFC0DC08326F287738C62E2D504EF0DA0DA",
+            "811910AE080AEC872466EEF70F0A422519D55774",
+            "97CEB254CFF92789F7F16F144B82F7E398C70F64",
+            "B4884A1F974588A48A246F0E34ECD6D05D9E10A2",
+            "C50338DA05FD3D88E72DF3449FBEE5A5D850A0CB"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "58410A69": {
+      "game_title": "Deadliest Warrior",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "58410a69-deadliest-warrior",
+          "name": "Deadliest Warrior",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\58410A69\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Deadliest%20Warrior_58410A69.zip",
+          "size_bytes": 73228528,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "C919FC657B7A96A90910FF1BFEB9D33893CD18CB"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "58410A6C": {
+      "game_title": "Red Faction Battlegrounds",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "58410a6c-red-faction-battlegrounds",
+          "name": "Red Faction Battlegrounds",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\58410A6C\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Red%20Faction%20Battlegrounds_58410A6C.zip",
+          "size_bytes": 471540,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "204FFA2B9D4293E04ED46B269AB3EE1D9BCA0D15",
+            "8E14B12946744B9381BCF5D381781FA7FBC14738"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "58410A71": {
+      "game_title": "Doritos Crash Course",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "58410a71-doritos-crash-course",
+          "name": "Doritos Crash Course",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\58410A71\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Doritos%20Crash%20Course_58410A71.zip",
+          "size_bytes": 5792008,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "5C5E4648EC4191422AD927380710447E39680171"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "58410A73": {
+      "game_title": "Stacking",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "58410a73-stacking",
+          "name": "Stacking",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\58410A73\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Stacking_58410A73.zip",
+          "size_bytes": 196595966,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "F53A249F74949D61CD5F0418313A4B17B6DCABEF"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "58410A79": {
+      "game_title": "Costume Quest",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "58410a79-costume-quest",
+          "name": "Costume Quest",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\58410A79\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Costume%20Quest_58410A79.zip",
+          "size_bytes": 133136642,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "7F41FF09F43A641F187C16A6B19F7EE31EFE0D91"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "58410A7A": {
+      "game_title": "Castlevania HD",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "58410a7a-castlevania-hd",
+          "name": "Castlevania HD",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\58410A7A\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Castlevania%20HD_58410A7A.zip",
+          "size_bytes": 164133684,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "2DFBA40020122B64483033DAAF9ABDCA3D88E1CB",
+            "36DA9EF296B35F21C2470D71D9A21F5F8DFC6DDE",
+            "4409D8560E8F59DEDB448006A29C59A848CD5EE3",
+            "6B3288174B104C3F6DAB3745EFD926FAE1633C91",
+            "790C6B622EF79C9F915DE7B07A9689061C045928",
+            "7BCC4D1584357909C3590FD2CF556CB5C4618417",
+            "8DB70085912C5829AC27A086CB48D8B39E2744FA",
+            "8DCC2DA228A8A90B6779B50577552677467E899A",
+            "9CF520072EB8FA1F1BFFAE7F2C4CC375043CDA96",
+            "B7ED140B15B0633AF9A9CDC03BA3FCDCAE40188D",
+            "E939382FFF0128B6E9FBA68C8F1BDB186EA8ABA7",
+            "EFF0D697C13160626B286CDB8845F984F0E3A8C5",
+            "F8DC444EBF6B95EF7B512EBEF08166CF19BE00C0"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "58410A7D": {
+      "game_title": "NBA JAM",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "58410a7d-nba-jam",
+          "name": "NBA JAM",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\58410A7D\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/NBA%20JAM_58410A7D.zip",
+          "size_bytes": 57570,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "8D3AD442E1D051AAC6152E835DD4809B77507838"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "58410A82": {
+      "game_title": "Fire Pro Wrestling",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "58410a82-fire-pro-wrestling",
+          "name": "Fire Pro Wrestling",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\58410A82\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Fire%20Pro%20Wrestling_58410A82.zip",
+          "size_bytes": 454924,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "DE214B6994D46819293862B9AB46347C1F5786E1"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "58410A89": {
+      "game_title": "Ghostbusters Sanctum of Slime",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "58410a89-ghostbusters-sanctum-of-slime",
+          "name": "Ghostbusters Sanctum of Slime",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\58410A89\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Ghostbusters%20Sanctum%20of%20Slime_58410A89.zip",
+          "size_bytes": 336118,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "80FE057CFD5DCA68EFFF7A09619A705CCFCD85C1"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "58410A8B": {
+      "game_title": "DeathSpank T.O.V",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "58410a8b-deathspank-t.o.v",
+          "name": "DeathSpank T.O.V",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\58410A8B\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/DeathSpank%20T.O.V_58410A8B.zip",
+          "size_bytes": 13590962,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "2BC4B0B50B66AC34571AF93DB39EAB52B8BCFD65",
+            "3FE8E1089C6B46CD4F3DFB198A50C46B5E968C07"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "58410A8C": {
+      "game_title": "PAC-MAN CE DX+",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "58410a8c-pac-man-ce-dx",
+          "name": "PAC-MAN CE DX+",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\58410A8C\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/PAC-MAN%20CE%20DX%2B_58410A8C.zip",
+          "size_bytes": 308856712,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "1266B34A16BC9BAFE93DA457F021597FE54E54FA",
+            "186FBADDA299F9DFF7CAD8D81C6EC9AEF2AB4F97",
+            "1F0663E8B9A6279CE140C8637469A3EA58807735",
+            "36BF95DDC48FCF904C2B6C80F5C084439FECC6C9",
+            "5992884A50E4F01C41BEBBF90FB637C730DB55F7",
+            "713D4793E19A526540532FBF00B746AD81D32B0A",
+            "A041F1395993A84F4C6E693B8BBA98799FD2F905",
+            "A33C16E8B8875FE6FDB37059AFEC0DDF3DDAADA3",
+            "CA20E01B1217386537C17112050E0CEBCAAC6CBF"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "58410A95": {
+      "game_title": "Iron Brigade",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "58410a95-iron-brigade",
+          "name": "Iron Brigade",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\58410A95\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Iron%20Brigade_58410A95.zip",
+          "size_bytes": 290001144,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "8034235E5F61DAE91A26B257296E540FA192EED0"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "58410AA5": {
+      "game_title": "Strania",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "58410aa5-strania",
+          "name": "Strania",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\58410AA5\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Strania_58410AA5.zip",
+          "size_bytes": 147964182,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "68DD83D2C7F5349E179438677FA47257725E9B4B"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
     "58410ABE": {
       "game_title": "Renegade Ops",
       "dlc_count": 1,
@@ -22707,6 +25666,331 @@
             "3FCBD8D2B59E4319DBAEDFB373CBC902CC13FAA3",
             "54223881B22E1105E474E3310F71B042BAA90381",
             "DB8611282BAC22C1C0CE67DF5F7E9FAB30C9FBC1"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "58410AF7": {
+      "game_title": "Crazy Machines Elements",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "58410af7-crazy-machines-elements",
+          "name": "Crazy Machines Elements",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\58410AF7\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Crazy%20Machines%20Elements_58410AF7.zip",
+          "size_bytes": 4366778,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "312E2180D1B7886901DA8BEADFBB8B70C316D908",
+            "A801832DF6F22AB2D3369CEAF360FF5991562BF6"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "58410AFD": {
+      "game_title": "Worms™ Ultimate Mayhem",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "58410afd-wormstm-ultimate-mayhem",
+          "name": "Worms™ Ultimate Mayhem",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\58410AFD\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Worms%E2%84%A2%20Ultimate%20Mayhem_58410AFD.zip",
+          "size_bytes": 1237652,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "02E15C509EF228B32ED87B99BF44C1BFD213D3F4",
+            "3224BA6CD0EEFC2223DEB48FBC5BF5A2A6AC2D27",
+            "B788F0E0B69ED85BA792F09686EF19FEBF0582D5"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "58410B0B": {
+      "game_title": "Wrecked Revenge Revisited",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "58410b0b-wrecked-revenge-revisited",
+          "name": "Wrecked Revenge Revisited",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\58410B0B\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Wrecked%20Revenge%20Revisited_58410B0B.zip",
+          "size_bytes": 98832600,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "D8895AF70EC35697B984A72B9651B71AB10B925C"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "58410B14": {
+      "game_title": "Crimson Dragon",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "58410b14-crimson-dragon",
+          "name": "Crimson Dragon",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\58410B14\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Crimson%20Dragon_58410B14.zip",
+          "size_bytes": 209536,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "267542014111958B4557A66587DBCA3498531801",
+            "A3670D93571DB4A0E2112772D3547159D5710E1A",
+            "FB988F98B4E523DA31DF7EB38DFA7FD6CDCA99EE"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "58410B16": {
+      "game_title": "Street Fighter III Online Edition",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "58410b16-street-fighter-iii-online-edition",
+          "name": "Street Fighter III Online Edition",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\58410B16\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Street%20Fighter%20III%20Online%20Edition_58410B16.zip",
+          "size_bytes": 166352550,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "4466052054BC37B03448C0D49C43A11CC7A67016",
+            "54F129328DB64A6C446B67D12CEDC8F8511FE233",
+            "6E8FEAE84CE133B22AC76782F572A32B062C6CE5",
+            "88B6E85E6C64BCD882B516968803044A8F85FD8F",
+            "B0838C8EEF47B6161D8B31769391944DE72B67EE",
+            "B95E95D7E92D1FAF83A40770D116D99187D31A6A",
+            "DBBF4FE601AB4C4F13F3DA90383DBFBB9360484E",
+            "E85B0E9FA39129C47C150DC886203452B55A881C"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "58410B1C": {
+      "game_title": "Insanely Twisted Shadow Planet",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "58410b1c-insanely-twisted-shadow-planet",
+          "name": "Insanely Twisted Shadow Planet",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\58410B1C\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Insanely%20Twisted%20Shadow%20Planet_58410B1C.zip",
+          "size_bytes": 84001006,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "01763716103FB08DBAED926CB84DC98C93F7FF38"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "58410B3F": {
+      "game_title": "Magic 2012",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "58410b3f-magic-2012",
+          "name": "Magic 2012",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\58410B3F\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Magic%202012_58410B3F.zip",
+          "size_bytes": 169134046,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "29686E73D07AE1332001BFE5A47B0E87B34CA77D",
+            "50F5800CE107EC9DD80389AD7A8DC9AD2E6C8CE9",
+            "6C32FE6642E7DF5CD5FEF653D0F424F8832591CB",
+            "72401DD0A014255A68AB5576E519C81811F3D2CF",
+            "914AD10045FB6841286293840860373144BD972B",
+            "96674EF1CDE85A92257DF63ADC762025E9E95CF2",
+            "9B6B0071565CAFFFDF3B4FFB9F6C2CAD62F44D2E",
+            "A3A048E9CA99B634FDCF4964AABDF4191471761E",
+            "F3F06E8272B90AFF1C067B074E3505D47EBF1DE5"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "58410B41": {
+      "game_title": "Zombie Driver HD",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "58410b41-zombie-driver-hd",
+          "name": "Zombie Driver HD",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\58410B41\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Zombie%20Driver%20HD_58410B41.zip",
+          "size_bytes": 83071862,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "36D3999E33ACDB077512901834845BEBDB034C47",
+            "5D2DE0D52DA7753834E42D250E0A1CC974B78F1C",
+            "9EB9D09DFDC07F95CE0A4E6FB49FA6796D85118E",
+            "C4935C1103FA9D8C7EAF2BA3034465D12A6DCB7A"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "58410B45": {
+      "game_title": "Section 8® Prejudice™",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "58410b45-section-8-prejudicetm",
+          "name": "Section 8® Prejudice™",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\58410B45\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Section%208%C2%AE%20Prejudice%E2%84%A2_58410B45.zip",
+          "size_bytes": 446604038,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "4F95C0EACFC9BBA17E0EB5E85432F6332DD6404F",
+            "6287253714DE3197ADBDD94FC279749012D739FA",
+            "B58A2935D49084BABFC2D27E56716A5F8D8671FB"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "58410B47": {
+      "game_title": "Apples to Apples™",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "58410b47-apples-to-applestm",
+          "name": "Apples to Apples™",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\58410B47\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Apples%20to%20Apples%E2%84%A2_58410B47.zip",
+          "size_bytes": 57574,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "760946FF1DE572639B8CD31F73731457BBD3D17A"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "58410B48": {
+      "game_title": "Dead Block",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "58410b48-dead-block",
+          "name": "Dead Block",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\58410B48\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Dead%20Block_58410B48.zip",
+          "size_bytes": 141496556,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "32438E1475B7B45D698989C3A78876F332FE9A65"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "58410B49": {
+      "game_title": "SkyDrift",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "58410b49-skydrift",
+          "name": "SkyDrift",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\58410B49\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/SkyDrift_58410B49.zip",
+          "size_bytes": 57608,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "60C1C9BC5A7622385F1DE960C3E1DDAF744EC362"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "58410B55": {
+      "game_title": "Who Wants To Be A Millionaire Special Editions",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "58410b55-who-wants-to-be-a-millionaire-special-ed",
+          "name": "Who Wants To Be A Millionaire Special Editions",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\58410B55\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Who%20Wants%20To%20Be%20A%20Millionaire%20Special%20Editions_58410B55.zip",
+          "size_bytes": 1466638,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "02AED3B59E40E18076FB6E991B2759B9B4E7F643"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "58410B5C": {
+      "game_title": "Deadliest Warrior Legends",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "58410b5c-deadliest-warrior-legends",
+          "name": "Deadliest Warrior Legends",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\58410B5C\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Deadliest%20Warrior%20Legends_58410B5C.zip",
+          "size_bytes": 4698352,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "79BC2CD95EC385317BDE00D561ECBC7EDCEDEF60"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "58410B63": {
+      "game_title": "Ugly Americans Apocalypsegeddon",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "58410b63-ugly-americans-apocalypsegeddon",
+          "name": "Ugly Americans Apocalypsegeddon",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\58410B63\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Ugly%20Americans%20Apocalypsegeddon_58410B63.zip",
+          "size_bytes": 2662674,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "35182CCDB76A606658A06FD906CF19B609711A47"
           ],
           "magic": "LIVE"
         }
@@ -22755,6 +26039,113 @@
         }
       ]
     },
+    "58410B76": {
+      "game_title": "Zombie Apocalypse Never Die Alone",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "58410b76-zombie-apocalypse-never-die-alone",
+          "name": "Zombie Apocalypse Never Die Alone",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\58410B76\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Zombie%20Apocalypse%20Never%20Die%20Alone_58410B76.zip",
+          "size_bytes": 76771566,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "2F32E4A73C0BC838FBF525B52556BA6955E47623"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "58410B79": {
+      "game_title": "Fruit Ninja Kinect",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "58410b79-fruit-ninja-kinect",
+          "name": "Fruit Ninja Kinect",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\58410B79\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Fruit%20Ninja%20Kinect_58410B79.zip",
+          "size_bytes": 37590656,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "0FCE719DFA17EAC1D12284ED8A3D4C39BD740009",
+            "0FEFC213A6D7B79E3C51E72FABC6B6470B355EF8",
+            "151003FFFD951BBE4616D26659B98904FB597923",
+            "1DBD52CCEC36EB8B536DF6074A6848920DB18868",
+            "272CD3E549C0F3EC8807FFE8D0F4F6B102032F62",
+            "290E2C6ABF7539A05DBD3B7BE1D785FAB2632654",
+            "2CF35AA04DAD7A082EBD88E4ED224603B0AE29E6",
+            "34B68E92695769ACECEF8135F3726334910F084A"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "58410B7B": {
+      "game_title": "MLB® Bobblehead Pros",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "58410b7b-mlb-bobblehead-pros",
+          "name": "MLB® Bobblehead Pros",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\58410B7B\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/MLB%C2%AE%20Bobblehead%20Pros_58410B7B.zip",
+          "size_bytes": 4821236,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "EAE4843BACF944B0FCB19139BCC90E391C547BF6"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "58410B7C": {
+      "game_title": "MLB® Bobblehead Battle",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "58410b7c-mlb-bobblehead-battle",
+          "name": "MLB® Bobblehead Battle",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\58410B7C\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/MLB%C2%AE%20Bobblehead%20Battle_58410B7C.zip",
+          "size_bytes": 540914,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "2F3D17794D74A11F9A6428DD73E98B51E8468D6C"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "58410B8B": {
+      "game_title": "Mercury Hg",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "58410b8b-mercury-hg",
+          "name": "Mercury Hg",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\58410B8B\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Mercury%20Hg_58410B8B.zip",
+          "size_bytes": 19886340,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "78212A4F80E798F178CBA3E6AAE64A0C486C8E32"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
     "58410B8C": {
       "game_title": "Wreckateer",
       "dlc_count": 1,
@@ -22776,8 +26167,72 @@
         }
       ]
     },
+    "58410B8F": {
+      "game_title": "Voltron",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "58410b8f-voltron",
+          "name": "Voltron",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\58410B8F\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Voltron_58410B8F.zip",
+          "size_bytes": 221406,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "CD0178851D7B8BFFF18BFD5948841F76CDEF2BE8"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "58410B92": {
+      "game_title": "HELL YEAH! Wrath of the Dead Rabbit",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "58410b92-hell-yeah-wrath-of-the-dead-rabbit",
+          "name": "HELL YEAH! Wrath of the Dead Rabbit",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\58410B92\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/HELL%20YEAH%21%20Wrath%20of%20the%20Dead%20Rabbit_58410B92.zip",
+          "size_bytes": 65872790,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "03EAF4889BBFAF09C7FE4299F83555C264FE8645",
+            "260525D06811D38E851F5C6F67F369BB5D24D736",
+            "A6FE7E3EEDBB2D1DE70C04376545E37E551EBB88",
+            "F2A6C7F2E6F0F68E3FF25443652CDB6F46238E04"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "584111DB": {
+      "game_title": "Skullgirls",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "584111db-skullgirls",
+          "name": "Skullgirls",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\584111DB\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Skullgirls_584111DB.zip",
+          "size_bytes": 1418768872,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "D5145DF6ACA3D273F23F3CC7DFB88D30FD94E6E3",
+            "D94A99E0EB00045B1531DC9D3CDA2E94EDCE1C46"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
     "584111DD": {
-      "game_title": "Guilty Gear XX A Core Plus",
+      "game_title": "GGXXACP",
       "dlc_count": 1,
       "items": [
         {
@@ -22791,6 +26246,358 @@
           "package_type": "zip",
           "files": [
             "DAC7FA49F88C1655590F5484D9187EAB2FE47008"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "584111DE": {
+      "game_title": "The Walking Dead",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "584111de-the-walking-dead",
+          "name": "The Walking Dead",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\584111DE\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/The%20Walking%20Dead_584111DE.zip",
+          "size_bytes": 3080713444,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "4098CA917652D5330137C8D00F7FB816B6222BDB",
+            "616DF22D9435F9C63D07EDB9E2B869CE142803B7",
+            "6C8043AC9E7EABC0411F4E60386C6971138EB6AA",
+            "703F8C20A10148B6C3159E1B8277BB30F9A97862",
+            "D71B447512741EF99B29780DB68DF525E9127216"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "584111E0": {
+      "game_title": "REAL STEEL",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "584111e0-real-steel",
+          "name": "REAL STEEL",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\584111E0\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/REAL%20STEEL_584111E0.zip",
+          "size_bytes": 57584,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "C729FE8E08F1AC6E8A781CA41A016D2028818ED5"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "584111E8": {
+      "game_title": "State of Decay",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "584111e8-state-of-decay",
+          "name": "State of Decay",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\584111E8\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/State%20of%20Decay_584111E8.zip",
+          "size_bytes": 499769816,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "0A8E0B700FA202A34238177134262B4E5DAFA27A",
+            "BA24E5B1B25366FB40240ADF4A51CF73700BA089"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "584111EB": {
+      "game_title": "Orcs Must Die!",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "584111eb-orcs-must-die",
+          "name": "Orcs Must Die!",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\584111EB\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Orcs%20Must%20Die%21_584111EB.zip",
+          "size_bytes": 140452068,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "2F8512A54F4DAED20024CFA737C1725A97042240"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "584111EC": {
+      "game_title": "NBA JAM On Fire Edition",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "584111ec-nba-jam-on-fire-edition",
+          "name": "NBA JAM On Fire Edition",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\584111EC\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/NBA%20JAM%20On%20Fire%20Edition_584111EC.zip",
+          "size_bytes": 57580,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "87F9562BCD5030E14702289D97424587F2FA914A"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "584111F5": {
+      "game_title": "Joe Danger Special Edition",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "584111f5-joe-danger-special-edition",
+          "name": "Joe Danger Special Edition",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\584111F5\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Joe%20Danger%20Special%20Edition_584111F5.zip",
+          "size_bytes": 44998904,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "2370F6CB7EC339CA0350443CEC2A5F1187AF5D36"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "584111F6": {
+      "game_title": "Joe Danger 2 The Movie",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "584111f6-joe-danger-2-the-movie",
+          "name": "Joe Danger 2 The Movie",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\584111F6\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Joe%20Danger%202%20The%20Movie_584111F6.zip",
+          "size_bytes": 259924416,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "00016D0382EC96CF27716149956EA8749B11E698",
+            "73F034CCFE7AA7EB933386BB94CB91CB3F04F14D"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "584111F7": {
+      "game_title": "Minecraft Xbox 360 Edition",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "584111f7-minecraft-xbox-360-edition",
+          "name": "Minecraft Xbox 360 Edition",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\584111F7\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Minecraft%20Xbox%20360%20Edition_584111F7.zip",
+          "size_bytes": 721297112,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "029F96F873659380F94EEC7C7FAF5D51D7EA69EE",
+            "071989A3BB6451E6B3DCF1F0E7FA376990F6C593",
+            "0E1E847C1F3C4B1AC9C3501F38EC0B9EDAFA3425",
+            "126AE2FC00DD5AAFC686B79832800A84FC10A3C8",
+            "142DD41D998DDA0AD2A445634043D80B97A2B1D5",
+            "146139B5CBCD6438D5A1791BA9579E408544D7EC",
+            "1657D0F0B368AE76ED22674265AFFE8C336C50A9",
+            "1814949F8D093517CBFFBCDCB310624427EE72EC",
+            "1AD6D5B2515AA52708A225885F770AFD82BA0DF6",
+            "1C0239E54737515702E7970FCDCC14A476231891",
+            "1D4696DAD725D1ECC803AF135D37C0E1CD315241",
+            "21656E695D3C477A0665BA73272D6083906DA952",
+            "258C71641E8C9B52D73D157C89F22A28BE5FD233",
+            "2B23828936788688CEC2EF3AB56BB6C4CB5A6C8C",
+            "2B7E5B4EF1518AE8209461D00479FE663C1B6F49",
+            "2C92CEFC807F0926FEBB064AEA97C55EA53B0CD7",
+            "2DDEA9A824C5EBA6F80716D7A931FC867F0FA7C2",
+            "3839017EDCBF273CA39BCC2EDAEE734832562388",
+            "3900AAE59308FD2409BCBDDA5F871333820B0DAF",
+            "40EB7A49480FAD29BD58E5C0DC59415E9B66136A",
+            "42C19C7BB795A9045D6940BE525C0FD71ACC8C83",
+            "42D2394F690CB30DF2B218B907C2C2055E46F50F",
+            "456DECC383A528290D9A15A4521FD1E6ADD9D1FA",
+            "477AD5CF0967B3AA4C180FB251B2062B516FF786",
+            "4E00F5E7B601A76F786499A80769699FAA6160F9",
+            "57B70B20B984CC6B1D778A1051E3FCD9E42CCE1B",
+            "5BE078424DFAB265AF7792EC03485CFF16A06AB0",
+            "64338B9F5BE426957FF69E9BDF51A7EB75BB13F3",
+            "66D43BEA196ABA566674A4C6E020F073BCBD15C9",
+            "6A4AE1E373ECEE66B38163FCE2EF8D2B1715044B",
+            "6AB04DD334B1EC3344E0AEC3E6801817D8B9EE8B",
+            "6B9C8435CB6745463C369833BD1CFAE994BBB146",
+            "6E4254ADC63C2BBC26C5403725DDF86A90A5850F",
+            "7168589A158656CC82E74E13F6CBB805C0F65844",
+            "717BB2C8E8022318E8354B799FE8AD2F86FBECC2",
+            "77A9180371F28C902791B951678077F7FDB8428F",
+            "7C8C8B60FC0A96D49A41B9EB406C2457E916A152",
+            "7D68617BE033C943ED223BAE94EEEEF50E6E95B1",
+            "82CBF5780FA13B50E5243E5653C2F69415A861AC",
+            "8644D692DB57A6088096183D4CECB9B78624D5E0",
+            "86D88A08FC179F7EF285DB910FDB3F8CD6F43628",
+            "8869E0E67DAF594013FDDA3B29E369016CEA8F10",
+            "8D099268B410EEC37E72EF7BB28A9BA631AB02DF",
+            "8EEDFD8D3C84C8BCA44766E73FC3FF1F09B35DA8",
+            "8F46DCF27823A82EE9A320CCEC75A25DF58F19D5",
+            "8FF0D674ADE42F3BE660DFE2F7CB68F17B39B886",
+            "949B9AB08F3AA35C9411779C97475B9A21081322",
+            "9A38D3F112A9FBCBC6A7255C4B56A66F8045F87F",
+            "9B045FC225C74135969319D34C1B4AE924B66269",
+            "9DE5B7E839515B5F0BB1CA8BA13EBA2C8B92C6C9",
+            "A5D8537B3DA38FDC8E80A562DE3C9B4ECB0FD33C",
+            "A69C9DB7A4CBE2223145DCD85902623D38008309",
+            "AAEEEF9CAAA00A0EF514E5C0BBA05AF6721E691E",
+            "B3B1A3165BC576E381A6D3FE47E2D945FC8B18A4",
+            "B51E55FD3145763EEAC390E72B29F41F08EED53B",
+            "B67F1B961F1C83FCC5CC57CD03E370D2F1BBAD7D",
+            "BB20615A7C5AB0CBFFA37C14933EB8339B63F973",
+            "C1F403588C8D51AAC137F783313663359BC48CF7",
+            "C81902312EF1C2FF4EE7283BA2CCAD297D65CAAB",
+            "CD0E965A6E9CDD6AD3628BA8C0FD6ABF9E74809E",
+            "D1E7E34AC27766373598138E1A0123E327F4EC9D",
+            "D8D574A38A462E57A080049ABF26F106A796C2F5",
+            "D8DE99777BD4605D16C6569A00B08F7CEB8D9686",
+            "DE7EF7E0FE9A8E75FCAE23D2ED319AE1ADE453EF",
+            "E1B6743B37D87A0CD508293E2BEF27288FEE9301",
+            "E34E2BFCC1DD68EECE1E9EDA6A57528F7845309A",
+            "E965301E43E737C0A2AE1EB78D5B811E24CDDE61",
+            "E9AA1A262DD8DCBEC7F59913438BADFA83428A8A",
+            "E9C1444C07EF929C280B1855B65386E079E08AE7",
+            "E9CAD8079DB3665E64ADCA2BE17DE5365063D30D",
+            "EB594435F4A8AE0D6B243B111FB006E6A09E0227",
+            "EE88F57D6247236A4F766F39761829DC25E15D25",
+            "F001F3C5374710AC67CBEDBF6540FB1A4204249A",
+            "FE649DE74E6D82FE55BE2EE11B217AB821D3954E"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "584111FE": {
+      "game_title": "Virtua Fighter 5 Final Showdown",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "584111fe-virtua-fighter-5-final-showdown",
+          "name": "Virtua Fighter 5 Final Showdown",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\584111FE\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Virtua%20Fighter%205%20Final%20Showdown_584111FE.zip",
+          "size_bytes": 2075853018,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "408E3ECB28995A39BDE17B9A51EFE5A273B58251"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "584111FF": {
+      "game_title": "Quantum Conundrum",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "584111ff-quantum-conundrum",
+          "name": "Quantum Conundrum",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\584111FF\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Quantum%20Conundrum_584111FF.zip",
+          "size_bytes": 269795758,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "077F3B90019B091AE46A05438921D4AD459D0EA1",
+            "D87408478131F4C4AF5111D5615AFB9B1DAA9C4F"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "58411201": {
+      "game_title": "Rhythm Party",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "58411201-rhythm-party",
+          "name": "Rhythm Party",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\58411201\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Rhythm%20Party_58411201.zip",
+          "size_bytes": 1154921722,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "0E239CFDAF66CDC22944093F53D6197899BE5617",
+            "A36B5BF5E685FCD98D867167433D6BB6EF0D28D4",
+            "BC629BCA50BE06167D0AD4E0A132962EFEF960FE",
+            "CEE8364657E3EF96A5238BE1D48EA74F3794DFAC",
+            "D1990E7DEFD031C7A16F774B1D003299479A6FA7",
+            "D75D4DF06BB77AD88C20D47CF4187663DE58050F"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "58411202": {
+      "game_title": "Sonic Adventure™ 2",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "58411202-sonic-adventuretm-2",
+          "name": "Sonic Adventure™ 2",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\58411202\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Sonic%20Adventure%E2%84%A2%202_58411202.zip",
+          "size_bytes": 28918008,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "B4EA5DDDBCF8F0FA6741C1703479CD7EBF6618E8"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "58411203": {
+      "game_title": "Bellator MMA Onslaught",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "58411203-bellator-mma-onslaught",
+          "name": "Bellator MMA Onslaught",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\58411203\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Bellator%20MMA%20Onslaught_58411203.zip",
+          "size_bytes": 239937120,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "1F72DDFC8B107415046ACA9177A7865EC41D55A3",
+            "40FD7541F41CD7E81E397B1D1E1AEA695D4CA81D",
+            "5E74555C865A407C62B9FBE404EE29F7BF0EF10E",
+            "8412FC7446C68AD9E88F1C36956EA7125954002E",
+            "B39EB4DFC6248357332979200FDCBED52E05053D",
+            "BC34613D1EAB8C3CB2AA10EDC28A0002FEB2B073",
+            "C17F3EF020DD5CCBE9880B228779C56935070831",
+            "DB9E18205FFBCA36E4154EA20ACE3CC67A5B790C"
           ],
           "magic": "LIVE"
         }
@@ -22819,6 +26626,197 @@
         }
       ]
     },
+    "58411216": {
+      "game_title": "The Wolf Among Us",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "58411216-the-wolf-among-us",
+          "name": "The Wolf Among Us",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\58411216\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/The%20Wolf%20Among%20Us_58411216.zip",
+          "size_bytes": 2891715834,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "0D172E1F5C7A8D95C8BD2603EAD28D0A86908679",
+            "35CED9155C8C8A2A509FEB47B0BF7C92D03F3D43",
+            "6495C95665B201B1471C828F351FD3B02A10FEC3",
+            "681865C2313118478047127AB04E059A89E4EE6B",
+            "72F62E833EDB01B8B87D8B703AE3DF86B213ECE7"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "58411222": {
+      "game_title": "Alien Spidy",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "58411222-alien-spidy",
+          "name": "Alien Spidy",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\58411222\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Alien%20Spidy_58411222.zip",
+          "size_bytes": 123342,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "74B7C3C033E67D240324A867BAA117F76D174EF8",
+            "C1712B482DA4E2E5C8C48C83B4208652733C7D9E"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "58411226": {
+      "game_title": "Scarygirl",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "58411226-scarygirl",
+          "name": "Scarygirl",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\58411226\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Scarygirl_58411226.zip",
+          "size_bytes": 253358514,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "56E890885BEB25F16D7CFC46B3244D882804B5C0",
+            "EE68D4A8AC1C27A313913E24FA59B46171A7882E"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "58411228": {
+      "game_title": "Mark of the Ninja",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "58411228-mark-of-the-ninja",
+          "name": "Mark of the Ninja",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\58411228\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Mark%20of%20the%20Ninja_58411228.zip",
+          "size_bytes": 292344074,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "3E2B353D66BFCFFF06C3948EE2852AC0F54BB8F0"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "5841122F": {
+      "game_title": "Darkstalkers Resurrection",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "5841122f-darkstalkers-resurrection",
+          "name": "Darkstalkers Resurrection",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\5841122F\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Darkstalkers%20Resurrection_5841122F.zip",
+          "size_bytes": 73863524,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "2728B1B58A8D1BC2CBD18F51ACC271FF4D85AF6D",
+            "2A513CFFB82F891EB97DA31F2ADF64F2F7EA54CA",
+            "436D31EEA9C7F28400462A49069CCBE8612B5085",
+            "5301F61996CA88D54429371617CF8EC64E9E2FCA",
+            "63E28AE810C3072073AD5B0C1A591C03EBC85651",
+            "675A4909FA6F9AD08697E459695582072F5FF4D5",
+            "7DFB899F73016B384603E68C3272E4EC25867E04",
+            "8512E9439AEE672515870F7FDAB5D5431B1F7EB3",
+            "8927F137AA3B485401D00685050768E1706488A7",
+            "8EE2F6AFF98918F4AE3E37CC067D3BAD4A4827B3",
+            "9FA243720CC2CC957A88038ED29C20C5089DE804",
+            "A091C265F6AB3EEC6946041760D15A3B55A93228",
+            "AF6597A47551CFE33BD04EAD3AC5E0DEB1854A80",
+            "B843695E774C3DCF0AF0125436E283ACC9361BA9",
+            "D1595A5A2C78C4BE03EDA13D75F259279037F0D1",
+            "D5A7F0BDEEBC7DFA104717D5A722DCFEF75A6822",
+            "DFD6191782ECB6783C04F8039F0E499344BE993B",
+            "DFD962939F9ABED9AC1F4E7ECEDAF23ACE3388AA",
+            "ECAFC7931EEBACE21A9A222BDE79C7717EEBB20B",
+            "FE6AC7531FE983BEAD99C002B7DB08E10A30917C"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "58411232": {
+      "game_title": "Choplifter HD",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "58411232-choplifter-hd",
+          "name": "Choplifter HD",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\58411232\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Choplifter%20HD_58411232.zip",
+          "size_bytes": 307565642,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "05FEDBB031AB046B3DF74464EAFF6A21CC75469F",
+            "42801E08BCECAE9611F8669D405B09C00CB82C84",
+            "A06F276B13ED23CCBD88D6D5C3A8F65A3508AEDE",
+            "B500AB3581FAEE0C98C477ED2B10B40507FC3292",
+            "C57F9B643D34B51B2601BC1B6D9EA816AA7A59D8"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "58411236": {
+      "game_title": "Sacred Citadel",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "58411236-sacred-citadel",
+          "name": "Sacred Citadel",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\58411236\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Sacred%20Citadel_58411236.zip",
+          "size_bytes": 12878046,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "B3E0D6D5489175221E81353A87034871D0CA51D6"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "58411245": {
+      "game_title": "Jam Live Music Arcade",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "58411245-jam-live-music-arcade",
+          "name": "Jam Live Music Arcade",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\58411245\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Jam%20Live%20Music%20Arcade_58411245.zip",
+          "size_bytes": 42091194,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "0C0A26F57B1AAFABAA6C77E350D8C0835683504E",
+            "EC3E1BCB10A3B639D8E91CD842C4F5B0B532BC09",
+            "FE622BDC096AFD3271DAA01F0AE4F5617470C4ED"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
     "58411256": {
       "game_title": "Spartacus Legends",
       "dlc_count": 1,
@@ -22835,6 +26833,137 @@
           "files": [
             "5F29B90D9A504ED39E96E46FD7668B4537D280D6",
             "A559DFA9FD88EBB474C96ACF5E5332064C9FD8E2"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "58411259": {
+      "game_title": "CAPCOM ARCADE CABINET",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "58411259-capcom-arcade-cabinet",
+          "name": "CAPCOM ARCADE CABINET",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\58411259\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/CAPCOM%20ARCADE%20CABINET_58411259.zip",
+          "size_bytes": 7581156,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "0B848CFFD0A0F64815F834829DAD276B227B33FD",
+            "0FC0F0508A1F7F32C7036BF22E22881B4CFDBA0F",
+            "1F52A6B8EA7511D733EB41FD1BC0EA9F89BF2B40",
+            "6360E95DFAF478AC893D7873CFDEDB2B2B9AF751",
+            "76A8D7B29325D6A457050C6D279CBE0158D0C366",
+            "7A30890CFF39E0C6721D2BBB357AB89128D548E1",
+            "836E3EE742F8429B79655D5325A2757D5EB6AADB",
+            "88D042BBCE9548ADE23944D34A8E5F880DAE1EBD",
+            "915196C8B6592A543C049B487F0FAA978042225C",
+            "9D92E958C0EEC958744429257DF9F617A48D911F",
+            "B7969F23BC58EB11105A7C67B0DAED35D0F7D785",
+            "BAC667BCA10CD40DE4609D1F1AE214B06B02ECB5",
+            "DB9A87EC132002DB0131C0B5513458DB6F3DFC3F",
+            "E3441B669AD746F91FBA47E676D9F3B5FEC01445",
+            "EED527544902331167A916EE8FA8401E4D199D46",
+            "F81FB29A06752C5E1DFAEBA5F9695E17DFC98B7E",
+            "FF84CA1FB3E45A99A8B268EA53349408DA9EE3C5"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "5841125C": {
+      "game_title": "Kinect Party - Base Game",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "5841125c-kinect-party-base-game",
+          "name": "Kinect Party - Base Game",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\5841125C\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Kinect%20Party%20-%20Base%20Game_5841125C.zip",
+          "size_bytes": 57570,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "CFB557F6458FF7DC75C038B32EFE888E042BAAF0"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "5841125D": {
+      "game_title": "Phantom Breaker Battle Grounds",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "5841125d-phantom-breaker-battle-grounds",
+          "name": "Phantom Breaker Battle Grounds",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\5841125D\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Phantom%20Breaker%20Battle%20Grounds_5841125D.zip",
+          "size_bytes": 516837990,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "5E4D489C27330C3C3D0AA66CC31B9C835A0763A1",
+            "A9306F5EE4202B6C8F36192B12A2AC9326A398AF",
+            "EB37F5F7EC0514D9EE1E3EF9214BF9E8CBB6C470"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "58411265": {
+      "game_title": "Dogfight 1942",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "58411265-dogfight-1942",
+          "name": "Dogfight 1942",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\58411265\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Dogfight%201942_58411265.zip",
+          "size_bytes": 1136275954,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "42BE6D8BEA97DD817B183F0D3ED8F1B2B5AB63EA",
+            "ECB2F36012456549BAD3824D86DE688A0377AC99"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "5841127D": {
+      "game_title": "Naughty Bear Panic in Paradise",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "5841127d-naughty-bear-panic-in-paradise",
+          "name": "Naughty Bear Panic in Paradise",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\5841127D\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Naughty%20Bear%20Panic%20in%20Paradise_5841127D.zip",
+          "size_bytes": 112634632,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "30A024CB98B73B4409C427F66D180EC926BFA938",
+            "32FCAA73CD34346F6F9AE4BE6DA91291EEC46E78",
+            "442265329D3F93F0FFEDC7A754B289A21C804814",
+            "477630A8217D790BD7346A5533ED47B7A283C8A5",
+            "61186605C2DD9322D20D94E66D4A8C9749F13A86",
+            "64FC44BE48D882F50A11815D49A6AE3B1D924199",
+            "6C24917BCC922DF9F18436CF3262E8F5ED8B4011",
+            "76C375D6E1A626E51FC579308282D89167FBC5E1",
+            "7712D5050D94865828C712C406B3D82D18DD9C92",
+            "80945B70B2DEC94C34DBCACDA80D145788D3C885",
+            "8EAB377AAC6360E2CFA10B89A3127FA88542D9C3",
+            "A4A8C299E8EFFA3A16A3B8811CCED592827568AD",
+            "B4F3BCE02F99E4D1A2385425795F2DD27A8EC69F"
           ],
           "magic": "LIVE"
         }
@@ -22862,6 +26991,207 @@
         }
       ]
     },
+    "58411283": {
+      "game_title": "Dollar Dash",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "58411283-dollar-dash",
+          "name": "Dollar Dash",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\58411283\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Dollar%20Dash_58411283.zip",
+          "size_bytes": 270978,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "06B32E8FF3447106A687BBEF7EC9649AADC1E1EB",
+            "1F72F30D7E69B6F9458011B0FA5AEF0149707A53",
+            "323C4FC47416223CC8A2D0C9082F5A3D7B36FB78"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "5841128A": {
+      "game_title": "LocoCycle",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "5841128a-lococycle",
+          "name": "LocoCycle",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\5841128A\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/LocoCycle_5841128A.zip",
+          "size_bytes": 2125095154,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "28D61D2DB026A82C28AC66FE562B70627526046B"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "5841129A": {
+      "game_title": "CastleStorm",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "5841129a-castlestorm",
+          "name": "CastleStorm",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\5841129A\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/CastleStorm_5841129A.zip",
+          "size_bytes": 149860808,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "0F65399BD0AFEA2311B996912A057BCC8F66BE7F",
+            "BE90602A8EE5479FC0647263A2E034BBEB16AC99"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "58411329": {
+      "game_title": "Sanctum 2",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "58411329-sanctum-2",
+          "name": "Sanctum 2",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\58411329\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Sanctum%202_58411329.zip",
+          "size_bytes": 232055032,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "442E67B76A342E090B1C431A764330FF1599708A"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "584113DB": {
+      "game_title": "Marvel Puzzle Quest",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "584113db-marvel-puzzle-quest",
+          "name": "Marvel Puzzle Quest",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\584113DB\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Marvel%20Puzzle%20Quest_584113DB.zip",
+          "size_bytes": 172636,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "1416CB3B8333BF6B234B01401B9C338A4D73D49C",
+            "6401DFCCAC03476BCD16AB4ECB236B929A4D5BDE",
+            "D17E32FE0823BB0DCB536A6FB8F1C4A7F064E86B"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "584113E8": {
+      "game_title": "How to Survive",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "584113e8-how-to-survive",
+          "name": "How to Survive",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\584113E8\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/How%20to%20Survive_584113E8.zip",
+          "size_bytes": 230262,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "02D93CE0C3E35B412CDCE57BF9FBA16880360C21",
+            "8B069B2F669F263AA1C8B02D52A9C6ED249DA4B4",
+            "A2F52E2053E5216B48C8220C618D1FA16B525F0A",
+            "E0578772F82BDC4E02F0E76F4207EA6AB8BCB1A1"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "58411401": {
+      "game_title": "Trials Fusion™",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "58411401-trials-fusiontm",
+          "name": "Trials Fusion™",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\58411401\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Trials%20Fusion%E2%84%A2_58411401.zip",
+          "size_bytes": 936466048,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "176B2EE5D3A0C7C5E89CEEF02ADF764607462C71",
+            "492FB00BD448292BA5B3907CE9DF480EC3F17683",
+            "58ED7EA61ACF5F84CF1B4113D21C165FFE8F6F0D",
+            "B38D502F67671A33569C0E9145C49CCFF5271F51",
+            "B5D963C43AF4127DC076FAE9A9FA8B10F2426B17",
+            "C1C476F2BFFA6118E85AB672E514BA60ACEE8E39",
+            "D1AEC708EE0B70B41104F2BD31C2B059F11027F1"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "5841140A": {
+      "game_title": "The Raven Episode 1",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "5841140a-the-raven-episode-1",
+          "name": "The Raven Episode 1",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\5841140A\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/The%20Raven%20Episode%201_5841140A.zip",
+          "size_bytes": 5874893338,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "5FBAB316A2FC653DEFCDC15D150D6E977C97C1FD",
+            "9AF84271A654E21220C76B75887084050F51B4A1"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "5841140D": {
+      "game_title": "Child of Light",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "5841140d-child-of-light",
+          "name": "Child of Light",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\5841140D\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/Child%20of%20Light_5841140D.zip",
+          "size_bytes": 14521806,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "6674A1F912536CAD7FB7F5DEAD5DB32FB09B1461",
+            "70D7B15761AFF21B4DEE7DE329ABE8ED4B0B05FC",
+            "767965C3EBCCCFD10C839B63A74E2B90B1963050",
+            "775BBBBCEBBE90A5FE533A042A8BBE3CB0BBD2EB",
+            "AADBD67854A470A8FB5A9E73225CAD290BB52C10",
+            "AAE0CC0D4062788BD43880664F6BC1FB70B0008F",
+            "D38D4792DB8566BB709F0967FB464DECB463E7FA"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
     "58411410": {
       "game_title": "PAC-MAN MUSEUM",
       "dlc_count": 1,
@@ -22877,6 +27207,30 @@
           "package_type": "zip",
           "files": [
             "582FC6C0F8D5DA2AC885526A70C3E5269A1EC35E"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "58411413": {
+      "game_title": "The Walking Dead Season Two",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "58411413-the-walking-dead-season-two",
+          "name": "The Walking Dead Season Two",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\58411413\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/The%20Walking%20Dead%20Season%20Two_58411413.zip",
+          "size_bytes": 1769866482,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "0A26E77C089B4CCF35BDE0B9A4482AF3701AEE09",
+            "18AE617FBC9DC209583E8A17AA1E8418688E0CC3",
+            "407B407957082BFD6F54C2408D80F76928C0CA62",
+            "46370FC7C20561953BB201B7A36B771EF24C2F82",
+            "6A37B213AEBCC372550372148FED7B7D46F47218"
           ],
           "magic": "LIVE"
         }
@@ -22920,8 +27274,64 @@
         }
       ]
     },
+    "58411442": {
+      "game_title": "Yu-Gi-Oh! Millennium Duels",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "58411442-yu-gi-oh-millennium-duels",
+          "name": "Yu-Gi-Oh! Millennium Duels",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\58411442\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Yu-Gi-Oh%21%20Millennium%20Duels_58411442.zip",
+          "size_bytes": 2280436,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "02ED4D6D099736D0B009233BBCFB83C840D8A047",
+            "07DD73C30683BDD084DED65C06E2F6F7DC4038F4",
+            "1709D263B11BF1F778B3A0FA9BBE03007EB718C3",
+            "37394057EBFD8E88E75048745057DB6386BE190A",
+            "3BDF4AAAC6378F06899ED4D46970D366440B1FFE",
+            "3C06786976E860F576C910A625A91A42D2A9AF15",
+            "412B6B54961519760E886160ADB1B5EE2ADC7CBD",
+            "52E84AA6C538495A748C456901710272621F8B4B",
+            "693E5EB4AA332C75409B1EF3187858F39C749E85",
+            "6C666AE120404B7423A1471248ECF63C32C9B081",
+            "7701C0764D734802CFE9AF03ED7C127F8E9DAC5F",
+            "8670D6A827D1A34555C583C068837009276D6628",
+            "8A32DF082ECBF8F2FC6606C76A6D7B3377232A73",
+            "91BE21EB4207B6B14D409E3A5A0BFC4E411F876D",
+            "93B65BEAE61A28015016522CDAB19032E31FB591",
+            "9C174C60CAE0D039E575F743C90945FAAD4164D7",
+            "9E8BD58626530856979801727ECC6EF6A4A0BAB5",
+            "A429924ECA17C490912B02DB5A7B248DFE5210DD",
+            "A58980BA0E4A252141C3C90FC2D3CBDFFD3EE0F2",
+            "A5AF94169AB60F9DF600A4DF54DF76205B3358C9",
+            "AC1A73133DB2AB39ED0325E4105EE3B03957EC2B",
+            "AD99E1AD73282F0CC5B5EA7B6C783970A1B8A1AC",
+            "B988AF40DF4D0F9734319B6FF340DDF740F419C0",
+            "BBBBD81B4FBC18D412B4C0B39864FE8960B7C7CA",
+            "BC3530E1DBE9C870BE7DAD1551F23C09C8E05112",
+            "BD7FD991F9F731DBA6E7722458D94BF39F9C1509",
+            "C98F91A1B0A7F91AD10732563760F85E2F11EA6E",
+            "CE27DE77CED34B3057CDFCE07D9377FF287EE738",
+            "CF45AFAB25F7F3070F29D0F8468436301B131FE8",
+            "D70D45769C3A6F8619C496FF786A3E22E8A5D8CF",
+            "DBBC99DAF3FCAA08959F041F20A4B5625E87112C",
+            "E27D2AD5355623DD7AAA169E26F8C69A903663AF",
+            "E414C1F6D006A25EF480B29242F74AADCBA0C2C6",
+            "E7DD127FF9CF262D19AF57421B577CCB113041EA",
+            "EA0A8D36DF3E1AD1DDD42A2C234289A4A94D7876",
+            "FBA455596FA5048884683E89C8EE45420766DA13",
+            "FF3F78A0013ADFAB0375D36220FC93E345DF7BB6"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
     "5841144C": {
-      "game_title": "Resident Evil: Revelations 2",
+      "game_title": "RE Revelations 2",
       "dlc_count": 1,
       "items": [
         {
@@ -22950,6 +27360,29 @@
             "C67E2CF3409CCC0CFF80BA6DD38EAA99E7BE480C",
             "CF74CD22D014C3CF68707B0CF204068885554A00",
             "D84A892AF34BBA3691A8025E455CCD4A1276585F"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "58411457": {
+      "game_title": "MONOPOLY PLUS",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "58411457-monopoly-plus",
+          "name": "MONOPOLY PLUS",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\58411457\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_1/MONOPOLY%20PLUS_58411457.zip",
+          "size_bytes": 30143312,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "0C7631AC5F4BA77B57C9E48E7FC15D08266297FF",
+            "1CA2E42BC50EB87DB46D72685AB74B76B507082A",
+            "1DB8A1B21895F0F57E63F3E483C31D59F92D9ED4",
+            "5408F293E91C59720273213CF91F9BBE65722727"
           ],
           "magic": "LIVE"
         }
@@ -23025,7 +27458,7 @@
       ]
     },
     "5841149C": {
-      "game_title": "Frozen Free Fall: Snowball Fight",
+      "game_title": "Frozen Free Fall Snowball Fight",
       "dlc_count": 1,
       "items": [
         {
@@ -23096,8 +27529,28 @@
         }
       ]
     },
+    "584114B0": {
+      "game_title": "Prison Architect Xbox 360 Edition",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "584114b0-prison-architect-xbox-360-edition",
+          "name": "Prison Architect Xbox 360 Edition",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\584114B0\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Prison%20Architect%20Xbox%20360%20Edition_584114B0.zip",
+          "size_bytes": 57564,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "66F0F92C7FAF3CFC2DE7E9235421918EB5E38DE4"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
     "584114B2": {
-      "game_title": "The Walking Dead: Michonne - Episode 1",
+      "game_title": "The Walking Dead Michonne - Episode 1",
       "dlc_count": 1,
       "items": [
         {
@@ -23119,7 +27572,7 @@
       ]
     },
     "584114BB": {
-      "game_title": "Batman: The Telltale Series",
+      "game_title": "Batman The Telltale Series",
       "dlc_count": 1,
       "items": [
         {
@@ -23137,6 +27590,26 @@
             "7577EAF9BF960A87FAFB510011305FC24392D1B3",
             "C04AB7C179F0B9B0E6FEA39179188DE0AD1C244B",
             "C71391643122212AF1D0BBCF9D4B0C608B5A62A9"
+          ],
+          "magic": "LIVE"
+        }
+      ]
+    },
+    "584807DE": {
+      "game_title": "Sky Player",
+      "dlc_count": 1,
+      "items": [
+        {
+          "id": "584807de-sky-player",
+          "name": "Sky Player",
+          "content_type": "00000002",
+          "install_path": "Hdd1:\\Content\\0000000000000000\\584807DE\\00000002\\",
+          "archive_url": "https://archive.org/download/xbox_360_dlc_part_2/Sky%20Player_584807DE.zip",
+          "size_bytes": 62615772,
+          "sha256": "",
+          "package_type": "zip",
+          "files": [
+            "4A30757F1F2E54A8DC673ADF784192621E426132"
           ],
           "magic": "LIVE"
         }

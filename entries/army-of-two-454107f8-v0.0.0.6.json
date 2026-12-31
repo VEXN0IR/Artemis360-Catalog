@@ -1,0 +1,19 @@
+{
+  "id": "army-of-two-454107f8-v0.0.0.6",
+  "title": "Army of Two",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-31",
+  "version": "v0.0.0.6",
+  "description": "Army of Two (Title ID: 454107F8, v0.0.0.6).",
+  "title_id": "454107F8",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_1/Army%20of%20Two_454107F8_v0.0.0.6.zip",
+  "size_bytes": 5380223270,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "3325F819C2FBCC9A43DA9DA4D1B47F2A6F38B016",
+  "requires_auth": false
+}

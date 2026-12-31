@@ -1,0 +1,19 @@
+{
+  "id": "black-ops-iii-bundle-41560929-v0.0.0.2",
+  "title": "Black Ops III Bundle",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-31",
+  "version": "v0.0.0.2",
+  "description": "Black Ops III Bundle (Title ID: 41560929, v0.0.0.2).",
+  "title_id": "41560929",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_1/Black%20Ops%20III%20Bundle_41560929_v0.0.0.2.zip",
+  "size_bytes": 47227078,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "95ECFB2D46B4C59B8A1F19CF0D17C999095900F8",
+  "requires_auth": false
+}

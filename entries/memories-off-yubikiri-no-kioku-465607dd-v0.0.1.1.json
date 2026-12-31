@@ -1,0 +1,19 @@
+{
+  "id": "memories-off-yubikiri-no-kioku-465607dd-v0.0.1.1",
+  "title": "Memories Off Yubikiri no Kioku",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-31",
+  "version": "v0.0.1.1",
+  "description": "Memories Off Yubikiri no Kioku (Title ID: 465607DD, v0.0.1.1).",
+  "title_id": "465607DD",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_game_demos/Memories%20Off%20Yubikiri%20no%20Kioku_465607DD_v0.0.1.1.zip",
+  "size_bytes": 541532358,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "6FCF13E00FF52640697C5F7CCF20B6C955C508BB",
+  "requires_auth": false
+}

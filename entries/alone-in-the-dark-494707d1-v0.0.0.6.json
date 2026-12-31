@@ -1,0 +1,19 @@
+{
+  "id": "alone-in-the-dark-494707d1-v0.0.0.6",
+  "title": "Alone in the Dark",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-31",
+  "version": "v0.0.0.6",
+  "description": "Alone in the Dark (Title ID: 494707D1, v0.0.0.6).",
+  "title_id": "494707D1",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_1/Alone%20in%20the%20Dark_494707D1_v0.0.0.6.zip",
+  "size_bytes": 6931710246,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "232FA84D9C793C533DB5D9A3DB456C8409359196",
+  "requires_auth": false
+}

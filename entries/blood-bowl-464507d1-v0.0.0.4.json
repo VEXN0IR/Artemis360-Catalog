@@ -1,0 +1,19 @@
+{
+  "id": "blood-bowl-464507d1-v0.0.0.4",
+  "title": "Blood Bowl",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-31",
+  "version": "v0.0.0.4",
+  "description": "Blood Bowl (Title ID: 464507D1, v0.0.0.4).",
+  "title_id": "464507D1",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_1/Blood%20Bowl_464507D1_v0.0.0.4.zip",
+  "size_bytes": 1235108038,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "571BB8D2BB4FD3484CFCB51839E38E03A7938C6D",
+  "requires_auth": false
+}

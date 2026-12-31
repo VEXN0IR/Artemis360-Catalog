@@ -1,0 +1,19 @@
+{
+  "id": "afl-live-484507d2-v0.0.0.4",
+  "title": "AFL Live",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-31",
+  "version": "v0.0.0.4",
+  "description": "AFL Live (Title ID: 484507D2, v0.0.0.4).",
+  "title_id": "484507D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_1/AFL%20Live_484507D2_v0.0.0.4.zip",
+  "size_bytes": 1578537158,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "EDE113E5674FB3257AB7E5E09D0E36C517F0D19B",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "biohazard-revival-selection-43430822-v0.0.0.8",
+  "title": "Biohazard Revival Selection",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-31",
+  "version": "v0.0.0.8",
+  "description": "Biohazard Revival Selection (Title ID: 43430822, v0.0.0.8).",
+  "title_id": "43430822",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_1/Biohazard%20Revival%20Selection_43430822_v0.0.0.8.zip",
+  "size_bytes": 1963385030,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "F9C9794CD2524D2A58D267215A1F2DAD1F4A2937",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "apocalypse-desire-next-494607d5-v0.0.0.2",
+  "title": "Apocalypse Desire Next",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-31",
+  "version": "v0.0.0.2",
+  "description": "Apocalypse Desire Next (Title ID: 494607D5, v0.0.0.2).",
+  "title_id": "494607D5",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_1/Apocalypse%20Desire%20Next_494607D5_v0.0.0.2.zip",
+  "size_bytes": 4426166566,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "765DDEA920A54E77E5E1C2CD808A8210A38D4D73",
+  "requires_auth": false
+}

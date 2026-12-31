@@ -1,0 +1,19 @@
+{
+  "id": "armored-core-for-answer-465307da-v0.0.0.6",
+  "title": "Armored Core For Answer",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-31",
+  "version": "v0.0.0.6",
+  "description": "Armored Core For Answer (Title ID: 465307DA, v0.0.0.6).",
+  "title_id": "465307DA",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_1/Armored%20Core%20For%20Answer_465307DA_v0.0.0.6.zip",
+  "size_bytes": 6308053286,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "E1A31BB79F95AD87A0984F013EDA8E6534310B03",
+  "requires_auth": false
+}

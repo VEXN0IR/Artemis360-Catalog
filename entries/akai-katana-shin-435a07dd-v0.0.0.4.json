@@ -1,0 +1,19 @@
+{
+  "id": "akai-katana-shin-435a07dd-v0.0.0.4",
+  "title": "Akai Katana Shin",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-31",
+  "version": "v0.0.0.4",
+  "description": "Akai Katana Shin (Title ID: 435A07DD, v0.0.0.4).",
+  "title_id": "435A07DD",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_1/Akai%20Katana%20Shin_435A07DD_v0.0.0.4.zip",
+  "size_bytes": 1252315334,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "1EB4731B41C34BFF3A29FCF394E406D5D4F667D8",
+  "requires_auth": false
+}

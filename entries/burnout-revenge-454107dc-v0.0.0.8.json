@@ -1,0 +1,19 @@
+{
+  "id": "burnout-revenge-454107dc-v0.0.0.8",
+  "title": "Burnout Revenge",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-31",
+  "version": "v0.0.0.8",
+  "description": "Burnout Revenge (Title ID: 454107DC, v0.0.0.8).",
+  "title_id": "454107DC",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_1/Burnout%20Revenge_454107DC_v0.0.0.8.zip",
+  "size_bytes": 4067885350,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "ED63706974D21A7797202195E70BB97AB7B0902F",
+  "requires_auth": false
+}

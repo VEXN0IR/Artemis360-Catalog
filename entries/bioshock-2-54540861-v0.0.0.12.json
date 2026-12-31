@@ -1,0 +1,19 @@
+{
+  "id": "bioshock-2-54540861-v0.0.0.12",
+  "title": "BioShock 2",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-31",
+  "version": "v0.0.0.12",
+  "description": "BioShock 2 (Title ID: 54540861, v0.0.0.12).",
+  "title_id": "54540861",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_1/BioShock%202_54540861_v0.0.0.12.zip",
+  "size_bytes": 6922510630,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "29509B4EE81C8B08832DD635C4B98D8B5948C08C",
+  "requires_auth": false
+}

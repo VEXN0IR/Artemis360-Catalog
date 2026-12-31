@@ -1,0 +1,19 @@
+{
+  "id": "mud-fim-motocross-world-championship-4c5307ec-v0.0.0.1",
+  "title": "MUD FIM Motocross World Championship",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-31",
+  "version": "v0.0.0.1",
+  "description": "MUD FIM Motocross World Championship (Title ID: 4C5307EC, v0.0.0.1).",
+  "title_id": "4C5307EC",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_game_demos/MUD%20FIM%20Motocross%20World%20Championship_4C5307EC_v0.0.0.1.zip",
+  "size_bytes": 544673990,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "588A94F3B1E2CFAE0F796B0FD2C9442064F2418F",
+  "requires_auth": false
+}

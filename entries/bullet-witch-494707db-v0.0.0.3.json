@@ -1,0 +1,19 @@
+{
+  "id": "bullet-witch-494707db-v0.0.0.3",
+  "title": "Bullet Witch",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-31",
+  "version": "v0.0.0.3",
+  "description": "Bullet Witch (Title ID: 494707DB, v0.0.0.3).",
+  "title_id": "494707DB",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_1/Bullet%20Witch_494707DB_v0.0.0.3.zip",
+  "size_bytes": 5402779942,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "82B7150D22788B3C5F86916D8C233B98C6F269E1",
+  "requires_auth": false
+}

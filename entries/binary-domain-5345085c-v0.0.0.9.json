@@ -1,0 +1,19 @@
+{
+  "id": "binary-domain-5345085c-v0.0.0.9",
+  "title": "Binary Domain",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-31",
+  "version": "v0.0.0.9",
+  "description": "Binary Domain (Title ID: 5345085C, v0.0.0.9).",
+  "title_id": "5345085C",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_1/Binary%20Domain_5345085C_v0.0.0.9.zip",
+  "size_bytes": 7671247142,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "CDAEEA495FB03D0B0D94BFE470C51C98113104DB",
+  "requires_auth": false
+}

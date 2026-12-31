@@ -1,0 +1,19 @@
+{
+  "id": "the-king-of-fighters-xii-534e07d2-v0.0.1.2",
+  "title": "The King of Fighters XII",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-31",
+  "version": "v0.0.1.2",
+  "description": "The King of Fighters XII (Title ID: 534E07D2, v0.0.1.2).",
+  "title_id": "534E07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_game_demos/The%20King%20of%20Fighters%20XII_534E07D2_v0.0.1.2.zip",
+  "size_bytes": 103829702,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "86D84B0F7296E9E2109A10F3DA4CA5EC23C89C6F",
+  "requires_auth": false
+}

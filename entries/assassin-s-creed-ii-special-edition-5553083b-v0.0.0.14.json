@@ -1,0 +1,19 @@
+{
+  "id": "assassin-s-creed-ii-special-edition-5553083b-v0.0.0.14",
+  "title": "Assassin's Creed II Special Edition",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-31",
+  "version": "v0.0.0.14",
+  "description": "Assassin's Creed II Special Edition (Title ID: 5553083B, v0.0.0.14).",
+  "title_id": "5553083B",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_1/Assassin%27s%20Creed%20II%20Special%20Edition_5553083B_v0.0.0.14.zip",
+  "size_bytes": 5569937702,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "2140EF859A89CC95AB847D309217459D9DBA6759",
+  "requires_auth": false
+}

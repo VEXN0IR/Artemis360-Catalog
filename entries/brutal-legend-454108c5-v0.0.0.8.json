@@ -1,0 +1,19 @@
+{
+  "id": "brutal-legend-454108c5-v0.0.0.8",
+  "title": "Brütal Legend",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-31",
+  "version": "v0.0.0.8",
+  "description": "Brütal Legend (Title ID: 454108C5, v0.0.0.8).",
+  "title_id": "454108C5",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_1/Br%C3%BCtal%20Legend_454108C5_v0.0.0.8.zip",
+  "size_bytes": 6383505702,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "F5454A612A246F8CB8CB4737DA9BDC3AB15714CC",
+  "requires_auth": false
+}

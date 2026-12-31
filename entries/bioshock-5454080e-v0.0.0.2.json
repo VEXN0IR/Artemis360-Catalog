@@ -1,0 +1,19 @@
+{
+  "id": "bioshock-5454080e-v0.0.0.2",
+  "title": "BioShock",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-31",
+  "version": "v0.0.0.2",
+  "description": "BioShock (Title ID: 5454080E, v0.0.0.2).",
+  "title_id": "5454080E",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_1/BioShock_5454080E_v0.0.0.2.zip",
+  "size_bytes": 3896893734,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "667AF323E6AAC1CD8F44D3CC3E74DC3F0E3D65DA",
+  "requires_auth": false
+}

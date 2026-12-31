@@ -1,0 +1,19 @@
+{
+  "id": "asura-s-wrath-43430817-v0.0.0.6",
+  "title": "Asura's Wrath",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-31",
+  "version": "v0.0.0.6",
+  "description": "Asura's Wrath (Title ID: 43430817, v0.0.0.6).",
+  "title_id": "43430817",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_1/Asura%27s%20Wrath_43430817_v0.0.0.6.zip",
+  "size_bytes": 6553301286,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "898E2D0533D626246B619B64AC2C6CA6594D2367",
+  "requires_auth": false
+}

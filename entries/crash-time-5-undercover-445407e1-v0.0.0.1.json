@@ -1,0 +1,19 @@
+{
+  "id": "crash-time-5-undercover-445407e1-v0.0.0.1",
+  "title": "Crash Time 5 Undercover",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-31",
+  "version": "v0.0.0.1",
+  "description": "Crash Time 5 Undercover (Title ID: 445407E1, v0.0.0.1).",
+  "title_id": "445407E1",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_game_demos/Crash%20Time%205%20Undercover_445407E1_v0.0.0.1.zip",
+  "size_bytes": 281252038,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "7D5C7DFE4188FE9396883E4BB995A49AD61583B9",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "blazing-angels-squadrons-of-wwii-555307db-v0.0.0.0",
+  "title": "Blazing Angels Squadrons of WWII",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-31",
+  "version": "v0.0.0.0",
+  "description": "Blazing Angels Squadrons of WWII (Title ID: 555307DB, v0.0.0.0).",
+  "title_id": "555307DB",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_game_demos/Blazing%20Angels%20Squadrons%20of%20WWII_555307DB_v0.0.0.0.zip",
+  "size_bytes": 669302982,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "A1B50C0ABE30912ACD9D9038E1529E772FAEF41B",
+  "requires_auth": false
+}

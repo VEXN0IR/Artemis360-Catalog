@@ -1,0 +1,19 @@
+{
+  "id": "borderlands-545407e7-v0.0.0.5",
+  "title": "Borderlands",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-31",
+  "version": "v0.0.0.5",
+  "description": "Borderlands (Title ID: 545407E7, v0.0.0.5).",
+  "title_id": "545407E7",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_1/Borderlands_545407E7_v0.0.0.5.zip",
+  "size_bytes": 3541291302,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "951AD307F6A13D57E8A1C646C4D474C4CA07FE24",
+  "requires_auth": false
+}

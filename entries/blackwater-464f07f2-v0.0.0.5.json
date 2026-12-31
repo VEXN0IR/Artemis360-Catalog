@@ -1,0 +1,19 @@
+{
+  "id": "blackwater-464f07f2-v0.0.0.5",
+  "title": "Blackwater",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-31",
+  "version": "v0.0.0.5",
+  "description": "Blackwater (Title ID: 464F07F2, v0.0.0.5).",
+  "title_id": "464F07F2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_1/Blackwater_464F07F2_v0.0.0.5.zip",
+  "size_bytes": 1555361990,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "EBC3903A7A5C48D5D3FD122750A14E9A50286B6F",
+  "requires_auth": false
+}

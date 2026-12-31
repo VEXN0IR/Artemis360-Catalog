@@ -1,0 +1,19 @@
+{
+  "id": "cabela-s-alaskan-adventures-415607dc-v0.0.0.3",
+  "title": "Cabela's Alaskan Adventures",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-31",
+  "version": "v0.0.0.3",
+  "description": "Cabela's Alaskan Adventures (Title ID: 415607DC, v0.0.0.3).",
+  "title_id": "415607DC",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_1/Cabela%27s%20Alaskan%20Adventures_415607DC_v0.0.0.3.zip",
+  "size_bytes": 3006570790,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "36C0716508E93E4306E0286BEB4D5B7D96724AB6",
+  "requires_auth": false
+}

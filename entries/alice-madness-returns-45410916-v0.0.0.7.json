@@ -1,0 +1,19 @@
+{
+  "id": "alice-madness-returns-45410916-v0.0.0.7",
+  "title": "Alice Madness Returns",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-31",
+  "version": "v0.0.0.7",
+  "description": "Alice Madness Returns (Title ID: 45410916, v0.0.0.7).",
+  "title_id": "45410916",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_1/Alice%20Madness%20Returns_45410916_v0.0.0.7.zip",
+  "size_bytes": 5807571238,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "F75C134A5EAB1E05EA28C37855209D3EFDDC7661",
+  "requires_auth": false
+}

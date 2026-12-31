@@ -1,0 +1,19 @@
+{
+  "id": "blue-dragon-4d5307df-v0.0.0.11",
+  "title": "Blue Dragon",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-31",
+  "version": "v0.0.0.11",
+  "description": "Blue Dragon (Title ID: 4D5307DF, v0.0.0.11).",
+  "title_id": "4D5307DF",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_1/Blue%20Dragon_4D5307DF_v0.0.0.11.zip",
+  "size_bytes": 13177069862,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "360AEC4BFAAD653F0D17A62B8C8EFCBC37170479",
+  "requires_auth": false
+}

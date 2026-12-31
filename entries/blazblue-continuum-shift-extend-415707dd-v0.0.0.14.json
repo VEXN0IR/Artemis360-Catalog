@@ -1,0 +1,19 @@
+{
+  "id": "blazblue-continuum-shift-extend-415707dd-v0.0.0.14",
+  "title": "BlazBlue Continuum Shift Extend",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-31",
+  "version": "v0.0.0.14",
+  "description": "BlazBlue Continuum Shift Extend (Title ID: 415707DD, v0.0.0.14).",
+  "title_id": "415707DD",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_1/BlazBlue%20Continuum%20Shift%20Extend_415707DD_v0.0.0.14.zip",
+  "size_bytes": 7057912102,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "78AC97DCE71A5F128D8237136E26CEBEBB45D2FF",
+  "requires_auth": false
+}

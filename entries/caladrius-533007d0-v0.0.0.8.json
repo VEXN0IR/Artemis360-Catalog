@@ -1,0 +1,19 @@
+{
+  "id": "caladrius-533007d0-v0.0.0.8",
+  "title": "Caladrius",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-31",
+  "version": "v0.0.0.8",
+  "description": "Caladrius (Title ID: 533007D0, v0.0.0.8).",
+  "title_id": "533007D0",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_1/Caladrius_533007D0_v0.0.0.8.zip",
+  "size_bytes": 806547654,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "B16C8EFCD0594B6B0E33FF0B11C0F7844AC06EDB",
+  "requires_auth": false
+}

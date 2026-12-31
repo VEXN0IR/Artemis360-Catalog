@@ -1,0 +1,19 @@
+{
+  "id": "burnout-paradise-the-ultimate-box-45410806-v0.0.0.13",
+  "title": "Burnout Paradise The Ultimate Box",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-31",
+  "version": "v0.0.0.13",
+  "description": "Burnout Paradise The Ultimate Box (Title ID: 45410806, v0.0.0.13).",
+  "title_id": "45410806",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_1/Burnout%20Paradise%20The%20Ultimate%20Box_45410806_v0.0.0.13.zip",
+  "size_bytes": 3014971686,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "0EA923CF87971F6F6135628FBD3305061BEB0421",
+  "requires_auth": false
+}

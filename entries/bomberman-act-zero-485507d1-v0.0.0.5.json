@@ -1,0 +1,19 @@
+{
+  "id": "bomberman-act-zero-485507d1-v0.0.0.5",
+  "title": "Bomberman Act Zero",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-31",
+  "version": "v0.0.0.5",
+  "description": "Bomberman Act Zero (Title ID: 485507D1, v0.0.0.5).",
+  "title_id": "485507D1",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_1/Bomberman%20Act%20Zero_485507D1_v0.0.0.5.zip",
+  "size_bytes": 407699654,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "23C2951FBF7B2402C963731D8504F1AF1A4C8C9E",
+  "requires_auth": false
+}

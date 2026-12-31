@@ -1,0 +1,19 @@
+{
+  "id": "battlefield-bad-company-454107f9-v0.0.0.12",
+  "title": "Battlefield Bad Company",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-31",
+  "version": "v0.0.0.12",
+  "description": "Battlefield Bad Company (Title ID: 454107F9, v0.0.0.12).",
+  "title_id": "454107F9",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_1/Battlefield%20Bad%20Company_454107F9_v0.0.0.12.zip",
+  "size_bytes": 5287112998,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "1AEB8664CB3F0524AB90C4DDA1033E7D3BBD268C",
+  "requires_auth": false
+}

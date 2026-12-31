@@ -1,0 +1,19 @@
+{
+  "id": "aliens-colonial-marines-5345080c-v0.0.0.6",
+  "title": "Aliens Colonial Marines",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-31",
+  "version": "v0.0.0.6",
+  "description": "Aliens Colonial Marines (Title ID: 5345080C, v0.0.0.6).",
+  "title_id": "5345080C",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_1/Aliens%20Colonial%20Marines_5345080C_v0.0.0.6.zip",
+  "size_bytes": 6262976806,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "003A66451BA0F1830A1467770F750D58971F4CFB",
+  "requires_auth": false
+}

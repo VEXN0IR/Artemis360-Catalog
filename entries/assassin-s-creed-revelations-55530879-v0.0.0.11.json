@@ -1,0 +1,19 @@
+{
+  "id": "assassin-s-creed-revelations-55530879-v0.0.0.11",
+  "title": "Assassin's Creed Revelations",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-31",
+  "version": "v0.0.0.11",
+  "description": "Assassin's Creed Revelations (Title ID: 55530879, v0.0.0.11).",
+  "title_id": "55530879",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_1/Assassin%27s%20Creed%20Revelations_55530879_v0.0.0.11.zip",
+  "size_bytes": 7904559398,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "C0CC35862763069058F63F8D56D78D6553B1858F",
+  "requires_auth": false
+}

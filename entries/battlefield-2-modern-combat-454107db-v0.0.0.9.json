@@ -1,0 +1,19 @@
+{
+  "id": "battlefield-2-modern-combat-454107db-v0.0.0.9",
+  "title": "Battlefield 2 Modern Combat",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-31",
+  "version": "v0.0.0.9",
+  "description": "Battlefield 2 Modern Combat (Title ID: 454107DB, v0.0.0.9).",
+  "title_id": "454107DB",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_1/Battlefield%202%20Modern%20Combat_454107DB_v0.0.0.9.zip",
+  "size_bytes": 6830264614,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "457908C4CC4809A93C412D79E032ECA049F5590A",
+  "requires_auth": false
+}

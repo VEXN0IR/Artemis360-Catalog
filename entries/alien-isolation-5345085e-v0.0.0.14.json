@@ -1,0 +1,19 @@
+{
+  "id": "alien-isolation-5345085e-v0.0.0.14",
+  "title": "Alien Isolation",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-31",
+  "version": "v0.0.0.14",
+  "description": "Alien Isolation (Title ID: 5345085E, v0.0.0.14).",
+  "title_id": "5345085E",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_1/Alien%20Isolation_5345085E_v0.0.0.14.zip",
+  "size_bytes": 5154205990,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "EBB5EDF9125E23127BC81235E447CD8C650D54EA",
+  "requires_auth": false
+}

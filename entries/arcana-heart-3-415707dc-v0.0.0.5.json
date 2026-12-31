@@ -1,0 +1,19 @@
+{
+  "id": "arcana-heart-3-415707dc-v0.0.0.5",
+  "title": "Arcana Heart 3",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-31",
+  "version": "v0.0.0.5",
+  "description": "Arcana Heart 3 (Title ID: 415707DC, v0.0.0.5).",
+  "title_id": "415707DC",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_1/Arcana%20Heart%203_415707DC_v0.0.0.5.zip",
+  "size_bytes": 2069377222,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "1797345D640023ECF20A6875C1BAB7967E7E57CA",
+  "requires_auth": false
+}

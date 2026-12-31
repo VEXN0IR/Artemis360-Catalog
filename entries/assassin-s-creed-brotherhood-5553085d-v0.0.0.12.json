@@ -1,0 +1,19 @@
+{
+  "id": "assassin-s-creed-brotherhood-5553085d-v0.0.0.12",
+  "title": "Assassin's Creed Brotherhood",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-31",
+  "version": "v0.0.0.12",
+  "description": "Assassin's Creed Brotherhood (Title ID: 5553085D, v0.0.0.12).",
+  "title_id": "5553085D",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_1/Assassin%27s%20Creed%20Brotherhood_5553085D_v0.0.0.12.zip",
+  "size_bytes": 6423560486,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "4BE3E281868B731F83163BA6F04A60E25A8A8915",
+  "requires_auth": false
+}

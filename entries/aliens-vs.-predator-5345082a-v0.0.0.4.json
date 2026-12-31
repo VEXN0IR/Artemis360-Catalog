@@ -1,0 +1,19 @@
+{
+  "id": "aliens-vs.-predator-5345082a-v0.0.0.4",
+  "title": "Aliens vs. Predator",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-31",
+  "version": "v0.0.0.4",
+  "description": "Aliens vs. Predator (Title ID: 5345082A, v0.0.0.4).",
+  "title_id": "5345082A",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_1/Aliens%20vs.%20Predator_5345082A_v0.0.0.4.zip",
+  "size_bytes": 5946360102,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "618532D2AABB70B6CCB14E9F0D839CA2CD860144",
+  "requires_auth": false
+}

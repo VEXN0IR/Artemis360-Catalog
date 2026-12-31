@@ -1,0 +1,19 @@
+{
+  "id": "battlestations-pacific-534307e9-v0.0.0.3",
+  "title": "Battlestations Pacific",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-31",
+  "version": "v0.0.0.3",
+  "description": "Battlestations Pacific (Title ID: 534307E9, v0.0.0.3).",
+  "title_id": "534307E9",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_1/Battlestations%20Pacific_534307E9_v0.0.0.3.zip",
+  "size_bytes": 5267906854,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "D4DFF8771E673398673A713B526329208202028D",
+  "requires_auth": false
+}

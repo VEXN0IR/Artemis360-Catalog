@@ -21,3 +21,7 @@ user_dlc_sources.json.bak
 # build_dlc_catalog.py's inspection cache (made again when missing)
 dlc_inspect_cache.json
 art_pack.zip
+
+# your own links (import_sources.py, import_missing.py): they stay on your PC
+user_sources.json
+user_sources.json.bak

@@ -1,0 +1,19 @@
+{
+  "id": "blazblue-calamity-trigger-415807d5-v0.0.0.5",
+  "title": "BlazBlue Calamity Trigger",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-31",
+  "version": "v0.0.0.5",
+  "description": "BlazBlue Calamity Trigger (Title ID: 415807D5, v0.0.0.5).",
+  "title_id": "415807D5",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_1/BlazBlue%20Calamity%20Trigger_415807D5_v0.0.0.5.zip",
+  "size_bytes": 3238850854,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "CEEF79DCF960408A9BBD5EE8985C3F0737D8026D",
+  "requires_auth": false
+}

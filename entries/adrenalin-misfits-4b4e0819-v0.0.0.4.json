@@ -1,0 +1,19 @@
+{
+  "id": "adrenalin-misfits-4b4e0819-v0.0.0.4",
+  "title": "Adrenalin Misfits",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Arcade",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-31",
+  "version": "v0.0.0.4",
+  "description": "Adrenalin Misfits (Title ID: 4B4E0819, v0.0.0.4).",
+  "title_id": "4B4E0819",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_1/Adrenalin%20Misfits_4B4E0819_v0.0.0.4.zip",
+  "size_bytes": 3527225638,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "4845D336CF1390AC2BBA592058981960DFFDC9F6",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "bayonetta-53450813-v0.0.0.3",
+  "title": "Bayonetta",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-31",
+  "version": "v0.0.0.3",
+  "description": "Bayonetta (Title ID: 53450813, v0.0.0.3).",
+  "title_id": "53450813",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_1/Bayonetta_53450813_v0.0.0.3.zip",
+  "size_bytes": 7312859430,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "FE61F25D943F35E90B41C58596BC2C82CE4D6F04",
+  "requires_auth": false
+}

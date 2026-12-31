@@ -1,0 +1,19 @@
+{
+  "id": "batman-arkham-city-57520802-v0.0.0.15",
+  "title": "Batman Arkham City",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-31",
+  "version": "v0.0.0.15",
+  "description": "Batman Arkham City (Title ID: 57520802, v0.0.0.15).",
+  "title_id": "57520802",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_1/Batman%20Arkham%20City_57520802_v0.0.0.15.zip",
+  "size_bytes": 8212980006,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "AB0A5E1D26F9B7F8DA3DB3F406AF7F1AD0D15B49",
+  "requires_auth": false
+}

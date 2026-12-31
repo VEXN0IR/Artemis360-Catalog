@@ -1,0 +1,19 @@
+{
+  "id": "bladestorm-the-hundred-years-war-4b4f07d8-v0.0.0.6",
+  "title": "Bladestorm The Hundred Years' War",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-31",
+  "version": "v0.0.0.6",
+  "description": "Bladestorm The Hundred Years' War (Title ID: 4B4F07D8, v0.0.0.6).",
+  "title_id": "4B4F07D8",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_1/Bladestorm%20The%20Hundred%20Years%27%20War_4B4F07D8_v0.0.0.6.zip",
+  "size_bytes": 5456019750,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "E0C8EE23AABAE4805D2FD2247CEC412AB1A6AC72",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "assassin-s-creed-rogue-555308ce-v0.0.0.10",
+  "title": "Assassin's Creed Rogue",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-31",
+  "version": "v0.0.0.10",
+  "description": "Assassin's Creed Rogue (Title ID: 555308CE, v0.0.0.10).",
+  "title_id": "555308CE",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_1/Assassin%27s%20Creed%20Rogue_555308CE_v0.0.0.10.zip",
+  "size_bytes": 6481600806,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "CA02CB1863A3D26ED2A9ED13CA9B5691C51464E3",
+  "requires_auth": false
+}

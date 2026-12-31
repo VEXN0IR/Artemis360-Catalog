@@ -1,0 +1,19 @@
+{
+  "id": "assassin-s-creed-555307d4-v0.0.0.9",
+  "title": "Assassin's Creed",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-31",
+  "version": "v0.0.0.9",
+  "description": "Assassin's Creed (Title ID: 555307D4, v0.0.0.9).",
+  "title_id": "555307D4",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_1/Assassin%27s%20Creed_555307D4_v0.0.0.9.zip",
+  "size_bytes": 7047455014,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "5E618A14293D3ADFEF447C5D8EDD9B8E8CDD575D",
+  "requires_auth": false
+}

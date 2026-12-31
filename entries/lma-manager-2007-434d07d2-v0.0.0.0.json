@@ -1,0 +1,19 @@
+{
+  "id": "lma-manager-2007-434d07d2-v0.0.0.0",
+  "title": "LMA Manager 2007",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-31",
+  "version": "v0.0.0.0",
+  "description": "LMA Manager 2007 (Title ID: 434D07D2, v0.0.0.0).",
+  "title_id": "434D07D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_game_demos/LMA%20Manager%202007_434D07D2_v0.0.0.0.zip",
+  "size_bytes": 628510918,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "71C02FBB77CD50C3F9520D61CF02DA0EBC0A443C",
+  "requires_auth": false
+}

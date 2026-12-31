@@ -1,0 +1,19 @@
+{
+  "id": "canal-a-la-demande-584807df-v0.0.1.3",
+  "title": "Canal+ à la demande",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-31",
+  "version": "v0.0.1.3",
+  "description": "Canal+ à la demande (Title ID: 584807DF, v0.0.1.3).",
+  "title_id": "584807DF",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_game_demos/Canal%2B%20%C3%A0%20la%20demande_584807DF_v0.0.1.3.zip",
+  "size_bytes": 4882630,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "A5642B8DFF883BF36A5ED57AC22D9E906D8C4C7F",
+  "requires_auth": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "arcania-the-complete-tale-4a5707d2-v0.0.0.5",
+  "title": "Arcania The Complete Tale",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-31",
+  "version": "v0.0.0.5",
+  "description": "Arcania The Complete Tale (Title ID: 4A5707D2, v0.0.0.5).",
+  "title_id": "4A5707D2",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_god_part_1/Arcania%20The%20Complete%20Tale_4A5707D2_v0.0.0.5.zip",
+  "size_bytes": 5442457894,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "4859C87B5865ACE18D5062D35B0D91BE0EB0EA94",
+  "requires_auth": false
+}

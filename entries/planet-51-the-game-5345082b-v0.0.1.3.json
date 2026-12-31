@@ -1,0 +1,19 @@
+{
+  "id": "planet-51-the-game-5345082b-v0.0.1.3",
+  "title": "Planet 51 The Game",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Games",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-31",
+  "version": "v0.0.1.3",
+  "description": "Planet 51 The Game (Title ID: 5345082B, v0.0.1.3).",
+  "title_id": "5345082B",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_game_demos/Planet%2051%20The%20Game_5345082B_v0.0.1.3.zip",
+  "size_bytes": 730169542,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "B1514773F2E9D0F6A56D2569A40ED5EA6BB39E69",
+  "requires_auth": false
+}

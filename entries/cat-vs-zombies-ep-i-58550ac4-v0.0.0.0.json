@@ -1,0 +1,19 @@
+{
+  "id": "cat-vs-zombies-ep-i-58550ac4-v0.0.0.0",
+  "title": "My Cat vs Zombies Ep I",
+  "section": "xbox360",
+  "kind": "game",
+  "category": "Indie",
+  "weekly_downloads": 0,
+  "likes": 0,
+  "added_date": "2026-12-30",
+  "version": "v0.0.0.0",
+  "description": "My Cat vs Zombies Ep I (Title ID: 58550AC4, v0.0.0.0).",
+  "title_id": "58550AC4",
+  "package_type": "zip",
+  "archive_url": "https://archive.org/download/xbox_360_indie_games/My%20Cat%20vs%20Zombies%20Ep%20I_58550AC4_v0.0.0.0.zip",
+  "size_bytes": 42234054,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "sha1": "C1B99220A2835A12F56C5CD0EFEADFDFA2A0B806",
+  "requires_auth": false
+}
