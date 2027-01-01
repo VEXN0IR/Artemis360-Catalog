@@ -1,0 +1,17 @@
+# regions.txt - a copy's region and languages, when build.bat can't tell (build_catalog 2.14).
+# One per line:  KEY = Region | Languages      ('#' starts a comment; the languages part is optional)
+#
+# KEY is one of:
+#   media 5EBC433D                   a disc media ID (the game page shows it as "disc ...")
+#   555307D4 v0.0.0.9                one copy: its title ID and version
+#   555307D4                         every copy of that title ID
+#   assassin-s-creed-555307d4-v0.0.0.11    an entry id
+#
+# Region: USA, Europe (or PAL), Japan, Asia, Korea, Region Free
+#   -> shown as USA · NTSC-U, Europe · PAL, Japan · NTSC-J, Asia · NTSC-J, Korea · NTSC-J, Region Free
+# Languages: codes or names, comma-separated: En,Fr,De,Es,It,Ja,Ko,Zh,Pt,Pl,Ru,Nl ... or English, French ...
+#
+# Remove the # at the start of a line below to use it:
+#
+#media 5EBC433D = Europe | En,Fr,De
+#555307D4 v0.0.0.9 = Japan

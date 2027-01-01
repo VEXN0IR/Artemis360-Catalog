@@ -130,10 +130,32 @@ from dlc.json, catalog.json, games_index.json, then the entry's game_title). The
 entries_dlc/ are never written; with --out . your add-ons aren't merged at all (that dlc.json is the public one).
 The store's limits are checked (4 MiB, 4,096 games, 16,384 add-ons, 512 per game). user_sources.json may be
 missing when user_dlc_sources.json is there (only your add-ons are added then). --no-dlc leaves your add-ons out.
+2.13: art_pack.zip stops at 95 MiB (--pack-max-mb). GitHub refuses a pushed file over 100 MiB, and with thousands of
+covers the pack had grown past it (128 MiB at 7,283 items), so the push failed. The pack now holds the pictures seen
+most - banners, then the covers of games, ports, patches and homebrew, then the covers of title updates and add-ons,
+then (with --pack-title-covers) art/titles - as long as it fits; the rest stay in art/ as before, and the store
+fetches each of those the first time it's shown (it has done that for any picture the pack doesn't hold since 0.5.0),
+so no store update is needed. Every picture in art/ is kept and pushed as before. --pack-max-mb 0 makes no pack at all
+(version.txt then names none and every picture loads one by one).
+2.14 (store 0.7.0 drop 2): "live" fills in, in catalog.json only (entries/ are never written, an entry's own value
+wins): "category" - one of the store's 9 (Action, Adventure, Horror, Platformer, Racing, RPG, Shooter, Sports,
+Tools & apps) from genres.txt, the homebrew section, the franchise rules, the Genre(s) column of Wikipedia's two
+"List of Xbox 360 games" pages (XboxUnity has no genre; asked for every 30 days, kept in .genre_cache.json), words in
+the title, else Action; the import tools' old labels (Indie, Arcade, Games, Demos) move to "collection".
+"copy_group" - the newest copy's id on every download of one game (same title ID and name, trials apart).
+"media_id" / "base_version" - read from each copy's package header with two byte-range requests (zip64 too), cached.
+"region" (16 bytes at most: USA · NTSC-U, Europe · PAL, Japan · NTSC-J, Asia · NTSC-J, Korea · NTSC-J, Region Free,
+else Build v0.0.0.x / Disc <media ID> / Copy N) and "languages" - from regions.txt, Redump's Xbox 360 DAT (when it
+knows one release region for the game), Japanese / Korean letters in the title. "bestseller_rank" (1-10) and
+"bestseller_list" (Xbox 360 / Original Xbox) from two curated top-10 lists by title ID. art_pack.zip holds every
+picture: when they don't fit under --pack-max-mb as they are, the pack's copies are saved again at the highest JPEG
+quality that fits (85 ... 60; art/ keeps full quality; --no-pack-recompress for the 2.13 way), and version.txt notes
+art_pack_pictures / art_pack_quality. A .gitignore line naming art_pack.zip (it kept the pack off GitHub, so consoles
+got HTTP 404) is taken out (--leave-gitignore to keep it), and .genre_cache.json is added there.
 """
 import argparse, hashlib, json, os, re, ssl, sys, time, urllib.error, urllib.parse, urllib.request
 
-VERSION = "2.12"
+VERSION = "2.14"
 UA = "Artemis360-build_catalog/" + VERSION
 HEX64 = re.compile(r"\b([0-9a-fA-F]{64})\b")
 TID = re.compile(r"^[0-9A-Fa-f]{8}$")
@@ -617,7 +639,10 @@ def main():
 # ------------------------------------------------------------------ 2.0: the Live Catalog
 LIVE_FIELDS = {   # field: (type, required) - the order catalog.json gets them in
     "id": ("id", True), "title": ("str128", True), "section": ("section", True), "kind": ("kind", False),
-    "category": ("str48", False), "featured_rank": ("rank", False), "weekly_downloads": ("count", False),
+    "category": ("str48", False), "collection": ("str32", False), "region": ("str16", False),            # 2.14
+    "languages": ("str96", False), "copy_group": ("id", False), "bestseller_rank": ("rank", False),        # 2.14
+    "bestseller_list": ("str16", False),                                                                   # 2.14
+    "featured_rank": ("rank", False), "weekly_downloads": ("count", False),
     "likes": ("count", False), "added_date": ("date", False), "version": ("str32", False),
     "description": ("str4096", False), "changelog": ("lines", False), "title_id": ("hex8", False),
     "media_id": ("hex8", False), "works_with": ("list", False), "needs_title_id": ("hex8", False),
@@ -1204,6 +1229,37 @@ def night_hunt_cover(repo, it):
     return im
 
 
+GITHUB_FILE_MAX = 100 << 20       # GitHub refuses a pushed file over 100 MiB
+PACK_MAX_MB = 95.0                 # 2.13: art_pack.zip stops here, some room under GitHub's limit
+
+
+def pack_pick(art, items, cap):
+    """2.13: the pictures art_pack.zip holds, most seen first, while the stored zip stays at or under cap bytes
+    (None: no cap). Returns (picked, left_out); left-out pictures stay in art/ and load one by one on the console."""
+    kind = {it.get("id"): it.get("kind") for it in items}
+
+    def rank(e):
+        rel = e[0]
+        if rel.startswith("art/titles/"):
+            return 3                                  # the games' covers title updates use (--pack-title-covers)
+        base = rel[4:]
+        if base.endswith("_banner.jpg"):
+            return 0                                  # Discover's banners
+        iid = base[:-len("_cover.jpg")] if base.endswith("_cover.jpg") else base
+        return 2 if kind.get(iid) in ("title_update", "dlc") else 1
+    picked, left, total = [], [], 22                  # 22: the end-of-directory record
+    for i in sorted(range(len(art)), key=lambda k: (rank(art[k]), k)):
+        rel, src = art[i]
+        n = len(rel.encode("utf-8"))
+        cost = 30 + n + os.path.getsize(src) + 46 + n  # stored entry: local header + data + central directory record
+        if cap is None or total + cost <= cap:
+            picked.append(art[i])
+            total += cost
+        else:
+            left.append(art[i])
+    return picked, left
+
+
 def live_zip(path, files):
     """a zip that's byte-identical when the pictures are: sorted names, fixed dates, stored (JPEG is packed already)"""
     import zipfile
@@ -1226,6 +1282,1026 @@ def sha256_file(path):
     return h.hexdigest()
 
 
+# ------------------------------------------------------------------ 2.14: categories, region labels, best sellers
+CATEGORIES = ("Action", "Adventure", "Horror", "Platformer", "Racing", "RPG", "Shooter", "Sports", "Tools & apps")
+CATEGORY_ALIAS = {"rpg": "RPG", "rpgs": "RPG", "role playing": "RPG", "roleplaying": "RPG", "tools": "Tools & apps",
+                  "apps": "Tools & apps", "tools and apps": "Tools & apps", "app": "Tools & apps", "tool": "Tools & apps",
+                  "shooters": "Shooter", "platformers": "Platformer", "platform": "Platformer", "sport": "Sports"}
+# the store-style labels the import tools wrote before 2.14 - not a choice anyone made, so 2.14 replaces them
+# (the old label moves to "collection"); any other category in an entry is kept as it is
+LEGACY_CATEGORIES = {"indie", "indie games", "arcade", "xbla", "xblig", "games", "game", "demos", "demo", "trials",
+                     "trial", "games on demand", "god", "retail", "other", "misc", "uncategorized", "uncategorised", "none"}
+GENRE_CACHE = ".genre_cache.json"
+GENRES_TXT = "genres.txt"
+REGIONS_TXT = "regions.txt"
+WIKI_API = "https://en.wikipedia.org/w/api.php"
+WIKI_PAGES = ("List of Xbox 360 games (A\u2013L)", "List of Xbox 360 games (M\u2013Z)")
+WIKI_DAYS = 30                 # the Wikipedia lists are asked for again after this many days (or --refresh-genres)
+HEADER_RETRY_DAYS = 14         # a disc header that couldn't be read is tried again after this many days
+REGION_MAX = 16                # the store drops an item whose "region" is longer (bytes)
+LANG_MAX = 96
+
+# the user's own franchise picks: before the Wikipedia genres (genres.txt and an entry's own category still win)
+FRANCHISES = (
+    ("Shooter", ("call of duty", "halo", "battlefield", "gears of war", "gears", "bioshock")),
+    ("Racing", ("forza", "dirt", "burnout", "need for speed")),
+    ("Horror", ("resident evil", "dead space", "silent hill", "alan wake")),
+    ("Sports", ("fifa", "madden", "nba", "wwe", "skate")),
+    ("RPG", ("skyrim", "fallout", "mass effect", "dark souls", "final fantasy")),
+    ("Platformer", ("sonic", "rayman", "banjo", "lego")),
+    ("Adventure", ("assassins creed", "tomb raider", "grand theft auto", "gta", "red dead")),
+)
+# a Wikipedia genre -> category. Order = priority when a game has several genres ("First-person shooter, survival
+# horror" is Horror; "Action-adventure, platformer" is Platformer). A trailing * matches the start of a word.
+GENRE_RULES = (
+    ("Tools & apps", ("application", "utility", "media player", "non game", "app")),
+    ("Horror", ("horror",)),
+    ("Shooter", ("shooter", "shoot em up", "shmup", "bullet hell", "light gun", "combat flight", "flight combat",
+                 "tank", "mecha", "gun")),
+    ("Racing", ("racing", "racer", "driving", "kart", "vehicular combat")),
+    ("Sports", ("sport*", "hunting", "fishing", "baseball", "basketball", "football", "soccer", "golf", "tennis",
+                "bowling", "rugby", "boxing", "wrestling", "skateboard*", "snowboard*", "skiing", "hockey", "cricket",
+                "olympic*", "fitness", "exercise", "billiards", "darts", "volleyball", "surfing", "cycling", "mma")),
+    ("RPG", ("role playing", "roleplaying", "rpg", "jrpg", "dungeon crawl*", "roguelike", "mmo*")),
+    ("Platformer", ("platform*", "metroidvania")),
+    ("Adventure", ("adventure", "open world", "stealth", "visual novel", "point and click", "interactive movie",
+                   "interactive fiction", "dating sim")),
+)
+# words in a title, for games no list knows (mostly indie games) - after the Wikipedia genres
+TITLE_WORDS = (
+    ("Tools & apps", ("massage", "massager", "vibrat*", "viewer", "visualizer", "visualiser", "calculator", "clock",
+                      "timer", "stopwatch", "countdown", "screensaver", "metronome", "tuner", "browser", "slideshow",
+                      "media player", "music player", "video player", "soundboard", "flashlight")),
+    ("Horror", ("horror", "scary", "haunted", "haunt", "nightmare", "creepy", "terror", "zombie", "zombies",
+                "slender", "asylum")),
+    ("Shooter", ("shooter", "shoot", "shooting", "shootout", "sniper", "gun", "guns", "gunner", "blaster", "invaders",
+                 "shmup", "bullet", "bullets", "fps", "gunship", "tank", "tanks")),
+    ("Racing", ("racing", "racer", "racers", "race", "rally", "kart", "karts", "drift", "derby", "motocross",
+                "speedway", "grand prix", "rc")),
+    ("Sports", ("soccer", "football", "futbol", "golf", "minigolf", "mini golf", "basketball", "baseball", "tennis",
+                "bowling", "volleyball", "hockey", "boxing", "fishing", "hunting", "skate", "skateboard*",
+                "snowboard*", "ski", "skiing", "pool", "billiards", "darts", "cricket", "rugby", "wrestling",
+                "ping pong", "table tennis", "sports", "sport", "fitness", "workout", "yoga", "dodgeball",
+                "beer pong", "nfl", "nhl", "mlb", "ufc")),
+    ("RPG", ("rpg", "jrpg", "dungeon", "dungeons", "quest", "rogue", "roguelike")),
+    ("Platformer", ("platformer", "platform", "jump", "jumper", "jumping")),
+    ("Adventure", ("adventure", "adventures", "explorer", "escape", "mystery", "detective", "journey", "treasure")),
+)
+# curated best sellers, matched by title ID (both lists checked against Wikipedia's best-selling lists, Jan 2027).
+# Original Xbox games also count under their Xbox 360 "Xbox Originals" title ID (Splinter Cell 555308DA, Fable 4D530854).
+BESTSELLERS = (
+    ("Xbox 360", (
+        (1, "Kinect Adventures!", ("4D5308ED",)),
+        (2, "Grand Theft Auto V", ("545408A7",)),
+        (3, "Minecraft: Xbox 360 Edition", ("584111F7", "58411437")),
+        (4, "Call of Duty: Black Ops", ("41560855",)),
+        (5, "Call of Duty: Modern Warfare 3", ("415608CB",)),
+        (6, "Call of Duty: Black Ops II", ("415608C3",)),
+        (7, "Halo 3", ("4D5307E6",)),
+        (8, "The Elder Scrolls V: Skyrim", ("425307E6",)),
+        (9, "Gears of War", ("4D5307D5",)),
+        (10, "Halo: Reach", ("4D53085B",)))),
+    ("Original Xbox", (
+        (1, "Halo 2", ("4D530064",)),
+        (2, "Halo: Combat Evolved", ("4D530004",)),
+        (3, "Tom Clancy's Splinter Cell", ("5553000C", "555308DA")),
+        (4, "Grand Theft Auto: San Andreas", ("54540082",)),
+        (5, "Grand Theft Auto: Vice City", ("5454000F",)),
+        (6, "Fable", ("4D53000D", "4D530854")),
+        (7, "Project Gotham Racing", ("4D530003",)),
+        (8, "Star Wars: Knights of the Old Republic", ("4C410003",)),
+        (9, "Grand Theft Auto III", ("5454000E",)),
+        (10, "Need for Speed: Underground 2", ("4541005A",)))),
+)
+REGION_WORDS = {   # regions.txt / Redump region names -> a short code
+    "usa": "usa", "us": "usa", "america": "usa", "north america": "usa", "canada": "usa", "ntsc u": "usa",
+    "ntsc": "usa", "latin america": "usa", "mexico": "usa", "brazil": "usa",
+    "europe": "eu", "pal": "eu", "uk": "eu", "united kingdom": "eu", "germany": "eu", "france": "eu", "spain": "eu",
+    "italy": "eu", "netherlands": "eu", "sweden": "eu", "scandinavia": "eu", "australia": "eu", "poland": "eu",
+    "russia": "eu", "portugal": "eu", "greece": "eu", "austria": "eu", "switzerland": "eu", "belgium": "eu",
+    "denmark": "eu", "finland": "eu", "norway": "eu", "ireland": "eu", "new zealand": "eu",
+    "japan": "jp", "ntsc j": "jp", "asia": "asia", "taiwan": "asia", "china": "asia", "hong kong": "asia",
+    "singapore": "asia", "korea": "kr", "south korea": "kr",
+    "world": "world", "region free": "world", "regionfree": "world", "all": "world",
+}
+REGION_LABEL = {"usa": "USA \u00b7 NTSC-U", "eu": "Europe \u00b7 PAL", "jp": "Japan \u00b7 NTSC-J",
+                "asia": "Asia \u00b7 NTSC-J", "kr": "Korea \u00b7 NTSC-J", "world": "Region Free"}
+REGION_SHORT = {"usa": "USA", "eu": "Europe", "jp": "Japan", "asia": "Asia", "kr": "Korea"}
+LANG_CODES = {"en": "English", "fr": "French", "de": "German", "es": "Spanish", "it": "Italian", "ja": "Japanese",
+              "ko": "Korean", "zh": "Chinese", "pt": "Portuguese", "pl": "Polish", "ru": "Russian", "nl": "Dutch",
+              "sv": "Swedish", "no": "Norwegian", "da": "Danish", "fi": "Finnish", "cs": "Czech", "hu": "Hungarian",
+              "tr": "Turkish", "ar": "Arabic", "el": "Greek", "he": "Hebrew"}
+ROMAN = {"ii": "2", "iii": "3", "iv": "4", "v": "5", "vi": "6", "vii": "7", "viii": "8", "ix": "9", "x": "10"}
+EDITION_TAIL = re.compile(r"\s+(?:(?:game of the year|goty|complete|ultimate|special|limited|collectors|deluxe|gold|"
+                          r"definitive|anniversary|platinum|premium|standard|enhanced|legendary)(?:\s+edition)?|"
+                          r"edition|classics|platinum hits)$")
+KEY_PREFIX = re.compile(r"^(?:tom clancys|sid meiers|disneys|disney pixars|disney pixar|disney|marvels|marvel|peter jacksons|"
+                        r"james camerons|clive barkers|shaun whites|tony hawks) ")
+JP_SCRIPT = re.compile(r"[\u3040-\u30ff\u3400-\u4dbf\u4e00-\u9fff\uff66-\uff9f]")
+KR_SCRIPT = re.compile(r"[\uac00-\ud7af\u1100-\u11ff]")
+
+
+def gkey(s):
+    """2.14: a title as a lookup key - no accents, marks or punctuation, & -> and, no leading "the"
+    ("The Elder Scrolls V: Skyrim" and "Elder Scrolls V Skyrim" give the same key)"""
+    import unicodedata
+    s = unicodedata.normalize("NFKD", str(s or ""))
+    s = "".join(c for c in s if not unicodedata.combining(c)).lower()
+    s = re.sub(r"[\u2122\u00ae\u00a9]|\((?:tm|r|c)\)", " ", s)
+    s = s.replace("&", " and ").replace("'", "").replace("\u2019", "").replace("`", "")
+    s = re.sub(r"[^0-9a-z\u3040-\u30ff\u3400-\u9fff\uac00-\ud7af]+", " ", s).strip()
+    return s[4:] if s.startswith("the ") else s
+
+
+def gkeys(s):
+    """2.14: the key, then looser ones: roman numerals as digits, no edition words at the end, no "Tom Clancy's"-style
+    prefix - most exact first"""
+    if "~" in str(s or ""):                          # "Crackdown ~ Riot Act": each name on its own too
+        out = []
+        for part in [s] + str(s).split("~"):
+            out += [x for x in gkeys(part.replace("~", " ")) if x not in out]
+        return out
+    k = gkey(s)
+    out = [k] if k else []
+    t = k.split()
+    r = " ".join(t[:1] + [ROMAN.get(w, w) for w in t[1:]])
+    for x in (r, EDITION_TAIL.sub("", r), KEY_PREFIX.sub("", r), KEY_PREFIX.sub("", EDITION_TAIL.sub("", r))):
+        x = x.strip()
+        while True:
+            y = EDITION_TAIL.sub("", x).strip()
+            if y == x:
+                break
+            x = y
+        if x and x not in out:
+            out.append(x)
+    return out
+
+
+def _words_re(words):
+    bits = []
+    for w in words:
+        w = gkey(w) if not w.endswith("*") else gkey(w[:-1]) + "*"
+        if w.endswith("*"):
+            bits.append(r"\b" + re.escape(w[:-1]).replace(r"\ ", r"\s+") + r"\w*")
+        else:
+            bits.append(r"\b" + re.escape(w).replace(r"\ ", r"\s+") + r"(?:s|es)?\b")
+    return re.compile("|".join(bits))
+
+
+_FRANCHISE_RE = [(c, re.compile("|".join(r"\b" + re.escape(gkey(w)).replace(r"\ ", r"\s+") + r"\b" for w in ws)))
+                 for c, ws in FRANCHISES]
+_GENRE_RE = [(c, _words_re(ws)) for c, ws in GENRE_RULES]
+_TITLE_RE = [(c, _words_re(ws)) for c, ws in TITLE_WORDS]
+
+
+def genre_category(genres):
+    """2.14: Wikipedia's genre names for a game -> one of the 9 categories (Action when nothing closer fits)"""
+    found = set()
+    for g in genres:
+        g = gkey(g.replace("-", " ").replace("/", " "))
+        for c, rx in _GENRE_RE:
+            if rx.search(g):
+                found.add(c)
+    for c, _ in _GENRE_RE:
+        if c in found:
+            return c
+    return "Action"
+
+
+def franchise_category(title):
+    k = gkey(title)
+    for c, rx in _FRANCHISE_RE:
+        if rx.search(k):
+            return c
+    return None
+
+
+def title_word_category(title):
+    k = gkey(title)
+    for c, rx in _TITLE_RE:
+        if rx.search(k):
+            return c
+    return None
+
+
+def category_name(s):
+    """"rpg", "Tools and apps", "SHOOTER" -> the store's spelling, or None"""
+    k = re.sub(r"\s+", " ", str(s or "").strip().lower().replace("&", "and"))
+    for c in CATEGORIES:
+        if k == c.lower().replace("&", "and"):
+            return c
+    return CATEGORY_ALIAS.get(k)
+
+
+# ---- Wikipedia: the Xbox 360 game lists carry a Genre(s) column (XboxUnity has no genre field)
+def _wiki_plain(s, br=", "):
+    s = re.sub(r"<ref[^>]*/>", "", s)
+    s = re.sub(r"<ref[^>]*>.*?</ref>", "", s, flags=re.S)
+    s = re.sub(r"<!--.*?-->", "", s, flags=re.S)
+    s = re.sub(r"<br\s*/?>", br, s, flags=re.I)
+    s = re.sub(r"\[\[[^\[\]|]*\|([^\[\]]*)\]\]", r"\1", s)
+    s = re.sub(r"\[\[([^\[\]|]*)\]\]", r"\1", s)
+
+    def tpl(m):
+        parts = m.group(1).split("|")
+        name = parts[0].strip().lower()
+        args = [p for p in parts[1:] if "=" not in p.split("|")[0]]
+        if name in ("hlist", "flatlist", "ubl", "unbulleted list", "plainlist", "plain list"):
+            return ", ".join(a.strip() for a in args if a.strip())
+        if name in ("sort", "sortname", "nowrap", "nobr", "vgy", "lang", "nihongo", "nihongo2") and args:
+            return args[-1] if name in ("sort", "sortname") else args[0] if name != "lang" else args[-1]
+        if name == "abbr" and args:
+            return args[0]
+        return ""
+    for _ in range(6):
+        t = re.sub(r"\{\{([^{}]*)\}\}", tpl, s)
+        if t == s:
+            break
+        s = t
+    s = re.sub(r"<[^>]+>", "", s).replace("&nbsp;", " ").replace("&amp;", "&")
+    s = s.replace("'''", "").replace("''", "")
+    return re.sub(r"\s+", " ", s).strip(" ,")
+
+
+def _wiki_cells(line):
+    """a table line ("| a || b" / "!x | y") -> its cells' texts (attributes before a lone | dropped)"""
+    body = line[1:]
+    cells, cur, depth, i = [], "", 0, 0
+    while i < len(body):
+        two = body[i:i + 2]
+        if two in ("[[", "{{"):
+            depth += 1
+            cur += two
+            i += 2
+            continue
+        if two in ("]]", "}}"):
+            depth = max(0, depth - 1)
+            cur += two
+            i += 2
+            continue
+        if depth == 0 and two in ("||", "!!"):
+            cells.append(cur)
+            cur = ""
+            i += 2
+            continue
+        cur += body[i]
+        i += 1
+    cells.append(cur)
+    out = []
+    for c in cells:
+        depth, cut = 0, -1
+        for k in range(len(c)):
+            if c[k:k + 2] in ("[[", "{{"):
+                depth += 1
+            elif c[k:k + 2] in ("]]", "}}"):
+                depth = max(0, depth - 1)
+            elif depth == 0 and c[k] == "|" and c[k:k + 2] != "||" and (k == 0 or c[k - 1] != "|"):
+                cut = k
+                break
+        if cut >= 0 and "=" in c[:cut] and "[[" not in c[:cut] and "''" not in c[:cut]:
+            c = c[cut + 1:]
+        out.append(c)
+    return out
+
+
+def wiki_genres(text):
+    """2.14: a Wikipedia list page's wikitext -> {title: [genre, ...]} from every table with a Title and a Genre column"""
+    out = {}
+    for tbl in re.findall(r"\{\|.*?\n\|\}", text, flags=re.S):
+        rows = re.split(r"\n\|-[^\n]*", tbl)
+        ti = gi = None
+        for row in rows:
+            cells = []
+            for line in row.split("\n"):
+                if line.startswith(("{|", "|}", "|+")):
+                    continue
+                if line.startswith(("|", "!")):
+                    hdr = line.startswith("!")
+                    cells.extend((hdr, c) for c in _wiki_cells(line))
+                elif cells and line.strip():
+                    cells[-1] = (cells[-1][0], cells[-1][1] + "\n" + line)
+            if not cells:
+                continue
+            if gi is None:
+                if all(h for h, _ in cells):
+                    names = [_wiki_plain(c).lower() for _, c in cells]
+                    t = [k for k, n in enumerate(names) if n.startswith("title")]
+                    g = [k for k, n in enumerate(names) if n.startswith("genre")]
+                    if t and g:
+                        ti, gi = t[0], g[0]
+                continue
+            if all(h for h, _ in cells) or len(cells) <= max(ti, gi):
+                continue
+            title = _wiki_plain(cells[ti][1], " ")
+            genre = _wiki_plain(cells[gi][1])
+            if title and genre:
+                gl = [x.strip() for x in re.split(r"\s*[,;/\n]\s*", genre) if x.strip()]
+                out.setdefault(title, gl)
+    return out
+
+
+def wiki_fetch(page, timeout):
+    import gzip
+    q = urllib.parse.urlencode({"action": "parse", "page": page, "prop": "wikitext", "format": "json",
+                                "formatversion": "2", "redirects": "1"})
+    req = urllib.request.Request(WIKI_API + "?" + q, headers={
+        "User-Agent": UA + " (https://github.com/VEXN0IR/Artemis360-Catalog; catalog genre lookup)",
+        "Accept-Encoding": "gzip"})
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+        body = r.read()
+        if (r.headers.get("Content-Encoding") or "").lower() == "gzip":
+            body = gzip.decompress(body)
+    j = json.loads(body.decode("utf-8"))
+    if "parse" not in j:
+        raise ValueError((j.get("error") or {}).get("info") or "no page")
+    return j["parse"]["wikitext"]
+
+
+# ---- disc headers: each copy's media ID, read with two small byte-range requests from its zip
+GOD_MEMBER = re.compile(r"(?:^|/)([0-9A-Fa-f]{8})/([0-9A-Fa-f]{8})/([^/]+)$")
+
+
+class _Stopper:
+    def __init__(self):
+        import threading
+        self.stop = threading.Event()
+
+
+def http_range(url, start, end, timeout):
+    """bytes start..end of url (start < 0: the last -start bytes) -> (data, the file's size or None). Only a 206
+    answer is read: a server that ignores Range would send the whole file."""
+    rng = "bytes=%d" % start if start < 0 else "bytes=%d-%d" % (start, end)
+    want = -start if start < 0 else end - start + 1
+    with request(url, headers={"Range": rng}, timeout=timeout) as r:
+        st = r.getcode()
+        if st != 206:
+            raise ValueError("the server doesn't answer byte ranges (HTTP %d)" % st)
+        cr = r.headers.get("Content-Range") or ""
+        data = r.read(want + 16)
+    total = cr.rsplit("/", 1)[1].strip() if "/" in cr else ""
+    return data, (int(total) if total.isdigit() else None)
+
+
+def zip_members(url, timeout):
+    """the central directory of a remote zip (zip64 too) -> [(name, method, csize, usize, offset, flags)]"""
+    import struct
+    for back in (24576, 131072):                    # a GOD zip's directory is a few KiB; a long zip comment needs more
+        tail, total = http_range(url, -back, None, timeout)
+        if total is None:
+            raise ValueError("the server didn't say how big the file is")
+        i = tail.rfind(b"PK\x05\x06")
+        if (i >= 0 and i + 22 <= len(tail)) or len(tail) >= total:
+            break
+    base = total - len(tail)
+    if i < 0 or i + 22 > len(tail):
+        raise ValueError("not a zip (no end record in its last 128 KiB)")
+    n_total, cd_size, cd_off = struct.unpack("<HII", tail[i + 10:i + 20])
+    if cd_off == 0xFFFFFFFF or cd_size == 0xFFFFFFFF or n_total == 0xFFFF:
+        j = tail.rfind(b"PK\x06\x07", 0, i)
+        if j < 0:
+            raise ValueError("a zip64 zip without its locator")
+        z64 = struct.unpack("<Q", tail[j + 8:j + 16])[0]
+        rec = tail[z64 - base:z64 - base + 56] if z64 >= base else http_range(url, z64, z64 + 55, timeout)[0]
+        if rec[:4] != b"PK\x06\x06":
+            raise ValueError("a zip64 zip without its end record")
+        n_total, cd_size, cd_off = struct.unpack("<QQQ", rec[32:56])
+    if cd_size > (8 << 20):
+        raise ValueError("the zip's directory is %d bytes" % cd_size)
+    cd = tail[cd_off - base:cd_off - base + cd_size] if cd_off >= base else http_range(url, cd_off, cd_off + cd_size - 1, timeout)[0]
+    out, p = [], 0
+    while p + 46 <= len(cd) and cd[p:p + 4] == b"PK\x01\x02":
+        (flags, method, csize, usize, nlen, elen, clen, loff) = (
+            struct.unpack("<H", cd[p + 8:p + 10])[0], struct.unpack("<H", cd[p + 10:p + 12])[0],
+            struct.unpack("<I", cd[p + 20:p + 24])[0], struct.unpack("<I", cd[p + 24:p + 28])[0],
+            struct.unpack("<H", cd[p + 28:p + 30])[0], struct.unpack("<H", cd[p + 30:p + 32])[0],
+            struct.unpack("<H", cd[p + 32:p + 34])[0], struct.unpack("<I", cd[p + 42:p + 46])[0])
+        name = cd[p + 46:p + 46 + nlen]
+        extra = cd[p + 46 + nlen:p + 46 + nlen + elen]
+        if 0xFFFFFFFF in (csize, usize, loff):
+            q = 0
+            while q + 4 <= len(extra):
+                hid, hlen = struct.unpack("<HH", extra[q:q + 4])
+                if hid == 1:
+                    body, k = extra[q + 4:q + 4 + hlen], 0
+                    if usize == 0xFFFFFFFF:
+                        usize, k = struct.unpack("<Q", body[k:k + 8])[0], k + 8
+                    if csize == 0xFFFFFFFF:
+                        csize, k = struct.unpack("<Q", body[k:k + 8])[0], k + 8
+                    if loff == 0xFFFFFFFF:
+                        loff, k = struct.unpack("<Q", body[k:k + 8])[0], k + 8
+                    break
+                q += 4 + hlen
+        out.append((name.decode("utf-8" if flags & 0x800 else "cp437", "replace"), method, csize, usize, loff, flags))
+        p += 46 + nlen + elen + clen
+    return out
+
+
+def read_disc_header(url, timeout):
+    """2.14: a GOD / Xbox Originals / arcade zip's package header -> {media_id, version, base_version, disc, discs,
+    type, title_id, name}. Raises ValueError with a plain reason when it can't."""
+    import struct, zlib
+    mem = zip_members(url, timeout)
+    cand = []
+    for name, method, csize, usize, loff, flags in mem:
+        m = GOD_MEMBER.search(name.replace("\\", "/"))
+        if m and ".data/" not in name.lower().replace("\\", "/") and 0x400 <= usize <= 0x100000:
+            pref = {"00007000": 0, "00005000": 1, "000D0000": 2}.get(m.group(2).upper(), 3)
+            cand.append((pref, name, method, csize, usize, loff, flags))
+    if not cand:
+        raise ValueError("no package header in the zip (not a Games on Demand / arcade layout)")
+    cand.sort()
+    _, name, method, csize, usize, loff, flags = cand[0]
+    if flags & 1:
+        raise ValueError("the zip is password-protected")
+    if method not in (0, 8):
+        raise ValueError("the header is packed with zip method %d (only stored and deflate are read)" % method)
+    want = min(csize, 0x1000 if method == 0 else 0x2000)   # only the start is needed (the fields end at 0x491)
+    b = http_range(url, loff, loff + 30 + 1024 + want - 1, timeout)[0]
+    if b[:4] != b"PK\x03\x04":
+        raise ValueError("the zip's local header isn't where its directory says")
+    nlen, elen = struct.unpack("<HH", b[26:30])
+    data = b[30 + nlen + elen:30 + nlen + elen + want]
+    if len(data) < want:
+        data = http_range(url, loff + 30 + nlen + elen, loff + 30 + nlen + elen + want - 1, timeout)[0][:want]
+    raw = data if method == 0 else zlib.decompressobj(-15).decompress(data, 0x2000)
+    if len(raw) < TU_HDR and want < csize:          # packed so tightly the first 8 KiB wasn't enough
+        data = http_range(url, loff + 30 + nlen + elen, loff + 30 + nlen + elen + csize - 1, timeout)[0][:csize]
+        raw = data if method == 0 else zlib.decompressobj(-15).decompress(data, 0x2000)
+    h = tu_header(raw[:TU_HDR] if len(raw) >= TU_HDR else raw)
+    if not h:
+        raise ValueError("the header isn't an Xbox package (no LIVE/PIRS/CON)")
+    return {"media_id": h["media_id"], "version": h["version"], "base_version": h["base_version"],
+            "title_id": h["title_id"], "type": "%08X" % h["content_type"], "disc": raw[0x366], "discs": raw[0x367],
+            "name": h["name"][:80]}
+
+
+# ---- local files: genres.txt, regions.txt, a Redump DAT
+def read_pairs(path):
+    """'key = value' lines ('#' starts a comment) -> [(line number, key, value)]"""
+    out = []
+    if not os.path.exists(path):
+        return out
+    with open(path, encoding="utf-8-sig") as f:
+        for no, line in enumerate(f, 1):
+            line = line.split("#", 1)[0].strip()
+            if not line:
+                continue
+            if "=" not in line:
+                out.append((no, line, None))
+                continue
+            k, v = line.split("=", 1)
+            out.append((no, k.strip(), v.strip()))
+    return out
+
+
+def region_code(s):
+    """'USA', 'Europe · PAL', 'NTSC-J', 'Region Free' -> a code, or None"""
+    k = re.sub(r"\s+", " ", re.sub(r"[^a-z ]+", " ", str(s or "").lower().replace("\u00b7", " "))).strip()
+    if k in REGION_WORDS:
+        return REGION_WORDS[k]
+    for part in (k.split(" ")[0], " ".join(k.split(" ")[:2])):
+        if part in REGION_WORDS:
+            return REGION_WORDS[part]
+    return None
+
+
+def region_label(codes):
+    codes = sorted(set(codes), key=lambda c: ("usa", "eu", "jp", "asia", "kr", "world").index(c))
+    if not codes:
+        return None
+    if "world" in codes:
+        return REGION_LABEL["world"]
+    if len(codes) == 1:
+        return REGION_LABEL[codes[0]]
+    lab = " \u00b7 ".join(REGION_SHORT[c] for c in codes)
+    return lab if len(codes) == 2 and len(lab.encode("utf-8")) <= REGION_MAX else "Multi-region"
+
+
+def languages_text(langs):
+    """['En', 'fr', 'German'] -> 'English, French, German' (96 bytes at most)"""
+    names = []
+    for x in langs:
+        x = str(x).strip()
+        if not x:
+            continue
+        n = LANG_CODES.get(x.lower().split("-")[0], x if len(x) > 2 else None)
+        if n and n not in names:
+            names.append(n[:1].upper() + n[1:])
+    out = ""
+    for k, n in enumerate(names):
+        nxt = (out + ", " if out else "") + n
+        more = len(names) - k - 1
+        if len((nxt + (", +%d more" % more if more else "")).encode("utf-8")) > LANG_MAX:
+            return out + ", +%d more" % (len(names) - k)
+        out = nxt
+    return out or None
+
+
+def redump_find(repo, given):
+    """the Redump Xbox 360 DAT (name has 'Xbox 360', .dat or a .zip holding one) in the folder or redump/"""
+    if given:
+        return [given] if os.path.exists(given) else []
+    found = []
+    for d in (repo, os.path.join(repo, "redump")):
+        if os.path.isdir(d):
+            for n in sorted(os.listdir(d)):
+                low = n.lower()
+                if low.endswith((".dat", ".zip", ".xml")) and "xbox 360" in low.replace("_", " ").replace("-", " "):
+                    found.append(os.path.join(d, n))
+    return found
+
+
+def redump_load(paths):
+    """2.14: Redump DAT game names ("Title (USA, Europe) (En,Fr,De) (Rev 1)") -> {title key: [(codes, langs)]}"""
+    import zipfile
+    out = {}
+    skip = re.compile(r"\((?:Beta|Proto|Prototype|Demo|Kiosk|Debug|Sample|Preview|Promo|Alt|Unl)\b[^)]*\)", re.I)
+    for p in paths:
+        texts = []
+        try:
+            if p.lower().endswith(".zip"):
+                with zipfile.ZipFile(p) as z:
+                    for n in z.namelist():
+                        if n.lower().endswith((".dat", ".xml")):
+                            texts.append(z.read(n).decode("utf-8", "replace"))
+            else:
+                with open(p, encoding="utf-8", errors="replace") as f:
+                    texts.append(f.read())
+        except (OSError, zipfile.BadZipFile) as x:
+            print("  Redump DAT %s couldn't be read (%s) - left out" % (os.path.basename(p), x))
+            continue
+        for t in texts:
+            for m in re.finditer(r"<game\s+name=\"([^\"]+)\"", t):
+                name = m.group(1).replace("&amp;", "&").replace("&apos;", "'").replace("&quot;", '"')
+                if skip.search(name):
+                    continue
+                mm = re.match(r"^(.+?) \(([^()]*)\)(.*)$", name)
+                if not mm:
+                    continue
+                codes = [region_code(x) for x in mm.group(2).split(",")]
+                if not codes or None in codes:
+                    continue
+                lm = re.search(r"\(((?:[A-Z][a-z](?:-[A-Za-z]+)?)(?:,[A-Z][a-z](?:-[A-Za-z]+)?)*)\)", mm.group(3))
+                langs = lm.group(1).split(",") if lm else []
+                out.setdefault(gkey(re.sub(r"\s+-\s+", " ", mm.group(1))), []).append((tuple(sorted(set(codes))), langs))
+    return out
+
+
+def is_demo(it):
+    low = (it.get("collection") or it.get("category") or "").lower()
+    path = urllib.parse.unquote(urllib.parse.urlsplit(it.get("archive_url") or "").path).lower()
+    return low in ("demos", "demo", "trials", "trial") or "_trials/" in path or "_demos/" in path or "/demos/" in path
+
+
+def is_indie(it):
+    low = (it.get("collection") or it.get("category") or "").lower()
+    path = urllib.parse.unquote(urllib.parse.urlsplit(it.get("archive_url") or "").path).lower()
+    return low in ("indie", "indie games", "xblig") or "indie_games" in path
+
+
+def is_og(it):
+    path = urllib.parse.unquote(urllib.parse.urlsplit(it.get("archive_url") or "").path).lower()
+    return it.get("section") == "og_xbox" or it.get("platform") == "xbox" or "xbox_original" in path
+
+
+def item_kind(it):
+    """the kind the store gives an entry (ports and homebrew have none written)"""
+    return it.get("kind") or {"ports": "port", "homebrew": "homebrew"}.get(it.get("section"), "game")
+
+
+def version_tuple(v):
+    return tuple(int(x) for x in re.findall(r"\d+", v or "")) or (0,)
+
+
+def labels_apply(repo, items, a, today):
+    """2.14: fill in category (9 store categories), region / languages / media_id for game copies, copy_group for a
+    game with several copies, and bestseller_rank / bestseller_list. Entries' own values always win; nothing is
+    written back to entries/. Caches in .genre_cache.json."""
+    cpath = os.path.join(repo, GENRE_CACHE)
+    try:
+        with open(cpath, encoding="utf-8") as f:
+            cache = json.load(f)
+        if not isinstance(cache, dict):
+            cache = {}
+    except (OSError, ValueError):
+        cache = {}
+    cache["schema"] = 1
+    wc = cache.setdefault("wikipedia", {})
+    hc = cache.setdefault("headers", {})
+    games = [it for it in items if item_kind(it) not in ("title_update", "dlc")]
+
+    # -- 1. Wikipedia's genres (cached; asked again after WIKI_DAYS days)
+    wiki = {}
+    fresh = False
+    if not a.no_wikipedia:
+        old = wc.get("fetched") or ""
+        try:
+            age = (time.mktime(time.strptime(today, "%Y-%m-%d")) - time.mktime(time.strptime(old, "%Y-%m-%d"))) / 86400
+        except ValueError:
+            age = 9999
+        if a.refresh_genres or age >= WIKI_DAYS or not wc.get("titles"):
+            got, why = {}, ""
+            for page in WIKI_PAGES:
+                try:
+                    got.update(wiki_genres(wiki_fetch(page, a.timeout)))
+                except (OSError, ValueError, KeyError, urllib.error.URLError) as x:
+                    why = "%s: %s" % (page, x)
+                    break
+            if not why and len(got) > 500:
+                wc.update(fetched=today, titles=got, source="en.wikipedia.org: " + " + ".join(WIKI_PAGES))
+                fresh = True
+            else:
+                print("  genres: Wikipedia's Xbox 360 lists didn't come (%s) - %s" % (
+                    why or "only %d games" % len(got), "using the copy from %s" % old if wc.get("titles") else "using the title rules only"))
+        titles = wc.get("titles") or {}
+        for t, gl in titles.items():
+            for k in gkeys(t):
+                wiki.setdefault(k, gl)
+    wiki_sorted = sorted((k for k in wiki if len(k) >= 6 and " " in k), key=len, reverse=True)
+    prefix_memo = {}
+
+    def wiki_lookup(title):
+        ks = gkeys(title)
+        for k in ks:
+            if k in wiki:
+                return wiki[k]
+        k = ks[-1] if ks else ""
+        if k in prefix_memo:
+            return prefix_memo[k]
+        hit = None
+        for w in wiki_sorted:                         # "fable 2 gioco dellanno" -> "fable 2"
+            if k.startswith(w + " "):
+                hit = wiki[w]
+                break
+        prefix_memo[k] = hit
+        return hit
+
+    # -- 2. genres.txt: KEY = Category (entry id, title ID, or a title)
+    gover, bad_lines = {}, []
+    for no, k, v in read_pairs(os.path.join(repo, GENRES_TXT)):
+        c = category_name(v) if v is not None else None
+        if not c:
+            bad_lines.append("%s line %d: \"%s\" - use KEY = one of %s" % (GENRES_TXT, no, v if v is not None else k, ", ".join(CATEGORIES)))
+            continue
+        gover[k.upper() if TID.match(k) else k.lower() if ID_RE.match(k.lower()) and "-" in k else gkey(k)] = c
+
+    st = {"entry": 0, "custom": [], "genres.txt": 0, "your rules": 0, "Wikipedia": 0, "section": 0, "title words": 0,
+          "default": 0}
+    for it in games:
+        cur = (it.get("category") or "").strip()
+        if cur and cur.lower() not in LEGACY_CATEGORIES:
+            c = category_name(cur)
+            if c:
+                it["category"] = c
+                st["entry"] += 1
+            else:
+                st["custom"].append("%s (%s)" % (it["id"], cur))
+            continue
+        if cur and not it.get("collection"):
+            it["collection"] = cur[:32]
+        title = it.get("title") or ""
+        c = gover.get(it["id"]) or gover.get(it.get("title_id") or "-") or gover.get(gkey(title))
+        src = "genres.txt"
+        if not c and (it.get("section") == "homebrew" or it.get("kind") == "homebrew"):
+            c, src = "Tools & apps", "section"
+        if not c:
+            c, src = franchise_category(title), "your rules"
+        if not c:
+            gl = wiki_lookup(title)
+            if gl:
+                c, src = genre_category(gl), "Wikipedia"
+        if not c:
+            c, src = title_word_category(title), "title words"
+        if not c:
+            c, src = "Action", "default"
+        it["category"] = c
+        st[src] += 1
+
+    # -- 3. copies: one game with several downloads (same title ID and name; trials kept apart)
+    groups = {}
+    for it in games:
+        if item_kind(it) != "game":
+            continue
+        if it.get("copy_group"):                      # an entry's own copy_group joins copies the names don't
+            groups.setdefault(("=", it["copy_group"]), []).append(it)
+        elif it.get("title_id"):
+            groups.setdefault((it["title_id"], gkey(it.get("title")), is_demo(it)), []).append(it)
+    multi = []
+    for key, g in groups.items():
+        if len(g) < 2:
+            continue
+        g.sort(key=lambda x: (version_tuple(x.get("version")), x["id"]), reverse=True)
+        for x in g:
+            x["copy_group"] = key[1] if key[0] == "=" else g[0]["id"]
+        multi.append(g)
+
+    # -- 4. disc headers -> media_id (and base_version) for copies
+    hstats = {"read": 0, "cached": 0, "failed": 0, "why": {}}
+    if a.read_headers != "off":
+        want = [it for g in (multi if a.read_headers == "copies" else [[x] for x in games if item_kind(x) == "game"])
+                for it in g if not it.get("requires_auth") and (it.get("archive_url") or "").lower().endswith(".zip")
+                and (it.get("package_type") in ("zip", "god", None))]
+        todo = []
+        for it in want:
+            c = hc.get(it["archive_url"])
+            if c and c.get("size") == it.get("size_bytes") and not a.refresh_headers:
+                if c.get("media_id") or (c.get("why") and c.get("when", "") > time.strftime("%Y-%m-%d", time.gmtime(time.time() - HEADER_RETRY_DAYS * 86400))):
+                    hstats["cached"] += 1
+                    continue
+            todo.append(it)
+        if todo:
+            print("  disc headers: reading %s cop%s' media IDs (two small requests each; kept in %s for next time)" % (
+                format(len(todo), ","), "y" if len(todo) == 1 else "ies", GENRE_CACHE), flush=True)
+
+            def one(it):
+                return read_disc_header(it["archive_url"], a.timeout)
+            res = run_pool(todo, one, a.header_workers, _Stopper(), Progress("disc headers", len(todo), len(todo) > 30))
+            for it, r in zip(todo, res):
+                if isinstance(r, KeyboardInterrupt):
+                    raise r
+                if isinstance(r, dict):
+                    r.update(size=it.get("size_bytes"), when=today)
+                    hc[it["archive_url"]] = r
+                    hstats["read"] += 1
+                else:
+                    why = str(r) if isinstance(r, ValueError) else ("HTTP %d" % r.code if isinstance(r, urllib.error.HTTPError) else
+                                                                  "%s: %s" % (type(r).__name__, r))
+                    hc[it["archive_url"]] = {"size": it.get("size_bytes"), "why": why[:160], "when": today}
+                    hstats["failed"] += 1
+                    hstats["why"][why[:80]] = hstats["why"].get(why[:80], 0) + 1
+    media_set = 0
+    for it in games:
+        c = hc.get(it.get("archive_url") or "")
+        if c and c.get("media_id") and c.get("size") == it.get("size_bytes") and (not it.get("title_id") or c.get("title_id") in (None, it["title_id"])):
+            if not it.get("media_id"):
+                it["media_id"] = c["media_id"]
+                media_set += 1
+            if not it.get("base_version") and c.get("base_version") and c["base_version"] != "00000000":
+                it["base_version"] = c["base_version"]
+
+    # -- 5. region + languages
+    rover, rbad = {}, []
+    for no, k, v in read_pairs(os.path.join(repo, REGIONS_TXT)):
+        reg, _, lang = (v or "").partition("|")
+        code = region_code(reg) if reg.strip() else None
+        if v is None or (reg.strip() and not code and reg.strip().lower() != "none"):
+            rbad.append("%s line %d: \"%s\" - use KEY = USA / Europe / Japan / Asia / Korea / Region Free [| En,Fr,...]" % (REGIONS_TXT, no, v if v is not None else k))
+            continue
+        lab = REGION_LABEL.get(code) if code else None
+        langs = languages_text(re.split(r"[,\s]+", lang.strip())) if lang.strip() else None
+        kk = k.split()
+        if len(kk) == 2 and kk[0].lower() == "media" and TID.match(kk[1]):
+            key = "media:" + kk[1].upper()
+        elif len(kk) == 2 and TID.match(kk[0]):
+            key = "tv:%s:%s" % (kk[0].upper(), kk[1].lower().lstrip("v"))
+        elif len(kk) == 1 and TID.match(kk[0]):
+            key = "tid:" + kk[0].upper()
+        else:
+            key = "id:" + k.lower()
+        rover[key] = (lab, langs)
+    redump = {}
+    rpaths = redump_find(repo, a.redump)
+    if rpaths:
+        redump = redump_load(rpaths)
+    rst = {"entry": 0, "regions.txt": 0, "Redump": 0, "title script": 0, "build": 0, "languages": 0}
+    for it in games:
+        if item_kind(it) != "game":
+            continue
+        if it.get("region"):
+            rst["entry"] += 1
+            continue
+        lab = langs = None
+        src = None
+        for key in ("id:" + it["id"], "tv:%s:%s" % (it.get("title_id"), (it.get("version") or "").lower().lstrip("v")),
+                    "media:%s" % it.get("media_id"), "tid:%s" % it.get("title_id")):
+            if key in rover:
+                lab, langs = rover[key]
+                src = "regions.txt"
+                break
+        if not lab and not langs and redump:
+            rel = None
+            for k in gkeys(it.get("title")):
+                if k in redump:
+                    rel = redump[k]
+                    break
+            if rel:
+                labs = {region_label(c) for c, _ in rel}
+                if len(labs) == 1:
+                    lab = labs.pop()
+                    ll = []
+                    for _, l in rel:
+                        ll += [x for x in l if x not in ll]
+                    langs = languages_text(ll) if ll else None
+                    src = "Redump"
+        title = it.get("title") or ""
+        if not lab and not langs:
+            if KR_SCRIPT.search(title):
+                lab, langs, src = (None if is_indie(it) else REGION_LABEL["kr"]), "Korean", "title script"
+            elif JP_SCRIPT.search(title):
+                lab, langs, src = (None if is_indie(it) else REGION_LABEL["jp"]), "Japanese", "title script"
+        if lab:
+            it["region"] = lab
+        if langs and not it.get("languages"):
+            it["languages"] = langs
+            rst["languages"] += 1
+        if src and (lab or langs):
+            rst[src] += 1
+    for g in multi:                                   # copies still without a region: their build number
+        for x in g:
+            if not x.get("region"):
+                v = x.get("version") or "?"
+                lab = "Build " + v
+                if len(lab.encode("utf-8")) > REGION_MAX:
+                    lab = ("Build " + re.sub(r"^v?(?:0\.)+", "", v))[:REGION_MAX]
+                x["region"] = lab
+                x["_build_label"] = True
+                rst["build"] += 1
+        seen = {}
+        for x in g:
+            seen.setdefault(x["region"], []).append(x)
+        for lab, same in seen.items():
+            if len(same) > 1:                         # two copies with the same label: told apart by disc, else by number
+                mids = [x.get("media_id") for x in same]
+                for n, x in enumerate(sorted(same, key=lambda y: y["id"]), 1):
+                    if x.get("_build_label"):
+                        m = x.get("media_id")
+                        x["region"] = ("Disc " + m) if m and mids.count(m) == 1 else ("Copy %d" % n)
+    for it in games:
+        it.pop("_build_label", None)
+
+    # -- 6. best sellers, by title ID (Original Xbox ones also by name among original Xbox games)
+    bst = []
+    for lst, ranks in BESTSELLERS:
+        hit, miss, byname = 0, [], []
+        for rank, name, tids in ranks:
+            got = [it for it in games if item_kind(it) == "game" and it.get("title_id") in tids and not is_demo(it)]
+            how = ""
+            if not got and lst == "Original Xbox":
+                ks = set(gkeys(name))
+                got = [it for it in games if item_kind(it) == "game" and is_og(it) and not is_demo(it)
+                       and set(gkeys(it.get("title"))) & ks]
+                how = " (by name)" if got else ""
+            for it in got:
+                if "bestseller_rank" not in it:
+                    it["bestseller_rank"] = rank
+                    it["bestseller_list"] = lst
+            if got:
+                hit += 1
+                if how:
+                    byname.append(name)
+            else:
+                miss.append(name)
+        bst.append((lst, hit, len(ranks), miss, byname))
+
+    try:
+        with open(cpath + ".part", "w", encoding="utf-8") as f:
+            json.dump(cache, f, ensure_ascii=False, separators=(",", ":"), sort_keys=True)
+        os.replace(cpath + ".part", cpath)
+    except OSError:
+        pass
+
+    # -- report
+    counts = {}
+    for it in games:
+        counts[it.get("category")] = counts.get(it.get("category"), 0) + 1
+    print("  categories: " + ", ".join("%s %s" % (c, format(counts.get(c, 0), ",")) for c in CATEGORIES) +
+          ("" if not st["custom"] else ", other %d" % len(st["custom"])))
+    print("      from: " + ", ".join("%s %s" % (k, format(st[k], ",")) for k in
+                                     ("entry", "genres.txt", "your rules", "Wikipedia", "section", "title words", "default") if st[k]) +
+          ("  (Wikipedia list: %s games, %s)" % (format(len(wc.get("titles") or {}), ","), "just fetched" if fresh else "from %s" % wc.get("fetched"))
+           if wc.get("titles") and not a.no_wikipedia else ""))
+    for s in st["custom"][:5]:
+        print("      note: %s - not one of the store's 9 categories; kept (the Category filter won't list it)" % s)
+    for s in bad_lines[:5] + rbad[:5]:
+        print("      note: " + s)
+    if multi:
+        print("  copies: %s games have more than one copy (%s downloads) - each gets copy_group" % (
+            format(len(multi), ","), format(sum(len(g) for g in multi), ",")))
+    if a.read_headers != "off":
+        print("  disc headers: %s media ID%s on copies (%s read now, %s from %s%s)" % (
+            format(media_set, ","), "" if media_set == 1 else "s", format(hstats["read"], ","), format(hstats["cached"], ","), GENRE_CACHE,
+            ", %s couldn't be read" % format(hstats["failed"], ",") if hstats["failed"] else ""))
+        for why, n in sorted(hstats["why"].items(), key=lambda kv: -kv[1])[:3]:
+            print("      %d: %s" % (n, why))
+    lab_counts = {}
+    for it in games:
+        if it.get("region"):
+            k = it["region"] if not re.match(r"^(?:Build|Disc|Copy) ", it["region"]) else it["region"].split(" ")[0] + " ..."
+            lab_counts[k] = lab_counts.get(k, 0) + 1
+    print("  regions: " + (", ".join("%s %s" % (k, format(v, ",")) for k, v in sorted(lab_counts.items(), key=lambda kv: -kv[1])) or "none") +
+          "; languages on %s" % format(sum(1 for it in games if it.get("languages")), ","))
+    print("      from: " + ", ".join("%s %s" % (k, format(v, ",")) for k, v in rst.items() if v and k != "languages") +
+          ("  (Redump DAT: %s)" % ", ".join(os.path.basename(p) for p in rpaths) if rpaths else ""))
+    for lst, hit, n, miss, byname in bst:
+        print("  best sellers, %s: %d of %d ranked%s%s" % (lst, hit, n, " (not in the catalog: %s)" % ", ".join(miss) if miss else "",
+                                                           "; found by name: %s" % ", ".join(byname) if byname else ""))
+
+
+# ------------------------------------------------------------------ 2.14: every cover in art_pack.zip
+PACK_QUALITIES = (85, 82, 80, 78, 75, 72, 70, 65, 60)
+
+
+def pack_fit(art, items, cap, have_pil):
+    """2.14: art_pack.zip with every picture when it can be done: when the pictures don't fit under cap as they are,
+    the pack's copies are saved again at a lower JPEG quality (the highest of PACK_QUALITIES that fits; art/ keeps the
+    full-quality files the store fetches one by one). -> ([(name in the zip, bytes)], left_out, quality or None)"""
+    def cost(n, size):
+        return 30 + n + size + 46 + n
+
+    names = [(rel, src, len(rel.encode("utf-8"))) for rel, src in art]
+    full = 22 + sum(cost(n, os.path.getsize(src)) for rel, src, n in names)
+    if cap is None or full <= cap:
+        return [(rel, None) for rel, src, n in names], [], None
+    if not have_pil:
+        picked, left = pack_pick(art, items, cap)
+        return [(rel, None) for rel, src in picked], left, None
+    import io
+    from PIL import Image
+
+    def enc(src, q):
+        with open(src, "rb") as f:
+            orig = f.read()
+        try:
+            im = Image.open(io.BytesIO(orig))
+            im.load()
+            b = io.BytesIO()
+            im.convert("RGB").save(b, "JPEG", quality=q, optimize=True, progressive=False, subsampling="4:2:0")
+            d = b.getvalue()
+        except (OSError, ValueError):
+            return orig
+        return d if len(d) < len(orig) else orig
+    step = max(1, len(names) // 300)
+    sample = names[::step]
+    samp_full = sum(os.path.getsize(src) for rel, src, n in sample) or 1
+    last = None
+    for q in PACK_QUALITIES:
+        est = full * sum(len(enc(src, q)) for rel, src, n in sample) / samp_full
+        if est > cap * 1.02 and q != PACK_QUALITIES[-1]:
+            continue
+        data = [(rel, enc(src, q)) for rel, src, n in names]
+        total = 22 + sum(cost(len(rel.encode("utf-8")), len(d)) for rel, d in data)
+        last = (q, data, total)
+        if total <= cap:
+            return data, [], q
+    q, data, total = last
+    byrel = dict(data)                                 # even the lowest quality is too big: the 2.13 order, smaller pictures
+    picked, left, tot = [], [], 22
+    rankd = {rel: k for k, (rel, _) in enumerate(pack_pick(art, items, None)[0])}
+    for rel, src in sorted(art, key=lambda e: rankd.get(e[0], 0)):
+        c = cost(len(rel.encode("utf-8")), len(byrel[rel]))
+        if tot + c <= cap:
+            picked.append((rel, byrel[rel]))
+            tot += c
+        else:
+            left.append((rel, src))
+    return picked, left, q
+
+
+def pack_zip(path, entries, srcs):
+    """live_zip for (name, bytes or None) entries - None = the file in srcs[name] as it is. Byte-identical when the
+    pictures are: sorted names, fixed dates, stored."""
+    import zipfile
+    tmp = path + ".part"
+    with zipfile.ZipFile(tmp, "w", zipfile.ZIP_STORED) as z:
+        for arc, d in sorted(entries, key=lambda e: e[0]):
+            zi = zipfile.ZipInfo(arc, date_time=(2026, 1, 1, 0, 0, 0))
+            zi.compress_type = zipfile.ZIP_STORED
+            zi.external_attr = 0o644 << 16
+            if d is None:
+                with open(srcs[arc], "rb") as f:
+                    d = f.read()
+            z.writestr(zi, d)
+    os.replace(tmp, path)
+
+
+def gitignore_fix(repo, leave):
+    """2.14: a .gitignore that lists art_pack.zip keeps it off GitHub (the consoles then get HTTP 404 and load every
+    cover one by one): that line is taken out, and the genre cache is added to the local caches"""
+    p = os.path.join(repo, ".gitignore")
+    if not os.path.exists(p):
+        return
+    with open(p, "rb") as f:
+        raw = f.read()
+    nl = b"\r\n" if b"\r\n" in raw else b"\n"
+    lines = raw.decode("utf-8", "replace").splitlines()
+    hit = [ln for ln in lines if ln.strip().lstrip("/") in ("art_pack.zip", "art_pack*.zip", "*.zip")]
+    if leave:
+        if hit:
+            print("  note: .gitignore lists %s - art_pack.zip won't be pushed and the consoles load every cover one by one "
+                  "(without --leave-gitignore build.bat takes that line out)" % hit[0].strip())
+        return
+    new = [ln for ln in lines if ln not in hit]
+    if GENRE_CACHE not in [ln.strip() for ln in new]:
+        new += ["", "# build.bat's genre list and disc-header cache (made again when missing; 2.14)", GENRE_CACHE]
+    if new != lines:
+        with open(p + ".part", "wb") as f:
+            f.write(nl.join(x.encode("utf-8") for x in new) + nl)
+        os.replace(p + ".part", p)
+        if hit:
+            print("  .gitignore: took out \"%s\" - art_pack.zip fits under GitHub's limit now and has to be pushed "
+                  "(the consoles got HTTP 404 for it)" % hit[0].strip())
+
+
 def main_live(argv):
     ap = argparse.ArgumentParser(prog="build_catalog.py live", description="Build the Artemis 360 Live Catalog (catalog.json, art_pack.zip, version.txt) from entries/ and raw_art/.")
     ap.add_argument("repo", help="the Artemis360-Catalog folder (has entries/ and raw_art/)")
@@ -1243,6 +2319,25 @@ def main_live(argv):
     ap.add_argument("--pack-title-covers", action="store_true",
                     help="put the games' covers that title updates use (art/titles) in art_pack.zip too; by default the store "
                          "fetches each one when it's first shown")
+    ap.add_argument("--pack-max-mb", type=float, default=PACK_MAX_MB, metavar="MB",
+                    help="2.13: the most art_pack.zip may hold, in MiB (default %g: GitHub refuses files over 100); the pictures "
+                         "that don't fit stay in art/ and the store fetches each when it's first shown. 0 = no pack" % PACK_MAX_MB)
+    ap.add_argument("--no-pack-recompress", action="store_true",
+                    help="2.14: don't save the pack's covers again at a lower JPEG quality to fit every picture under "
+                         "--pack-max-mb (the 2.13 way: the pictures that don't fit load one by one)")
+    ap.add_argument("--leave-gitignore", action="store_true",
+                    help="2.14: don't take an art_pack.zip line out of .gitignore (only say so)")
+    ap.add_argument("--no-wikipedia", action="store_true",
+                    help="2.14: don't ask Wikipedia for the Xbox 360 games' genres (title rules and genres.txt only)")
+    ap.add_argument("--refresh-genres", action="store_true", help="2.14: ask Wikipedia for the genre lists again now "
+                    "(otherwise once every %d days)" % WIKI_DAYS)
+    ap.add_argument("--read-headers", choices=("copies", "all", "off"), default="copies",
+                    help="2.14: read the disc media ID from each download's package header (two small requests per zip, "
+                         "kept in %s): games with more than one copy (default), all games, or off" % GENRE_CACHE)
+    ap.add_argument("--refresh-headers", action="store_true", help="2.14: read every disc header again")
+    ap.add_argument("--header-workers", type=int, default=8, help=argparse.SUPPRESS)
+    ap.add_argument("--redump", metavar="DAT", help="2.14: Redump's Xbox 360 DAT (.dat or .zip) for region and language "
+                    "labels; by default one named '...Xbox 360...' in the folder or in redump\\ is used when it's there")
     ap.add_argument("--unity-base", default=UNITY, help=argparse.SUPPRESS)
     ap.add_argument("--unity-assets", default=None, help=argparse.SUPPRESS)
     a = ap.parse_args(argv)
@@ -1581,6 +2676,7 @@ def main_live(argv):
     if problems and not a.keep_going:
         print("Stopped: %d entr%s with problems (fix them, or --keep-going to leave them out). Nothing was written." % (problems, "y" if problems == 1 else "ies"))
         return 1
+    labels_apply(repo, items, a, time.strftime("%Y-%m-%d"))   # 2.14: categories, regions, copies, best sellers
     ranks = {}
     for it in items:
         r = it.get("featured_rank", 0)
@@ -1631,10 +2727,20 @@ def main_live(argv):
     title_keep = {os.path.basename(p) for _, p in art_titles}
     if a.pack_title_covers:
         art = art + art_titles
-    if art:
-        live_zip(ppath, art)
+    # 2.13: the pack stops at --pack-max-mb (GitHub refuses a file over 100 MiB); art/ keeps every picture either way
+    cap = None if a.pack_max_mb < 0 else int(a.pack_max_mb * (1 << 20))
+    pq = None
+    if art and cap != 0:                     # 2.14: every picture, saved again at a lower JPEG quality when needed
+        pack, left_out, pq = pack_fit(art, items, cap, have_pil and not a.no_pack_recompress)
+    else:
+        pack, left_out = [], list(art)
+    if pack:
+        pack_zip(ppath, pack, dict(art))
+        if os.path.getsize(ppath) > (cap if cap is not None else GITHUB_FILE_MAX):
+            print("  note: art_pack.zip is %s bytes - over %s" % (format(os.path.getsize(ppath), ","),
+                  "the --pack-max-mb limit" if cap is not None else "GitHub's 100 MiB limit: the push will be refused"))
     elif os.path.exists(ppath):
-        os.remove(ppath)                     # no pictures yet: no pack, and version.txt names none
+        os.remove(ppath)                     # no pictures in the pack: no pack, and version.txt names none
     # pictures no entry uses any more
     for sub, keep in (("art", {os.path.basename(p) for _, p in art}), (os.path.join("art", "titles"), title_keep), (os.path.join("art", "hd"), hd_keep),
                       ("shots", {os.path.basename(s) for it in items for s in it.get("screenshots", []) if s.startswith("shots/")})):
@@ -1650,10 +2756,11 @@ def main_live(argv):
     except OSError:
         pass
     csha = sha256_file(cpath)
-    psha, psize = (sha256_file(ppath), os.path.getsize(ppath)) if art else ("", 0)
+    psha, psize = (sha256_file(ppath), os.path.getsize(ppath)) if pack else ("", 0)
     vpath = os.path.join(repo, "version.txt")
     built = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())
-    own = ("version", "catalog_sha256", "art_pack_sha256", "art_pack_size", "items", "built", "index_sha256", "index_titles")
+    own = ("version", "catalog_sha256", "art_pack_sha256", "art_pack_size", "items", "built", "index_sha256", "index_titles",
+           "art_pack_pictures", "art_pack_quality")
     foreign = []                                     # other tools' lines (build_dlc: dlc_*, build_ia: ia_*): kept as they are
     try:
         with open(vpath, encoding="utf-8") as f:
@@ -1670,11 +2777,25 @@ def main_live(argv):
         f.write("version=%s\ncatalog_sha256=%s\nart_pack_sha256=%s\nart_pack_size=%d\nitems=%d\nbuilt=%s\n" % (ver, csha, psha, psize, len(items), built))
         if isha:
             f.write("index_sha256=%s\nindex_titles=%d\n" % (isha, icount))
+        if pack:                                     # 2.14: for people reading the file; the store doesn't need them
+            f.write("art_pack_pictures=%d\n" % len(pack))
+            if pq:
+                f.write("art_pack_quality=%d\n" % pq)
         f.write("".join(ln + "\n" for ln in foreign))
     print("Wrote catalog.json (%d item%s, %s bytes), %s, %d screenshot%s, version.txt (version %s)." % (
         len(items), "" if len(items) == 1 else "s", format(len(body.encode("utf-8")), ","),
-        "art_pack.zip (%d picture%s, %s bytes)" % (len(art), "" if len(art) == 1 else "s", format(psize, ",")) if art else "no art_pack.zip (no pictures in raw_art yet)",
+        ("art_pack.zip (%d picture%s, %s bytes)" % (len(pack), "" if len(pack) == 1 else "s", format(psize, ",")) if pack else
+         "no art_pack.zip (--pack-max-mb 0)" if art else "no art_pack.zip (no pictures in raw_art yet)"),
         shots_made, "" if shots_made == 1 else "s", ver))
+    if pq and not left_out:                          # 2.14
+        print("  art_pack.zip holds all %s pictures, saved again at JPEG quality %d so it stays under %s MiB (GitHub "
+              "refuses files over 100 MiB); art/ keeps them at full quality." % (format(len(pack), ","), pq, "%g" % a.pack_max_mb))
+    if pack:
+        gitignore_fix(repo, a.leave_gitignore)       # 2.14: an art_pack.zip line there kept the pack off GitHub
+    if left_out and pack:                            # 2.13
+        print("  art_pack.zip holds %s of %s pictures (it stops at %s MiB: GitHub refuses files over 100 MiB); the other %s "
+              "stay in art/ and the store fetches each the first time it's shown." % (
+                  format(len(pack), ","), format(len(art), ","), "%g" % a.pack_max_mb, format(len(left_out), ",")))
     print("Next: commit and push the folder (catalog.json, version.txt%s%s). Consoles pick it up at their next start." % (
         ", art_pack.zip, art/ (with art/hd), shots/" if art else "", ", %s, art/titles/" % INDEX_FILE if isha else ""))
     return 0

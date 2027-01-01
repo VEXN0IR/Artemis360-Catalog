@@ -1,12 +1,14 @@
-# Artemis360-Catalog - read by the store at every start; made by build_catalog.py 2.12 (created by V£XNØIR)
-version=85036b824d7d
-catalog_sha256=c9963aa15928a213fbc6a208b4bd56d3041fd3b20f5361de134254dc805bfaef
-art_pack_sha256=ef983dba9753b023c2ae404d1aee57a2b5391361c3f83b7b59b877c141a7c8c1
-art_pack_size=141341173
+# Artemis360-Catalog - read by the store at every start; made by build_catalog.py 2.14 (created by V£XNØIR)
+version=8ea29b042425
+catalog_sha256=4362beb225e2e5e014219a4f90db022a054ccd5402d2d9a5efd607b3e6050566
+art_pack_sha256=eea1a41a4f7abec0dd3fcab9a5d032a1fb9b86602ac9e82b1c46196b230c5d39
+art_pack_size=92803765
 items=7490
-built=2026-12-31T10:58:02Z
+built=2027-01-01T11:00:19Z
 index_sha256=2e7af4b8376049b81fd8fa18114d421b1f901b2ee701a3b252cc7db3c69a57cc
 index_titles=4352
+art_pack_pictures=5950
+art_pack_quality=78
 dlc_sha256=d421000a1760c3509f98d9687863730183f2bee249557f2018df6ea19e5c7394
 dlc_titles=737
 dlc_items=737

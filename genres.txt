@@ -1,0 +1,16 @@
+# genres.txt - your own category for a game when build.bat's guess is wrong (build_catalog 2.14).
+# One per line:  KEY = Category      ('#' starts a comment)
+#
+# KEY is one of:
+#   an entry id         halo-wars-4d5307ea-v0.0.0.7      (just that download)
+#   a title ID          4D5307E6                         (every copy of that game)
+#   a title             Viva Pinata                      (every entry with that name)
+# Indie games share title ID 584E07D2 - use their entry id.
+#
+# Category is one of the store's 9:
+#   Action, Adventure, Horror, Platformer, Racing, RPG, Shooter, Sports, Tools & apps
+#
+# Remove the # at the start of a line below to use it:
+#
+#halo-wars-4d5307ea-v0.0.0.7 = Action
+#Viva Pinata = Adventure

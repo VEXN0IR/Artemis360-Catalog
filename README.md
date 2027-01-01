@@ -19,7 +19,7 @@ Created by V£XNØIR.
 | `art/` | `build.bat` | Covers 240x340 and banners 960x540 (baseline JPEG) |
 | `art/hd/` | `build.bat` | Each real cover at full size (a whole case at 900x600, a front 600 tall): the console's **Download artwork** uses it for Aurora (not in `art_pack.zip`) |
 | `shots/` | `build.bat` | Screenshots 1920x1080 (baseline JPEG), fetched when someone opens the page |
-| `art_pack.zip` | `build.bat` | All of `art/` in one file: the console gets every cover in one download |
+| `art_pack.zip` | `build.bat` | Every cover of `art/` in one file, kept under 95 MiB (GitHub refuses files over 100 MiB): when they don't fit as they are, build_catalog 2.14 saves the pack's copies again at a lower JPEG quality (about 78 for 5,950 covers); `art/` keeps the full-quality files. **It must be pushed** - build.bat takes an `art_pack.zip` line out of `.gitignore` (with one there, consoles got HTTP 404 and loaded every cover one by one) |
 | `version.txt` | `build.bat` | The version (from the hashes of `catalog.json` and `art_pack.zip`): the console downloads them again when it changes. Store 0.6.3 doesn't check `catalog_sha256`: any `catalog.json` here is used |
 | `fonts/` | the kit (from the store's `app/fonts`) | Outfit, for the placeholder covers |
 | `tu_titles.txt` | you | The games `pull_tus.bat` gets official title updates for (title IDs) |
@@ -27,6 +27,9 @@ Created by V£XNØIR.
 | `entries/title_updates/tu_*.json` | `pull_tus.bat` / `pull_all_tus.bat` | One per title update from XboxUnity (yours to edit; a new pull updates only the download fields) |
 | `art/titles/` | `build.bat` | One 240x340 cover per game, shared by its title updates (not in `art_pack.zip`: the store fetches each when it's shown) |
 | `raw_art/titles/` | `pull_tus.bat` / `pull_all_tus.bat` | The games' covers as XboxUnity sent them (a local cache, not pushed) |
+| `genres.txt` | you | Your own category for a game when build.bat's guess is wrong: `KEY = Category` (build_catalog 2.14, see below) |
+| `regions.txt` | you | A copy's region and languages: `media 5EBC433D = Europe \| En,Fr,De` (build_catalog 2.14, see below) |
+| `.genre_cache.json` | `build.bat` | Wikipedia's genre list and each copy's disc media ID, so they're asked for once (a local cache, not pushed) |
 
 ## Covers without collecting them
 
@@ -120,6 +123,48 @@ The checklist marks an entry **ready** when it has a download link, a real SHA-2
 Each of these comes with the next step to take. The checklist only reports: since store 0.6.3 an entry without a SHA-256 (or with the zeros) still builds and downloads, just without the check.
 
 Without a token GitHub allows 60 requests an hour, which is plenty for a handful of repositories. For more, `set GITHUB_TOKEN=...` in the window before running. The token is sent only to the GitHub API and never written to a file. `releases\`, `.sync_backup\` and `.sync_cache.json` are in `.gitignore`: the files go in GitHub Releases, not in the repository (GitHub refuses files over 100 MB in a repository anyway).
+
+## Categories, regions and best sellers (build_catalog 2.14)
+
+`build.bat` fills these in by itself; nothing is written back to `entries/`, and a value an entry sets itself always wins.
+
+- **Category** - one of the store's 9: Action, Adventure, Horror, Platformer, Racing, RPG, Shooter, Sports, Tools & apps.
+  In this order: the entry's own `category`; `genres.txt`; homebrew → Tools & apps; the franchise rules (Call of Duty /
+  Halo / Battlefield / Gears / BioShock → Shooter, Forza / Dirt / Burnout / Need for Speed → Racing, Resident Evil / Dead
+  Space / Silent Hill / Alan Wake → Horror, FIFA / Madden / NBA / WWE / Skate → Sports, Skyrim / Fallout / Mass Effect /
+  Dark Souls / Final Fantasy → RPG, Sonic / Rayman / Banjo / Lego → Platformer, Assassin's Creed / Tomb Raider / GTA /
+  Red Dead → Adventure); the Genre(s) column of Wikipedia's two *List of Xbox 360 games* pages (about 2,100 games, asked
+  for once a month); words in the title (mostly for indie games: "racing", "zombie", "soccer", "massage" ...); else Action.
+  Puzzle, music, party, fighting and strategy games land in Action - the nearest of the 9.
+  The old import labels (Indie, Arcade, Games, Demos) aren't treated as a choice: they move to `collection`.
+- **genres.txt** - one line per fix, `KEY = Category`. KEY is an entry id, a title ID (every copy of that game) or a
+  title. Indie games share title ID 584E07D2, so use their entry id.
+
+      halo-wars-4d5307ea-v0.0.0.7 = Action
+      4D5307E6 = Shooter
+      Viva Pinata = Adventure
+
+- **Copies** - downloads of one game (same title ID and name; trials kept apart) get the same `copy_group` (the newest
+  copy's id). An entry can set `copy_group` itself to join copies with different names (a Fable II Italian edition, say).
+- **Disc media ID** - for games with more than one copy, build.bat reads each zip's package header with two small
+  range requests (about 35 KB) and writes `media_id` and `base_version` - that's what ties a copy to its title updates.
+  The first build reads about 1,200; later builds use `.genre_cache.json`. `--read-headers all` does every game,
+  `--read-headers off` none.
+- **Region and languages** - `region` is a short label the store shows on a copy's tab (16 bytes at most):
+  `USA · NTSC-U`, `Europe · PAL`, `Japan · NTSC-J`, `Asia · NTSC-J`, `Korea · NTSC-J`, `Region Free`, else `Build v0.0.0.x`
+  (or `Disc <media ID>` / `Copy 2` when two builds match). Where it comes from: the entry; `regions.txt`; Redump's Xbox 360
+  DAT when it knows just one release region for that game (put `Microsoft - Xbox 360 - Datfile (...).dat` or its .zip in
+  this folder or in `redump\`, from redump.org); Japanese or Korean letters in the title (the language, and a region for
+  non-indie games). XboxUnity has no region or language field, and these downloads' names don't say.
+
+      media 5EBC433D = Europe | En,Fr,De        # a disc media ID (the game page shows it as "disc ...")
+      555307D4 v0.0.0.9 = Japan                 # one copy: title ID + version
+      555307D4 = Region Free                    # every copy of a title ID
+      assassin-s-creed-555307d4-v0.0.0.11 = USA # an entry id
+
+- **Best sellers** - the top 10 of the Xbox 360 and of the Original Xbox get `bestseller_rank` (1-10) and
+  `bestseller_list`, matched by title ID (Original Xbox games also by their "Xbox Originals" ID, or by name among
+  original Xbox games). Trials don't count. The build lists the ones not in the catalog yet.
 
 ## Updating the catalog
 
