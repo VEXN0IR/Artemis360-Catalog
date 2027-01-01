@@ -6,6 +6,25 @@ changed, so an unchanged catalog costs GitHub one tiny request per console start
 
 Created by V£XNØIR.
 
+## One window for every tool: Artemis360 Builder.bat
+
+Double-click **`Artemis360 Builder.bat`** (it starts `artemis_builder.py`, Artemis 360 Builder 1.0 by V£XNØIR). Arrow keys
+and Enter pick, Esc goes back. Every `.bat` named below is a menu item of the same name, running the same script with
+the same arguments; the options those `.bat` files took on a command line are switches on each item's screen.
+
+| Menu | Items (the old .bat) |
+|---|---|
+| Publish everything | Build catalog → Build DLC catalog → Build Internet Archive catalog → checklist (DLC is skipped when there are no add-ons, so `dlc.json` is never emptied by accident; the Archive step when `ia_uploads.txt` lists none) |
+| Build & publish | Build catalog (`build.bat`), Sync releases folder (`sync_releases.bat`), Sync GitHub releases (`sync_github.bat`), Build DLC catalog (`build_dlc.bat`), Build Internet Archive catalog (`build_ia.bat`), Readiness checklist |
+| My links & USB catalog | Import my links (`import_sources.bat`), Import my add-on links (`import_dlc.bat`), Hunt for missing downloads (`import_missing.bat`), Build USB catalog (`build_local.bat`), Fresh USB catalog |
+| Entries files | Import links as entries files (`import_and_split.bat`), Split my items (`split_entries.bat`), Split my add-ons (`split_dlc_entries.bat`) |
+| XboxUnity | Title updates for tu_titles.txt (`pull_tus.bat`), Every title update (`pull_all_tus.bat`), Game directory (`pull_titles.bat`) |
+| Title ID lookup | `title_id.bat` - or drag a game folder onto `Artemis360 Builder.bat` |
+
+Setup check (Python, Pillow - it installs Pillow for you - 7-Zip, git, token, cookies), Tidy up (moves the old
+`.bat` files into `old_bats\`, or back) and About are in the main menu too. From a command prompt:
+`py artemis_builder.py --list`, or `py artemis_builder.py build --keep-going` (the old names work: `build_local --out .`).
+
 ## What's in here
 
 | Path | Who makes it | What it is |
