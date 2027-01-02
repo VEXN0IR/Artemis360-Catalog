@@ -6,11 +6,18 @@ changed, so an unchanged catalog costs GitHub one tiny request per console start
 
 Created by V£XNØIR.
 
-## One window for every tool: Artemis360 Builder.bat
+## One file for every tool: artemis_builder.py
 
-Double-click **`Artemis360 Builder.bat`** (it starts `artemis_builder.py`, Artemis 360 Builder 1.1 by V£XNØIR). Arrow keys
-and Enter pick, Esc goes back. Every `.bat` named below is a menu item of the same name, running the same script with
-the same arguments; the options those `.bat` files took on a command line are switches on each item's screen.
+**`artemis_builder.py`** (Artemis 360 Builder 1.2.1 by V£XNØIR) *is* the toolset: build_catalog 2.16, build_dlc_catalog,
+build_ia_catalog, sync_releases, import_sources, import_dlc, import_missing, import_and_split and the two split tools are
+built into it. This folder needs no other `.py` or `.bat` file, and updating the tools means replacing that one file.
+(It writes its tools to `%LOCALAPPDATA%\Artemis360\Builder` and runs them from there with this folder as the working
+folder, so they behave exactly as the separate files did.) Old separate copies left here aren't used; the main menu's
+**Tidy up** moves them into `old_tools\`.
+
+Double-click **`Artemis360 Builder.bat`** (or `artemis_builder.py` itself). Arrow keys and Enter pick, Esc goes back.
+Every `.bat` named below is a menu item of the same name, running the same tool with the same arguments; the options
+those `.bat` files took on a command line are switches on each item's screen.
 
 | Menu | Items (the old .bat) |
 |---|---|
@@ -25,6 +32,8 @@ the same arguments; the options those `.bat` files took on a command line are sw
 Setup check (Python, Pillow - it installs Pillow for you - 7-Zip, git, token, cookies), Tidy up (moves the old
 `.bat` files into `old_bats\`, or back) and About are in the main menu too. From a command prompt:
 `py artemis_builder.py --list`, or `py artemis_builder.py build --keep-going` (the old names work: `build_local --out .`).
+An old tool command keeps working with the builder in front of it: `py artemis_builder.py build_catalog.py live .`.
+`--tools` lists the built-in tools and `--extract-tools <folder>` writes them out as ordinary `.py` files.
 
 - **Live counts** next to Sync releases folder `(N waiting)`, Build DLC catalog `(N staged)` / `(N entries)`, Build
   Internet Archive catalog `(N active)` and Fresh USB catalog `(local ready)` / `(not built)`, updated while you look.

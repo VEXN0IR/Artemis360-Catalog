@@ -160,10 +160,18 @@ game is first on the E row and on the T row). Places count the titles found, so 
 a row past them with its best-first order. Titles not in the catalog are listed in shelves_missing.txt. "region" is
 only written when it is known (entry, regions.txt, Redump, the title's script): no more "Build v0.0.0.x" / "Disc" /
 "Copy N" stand-ins - the store names copies itself, and shows a build number only when two copies share a region.
+2.16 (store 0.7.4): a real "region" for each copy of a game with several, automatically. In order: the entry's own
+value, regions.txt, a region marker in the download's file name ("(USA)", "[PAL]", "_NTSC-J_" ... - never words of
+the title: "World at War" isn't a region), the region the game itself was made for - the game region mask in the
+security info of the copy's default.xex, read from the GOD package inside the zip with a few byte-range requests
+(0x000000FF NTSC-U, 0x0000FF00 NTSC-J, 0x00FF0000 PAL, 0xFFFFFFFF region free; the XEX's title ID must match the
+package's) and kept in .genre_cache.json for good - then another copy with the same disc media ID, Redump's DAT and
+the title's script. A copy with none of these stays without a region (the store shows "Copy N"). --read-xex off
+skips the XEX reads; a zip packed with Deflate is read from its start, up to --xex-budget-mib (48) a copy.
 """
 import argparse, hashlib, json, os, re, ssl, sys, time, urllib.error, urllib.parse, urllib.request
 
-VERSION = "2.15"
+VERSION = "2.16"
 UA = "Artemis360-build_catalog/" + VERSION
 HEX64 = re.compile(r"\b([0-9a-fA-F]{64})\b")
 TID = re.compile(r"^[0-9A-Fa-f]{8}$")
@@ -1746,6 +1754,242 @@ def read_disc_header(url, timeout):
             "name": h["name"][:80]}
 
 
+# ---- 2.16: the region a copy's game was made for - the game region mask in its default.xex, read from the GOD
+# package inside the zip by byte ranges (the GOD layout is Artemis Convert's, the one the console installs)
+GDF_MAGIC = b"MICROSOFT*XBOX*MEDIA"
+GOD_BLOCKS_PER_PART, GOD_BLOCKS_PER_SUB, GOD_SUB_SIZE = 0xA1C4, 0xCC, 0xCD000
+XEX_EXEC_INFO = 0x00040006
+
+
+class ZipEntryReader:
+    """one member of a remote zip: stored members by byte ranges (64 KiB blocks, cached), deflate-packed ones
+    inflated from their start - up to `budget` bytes fetched in all (raises ValueError past it)"""
+    def __init__(self, url, member, timeout, budget):
+        name, self.method, self.csize, self.usize, self.loff, flags = member
+        if flags & 1:
+            raise ValueError("the zip is password-protected")
+        if self.method not in (0, 8):
+            raise ValueError("%s is packed with zip method %d (only stored and deflate are read)" % (name.rsplit("/", 1)[-1], self.method))
+        self.url, self.timeout, self.budget, self.name = url, timeout, budget, name
+        self.data_off, self.cache, self.fetched = None, {}, 0
+        self.z = None
+
+    def _get(self, lo, hi):
+        self.fetched += hi - lo + 1
+        if self.fetched > self.budget:
+            raise ValueError("default.xex is further into %s than the %d MiB read for it (%s)" % (
+                self.name.rsplit("/", 1)[-1], self.budget >> 20, "Deflate-packed" if self.method == 8 else "stored"))
+        return http_range(self.url, lo, hi, self.timeout)[0]
+
+    def _begin(self):
+        import struct
+        if self.data_off is None:
+            b = self._get(self.loff, self.loff + 30 + 1023)
+            if b[:4] != b"PK\x03\x04":
+                raise ValueError("the zip's local header isn't where its directory says")
+            nlen, elen = struct.unpack("<HH", b[26:30])
+            self.data_off = self.loff + 30 + nlen + elen
+
+    def _inflate_reset(self):
+        import zlib
+        self.z, self.zin, self.upos, self.win, self.win_start = zlib.decompressobj(-15), 0, 0, b"", 0
+
+    def read(self, off, n):
+        if off < 0 or n < 0 or off + n > self.usize:
+            raise ValueError("a read past the end of %s (%d bytes)" % (self.name.rsplit("/", 1)[-1], self.usize))
+        self._begin()
+        out = bytearray()
+        if self.method == 0:
+            while n:
+                blk = off >> 16
+                if blk not in self.cache:
+                    lo = self.data_off + (blk << 16)
+                    self.cache[blk] = self._get(lo, min(self.data_off + self.csize, lo + 0x10000) - 1)
+                d, at = self.cache[blk], off & 0xFFFF
+                take = min(n, len(d) - at)
+                if take <= 0:
+                    raise ValueError("the server sent less than asked")
+                out += d[at:at + take]
+                off += take
+                n -= take
+            return bytes(out)
+        if self.z is None or off < self.win_start:            # inflate again from the start
+            self._inflate_reset()
+        while self.upos < off + n:
+            if self.zin >= self.csize:
+                raise ValueError("%s ends early" % self.name.rsplit("/", 1)[-1])
+            k = min(1 << 20, self.csize - self.zin)
+            data = self.z.decompress(self._get(self.data_off + self.zin, self.data_off + self.zin + k - 1))
+            self.zin += k
+            self.win += data
+            self.upos += len(data)
+            if len(self.win) > (8 << 20):                     # keep the last 8 MiB
+                cut = len(self.win) - (4 << 20)
+                self.win, self.win_start = self.win[cut:], self.win_start + cut
+        return self.win[off - self.win_start:off - self.win_start + n]
+
+
+class GodImage:
+    """a GOD package's disc image (the game partition) read through its DataNNNN parts"""
+    def __init__(self, parts):
+        self.parts, self.shift = parts, 0
+
+    def read(self, off, n):
+        out = bytearray()
+        if off < self.shift:                                   # before an enhanced layout's first block: zeros
+            z = min(n, self.shift - off)
+            out += b"\0" * z
+            off, n = off + z, n - z
+        off -= self.shift
+        while n:
+            block, within = off >> 12, off & 0xFFF
+            part, bi = divmod(block, GOD_BLOCKS_PER_PART)
+            sub, b = divmod(bi, GOD_BLOCKS_PER_SUB)
+            if part >= len(self.parts):
+                raise ValueError("the disc image is shorter than its folder tables say")
+            take = min(n, (GOD_BLOCKS_PER_SUB - b) * 0x1000 - within)
+            out += self.parts[part].read(0x1000 + sub * GOD_SUB_SIZE + 0x1000 + b * 0x1000 + within, take)
+            off += take
+            n -= take
+        return bytes(out)
+
+
+def gdf_find(img, want=b"default.xex"):
+    """-> (sector, size) of a file in the image's root folder, or None"""
+    import struct
+    vd = img.read(0x10000, 0x20)
+    root, rsize = struct.unpack("<II", vd[0x14:0x1C])
+    if not root or not rsize or rsize > (4 << 20):
+        raise ValueError("the disc's root folder table is odd (sector %d, %d bytes)" % (root, rsize))
+    t = img.read(root * 0x800, rsize)
+    stack, seen = [0], set()
+    while stack:
+        o = stack.pop()
+        if o in seen or o + 14 > len(t):
+            continue
+        seen.add(o)
+        left, right, sec, size = struct.unpack("<HHII", t[o:o + 12])
+        nlen = t[o + 13]
+        if left == 0xFFFF and right == 0xFFFF and sec == 0xFFFFFFFF:
+            continue
+        if t[o + 14:o + 14 + nlen].lower() == want:
+            return sec, size
+        for c in (left, right):
+            if c and c != 0xFFFF:
+                stack.append(c * 4)
+    return None
+
+
+def xex_region_codes(mask):
+    """the XEX game region mask -> region codes ('world' for all)"""
+    if mask == 0xFFFFFFFF or (mask & 0x00FFFFFF) == 0x00FFFFFF:
+        return ["world"]
+    out = []
+    if mask & 0x000000FF:
+        out.append("usa")
+    if mask & 0x00FF0000:
+        out.append("eu")
+    if mask & 0x0000FF00:
+        out.append("jp" if mask & 0x00000100 else "asia")
+    return out
+
+
+def read_xex_region(url, timeout, budget):
+    """2.16: a GOD zip -> {xex_region (8 hex digits), xex_title_id, xex_media_id}. Raises ValueError with a plain
+    reason when it can't (not a GOD zip, a method it can't read, default.xex too far in a Deflate zip ...)."""
+    import struct
+    mem = zip_members(url, timeout)
+    heads = []
+    for m in mem:
+        g = GOD_MEMBER.search(m[0].replace("\\", "/"))
+        if g and ".data/" not in m[0].lower().replace("\\", "/") and 0x400 <= m[3] <= 0x100000 and g.group(2).upper() == "00007000":
+            heads.append(m)
+    if not heads:
+        raise ValueError("no Games on Demand package in the zip")
+    head = sorted(heads, key=lambda m: m[0])[0]
+    hr = ZipEntryReader(url, head, timeout, 1 << 20)
+    raw = hr.read(0, min(head[3], 0x1000))
+    if raw[:4] not in (b"LIVE", b"PIRS", b"CON "):
+        raise ValueError("the package header isn't an Xbox package")
+    god_tid = "%08X" % struct.unpack(">I", raw[0x360:0x364])[0]
+    features, nparts = raw[0x391], struct.unpack(">I", raw[0x39D:0x3A1])[0]
+    base = head[0].replace("\\", "/") + ".data/"
+    parts = {}
+    for m in mem:
+        nm = m[0].replace("\\", "/")
+        if nm.lower().startswith(base.lower()):
+            leaf = nm[len(base):]
+            if re.match(r"^Data\d{4}$", leaf, re.I):
+                parts[int(leaf[4:])] = m
+    if not parts or 0 not in parts:
+        raise ValueError("the GOD package's data parts aren't in the zip")
+    n = max(parts) + 1
+    if nparts and nparts != n:
+        n = min(n, nparts)
+    readers = []
+    for i in range(n):
+        if i not in parts:
+            raise ValueError("GOD part Data%04d is missing from the zip" % i)
+        readers.append(ZipEntryReader(url, parts[i], timeout, budget))
+    img = GodImage(readers)
+    for shift in ((0x10000, 0) if features & 0x40 else (0, 0x10000)):   # 0x40: the enhanced layout starts at the GDF header
+        img.shift = shift
+        if img.read(0x10000, 20) == GDF_MAGIC:
+            break
+    else:
+        raise ValueError("no disc file system in the GOD package (GDF header not found)")
+    hit = gdf_find(img)
+    if not hit:
+        raise ValueError("no default.xex in the disc's root folder")
+    sec, size = hit
+    xo = sec * 0x800
+    h = img.read(xo, 0x18)
+    if h[:4] != b"XEX2":
+        raise ValueError("default.xex isn't an XEX2 file")
+    sec_off, nopt = struct.unpack(">II", h[0x10:0x18])
+    if not (0x18 <= sec_off < min(size, 0x100000) - 0x180) or nopt > 64:
+        raise ValueError("default.xex's header is odd")
+    opts = img.read(xo + 0x18, nopt * 8)
+    x_tid = x_media = None
+    for k in range(nopt):
+        key, val = struct.unpack(">II", opts[k * 8:k * 8 + 8])
+        if key == XEX_EXEC_INFO and val + 0x18 <= size:
+            ex = img.read(xo + val, 0x18)
+            x_media, x_tid = "%08X" % struct.unpack(">I", ex[0:4])[0], "%08X" % struct.unpack(">I", ex[12:16])[0]
+    if x_tid and god_tid not in ("00000000", x_tid):
+        raise ValueError("default.xex is title %s but the package says %s" % (x_tid, god_tid))
+    mask = struct.unpack(">I", img.read(xo + sec_off + 0x178, 4))[0]
+    return {"xex_region": "%08X" % mask, "xex_title_id": x_tid or god_tid, "xex_media_id": x_media,
+            "xex_read": sum(r.fetched for r in readers) + hr.fetched}
+
+
+# 2.16: region markers in a download's file name - only in brackets, or standing alone between separators in
+# upper case (never a title's own words: "Call of Duty World at War" has no region)
+NAME_REGION_BRACKET = re.compile(r"[\(\[]([^\)\]]{1,40})[\)\]]")
+NAME_REGION_ALONE = re.compile(r"(?:^|[_\-. ])(USA|NTSC-U|NTSCU|NTSC_U|PAL|EUR|EU|JPN|JAP|NTSC-J|NTSCJ|NTSC_J|KOR|RF|REGION-?FREE)(?=$|[_\-. ])")
+NAME_SHORT = {"u": "usa", "us": "usa", "usa": "usa", "ntscu": "usa", "ntsc-u": "usa", "ntsc u": "usa", "e": "eu", "eu": "eu", "eur": "eu",
+              "pal": "eu", "europe": "eu", "j": "jp", "jp": "jp", "jpn": "jp", "jap": "jp", "japan": "jp", "ntscj": "jp",
+              "ntsc-j": "jp", "ntsc j": "jp", "k": "kr", "kor": "kr", "korea": "kr", "asia": "asia", "world": "world",
+              "rf": "world", "region free": "world", "region-free": "world", "regionfree": "world", "w": "world"}
+
+
+def name_region(url):
+    """2.16: a download's file name -> region codes from its markers, or []"""
+    leaf = urllib.parse.unquote((url or "").split("?", 1)[0].rsplit("/", 1)[-1])
+    leaf = re.sub(r"\.(zip|7z|rar|iso|god)$", "", leaf, flags=re.I)
+    codes = []
+    for grp in NAME_REGION_BRACKET.findall(leaf):
+        parts = [p.strip().lower() for p in re.split(r"[,/+&]", grp)]
+        got = [NAME_SHORT.get(p) or REGION_WORDS.get(p) for p in parts]
+        if parts and all(got):                          # "(USA, Europe)" yes; "(Avatar Edition)" no
+            codes += [c for c in got if c not in codes]
+    for tok in NAME_REGION_ALONE.findall(leaf):
+        c = NAME_SHORT.get(tok.lower().replace("_", "-"))
+        if c and c not in codes:
+            codes.append(c)
+    return codes
+
+
 # ---- local files: genres.txt, regions.txt, a Redump DAT
 def read_pairs(path):
     """'key = value' lines ('#' starts a comment) -> [(line number, key, value)]"""
@@ -2040,9 +2284,54 @@ def labels_apply(repo, items, a, today):
                     hc[it["archive_url"]] = {"size": it.get("size_bytes"), "why": why[:160], "when": today}
                     hstats["failed"] += 1
                     hstats["why"][why[:80]] = hstats["why"].get(why[:80], 0) + 1
+    # -- 4b. 2.16: each copy's default.xex region mask (copies of games with several; kept for good once read)
+    xstats = {"read": 0, "cached": 0, "failed": 0, "why": {}, "mib": 0}
+    if getattr(a, "read_xex", "copies") != "off" and a.read_headers != "off":
+        todo = []
+        for g in multi:
+            for it in g:
+                u = it.get("archive_url") or ""
+                if it.get("requires_auth") or not u.lower().endswith(".zip") or it.get("package_type") not in ("zip", "god", None):
+                    continue
+                c = hc.get(u) or {}
+                if c.get("xex_region") and not a.refresh_headers:
+                    xstats["cached"] += 1
+                    continue
+                if c.get("xex_why") and c.get("xex_when", "") > time.strftime("%Y-%m-%d", time.gmtime(time.time() - HEADER_RETRY_DAYS * 86400)) and not a.refresh_headers:
+                    xstats["cached"] += 1
+                    continue
+                todo.append(it)
+        if todo:
+            print("  game regions: reading %s cop%s' default.xex region (a few small requests each; kept in %s for good)" % (
+                format(len(todo), ","), "y" if len(todo) == 1 else "ies", GENRE_CACHE), flush=True)
+
+            def xone(it):
+                return read_xex_region(it["archive_url"], a.timeout, getattr(a, "xex_budget_mib", 48) << 20)
+            res = run_pool(todo, xone, a.header_workers, _Stopper(), Progress("game regions", len(todo), len(todo) > 30))
+            for it, r in zip(todo, res):
+                if isinstance(r, KeyboardInterrupt):
+                    raise r
+                c = hc.setdefault(it["archive_url"], {"size": it.get("size_bytes")})
+                if isinstance(r, dict):
+                    c.update(xex_region=r["xex_region"], xex_title_id=r.get("xex_title_id"), xex_when=today)
+                    if r.get("xex_media_id"):
+                        c["xex_media_id"] = r["xex_media_id"]
+                    c.pop("xex_why", None)
+                    xstats["read"] += 1
+                    xstats["mib"] += (r.get("xex_read") or 0) >> 20
+                else:
+                    why = str(r) if isinstance(r, ValueError) else ("HTTP %d" % r.code if isinstance(r, urllib.error.HTTPError) else
+                                                                  "%s: %s" % (type(r).__name__, r))
+                    c.update(xex_why=why[:160], xex_when=today)
+                    xstats["failed"] += 1
+                    xstats["why"][why[:80]] = xstats["why"].get(why[:80], 0) + 1
     media_set = 0
     for it in games:
         c = hc.get(it.get("archive_url") or "")
+        if c and not c.get("media_id") and c.get("xex_media_id") and (not it.get("title_id") or c.get("xex_title_id") in (None, it["title_id"])):
+            if not it.get("media_id"):                # 2.16: the XEX says which disc it is too
+                it["media_id"] = c["xex_media_id"]
+                media_set += 1
         if c and c.get("media_id") and c.get("size") == it.get("size_bytes") and (not it.get("title_id") or c.get("title_id") in (None, it["title_id"])):
             if not it.get("media_id"):
                 it["media_id"] = c["media_id"]
@@ -2074,7 +2363,7 @@ def labels_apply(repo, items, a, today):
     rpaths = redump_find(repo, a.redump)
     if rpaths:
         redump = redump_load(rpaths)
-    rst = {"entry": 0, "regions.txt": 0, "Redump": 0, "title script": 0, "languages": 0}
+    rst = {"entry": 0, "regions.txt": 0, "file name": 0, "default.xex": 0, "same disc": 0, "Redump": 0, "title script": 0, "languages": 0}
     for it in games:
         if item_kind(it) != "game":
             continue
@@ -2090,6 +2379,14 @@ def labels_apply(repo, items, a, today):
                 lab, langs = rover[key]
                 src = "regions.txt"
                 break
+        if not lab:                                   # 2.16: a marker in the file name, then the game's own XEX
+            nc = name_region(it.get("archive_url"))
+            if nc:
+                lab, src = region_label(nc), "file name"
+        if not lab:
+            c = hc.get(it.get("archive_url") or "") or {}
+            if c.get("xex_region") and (not it.get("title_id") or c.get("xex_title_id") in (None, it["title_id"])):
+                lab, src = region_label(xex_region_codes(int(c["xex_region"], 16))), "default.xex"
         if not lab and not langs and redump:
             rel = None
             for k in gkeys(it.get("title")):
@@ -2118,6 +2415,15 @@ def labels_apply(repo, items, a, today):
             rst["languages"] += 1
         if src and (lab or langs):
             rst[src] += 1
+    # 2.16: a copy still without a region takes the one another download of the same disc (media ID) has
+    by_media = {}
+    for it in games:
+        if it.get("region") and it.get("media_id") and item_kind(it) == "game":
+            by_media.setdefault(it["media_id"], set()).add(it["region"])
+    for it in games:
+        if item_kind(it) == "game" and not it.get("region") and it.get("media_id") and len(by_media.get(it["media_id"], ())) == 1:
+            it["region"] = next(iter(by_media[it["media_id"]]))
+            rst["same disc"] += 1
     # 2.15: a copy without a known region gets none (2.14 wrote "Build v0.0.0.x" / "Disc <media ID>" / "Copy N"):
     # the store names such copies itself and adds the build number only where two copies share a label
 
@@ -2178,6 +2484,19 @@ def labels_apply(repo, items, a, today):
             ", %s couldn't be read" % format(hstats["failed"], ",") if hstats["failed"] else ""))
         for why, n in sorted(hstats["why"].items(), key=lambda kv: -kv[1])[:3]:
             print("      %d: %s" % (n, why))
+    if getattr(a, "read_xex", "copies") != "off" and a.read_headers != "off" and (xstats["read"] or xstats["cached"] or xstats["failed"]):
+        print("  game regions: %s copies' default.xex region known (%s read now%s, %s from %s%s)" % (
+            format(sum(1 for c in hc.values() if isinstance(c, dict) and c.get("xex_region")), ","),
+            format(xstats["read"], ","), " - %d MiB" % xstats["mib"] if xstats["mib"] else "", format(xstats["cached"], ","), GENRE_CACHE,
+            ", %s couldn't be read" % format(xstats["failed"], ",") if xstats["failed"] else ""))
+        for why, n in sorted(xstats["why"].items(), key=lambda kv: -kv[1])[:4]:
+            print("      %d: %s" % (n, why))
+    if multi:
+        mc = [it for g in multi for it in g]
+        named = [it for it in mc if it.get("region")]
+        full = sum(1 for g in multi if all(x.get("region") for x in g))
+        print("  copies with a region: %s of %s (in %s games with more than one copy; %s games have a region on every copy). "
+              "The rest show as Copy 1, Copy 2 ... in the store" % (format(len(named), ","), format(len(mc), ","), format(len(multi), ","), format(full, ",")))
     lab_counts = {}
     for it in games:
         if it.get("region"):
@@ -2494,7 +2813,11 @@ def main_live(argv):
     ap.add_argument("--read-headers", choices=("copies", "all", "off"), default="copies",
                     help="2.14: read the disc media ID from each download's package header (two small requests per zip, "
                          "kept in %s): games with more than one copy (default), all games, or off" % GENRE_CACHE)
-    ap.add_argument("--refresh-headers", action="store_true", help="2.14: read every disc header again")
+    ap.add_argument("--refresh-headers", action="store_true", help="2.14: read every disc header again (2.16: and every default.xex region)")
+    ap.add_argument("--read-xex", choices=("copies", "off"), default="copies",
+                    help="2.16: read the region mask from default.xex inside each copy's GOD package (games with more than one "
+                         "copy; a few small requests per zip, kept in %s for good)" % GENRE_CACHE)
+    ap.add_argument("--xex-budget-mib", type=int, default=48, help=argparse.SUPPRESS)
     ap.add_argument("--header-workers", type=int, default=8, help=argparse.SUPPRESS)
     ap.add_argument("--redump", metavar="DAT", help="2.14: Redump's Xbox 360 DAT (.dat or .zip) for region and language "
                     "labels; by default one named '...Xbox 360...' in the folder or in redump\\ is used when it's there")

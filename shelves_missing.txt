@@ -1,4 +1,4 @@
-# build_catalog 2.15: curated A-Z shelf titles with no game in this catalog (created by V£XNØIR)
+# build_catalog 2.16: curated A-Z shelf titles with no game in this catalog (created by V£XNØIR)
 #: 007: Quantum of Solace
 #: 50 Cent: Blood on the Sand
 #: 007: Blood Stone
