@@ -27,3 +27,6 @@ user_sources.json.bak
 
 # build.bat's genre list and disc-header cache (made again when missing; 2.14)
 .genre_cache.json
+
+# Artemis 360 Builder's remembered options (they stay on this PC)
+.builder_prefs.json

@@ -1,0 +1,95 @@
+# build_catalog 2.15: curated A-Z shelf titles with no game in this catalog (created by V£XNØIR)
+#: 007: Quantum of Solace
+#: 50 Cent: Blood on the Sand
+#: 007: Blood Stone
+#: 007 Legends
+#: 1 vs. 100
+#: 10000000
+#: 3D Ultra Pinball: Thrillride
+A: Army of Two: The 40th Day
+D: Dance Central
+D: Destiny
+E: Earthworm Jim HD
+F: Forza Motorsport 3
+F: Forza Motorsport 2
+F: Forza Motorsport 4
+F: FIFA 12
+F: FIFA 11
+F: FIFA 13
+F: Forza Horizon
+G: Grand Theft Auto IV
+G: Guitar Hero II
+G: Guitar Hero III: Legends of Rock
+G: Guitar Hero World Tour
+H: Halo 4
+H: Halo 3: ODST
+H: Halo: Combat Evolved Anniversary
+H: Harry Potter and the Order of the Phoenix
+I: Iron Man
+I: Iron Man 2
+J: John Woo Presents Stranglehold
+J: Just Cause
+J: James Cameron's Avatar: The Game
+J: James Bond 007: Blood Stone
+K: Kingdoms of Amalur: Reckoning
+K: King Kong: The Official Game of the Movie
+K: Kingdom Under Fire: Circle of Doom
+K: Kung Fu Panda 2
+K: Kinect Star Wars
+M: Madden NFL 09
+M: Madden NFL 07
+M: Madden NFL 10
+M: Madden NFL 08
+M: Madden NFL 13
+M: Madden NFL 11
+N: Naruto Shippuden: Ultimate Ninja Storm 3
+N: Naughty Bear
+N: Naruto Shippuden: Ultimate Ninja Storm 2
+N: Naruto: The Broken Bond
+N: Ninja Gaiden 3
+N: Naruto Shippuden: Ultimate Ninja Storm Generations
+N: Ninety-Nine Nights
+O: Overlord
+O: Operation Flashpoint: Red River
+O: Over G Fighters
+P: Project Gotham Racing 3
+P: Project Gotham Racing 4
+P: Pro Evolution Soccer 2008
+Q: Quantum of Solace
+Q: Quake 4
+Q: Qubed
+R: Rock Band
+R: Rock Band 2
+R: Red Dead Redemption: Undead Nightmare
+R: Rocksmith
+T: The Sims 3
+U: UNO
+U: UFC Undisputed 2010
+U: Ultimate Marvel vs. Capcom 3
+U: UFC Undisputed 3
+U: Ultimate Mortal Kombat 3
+U: uDraw Studio: Instant Artist
+V: Virtua Tennis 3
+V: Virtua Fighter 5
+V: Voice Studio
+V: Velvet Assassin
+W: WWE SmackDown vs. Raw 2011
+W: WWE '12
+W: WWE '13
+W: WWE 2K14
+W: Wolfenstein: The New Order
+W: Wolfenstein
+X: X-Men Origins: Wolverine
+X: X-Men Arcade
+X: X-Men: Destiny
+X: X-Men: The Official Game
+X: Xevious
+X: Xbox Live Arcade Unplugged Volume 1
+X: Xotic
+Y: You're in the Movies
+Y: You Don't Know Jack
+Y: Yoostar 2: In The Movies
+Y: Young Justice: Legacy
+Z: Zombie Apocalypse
+Z: Zumba Fitness
+Z: Zumba Fitness: Rush

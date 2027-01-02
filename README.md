@@ -8,12 +8,13 @@ Created by V£XNØIR.
 
 ## One window for every tool: Artemis360 Builder.bat
 
-Double-click **`Artemis360 Builder.bat`** (it starts `artemis_builder.py`, Artemis 360 Builder 1.0 by V£XNØIR). Arrow keys
+Double-click **`Artemis360 Builder.bat`** (it starts `artemis_builder.py`, Artemis 360 Builder 1.1 by V£XNØIR). Arrow keys
 and Enter pick, Esc goes back. Every `.bat` named below is a menu item of the same name, running the same script with
 the same arguments; the options those `.bat` files took on a command line are switches on each item's screen.
 
 | Menu | Items (the old .bat) |
 |---|---|
+| Quick workflows | Added new game/app links (import → GitHub sync → build → checklist) · Dropped new files into `releases\` (Sync releases folder) · Added DLC packages to `dlc_staging\` (Build DLC catalog → checklist) · Updating USB / local catalog only (Fresh USB catalog) - Enter runs it |
 | Publish everything | Build catalog → Build DLC catalog → Build Internet Archive catalog → checklist (DLC is skipped when there are no add-ons, so `dlc.json` is never emptied by accident; the Archive step when `ia_uploads.txt` lists none) |
 | Build & publish | Build catalog (`build.bat`), Sync releases folder (`sync_releases.bat`), Sync GitHub releases (`sync_github.bat`), Build DLC catalog (`build_dlc.bat`), Build Internet Archive catalog (`build_ia.bat`), Readiness checklist |
 | My links & USB catalog | Import my links (`import_sources.bat`), Import my add-on links (`import_dlc.bat`), Hunt for missing downloads (`import_missing.bat`), Build USB catalog (`build_local.bat`), Fresh USB catalog |
@@ -24,6 +25,16 @@ the same arguments; the options those `.bat` files took on a command line are sw
 Setup check (Python, Pillow - it installs Pillow for you - 7-Zip, git, token, cookies), Tidy up (moves the old
 `.bat` files into `old_bats\`, or back) and About are in the main menu too. From a command prompt:
 `py artemis_builder.py --list`, or `py artemis_builder.py build --keep-going` (the old names work: `build_local --out .`).
+
+- **Live counts** next to Sync releases folder `(N waiting)`, Build DLC catalog `(N staged)` / `(N entries)`, Build
+  Internet Archive catalog `(N active)` and Fresh USB catalog `(local ready)` / `(not built)`, updated while you look.
+- **Keys:** `O` opens a tool's folder in Explorer (its checks refresh when you come back), `P` pastes links from the
+  clipboard into a links file for that run, and after a run `L` opens everything it printed in Notepad. In a text box,
+  `P` then Enter pastes from the clipboard.
+- **Old names translated:** when a script says "run build_local.bat", a `Hint:` line under it names the menu item, and
+  the screen after the run highlights that tool as the next step.
+- **Remembered switches** live in `.builder_prefs.json` on your PC (never the GitHub token; `.gitignore` keeps it out of
+  commits). The command line never uses them, so `py artemis_builder.py build` still runs exactly like `build.bat`.
 
 ## What's in here
 

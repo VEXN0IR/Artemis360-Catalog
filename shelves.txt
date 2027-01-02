@@ -1,0 +1,326 @@
+; Artemis 360 - the Xbox 360 A-Z Top-10 shelves (build_catalog 2.15). Created by V£XNØIR.
+; One [letter] per row (# for numbers), then up to 10 titles, best first. Lines starting with ; are notes.
+; "Title = catalog title" when the catalog names a game differently. Titles the catalog doesn't have are
+; skipped and listed in shelves_missing.txt after each build. Delete this file to use the built-in list.
+
+[#]
+1. 007: Quantum of Solace
+2. 50 Cent: Blood on the Sand
+3. 007: Blood Stone
+4. 007 Legends
+5. 1 vs. 100
+6. 1942: Joint Strike
+7. 0 Day Attack on Earth
+8. 0D Beat Drop
+9. 10000000
+10. 3D Ultra Pinball: Thrillride
+
+[A]
+1. Assassin's Creed III
+2. Assassin's Creed II
+3. Assassin's Creed
+4. Assassin's Creed: Brotherhood
+5. Assassin's Creed: Revelations
+6. Assassin's Creed IV: Black Flag
+7. Alan Wake
+8. Army of Two
+9. Aliens vs. Predator
+10. Army of Two: The 40th Day
+
+[B]
+1. Batman: Arkham City
+2. Battlefield 3
+3. Batman: Arkham Asylum
+4. Borderlands 2
+5. BioShock
+6. Battlefield: Bad Company 2
+7. Borderlands
+8. BioShock Infinite
+9. Battlefield: Bad Company
+10. Burnout Paradise
+
+[C]
+1. Call of Duty: Modern Warfare 3
+2. Call of Duty: Black Ops
+3. Call of Duty: Black Ops II
+4. Call of Duty: Modern Warfare 2
+5. Call of Duty: Ghosts
+6. Call of Duty 4: Modern Warfare
+7. Call of Duty: World at War
+8. Crackdown
+9. Call of Duty 2
+10. Call of Duty 3
+
+[D]
+1. Dance Central
+2. Destiny
+3. Dragon Age: Origins
+4. Dead Island
+5. Dead Space 2
+6. Dead Rising 2
+7. Dishonored
+8. Dead Space
+9. Devil May Cry 4
+10. Dark Souls
+
+[E]
+1. The Elder Scrolls V: Skyrim
+2. The Elder Scrolls IV: Oblivion
+3. The Evil Within
+4. Enslaved: Odyssey to the West
+5. Epic Mickey 2: The Power of Two
+6. Earth Defense Force: Insect Armageddon
+7. Enchanted Arms
+8. Eat Lead: The Return of Matt Hazard
+9. Earthworm Jim HD
+10. Eternal Sonata
+
+[F]
+1. Fable II
+2. Forza Motorsport 3
+3. Forza Motorsport 2
+4. Forza Motorsport 4
+5. Fable III
+6. Fallout 3
+7. FIFA 12
+8. FIFA 11
+9. FIFA 13
+10. Forza Horizon
+
+[G]
+1. Grand Theft Auto V
+2. Grand Theft Auto IV
+3. Gears of War
+4. Gears of War 2
+5. Gears of War 3
+6. Guitar Hero II
+7. Guitar Hero III: Legends of Rock
+8. Tom Clancy's Ghost Recon Advanced Warfighter
+9. Guitar Hero World Tour
+10. Gears of War: Judgment
+
+[H]
+1. Halo 3
+2. Halo: Reach
+3. Halo 4
+4. Halo 3: ODST
+5. Halo Wars
+6. Halo: Combat Evolved Anniversary
+7. Homefront
+8. Hitman: Absolution
+9. Hitman: Blood Money
+10. Harry Potter and the Order of the Phoenix
+
+[I]
+1. Injustice: Gods Among Us
+2. Iron Brigade
+3. I Am Alive
+4. Infinite Undiscovery
+5. ilomilo
+6. Iron Man
+7. Ikaruga
+8. Insanely Twisted Shadow Planet
+9. Iron Man 2
+10. IL-2 Sturmovik: Birds of Prey
+
+[J]
+1. Just Cause 2
+2. Just Dance 3
+3. Just Dance 4
+4. Just Dance 2014
+5. Joy Ride Turbo
+6. John Woo Presents Stranglehold
+7. Jetpac Refuelled
+8. Just Cause
+9. James Cameron's Avatar: The Game
+10. James Bond 007: Blood Stone
+
+[K]
+1. Kingdoms of Amalur: Reckoning
+2. Kung Fu Panda
+3. Kane & Lynch: Dead Men
+4. Kane & Lynch 2: Dog Days
+5. Kameo: Elements of Power
+6. King Kong: The Official Game of the Movie
+7. Kingdom Under Fire: Circle of Doom
+8. Kung Fu Panda 2
+9. Killer Is Dead
+10. Kinect Star Wars
+
+[L]
+1. LEGO Indiana Jones: The Original Adventures
+2. LEGO Batman: The Videogame
+3. Left 4 Dead 2
+4. LEGO Star Wars: The Complete Saga
+5. L.A. Noire
+6. Lost Planet: Extreme Condition
+7. LEGO Star Wars III: The Clone Wars
+8. Left 4 Dead
+9. LEGO Pirates of the Caribbean: The Video Game
+10. LEGO Batman 2: DC Super Heroes
+
+[M]
+1. Minecraft: Xbox 360 Edition
+2. Madden NFL 09
+3. Madden NFL 07
+4. Mass Effect 2
+5. Mass Effect
+6. Madden NFL 10
+7. Mass Effect 3
+8. Madden NFL 08
+9. Madden NFL 13
+10. Madden NFL 11
+
+[N]
+1. Ninja Gaiden II
+2. Naruto: Rise of a Ninja
+3. Naruto Shippuden: Ultimate Ninja Storm 3
+4. Naughty Bear
+5. Naruto Shippuden: Ultimate Ninja Storm 2
+6. Naruto: The Broken Bond
+7. Ninja Gaiden 3
+8. Naruto Shippuden: Ultimate Ninja Storm Generations
+9. Nier
+10. Ninety-Nine Nights
+
+[O]
+1. The Orange Box
+2. Operation Flashpoint: Dragon Rising
+3. Overlord
+4. Overlord II
+5. Operation Flashpoint: Red River
+6. Outland
+7. Open Season
+8. Over G Fighters
+9. Outpost Kaloki X
+10. Orcs Must Die!
+
+[P]
+1. Portal 2
+2. Project Gotham Racing 3
+3. Perfect Dark Zero
+4. Project Gotham Racing 4
+5. Plants vs. Zombies
+6. Peggle
+7. PAYDAY 2
+8. Prototype
+9. Pro Evolution Soccer 2008
+10. Prince of Persia
+
+[Q]
+1. Quantum of Solace
+2. Quake 4
+3. Quantum Conundrum
+4. Quake Arena Arcade
+5. Quantum Theory
+6. Quarrel
+7. Qix++
+8. Qubed
+
+[R]
+1. Red Dead Redemption
+2. Rock Band
+3. Resident Evil 5
+4. Rock Band 2
+5. Resident Evil 6
+6. Red Dead Redemption: Undead Nightmare
+7. RAGE
+8. Rocksmith
+9. Red Faction: Guerrilla
+10. Rayman Origins
+
+[S]
+1. Star Wars: The Force Unleashed
+2. Saints Row: The Third
+3. Skate 3
+4. Saints Row 2
+5. Saints Row
+6. Street Fighter IV
+7. SoulCalibur IV
+8. Saints Row IV
+9. Skate 2
+10. Sleeping Dogs
+
+[T]
+1. The Elder Scrolls V: Skyrim
+2. The Elder Scrolls IV: Oblivion
+3. Tom Clancy's Splinter Cell: Conviction
+4. Tom Clancy's Ghost Recon Advanced Warfighter
+5. Tom Clancy's Rainbow Six: Vegas
+6. Tom Clancy's Rainbow Six: Vegas 2
+7. Tomb Raider
+8. Tom Clancy's Ghost Recon Advanced Warfighter 2
+9. Tom Clancy's Ghost Recon: Future Soldier
+10. The Sims 3
+
+[U]
+1. UNO
+2. UFC 2009 Undisputed
+3. Unreal Tournament 3
+4. Undertow
+5. UFC Undisputed 2010
+6. Ultimate Marvel vs. Capcom 3
+7. UFC Undisputed 3
+8. Ultimate Mortal Kombat 3
+9. Ultra Street Fighter IV
+10. uDraw Studio: Instant Artist
+
+[V]
+1. Viva Piñata
+2. Vanquish
+3. Virtua Fighter 5 Final Showdown
+4. Viva Piñata: Trouble in Paradise
+5. Viva Piñata: Party Animals
+6. Viking: Battle for Asgard
+7. Virtua Tennis 3
+8. Virtua Fighter 5
+9. Voice Studio
+10. Velvet Assassin
+
+[W]
+1. Watch Dogs
+2. WWE SmackDown vs. Raw 2011
+3. WWE '12
+4. WWE '13
+5. WWE 2K14
+6. Warhammer 40,000: Space Marine
+7. Wolfenstein: The New Order
+8. Wolfenstein
+9. WWE SmackDown vs. Raw 2008
+10. WWE SmackDown vs. Raw 2009
+
+[X]
+1. XCOM: Enemy Unknown
+2. X-Men Origins: Wolverine
+3. X-Men Arcade
+4. X-Men: Destiny
+5. X-Men: The Official Game
+6. XCOM: Enemy Within
+7. X-Blades
+8. Xevious
+9. Xbox Live Arcade Unplugged Volume 1
+10. Xotic
+
+[Y]
+1. Your Shape: Fitness Evolved
+2. Yaris
+3. Yu-Gi-Oh! 5D's Decade Duels Plus
+4. You're in the Movies
+5. You Don't Know Jack
+6. Your Shape: Fitness Evolved 2012
+7. Yu-Gi-Oh! Millennium Duels
+8. Yoostar 2: In The Movies
+9. YAIBA: NINJA GAIDEN Z
+10. Young Justice: Legacy
+
+[Z]
+1. Zuma
+2. Zuma's Revenge!
+3. Zombie Apocalypse
+4. Zone of the Enders HD Collection
+5. Zumba Fitness
+6. Zoo Tycoon
+7. Zombie Apocalypse: Never Die Alone
+8. Zombie Driver HD
+9. Zumba Fitness: Rush
+10. Zeno Clash: Ultimate Edition
